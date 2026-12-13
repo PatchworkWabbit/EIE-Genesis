@@ -1,0 +1,118 @@
+wave 1 | 813 terms | 668 paths | 25 wabbits | 7 slots | 12492 pending offers | 5 failed/deferred trials relationships 23 intervals 14 seconds 0.11
+wave 2 | 1569 terms | 1349 paths | 38 wabbits | 8 slots | 24533 pending offers | 33 failed/deferred trials relationships 27 intervals 27 seconds 0.08
+wave 3 | 2301 terms | 2054 paths | 48 wabbits | 8 slots | 36254 pending offers | 69 failed/deferred trials relationships 30 intervals 41 seconds 0.09
+wave 4 | 3070 terms | 2776 paths | 57 wabbits | 9 slots | 48377 pending offers | 98 failed/deferred trials relationships 33 intervals 66 seconds 0.11
+wave 5 | 3868 terms | 3531 paths | 76 wabbits | 10 slots | 60926 pending offers | 131 failed/deferred trials relationships 42 intervals 91 seconds 0.14
+wave 6 | 4671 terms | 4355 paths | 93 wabbits | 12 slots | 73611 pending offers | 173 failed/deferred trials relationships 56 intervals 115 seconds 0.19
+wave 7 | 5520 terms | 5236 paths | 103 wabbits | 14 slots | 86477 pending offers | 203 failed/deferred trials relationships 61 intervals 143 seconds 0.26
+wave 8 | 6349 terms | 6137 paths | 111 wabbits | 15 slots | 99051 pending offers | 231 failed/deferred trials relationships 77 intervals 163 seconds 0.36
+wave 9 | 7225 terms | 7038 paths | 132 wabbits | 17 slots | 112882 pending offers | 272 failed/deferred trials relationships 90 intervals 182 seconds 0.48
+wave 10 | 8129 terms | 8004 paths | 158 wabbits | 20 slots | 126226 pending offers | 311 failed/deferred trials relationships 104 intervals 200 seconds 0.55
+verify (True, 8004)
+Witnessed input patterns: 104 intervals: 200 finite rates: 63 unresolved: 30 unresolved rates: 34
+('R', (1, None)) 6 -> 5 output 6 -> 5 change -1 -1 proofs 3528 3530 6095 6095
+('M', (3, None)) 4 -> 5 output 6 -> 7 change 1 1 proofs 1346 1348 452 2091
+('M', (None, 3)) 4 -> 5 output 6 -> 7 change 1 1 proofs 1345 1347 452 2091
+('M', (None, 2014)) 1 -> 2 output 4/3 -> 7/3 change 1 1 proofs 4458 6101 132 6304
+('M', (4598, None)) 7 -> 6 output 2 -> 1 change -1 -1 proofs 5195 5198 6996 1337
+('M', (None, 5442)) 1 -> 11/2 output -7/2 -> 1 change 9/2 9/2 proofs 6111 6099 6117 7000
+('M', (None, 5462)) 1 -> 5 output -5/2 -> 3/2 change 4 4 proofs 6114 6134 454 7003
+('M', (None, 3828)) 1 -> 2 output 10 -> 11 change 1 1 proofs 6120 7005 132 5197
+('M', (None, 5476)) 1 -> 10 output -7 -> 2 change 9 9 proofs 6123 6121 6120 7008
+('M', (None, 5482)) 4 -> 9 output -2 -> 3 change 5 5 proofs 5227 5231 3522 4354
+('R', (1478, None)) 1 -> 2 output 3/2 -> 3 change 1 3/2 proofs 5314 7010 132 7012
+('R', (1543, None)) 1 -> 2 output -2 -> -4 change 1 -2 proofs 5323 7013 132 7014
+('R', (2079, None)) 1 -> 2 output -1/2 -> -1 change 1 -1/2 proofs 5335 7016 132 3498
+('M', (3836, None)) 1 -> 1/2 output -3/2 -> -2 change -1/2 -1/2 proofs 5409 6115 2037 7021
+('M', (6256, None)) -9/2 -> -1/2 output 1 -> 5 change 4 4 proofs 6099 6109 7023 454
+('M', (6252, None)) -6 -> 1 output 6 -> 13 change 7 7 proofs 6106 7024 7025 7027
+('M', (5462, None)) -1/2 -> 1 output -4 -> -5/2 change 3/2 3/2 proofs 6112 7028 4332 7029
+('M', (6313, None)) 3 -> 1 output -4 -> -6 change -2 -2 proofs 6124 7030 4343 7032
+('M', (None, 6256)) 1/2 -> 1 output 6 -> 13/2 change 1/2 1/2 proofs 6128 7033 2038 7035
+('M', (None, 6313)) 6 -> 1 output -1 -> -6 change -5 -5 proofs 6132 7036 6104 5221
+('C', (None,)) 6 -> 3/2 output 6 -> 3 change -9/2 -3 proofs 716 1416 6130 2761
+('M', (None, 1)) -2 -> 6 output -1 -> 7 change 8 8 proofs 1339 2091 2775 7037
+('M', (None, 5442)) 6 -> 2 output 3/2 -> -5/2 change -4 -4 proofs 6130 6999 7951 7953
+('M', (None, 5462)) 5 -> 2 output 3/2 -> -3/2 change -3 -3 proofs 6134 7001 7955 7957
+('M', (None, 4581)) 1 -> 2 output 11/2 -> 13/2 change 1 1 proofs 6117 7004 132 7022
+('M', (None, 3828)) -7 -> 0 output 2 -> 9 change 7 7 proofs 7008 7959 7963 7007
+('M', (None, 5476)) 10 -> 2 output 2 -> -6 change -8 -8 proofs 6121 7006 6121 7006
+('M', (None, 5482)) 9 -> 1 output 3 -> -5 change -8 -8 proofs 5231 6126 7967 7969
+('M', (3836, None)) 1/2 -> 2 output -2 -> -1/2 change 3/2 3/2 proofs 6115 7019 7973 7020
+('M', (6256, None)) -1/2 -> -4 output 5 -> 3/2 change -7/2 -7/2 proofs 6109 6118 7976 6134
+('M', (5462, None)) 1 -> 9/2 output -5/2 -> 1 change 7/2 7/2 proofs 7028 7000 5201 7979
+('M', (6313, None)) 1 -> 9 output -6 -> 2 change 8 8 proofs 7030 7008 3515 7981
+('M', (None, 6313)) 1 -> 2 output -6 -> -5 change 1 1 proofs 7036 7983 132 7263
+('R', (2264, None)) 1 -> 2 output 5/2 -> 5 change 1 5/2 proofs 6246 7984 132 7986
+('R', (2278, None)) 1 -> 2 output -3 -> -6 change 1 -3 proofs 6248 7987 132 7989
+('M', (3881, None)) 1 -> 2 output 7/3 -> 10/3 change 1 1 proofs 6304 7992 132 7241
+('M', (5442, None)) 4 -> 1 output -1/2 -> -7/2 change -3 -3 proofs 7023 7251 7995 5213
+('M', (5482, None)) 7 -> 4 output 1 -> -2 change -3 -3 proofs 7025 7031 7997 2049
+('M', (7110, None)) -6 -> 1 output 7 -> 14 change 7 7 proofs 7026 7998 7025 8000
+('M', (7114, None)) -6 -> 1 output 1/2 -> 15/2 change 7 7 proofs 7034 8001 7025 8003
+('C', (None,)) 0 -> 1 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 1)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (1, None)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, None)) 1 -> 2 finite rate 2 ratio proofs 140 148 unit partition None
+('R', (None, 1)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (1, None)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (None, None)) 1 -> 2 finite rate 3 ratio proofs 666 667 unit partition None
+('M', (3, None)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 3)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (3, None)) 1 -> 2 finite rate 2 ratio proofs 140 148 unit partition None
+('R', (None, 3)) 1 -> 2 finite rate 2 ratio proofs 140 148 unit partition None
+('M', (6, None)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 6)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (6, None)) 1 -> 2 finite rate 0 ratio proofs 156 162 unit partition None
+('C', (None,)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 1)) -1 -> 0 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (1, None)) -1 -> 0 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (None, 1)) -1 -> 0 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (32, None)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 32)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (32, None)) 1 -> 2 finite rate -1 ratio proofs 147 153 unit partition None
+('M', (43, None)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 43)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (71, None)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 71)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (172, None)) 1 -> 2 finite rate 1/2 ratio proofs 1285 1291 unit partition None
+('M', (None, 1543)) 0 -> 2 finite rate 1 ratio proofs 246 150 unit partition None
+('R', (1, None)) 2 -> 3 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (6, None)) -2 -> 4 finite rate 1 ratio proofs 3527 3528 unit partition None
+('M', (None, 6)) 0 -> 5 finite rate 1 ratio proofs 3529 3530 unit partition None
+('M', (78, None)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 78)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (43, None)) 1 -> 2 finite rate 3 ratio proofs 666 667 unit partition None
+('M', (None, 172)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (1543, None)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (None, 43)) 1 -> 2 finite rate 3 ratio proofs 666 667 unit partition None
+('C', (None,)) -1 -> 3 finite rate 1/2 ratio proofs 5233 5234 unit partition None
+('M', (None, 1)) 0 -> 3 finite rate 1 ratio proofs 5235 1809 unit partition None
+('M', (1, None)) 0 -> 3 finite rate 1 ratio proofs 5235 1809 unit partition None
+('R', (None, 1)) 0 -> 3 finite rate 1 ratio proofs 5235 1809 unit partition None
+('M', (None, 3)) -1 -> 3 finite rate 1 ratio proofs 6135 3314 unit partition None
+('M', (32, None)) -1 -> 0 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (None, 3)) -1 -> 3 finite rate 2 ratio proofs 6136 4331 unit partition None
+('M', (None, 32)) -1 -> 0 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 2278)) 0 -> 3 finite rate 1 ratio proofs 5235 1809 unit partition None
+('M', (618, None)) -3 -> 2 finite rate 1 ratio proofs 3529 3530 unit partition None
+('M', (None, 618)) -2 -> 1 finite rate 1 ratio proofs 5235 1809 unit partition None
+('M', (None, 3041)) 2 -> 5/2 finite rate 1 ratio proofs 2036 142 unit partition 142
+('M', (None, 1478)) -1 -> 1 finite rate 1 ratio proofs 246 150 unit partition None
+('C', (None,)) 3 -> 4 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 1)) 3 -> 4 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (1, None)) 3 -> 4 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (1, None)) 3 -> 4 finite rate 1 ratio proofs 130 134 unit partition None
+('R', (None, None)) 2 -> 3 finite rate 5 ratio proofs 3819 3823 unit partition None
+('R', (3, None)) 2 -> 3 finite rate 2 ratio proofs 140 148 unit partition None
+('M', (6, None)) 4 -> 5 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 6)) -1 -> 3 finite rate 1 ratio proofs 6135 3314 unit partition None
+('R', (6, None)) 2 -> 3 finite rate 0 ratio proofs 156 162 unit partition None
+('M', (43, None)) -3 -> -1 finite rate 1 ratio proofs 246 150 unit partition None
+('M', (None, 618)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (1478, None)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (None, 1478)) 1 -> 2 finite rate 1 ratio proofs 130 134 unit partition None
+('M', (1564, None)) -4 -> 2 finite rate 1 ratio proofs 3527 3528 unit partition None
+reopen True
+independent finite-rate checks 63 PASS
+damaged journal rejection PASS

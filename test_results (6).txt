@@ -1,0 +1,39 @@
+PASS engine imports zero modules
+PASS bootstrap exact sequence
+PASS zero, one, two published as data
+PASS initial slots three
+PASS ordinary first-wave join 0 and 0
+PASS ordinary first-wave join 0 and 1
+PASS ordinary first-wave join 1 and 0
+PASS ordinary first-wave join 1 and 1
+PASS ordinary first-wave join 1 and 2
+PASS ordinary first-wave join 2 and 1
+PASS same-wave reuse of emerged three
+FIRST WAVE EVIDENCE
+P96 2 join 1 -> 3
+P150 1 join 2 -> 3
+P344 3 join 1 -> 4
+PASS ordinary half-step earned
+PASS ordinary repeated block recognition
+PASS ordinary callable data expression reuse
+PASS origin stays at zero
+PASS origin active stack persists
+PASS every wabbit has shared capacity
+PASS ten into two equal portions matches five each
+PASS ten into ten portions matches one each
+PASS controlled raw and compressed half-step paths equal
+PASS every existing wabbit revisited each wave
+PASS all ten-wave paths replay
+PASS branching from parent snapshot recorded
+PASS formal angular partitions present
+PASS resource deferrals retained
+PASS all existing workspaces updated
+TEN WAVE TOTALS
+EIE Genesis ZERO v0.7.0 / Stage 7 | wave 10 | wabbits 632 | paths 59877 | operands 267 | slots 80 | pending 159 | pulses 7 | branches 1947 | feedback 184
+movement recipes 180 data recipes 1868 distinct used 252 groups 12683 formal sectors 395
+PASS journal replay reconstructs exact signature
+PASS journal continuation and replay
+Journal integrity failure; original left untouched.
+PASS corrupt journal refused
+CHECKS PASSED 29
+SHA256 19c6dcdb52cf593b93e8814749a28383ab922404b536c4d70def6c30f19852c7

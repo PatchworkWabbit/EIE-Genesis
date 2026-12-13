@@ -1,0 +1,51 @@
+PASS zero engine imports
+PASS exact structural bootstrap
+PASS three original operands selectable
+PASS three initial slots
+PASS ordinary wave 1 join 0 0
+   P8 result 0
+PASS ordinary wave 1 join 0 1
+   P128 result 1
+PASS ordinary wave 1 join 1 0
+   P33 result 1
+PASS ordinary wave 1 join 1 1
+   P116 result 2
+PASS ordinary wave 1 join 1 2
+   P211 result 3
+PASS ordinary wave 1 join 2 1
+   P154 result 3
+PASS ordinary wave 1 join 3 1
+   P397 result 4
+PASS five permanent primitive explorers
+PASS four directional owners actually stepped
+PASS full turn links four original I witnesses
+PASS W0 remains at numerical origin
+PASS fractional half-step earned in ordinary wave
+PASS ordinary repeated-block observation
+PASS actual shared proof use references
+PASS owned prefix continuation executed
+PASS existing wabbits revisit in all five ordinary waves
+PASS all workspaces reflect current shared capacity
+PASS all directional owners still at their earned orientation
+PASS ordinary branch path starts at retained birth checkpoint
+PASS ordinary five-wave replay
+PASS shape records preserve original path references
+PASS shared proof references resolve
+PASS actual continuation longer than three slots
+PASS personal workspace usage separately tracked
+ORDINARY FIVE-WAVE TOTALS
+EIE Genesis Continuation v0.8.0 / Stage 8 | wave 5 | wabbits 478 | paths 34664 | operands 175 | slots 47 | pending 26 | pulses 4 | branches 354 | feedback 132
+proof links 56662 shapes 16 owned continuations 1046 distinct recipe uses 131 capacity waiting 0
+PASS controlled over-capacity request retained
+PASS controlled recovery at same owner/checkpoint
+PASS controlled equal endpoint different ordered shape
+PASS controlled ten split in two, exact recombination
+PASS journal reopening exact
+Fingerprint mismatch; restored verified wave 2 ; original untouched.
+PASS fingerprint mismatch restores last verified state
+PASS recovery original unmodified
+Recovered verified wave 2 into /tmp/tmp9tx0r9c5/recovered.journal
+PASS explicit recovery copy created
+PASS recovery continues and reopens
+CHECKS PASSED 37
+SHA256 b9c0c73a53449fd7829977561876e635aeb8a3194b27d7910904f8b91f0429ad

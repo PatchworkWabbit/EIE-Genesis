@@ -1,0 +1,33 @@
+PASS zero imports
+PASS build identity
+PASS bootstrap exact three slots
+PASS initial typed values 0,1,2
+PASS origin, split, workspace selectable
+PASS no preloaded join or group results
+PASS ordinary wave 1 six requested joins
+VALUE 3 first published: P28
+Source unary: {'wave': 1, 'source': 'P28', 'wabbit': 'W0', 'left': '11', 'right': '1', 'result': '111'}
+PASS same-wave value 3 reused nontrivially
+SAME WAVE REUSE: {'wave': 1, 'source': 'P57', 'wabbit': 'W2', 'left': '111', 'right': '1', 'result': '1111'}
+PASS new value 3 releases slot and drives turn/step/split
+PASS infix and postfix slot orders explored
+PASS ordinary 1 repeated 1 and 2 callable groups
+PASS every actor present at wave entry visited each wave
+PASS every actor receives shared capacity each wave
+PASS W0 stays at origin and continues spinning
+PASS every new non-bootstrap value has counter pulse
+PASS all completed pulses turn step and split
+PASS ordinary grouping functions used
+PASS ordinary shared structures used
+PASS ordinary prior expressions used
+PASS ordinary persistent personal remapping
+PASS branch inherits actual recorded start
+PASS all path, operand, group, structure and pulse evidence replay
+TEN WAVES: 2330 paths; 222 wabbits; 145 operands; 242 shared slots; 1542 join events; 419 group functions; 69 group functions reused; 259 structure tokens; 142 pulses; 278 deferred; 38925509 journal bytes
+PASS journal reopens exact evidence
+PASS reopen and continue 12 waves
+TWELVE WAVES: 3417 paths; 295 wabbits; 206 operands; 307 slots; 499 deferred
+PASS truncated journal rejected
+PASS recovery preserves original and replays prefix
+PASS tampered path rejected
+TOTAL 27 checks passed

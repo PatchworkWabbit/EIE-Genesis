@@ -1,0 +1,34 @@
+EIE Genesis CORE v0.10.0 / Stage 10
+Fresh ordinary archive, ten waves
+('C', ('0',), '1')
+('X', ('0',), '00')
+('C', ('00',), '2')
+('K', ('00',), 'PACK(0; 2)')
+('M', ('0', '00'), '000')
+('workspace', '000')
+wave 10 | 7101 terms | 6961 paths | 83 wabbits | 12 slots | 115085 pending offers | 309 failed/deferred trials
+Replay: (True, 6961)
+
+Ordinary constructed path:
+P2017 wave 4 wabbit b80 | symbolic P I I I I S -> I I I I S
+start: +:1 +i:2 (heading 2 I) end: +i:2 (heading 2 I) slots: (2, 7) | references: (2181,)
+Coordinate: 2i | heading 2 | expanded: I I I I S | executed: S | action slots 5 -> 1
+  slots 0 4 original span P1360 substituted from P1360 empty path
+  0 +:1 +i:2 (heading 2 I)
+  1 +:1 +i:2 (heading 3 I)
+  2 +:1 +i:2 (heading 0 I)
+  3 +:1 +i:2 (heading 1 I)
+  4 +:1 +i:2 (heading 2 I)
+  5 +i:2 (heading 2 I)
+*o
+..
++.
+
+Construction from earlier marking: P1360
+P2016 wave 4 wabbit b80 | symbolic M I I I I S -> I I I I S
+start: +:1 +i:2 (heading 2 I) end: +:1 +i:2 (heading 2 I) slots: (3, 7) | references: (95, 16)
+
+Ordinary core expression reuse:
+P617 wave 1 wabbit 1 | symbolic E {0 C[1]} -> 0
+start: +:3 +i:3 (heading 1 I) end: +:3 +i:3 (heading 1 I) slots: (2, 7) | references: (17,)
+Executed workspace: {VALUE(0)} | earned proof refs: (2,)

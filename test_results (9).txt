@@ -1,0 +1,89 @@
+PASS zero engine imports
+PASS actual bootstrap count split recount compression merge
+PASS bootstrap exactly three slots and exactly operands 0 1 2
+PASS bootstrap original zero and 00 retained
+PASS bootstrap compression reconstructs original
+PASS ordinary first-wave join 0 0
+  witness P369
+PASS ordinary first-wave join 0 1
+  witness P158
+PASS ordinary first-wave join 1 0
+  witness P160
+PASS ordinary first-wave join 1 1
+  witness P132
+PASS ordinary first-wave join 1 2
+  witness P146
+PASS ordinary first-wave join 2 1
+  witness P144
+PASS ordinary first-wave join 3 1
+  witness P225
+PASS ordinary first-wave join 1 3
+  witness P227
+PASS same wave reuse follows publication of 3
+PASS ordinary repeated-block 1 by 1 and 1 by 2
+PASS ordinary equal subdivision of unit into halves
+PASS ordinary negative operand available through movement
+PASS ordinary old owners remain present
+PASS every existing owner revisited in subsequent nine waves
+PASS all ordinary paths replay
+PASS all recorded work fits then-available slots
+PASS shared core consumers received counter events
+PASS origin remains stationary
+PASS ordinary witnessed origin closure
+PASS ordinary full-turn subdivision has distinct boundary headings
+PASS ordinary nested expression re-execution
+PASS ordinary core objects used as operands
+PASS ordinary parent and child retained
+PASS independent Fraction audit of all 194 ordinary scalar join/repeat/partition witnesses
+PASS ordinary shared proof reuse avoids reconstruction
+PASS ordinary alternative path same full state
+PASS ordinary composed core expression re-executed
+PASS frontier keeps materialized offers and remaining row positions
+PASS ordinary compression marks published into shared operand registry
+PASS ordinary actual shorter execution, not only reference reuse
+PASS ordinary wabbits construct with earlier marked components
+PASS ordinary prior proof reused by other owners
+PASS ordinary IIIIS actually executes S in inherited context
+  ordinary P2017 wave 4 wabbit b80 +:1 +i:2 (heading 2 I) -> +i:2 (heading 2 I) raw I I I I S actual S
+PASS ordinary directly executable movement pack
+PASS ordinary nested core-expression substitution actually used
+PASS ordinary ordered split and recombination of program
+PASS ordinary substituted construction later participates in merger
+
+CONTROLLED FIXTURES (not ordinary discoveries)
+PASS ten split 2 and recombined
+PASS ten split 3 and recombined
+PASS ten split 5 and recombined
+PASS ten split 10 and recombined
+PASS controlled S I I HS and S HT HS same coordinate and orientation
+PASS controlled fractional I then S reaches distinct formal ray
+PASS controlled shorter route reused for previously proved request
+PASS controlled closure actually executed as no displacement slots
+PASS controlled IIIIS -> S from zero, full original trace kept
+PASS controlled IIS -> half-turn S, negative coordinate and final heading
+PASS controlled split program into slots and merge exactly
+PASS controlled display labels do not collapse oriented zeros
+PASS controlled all new proof links replay
+PASS controlled false compact execution detected
+PASS restored original proof passes
+PASS journal reopening reproduces proofs, substitutions and wabbit states
+PASS reopened archive continues identically
+PASS damaged journal rejected without alteration
+PASS CLI batch, fractional lookup, recent and debug
+
+ORDINARY TEN-WAVE RESULTS
+wave 10 | 7101 terms | 6961 paths | 83 wabbits | 12 slots | 115085 pending offers | 309 failed/deferred trials
+unique scalar values 33
+expression objects 5934
+program objects 47
+counter event uses 20 origin closures 2 sector partitions 5
+ordinary scalar audit 194
+total passing checks 61
+original-proof reuses 1559 alternative equivalent full-state routes 29 different prior-route references (not actual substitutions) 10
+composed core expressions 738 ordinary executions of composed expressions 14
+materialized unvisited offers 93857 retained ordered rows 21228 remaining pair positions (before eligibility/deduplication) 75569883
+actual shorter executions 109 coordinate span markings 162 marked-component constructions 108 core expression proof substitutions 114
+original vs executed action slots 510 125
+ordinary IIIIS -> S count 24
+ordinary movement pack executions 1
+No claim of full implementation; see limitations and build checklist.

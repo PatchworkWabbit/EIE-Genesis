@@ -1,0 +1,947 @@
+# EIE Genesis CORE v0.11.0 | Stage 11 | shared marks and reactive exploration
+# Revision: proof-backed interval marks, W0 archive queries and persistent targeted work.
+# Stage 10 source and journal remain unchanged.
+BUILD = 'EIE Genesis CORE v0.11.0 / Stage 11'
+ARCHIVE = 'eie_genesis_core_v0_11_0.journal'
+FORMAT = 'GENESIS-CORE-3'
+# Supplied structural mechanics: marks, match, split, merge, count, ordered
+# slot trials, oriented quarter-turn and unit step. No arithmetic answer table.
+# Coordinates use exact formal rays; non-cardinal Euclidean lengths NOT inferred.
+
+class Deferred(ValueError): pass
+
+def marks(seq): return ''.join('1' for _ in seq)
+def copies(word, count):
+    if len(word)*len(count)>16384: raise Deferred('structural expansion exceeds work allowance')
+    return ''.join(word for _ in count)
+def q(word='', scale='1', negative=False):
+    if not word: return ('q','','1',False)
+    # Representation canonicalization by equal-group matching, not a discovered law.
+    # Only cancel common groups when both words can be reconstructed exactly.
+    for size in range(min(len(word),len(scale)),1,-1):
+        block='1'*size
+        a=word; b=scale; aa=''; bb=''
+        while a.startswith(block): a=a[size:]; aa+='1'
+        if a: continue
+        while b.startswith(block): b=b[size:]; bb+='1'
+        if not b: return ('q',aa,bb,negative)
+    return ('q',word,scale,negative)
+ZERO=q(); ONE=q('1')
+def neg(a): return q(a[1],a[2],not a[3])
+def join(a,b):
+    # Common subdivision: cross-copy marks, then pair opposite marks.
+    if a[2]==b[2]: aa,bb,grid=a[1],b[1],a[2]
+    else: aa,bb,grid=copies(a[1],b[2]),copies(b[1],a[2]),copies(a[2],b[2])
+    if a[3]==b[3]: return q(aa+bb,grid,a[3])
+    while aa and bb: aa=aa[1:]; bb=bb[1:]
+    return q(aa or bb,grid,a[3] if aa else b[3])
+def split_q(a,n): return q(a[1],copies(a[2],n),a[3])
+def whole(a): return a[0]=='q' and a[2]=='1' and not a[3]
+def label(a):
+    t=a[0]
+    if t=='q':
+        w,d,s=a[1:]; return ('-' if s else '')+str(len(w))+('' if d=='1' else '/'+str(len(d)))
+    if t=='blank': return '0'*len(a[1])
+    if t=='program': return ' '.join((v[0] if v[1]==ONE else v[0]+'['+label(v[1])+']') for v in a[1]) or 'empty path'
+    if t=='group': return '['+', '.join(label(v) for v in a[1])+']'
+    if t=='pack': return 'PACK('+label(a[1])+'; '+label(a[2])+')'
+    if t=='op': return a[1]+'['+str(a[2])+']'
+    if t=='call': return 'CALL('+label(a[1])+')'
+    if t=='ref': return '@'+str(a[1])
+    if t=='literal': return 'VALUE('+label(a[1])+')'
+    if t=='slots': return '{'+' '.join(label(v) for v in a[1])+'}'
+    return repr(a)
+def items(a):
+    if a[0]=='blank': return a[1]
+    if a[0]=='q': return tuple(a[1])
+    if a[0] in ('group','program','slots'): return a[1]
+    if a[0]=='pack': return (a[1],a[2])
+    return (a,)
+def count(a): return q(marks(items(a)))
+def merge(a,b):
+    if (a[0]=='pack' or b[0]=='pack') and is_program(a) and is_program(b):
+        return ('program',program_of(a)[1]+program_of(b)[1])
+    if a[0]==b[0]=='q': return join(a,b)
+    if a[0]==b[0] and a[0] in ('blank','program','group'): return (a[0],a[1]+b[1])
+    if a[0] in ('op','slots') or b[0] in ('op','slots'):
+        return ('slots',(a[1] if a[0]=='slots' else (a,))+(b[1] if b[0]=='slots' else (b,)))
+    if a[0]==b[0]=='pack': return ('group',(a,b))
+    return ('group',(a,b))
+def regroup(a):
+    if not a[1]: raise ValueError('empty group')
+    out=a[1][0]
+    for part in a[1][1:]: out=merge(out,part)
+    return out
+def partition(a,n):
+    if not whole(n) or not n[1]: raise ValueError('partition count must be a positive whole structure')
+    w=n[1]
+    if len(w)>64: raise Deferred('partition materialization allowance')
+    if a[0]=='q': piece=split_q(a,w)
+    elif a[0]=='program' and len(a[1])==1:
+        action,amount=a[1][0]; piece=('program',((action,split_q(amount,w)),))
+    elif a[0]=='blank' and len(a[1])==1: piece=a
+    else:
+        # Explore equal consecutive blocks of an existing structure.
+        seq=items(a); size=0
+        while size<=len(seq):
+            if len(tuple(v for _ in w for v in seq[:size]))==len(seq): break
+            size+=1
+        if size>len(seq): raise ValueError('no equal integral grouping; other partitions remain possible')
+        return ('group',tuple((a[0],seq[k:k+size]) for k in range(0,len(seq),size))) if size else ('group',tuple(a for _ in w))
+    return ('group',tuple(piece for _ in w))
+def compress(a):
+    seq=items(a)
+    if not seq: raise ValueError('empty structure')
+    for width in range(1,len(seq)+1):
+        block=seq[:width]; tail=seq; word=''
+        while tail[:width]==block: tail=tail[width:]; word+='1'
+        if not tail and len(word)>1:
+            if a[0]=='q': part=q(marks(block),a[2],a[3])
+            else: part=(a[0],block)
+            return ('pack',part,q(word))
+    raise ValueError('no repeated block in this structure')
+def expand(p):
+    a,n=p[1:]; result=a
+    for _ in n[1][1:]: result=merge(result,a)
+    return result
+
+def is_program(a):
+    return a[0]=='program' or (a[0]=='pack' and is_program(a[1]))
+
+def program_of(a):
+    if a[0]=='program': return a
+    if a[0]=='pack' and is_program(a):
+        part=program_of(a[1]); word=a[2][1]
+        if len(part[1])*len(word)>16384: raise Deferred('program expansion allowance')
+        return ('program',tuple(x for _ in word for x in part[1]))
+    raise ValueError('not an executable path')
+
+def ordered_split(a):
+    # Split preserves the ordered constituent structure; no arithmetic result is supplied.
+    if is_program(a):
+        return ('group',tuple(('program',(x,)) for x in program_of(a)[1]))
+    if a[0] in ('group','slots'):
+        return ('group',tuple((a[0],(x,)) for x in a[1]))
+    if a[0]=='blank' and len(a[1])==1: return ('blank',a[1]+a[1])
+    raise ValueError('no ordered split for this object')
+
+def group_actions(a):
+    # Use split and the existing amount merger to group adjacent compatible slots.
+    # Actual route equivalence must still be witnessed before publication.
+    parts=ordered_split(a)[1]; merged=[]
+    for piece in parts:
+        act,amount=piece[1][0]
+        if merged and merged[-1][0]==act:
+            merged[-1]=(act,merge(merged[-1][1],amount))
+        else: merged.append((act,amount))
+    return ('program',tuple(merged))
+
+def coordinate_alias(st):
+    rays,h=st
+    if not rays: return {'0':'+0','1':'0i','2':'-0','3':'-0i'}.get(label(h),'0@'+label(h)+'I')
+    out=[]
+    for ray,v in rays:
+        a=label(ray); n=decimal_alias(v) or label(v)
+        if a=='0': out.append(('+' if out else '')+n)
+        elif a=='1': out.append(('+' if out else '')+n+'i')
+        elif a=='2': out.append('-'+n)
+        elif a=='3': out.append('-'+n+'i')
+        else: out.append(('+' if out else '')+n+'@'+a+'I')
+    return ''.join(out)
+
+def I_frame(frame): return (-frame[1],frame[0])
+def orbit():
+    frame=(1,0); seen=[frame]; word=''; opposite=None
+    while True:
+        frame=I_frame(frame); word+='1'
+        if frame==(-seen[0][0],-seen[0][1]): opposite=q(word)
+        if frame==seen[0]: return q(word),opposite,tuple(seen)
+        seen.append(frame)
+PERIOD,OPPOSITE,FRAMES=orbit()
+def angle(a):
+    while a[3]: a=join(a,PERIOD)
+    while len(copies(a[1],PERIOD[2]))>=len(copies(PERIOD[1],a[2])): a=join(a,neg(PERIOD))
+    return a
+def origin(): return ((),ZERO)
+def motion(st,program):
+    rays,h=st; trace=[st]
+    for act,amount in program[1]:
+        if act=='I': h=angle(join(h,amount))
+        else:
+            if amount[3]: hh=angle(join(h,OPPOSITE)); amount=neg(amount)
+            else: hh=h
+            # Pair opposite rays, and combine identical directions by shared merge.
+            opp=angle(join(hh,OPPOSITE)); d=dict(rays)
+            if opp in d: hh=opp; amount=neg(amount)
+            new=join(d.get(hh,ZERO),amount)
+            if new[3]: d.pop(hh,None); hh=angle(join(hh,OPPOSITE)); new=neg(new)
+            if new==ZERO: d.pop(hh,None)
+            else: d[hh]=new
+            rays=tuple(sorted(d.items()))
+        trace.append((rays,h))
+    return (rays,h),tuple(trace)
+def pos(st):
+    rays,h=st
+    if not rays: return '0 (heading '+label(h)+' I)'
+    out=[]
+    for a,v in rays:
+        axis={'0':'+','1':'+i','2':'-','3':'-i'}.get(label(a))
+        out.append((axis or 'ray['+label(a)+' I]')+':'+label(v))
+    return ' '.join(out)+' (heading '+label(h)+' I)'
+
+def decimal_alias(a):
+    # Display only: decimal digit notation is supplied, not an earned operation.
+    if a[0]!='q': return None
+    n,d=a[1],a[2]; wholeword=''
+    while n.startswith(d): n=n[len(d):]; wholeword+='1'
+    digits=''; seen=set()
+    while n and n not in seen and len(digits)<12:
+        seen.add(n); n=copies(n,'1111111111'); digit=''
+        while n.startswith(d): n=n[len(d):]; digit+='1'
+        digits+=str(len(digit))
+    if n: return None
+    return ('-' if a[3] else '')+str(len(wholeword))+('.'+digits if digits else '')
+
+def fingerprint(s):
+    # Noncryptographic corruption check; persistence is not a security boundary.
+    h=2166136261
+    for ch in s: h=((h^ord(ch))*16777619)&0xffffffff
+    return '%08x'%h
+
+class Genesis:
+    def __init__(self):
+        self.terms=[]; self.ids={}; self.proofs=[]; self.events=[]; self.wabbits={}; self.wave=0
+        self.capacity=(); self.operations=[]; self.tasks=[]; self.offered=set(); self.done={}; self.wait=[]
+        self.route_marks={}; self.route_best={}; self.executions={}; self.markings=[]; self.substitutions=[]; self.marked_at={}; self.constructions=[]; self.slot_executions={}
+        self.discovery=[]; self.queue=[]; self.qhead=0; self.serial=0; self.history=[]; self.bootstrap=[]
+        self.witnesses={}; self.destinations={}; self.reuses=[]; self.equivalences=[]; self.compositions=[]; self.composed=set(); self.streams=[]; self.streamhead=0; self.fresh=[]; self.freshhead=0; self.proof_capacity=[]; self.sectors=[]; self.stream_keys=set(); self.by_term={}; self.counter_events=[]; self.branch_keys=set(); self.core_uses=[]; self.ready=False
+        self.symbols={}; self.symbol_cursor=2; self.symbol_uses=[]
+        self.inquiries=[]; self.request_log=[]; self.curiosity=[]
+        self.add_wabbit('0',None,origin(),None)
+        z=('blank',('0',)); self.zero=self.publish(z,'foundation',None)
+        first=self.bootstrap_apply('C',(z,)); two=self.bootstrap_apply('X',(z,)); second=self.bootstrap_apply('C',(two,))
+        packed=self.bootstrap_apply('K',(two,)); merged=self.bootstrap_apply('M',(z,two)); self.capacity=merged[1]
+        self.wabbits['0']['own']=self.publish(ZERO,'zero coordinate',None)
+        self.counter_events.extend([(self.ids[first],None),(self.ids[second],None)])
+        self.bootstrap.append(('workspace',label(merged)))
+        self.add_wabbit('1','0',origin(),self.ids[first]); self.add_wabbit('2','0',origin(),self.ids[second])
+        # One registry for data, core operations and programs. No arithmetic table.
+        for op,arity in [('C',1),('X',1),('X',2),('M',2),('M',1),('K',1),('E',1),('R',2)]:
+            self.add_op(op,arity,('bootstrap compression',3) if op=='R' else None)
+        self.publish(('program',(('I',ONE),)),'I primitive',None)
+        self.publish(('program',(('S',ONE),)),'S primitive',None)
+        # Record the physical frame walk, not a supplied table of four results.
+        frame=(1,0); trail=[frame]
+        while True:
+            frame=I_frame(frame); trail.append(frame)
+            if frame==trail[0]: break
+        self.frame_trail=tuple(trail)  # primitive geometry audit, not operand publication
+        self.ready=True
+        # Start with exactly the bootstrap workspace. No preloaded 4.
+        self.seed_offers()
+    def add_wabbit(self,wid,parent,st,own):
+        if wid in self.wabbits: return
+        self.wabbits[wid]={'parent':parent,'birth':st,'state':st,'own':own,'cursor':0,'visits':0,'paths':[],'pending':[],'stack':(), 'own_cursor':0,'counter_cursor':0,'turns':ZERO,'turn_path':(), 'last_expr':None, 'construction_trials':{}, 'construction_cursor':0, 'program_offers':{}}
+    def publish(self,a,why,proof):
+        if a in self.ids: return self.ids[a]
+        k=len(self.terms); self.ids[a]=k; self.terms.append(a); self.discovery.append((self.wave,k,why,proof))
+        if self.ready and a[0]=='blank' and len(a[1])>len(self.capacity):
+            self.capacity=a[1]; self.events.append(('split workspace capacity',self.wave,k,len(self.capacity)))
+        if self.ready and a[0]=='q' and self.capacity:
+            # Capacity comes from an actually available counted word.
+            if a!=ZERO and whole(a):
+                self.counter_events.append((k,proof))
+                self.capacity=self.capacity+('0',)
+                self.events.append(('counter releases slot',self.wave,k,len(self.capacity)))
+            name=label(a)
+            if name not in self.wabbits:
+                parent=self.proofs[proof][1] if isinstance(proof,int) else '0'
+                self.add_wabbit(name,parent,self.wabbits[parent]['state'],k)
+        if a[0]=='group':
+            for part in a[1]: self.publish(part,'component',proof)
+        if a[0]=='pack':
+            self.publish(a[1],'compressed component',proof); self.publish(a[2],'repeat count',proof)
+        if self.ready: self.offer_term(k)
+        return k
+    def mark_number(self,term,proof):
+        a=self.terms[term]
+        if not whole(a) or len(a[1])<self.symbol_cursor: return
+        p=self.proofs[proof]; op,ids=p[2]
+        if op!='K' or p[5][0]!='pack' or expand(p[5])!=a: return
+        # Interval policy: next mark needs at least twice the previous witnessed width.
+        # This is a supplied storage-selection policy, not a numerical discovery.
+        self.symbols[term]=(proof,self.ids[p[5]])
+        self.symbol_cursor=len(a[1])+len(a[1])
+        self.events.append(('interval mark',self.wave,term,proof))
+    def slot_value(self,a):
+        k=self.ids.get(a)
+        return ('ref',k) if k in self.symbols else ('literal',a)
+    def resolve_mark(self,token):
+        k=token[1]
+        if k not in self.symbols: raise ValueError('unearned reference')
+        return self.terms[k]
+    def bootstrap_apply(self,op,args):
+        out=self.apply(op,args)
+        self.bootstrap.append((op,tuple(label(x) for x in args),label(out)))
+        self.publish(out,'bootstrap '+op,None); return out
+    def add_op(self,op,arity,proof):
+        spec=(op,arity)
+        if spec not in self.operations:
+            self.operations.append(spec); self.publish(('op',op,arity),'operation availability',proof)
+            if self.ready:
+                for k in range(len(self.terms)): self.offer_term(k,only=spec)
+    def eligible(self,op,args):
+        if op=='C': return True
+        if op=='K': return args[0][0] in ('q','blank','program','group','slots') and len(items(args[0]))>1
+        if op=='E': return args[0][0] in ('pack','slots')
+        if op=='X' and len(args)==1: return (args[0][0]=='blank' and len(args[0][1])==1) or (args[0][0] in ('program','group','slots') and bool(args[0][1])) or (args[0][0]=='pack' and is_program(args[0]))
+        if op=='X': return args[0][0] in ('q','program','blank','group','slots') and whole(args[1]) and bool(args[1][1])
+        if op=='M' and len(args)==1: return args[0][0]=='group'
+        if op=='M': return (is_program(args[0]) and is_program(args[1])) or (args[0][0]==args[1][0] and args[0][0] in ('q','program','blank','group')) or any(a[0] in ('op','slots') for a in args)
+        if op=='R': return args[0][0] in ('q','program','blank','group','slots') and whole(args[1]) and bool(args[1][1])
+        return False
+    def offer(self,op,ids):
+        key=(op,ids)
+        if key not in self.offered:
+            self.offered.add(key); self.tasks.append(key)
+            index=len(self.tasks)-1; self.queue.append(index)
+            for k in set(ids): self.by_term.setdefault(k,[]).append(index)
+    def offer_term(self,k,only=None):
+        a=self.terms[k]
+        if is_program(a):
+            self.offer('P',(k,))
+            if self.wave: self.fresh.append(('P',(k,)))
+        for op,arity in ([only] if only else self.operations):
+            if arity==1 and self.eligible(op,(a,)): self.offer(op,(k,))
+            elif arity==2:
+                # Keep the entire ordered frontier; materialize rows as exploration proceeds.
+                key=(k,op,arity)
+                if key not in self.stream_keys:
+                    self.stream_keys.add(key); self.streams.append((k,op,0,len(self.terms)))
+                    # Give each freshly published structure one immediate compatible trial
+                    # for each operation; retain the entire ordered row for later work.
+                    if self.wave:
+                        for j,b in enumerate(self.terms):
+                            candidates=[]
+                            if self.eligible(op,(a,b)): candidates.append((op,(k,j)))
+                            if self.eligible(op,(b,a)): candidates.append((op,(j,k)))
+                            if candidates:
+                                for candidate in candidates:
+                                    self.offer(*candidate); self.fresh.append(candidate)
+                                break
+    def generate(self,steps=1):
+        for _ in range(steps):
+            if self.streamhead>=len(self.streams): break
+            k,op,j,limit=self.streams[self.streamhead]; self.streamhead+=1
+            a,b=self.terms[k],self.terms[j]
+            if self.eligible(op,(a,b)): self.offer(op,(k,j))
+            if self.eligible(op,(b,a)): self.offer(op,(j,k))
+            if j+1<limit: self.streams.append((k,op,j+1,limit))
+        if self.streamhead>4096:
+            self.streams=self.streams[self.streamhead:]; self.streamhead=0
+    def seed_offers(self):
+        for k in range(len(self.terms)): self.offer_term(k)
+        # Enumerate all initially available pairs; subsequent rows resume incrementally.
+        self.generate(len(self.terms)*len(self.terms)*4)
+    def apply(self,op,args,depth=0):
+        if depth>24: raise Deferred('nested expression work allowance')
+        if op=='C': return count(args[0])
+        if op=='X' and len(args)==1: return ordered_split(args[0])
+        if op=='X': return partition(*args)
+        if op=='M' and len(args)==1: return regroup(args[0])
+        if op=='M': return merge(*args)
+        if op=='K': return compress(args[0])
+        if op=='E':
+            if args[0][0]=='pack': return expand(args[0])
+            stack=[]
+            for token in args[0][1]:
+                if token[0]=='ref': stack.append(self.resolve_mark(token)); continue
+                if token[0]=='literal': stack.append(token[1]); continue
+                if token[0]=='call': stack.append(self.apply('E',(token[1],),depth+1)); continue
+                if token[0]!='op': stack.append(token); continue
+                name,arity=token[1:]
+                if len(stack)<arity: raise ValueError('unresolved operand slots')
+                actual=tuple(stack[-arity:]); del stack[-arity:]
+                if not self.eligible(name,actual): raise ValueError('unresolved compatible slots')
+                stack.append(self.apply(name,actual,depth+1))
+            if len(stack)!=1: raise ValueError('expression has unresolved or multiple results')
+            return stack[0]
+        if op=='R': return expand(('pack',args[0],args[1]))
+        raise ValueError('unknown operation')
+    def execute_slots(self,expr,depth=0,limit=None):
+        # The same workspace accepts a witnessed core expression as a single
+        # typed value slot. Unknown operations still run the original core.
+        if depth>24: raise Deferred('nested expression work allowance')
+        stack=[]; refs=[]
+        for token in expr[1]:
+            if token[0]=='ref': stack.append((self.resolve_mark(token),(token,))); continue
+            if token[0]=='literal': stack.append((token[1],(token,))); continue
+            if token[0]=='call':
+                inner=token[1]; key=self.ids.get(inner)
+                old=self.witnesses.get((('E',(key,)),None)) if key is not None else None
+                if old is not None and (limit is None or old<limit):
+                    result=self.proofs[old][5]; refs.append(old)
+                    stack.append((result,(self.slot_value(result),)))
+                elif inner[0]=='slots':
+                    result,compact,used=self.execute_slots(inner,depth+1,limit); refs.extend(used)
+                    stack.append((result,compact[1]))
+                else: stack.append((self.apply('E',(inner,),depth+1),(token,)))
+                continue
+            if token[0]!='op': stack.append((token,(token,))); continue
+            name,arity=token[1:]
+            if len(stack)<arity: raise ValueError('unresolved operand slots')
+            pieces=stack[-arity:]; del stack[-arity:]
+            args=tuple(v for v,_ in pieces)
+            if not self.eligible(name,args): raise ValueError('unresolved compatible slots')
+            ids=tuple(self.ids.get(v) for v in args)
+            old=self.witnesses.get(((name,ids),None)) if None not in ids else None
+            if old is not None and (limit is None or old<limit):
+                result=self.proofs[old][5]; refs.append(old)
+                stack.append((result,(self.slot_value(result),)))
+            else:
+                result=self.apply(name,args,depth+1)
+                stack.append((result,tuple(x for _,xs in pieces for x in xs)+(token,)))
+        if len(stack)!=1: raise ValueError('expression has unresolved or multiple results')
+        result,compact=stack[0]; return result,('slots',compact),tuple(refs)
+
+    def execute_path(self,start,raw):
+        # Workspace slots can substitute already witnessed spans. Unseen spans still
+        # execute normally. Expanded trace is reconstructed from original references.
+        cursor=0; state=start; expanded=[start]; actual=[start]; used=[]; actions=[]
+        while cursor<len(raw[1]):
+            match=None
+            for stop in range(len(raw[1]),cursor,-1):
+                key=(state,raw[1][cursor:stop]); old=self.route_marks.get(key)
+                if old is None: continue
+                p,lo,hi=old; destination=self.proofs[p][6][hi]
+                best=self.route_best.get((state,destination))
+                if best is not None and len(best[3][1])<stop-cursor:
+                    match=(stop,old,best); break
+            if match is None:
+                piece=('program',(raw[1][cursor],)); end,trace=motion(state,piece)
+                expanded.extend(trace[1:]); actual.extend(trace[1:]); actions.extend(piece[1]); state=end; cursor+=1
+            else:
+                stop,(p,lo,hi),(bp,bl,bh,piece)=match
+                end,trace=motion(state,piece)
+                if end!=self.proofs[p][6][hi]: raise AssertionError('incompatible compressed span')
+                expanded.extend(self.proofs[p][6][lo+1:hi+1]); actual.extend(trace[1:]); actions.extend(piece[1])
+                used.append((cursor,stop,p,lo,hi,bp,bl,bh,piece)); state=end; cursor=stop
+        return state,tuple(expanded),('program',tuple(actions)),tuple(actual),tuple(used)
+    def mark_path(self,n):
+        # Wabbit marks contiguous split spans on the actual plane. Recognition is
+        # based on complete start/end state, never just a destination label.
+        p=self.proofs[n]; raw=p[5]; trace=p[6]; seq=raw[1]
+        for lo in range(len(seq)):
+            for hi in range(lo+1,len(seq)+1):
+                span=('program',seq[lo:hi]); start,end=trace[lo],trace[hi]
+                key=(start,span[1]); self.route_marks.setdefault(key,(n,lo,hi))
+                target=(start,end); best=self.route_best.get(target)
+                # Split, group/merge, count and compare. Closure permits an empty
+                # displacement program only when both complete states agree.
+                try:
+                    candidate=group_actions(span)
+                    if start==end: candidate=('program',())
+                    if len(candidate[1])>=len(span[1]) or motion(start,candidate)[0]!=end: candidate=span
+                except Deferred: candidate=span
+                if best is None or len(candidate[1])<len(best[3][1]):
+                    self.route_best[target]=(n,lo,hi,candidate)
+                    if len(candidate[1])<len(span[1]):
+                        self.markings.append((n,lo,hi,span,candidate))
+                        k=self.publish(span,'original split path span',n)
+                        self.publish(candidate,'merged executable coordinate marking',n)
+                        self.marked_at.setdefault(start,{})[k]=n
+        # Publish actual substituted construction as a first-class workspace object.
+        executed,_,used=self.executions[n]
+        if used:
+            self.publish(executed,'substituted workspace construction',n)
+            self.substitutions.append(n)
+
+    def work(self,wid,task,source=None,allow_branch=True):
+        op,ids=task; w=self.wabbits[wid]; args=tuple(self.terms[k] for k in ids); start=w['state']; before=w['stack']; n=len(self.proofs)
+        needed=max(len(ids)+1,len(args[0][1]) if op=='E' and args[0][0]=='slots' else 0)
+        if needed>len(self.capacity): w['pending'].append((task,source,needed)); return
+        witness_key=(task,start if op=='P' else None)
+        prior=self.witnesses.get(witness_key)
+        shortcut=None
+        try:
+            if op=='P':
+                out=program_of(args[0]); end,trace,executed,actual,used=self.execute_path(start,out)
+                if prior is not None: shortcut=self.destinations.get((start,end),prior)
+            elif op=='E' and args[0][0]=='slots':
+                out,compact_slots,slot_refs=self.execute_slots(args[0]); end=start; trace=(start,)
+                if prior is not None: shortcut=prior
+                if len(repr(out))>24000: raise Deferred('term materialization allowance')
+            elif prior is not None:
+                old=self.proofs[prior]; out=old[5]; end=start; trace=(start,); shortcut=prior
+            else:
+                out=self.apply(op,args); end=start; trace=(start,)
+                if len(repr(out))>24000: raise Deferred('term materialization allowance')
+                if op=='X' and len(args)==2 and args[0][0]=='q' and regroup(out)!=args[0]: raise AssertionError('partition proof failed')
+                if op=='K' and expand(out)!=args[0]: raise AssertionError('compression proof failed')
+        except (ValueError,Deferred) as err:
+            self.wait.append((wid,task,str(err))); return
+        # W0 retains its origin; movement alternatives are carried by descendants.
+        if wid=='0' and op=='P' and any(act=='S' for act,amount in out[1]):
+            key=(wid,start,task)
+            child='b'+str(n)
+            if key not in self.branch_keys:
+                self.branch_keys.add(key); self.add_wabbit(child,wid,start,None)
+                self.wabbits[child]['cursor']=w['cursor']; self.events.append(('branch',self.wave,wid,child,n))
+                return self.work(child,task,source,False)
+            return
+        self.proofs.append((self.wave,wid,task,start,end,out,trace,before))
+        self.proof_capacity.append((needed,len(self.capacity)))
+        if op=='P': self.executions[n]=(executed,actual,used)
+        if op=='E' and args[0][0]=='slots':
+            self.slot_executions[n]=(compact_slots,slot_refs)
+            refs=tuple(t[1] for t in compact_slots[1] if t[0]=='ref')
+            if refs: self.symbol_uses.append((n,refs))
+        if prior is None: self.witnesses[witness_key]=n
+        else: self.reuses.append((n,prior,shortcut))
+        if op=='P':
+            key=(start,end); best=self.destinations.get(key)
+            if best is not None and self.proofs[best][2]!=task and prior is None:
+                self.equivalences.append((n,best))
+            if best is None or len(trace)<len(self.proofs[best][6]): self.destinations[key]=n
+        w['paths'].append(n); w['state']=end
+        result=self.publish(out,'expression',n)
+        if op=='P': self.mark_path(n)
+        elif op=='E' and args[0][0]=='slots' and slot_refs and len(compact_slots[1])<len(args[0][1]):
+            if len(repr(compact_slots))<=24000: self.publish(compact_slots,'substituted core expression slots',n)
+        if op!='P' and is_program(out) and result not in w['program_offers']:
+            w['program_offers'][result]=n
+            w['pending'].append((('P',(result,)),('constructed program',n),2))
+        # Retain last occupied expression, and keep all prior work through proof references.
+        w['stack']=ids+(result,); w['last_expr']=task
+        if source is not None: self.core_uses.append((self.wave,wid,source,n))
+        if op=='K':
+            self.add_op('R',2,n)
+            if args[0][0]=='q': self.mark_number(ids[0],n)
+        if op=='X' and len(args)==2 and args[0][0]=='program' and args[0][1] and all(act=='I' for act,_ in args[0][1]):
+            total=ZERO
+            for _,amount in args[0][1]: total=join(total,amount)
+            if total==PERIOD and out[0]=='group':
+                merged=regroup(out)
+                if motion(start,merged)[0]==motion(start,args[0])[0]:
+                    sector_key=(args[0],args[1],start[1])
+                    if sector_key not in self.branch_keys:
+                        self.branch_keys.add(sector_key)
+                        walk=start; boundaries=[]
+                        for piece in out[1]:
+                            walk,segment=motion(walk,piece); boundaries.append(walk[1])
+                        self.sectors.append((n,wid,args[1],start,tuple(boundaries)))
+                        # Each boundary is a different witnessed heading, not a cardinal alias.
+                        for j,boundary in enumerate(boundaries):
+                            child='a'+str(n)+'.'+str(j)
+                            self.add_wabbit(child,wid,(start[0],boundary),None)
+                            self.wabbits[child]['cursor']=w['cursor']
+                            self.events.append(('angular descendant',self.wave,wid,child,n,boundary))
+        if op!='P' and not (op=='M' and out[0]=='slots'):
+            expression=('slots',args+(('op',op,len(args)),))
+            if len(repr(expression))<=24000: self.publish(expression,'executable expression witness',n)
+            if any(k in self.symbols for k in ids):
+                refexpr=('slots',tuple(self.slot_value(a) if k in self.symbols else a for k,a in zip(ids,args))+(('op',op,len(args)),))
+                if self.apply('E',(refexpr,))==out: self.publish(refexpr,'witnessed interval reference expression',n)
+            # Compose an earlier witnessed expression with this one, without assigning
+            # a particular mathematical operation order. Keep literal and nested forms.
+            if prior is None and op!='E':
+                for j,k in enumerate(ids):
+                    if (task,j) in self.composed: continue
+                    self.composed.add((task,j))
+                    for _,dk,_,old_id in self.discovery:
+                        if dk!=k or not isinstance(old_id,int) or old_id>=n: continue
+                        old=self.proofs[old_id]; oldop,oldids=old[2]
+                        if oldop=='P' or old[5]!=args[j]: break
+                        inner=('slots',tuple(self.terms[v] for v in oldids)+(('op',oldop,len(oldids)),))
+                        combined=('slots',args[:j]+(('call',inner),)+args[j+1:]+(('op',op,len(args)),))
+                        try:
+                            if self.apply('E',(combined,))==out:
+                                cid=self.publish(combined,'merged witnessed core expression',n)
+                                self.compositions.append((cid,old_id,n))
+                        except (ValueError,Deferred): pass
+                        break
+        if op=='P':
+            for ray,v in end[0]:
+                if ray==ZERO: self.publish(v,'real-axis movement',n)
+                if ray==OPPOSITE: self.publish(neg(v),'negative-axis movement',n)
+            if wid=='0' and all(act=='I' for act,amount in out[1]):
+                for act,amount in out[1]: w['turns']=join(w['turns'],amount)
+                w['turn_path']=w['turn_path']+out[1]
+                # Origin's witnessed new heading opens a step tangent at that exact
+                # position. Parent keeps rotating; the descendant keeps its own path.
+                heading_key=('origin tangent',end[1])
+                if heading_key not in self.branch_keys:
+                    self.branch_keys.add(heading_key); child='b'+str(len(self.proofs))
+                    self.add_wabbit(child,'0',end,None)
+                    self.events.append(('origin tangent',self.wave,'0',child,n,end[1]))
+                    sk=self.ids[('program',(('S',ONE),))]
+                    self.work(child,('P',(sk,)),None,False)
+                if end[1]==ZERO and w['turns']!=ZERO and angle(w['turns'])==ZERO:
+                    self.events.append(('witnessed origin closure',self.wave,n,tuple(w['paths'])))
+                    self.publish(PERIOD,'counted actual origin closure',n)
+                    self.publish(('program',w['turn_path']),'witnessed closed turn sequence',n)
+                    w['closure_term']=self.publish(('program',(('I',w['turns']),)),'merged closed turn sequence',n)
+                    w['closure_proof']=n
+                    w['turns']=ZERO; w['turn_path']=()
+            # Branch using a different witnessed program from the parent's actual starting state.
+            # A proof of the alternative must exist; no parent is terminated.
+            if allow_branch and end!=start and wid!='0':
+                for alt_id,alt in enumerate(self.terms):
+                    if alt[0]!='program' or alt==out: continue
+                    try: alt_end,_=motion(start,alt)
+                    except Deferred: continue
+                    if alt_end==end or alt_end==start: continue
+                    key=(wid,start,('P',(alt_id,)))
+                    if key in self.branch_keys: continue
+                    self.branch_keys.add(key); child='b'+str(len(self.proofs)); self.add_wabbit(child,wid,start,None)
+                    self.wabbits[child]['cursor']=w['cursor']; self.events.append(('branch',self.wave,wid,child,n))
+                    self.work(child,('P',(alt_id,)),None,False); break
+        return n
+    def counter_use(self,wid):
+        w=self.wabbits[wid]
+        # Independent counter consumers: no global turn/step/split dispatch sequence.
+        if wid in ('0','1') and w['counter_cursor']<len(self.counter_events):
+            source=self.counter_events[w['counter_cursor']]; w['counter_cursor']+=1
+            act='I' if wid=='0' else 'S'; k=self.ids[('program',((act,ONE),))]
+            self.work(wid,('P',(k,)),source)
+    def construct_marked(self,wid):
+        # Ordinary workspace selection: count the saved slots, then rotate among
+        # compatible merger arrangements. This is host selection infrastructure,
+        # not a supplied target expression or arithmetic law.
+        w=self.wabbits[wid]; start=w['state']; marked=self.marked_at.get(start,{})
+        candidates=[]
+        for k,proof in tuple(marked.items()):
+            raw=self.terms[k]; ref=self.route_marks.get((start,raw[1]))
+            if ref is None: continue
+            p,lo,hi=ref; best=self.route_best[(start,self.proofs[p][6][hi])]
+            gain=len(raw[1])-len(best[3][1])
+            if not gain: continue
+            for j,other in enumerate(self.terms):
+                if not is_program(other) or not program_of(other)[1]: continue
+                for ids in ((k,j),(j,k)):
+                    task=('M',ids); key=(start,task)
+                    if key not in w['construction_trials']:
+                        candidates.append((gain,task,proof))
+                        self.offer(*task)
+        if not candidates: return
+        candidates.sort(key=lambda x:-x[0])
+        # Rotate the selected component order rather than always append I.
+        highest=candidates[0][0]; equal=[v for v in candidates if v[0]==highest]
+        gain,task,proof=equal[w['construction_cursor']%len(equal)]; w['construction_cursor']+=1
+        w['construction_trials'][(start,task)]=proof
+        built=self.work(wid,task,source=('marked component',proof),allow_branch=False)
+        if built is None: return
+        program=self.proofs[built][5]
+        if not is_program(program): return
+        term=self.ids[program]; self.offer('P',(term,))
+        # Execute the newly constructed expression through the ordinary path core.
+        executed=self.work(wid,('P',(term,)),source=('workspace construction',built),allow_branch=False)
+        if executed is not None:
+            self.constructions.append((wid,proof,built,executed))
+            # This construction already used its queued program; no duplicate
+            # immediate execution is needed. Other unfinished alternatives stay.
+            ticket=(('P',(term,)),('constructed program',built),2)
+            if ticket in w['pending']: w['pending'].remove(ticket)
+
+    def owner_work(self,wid):
+        w=self.wabbits[wid]; w['visits']+=1; self.construct_marked(wid); self.counter_use(wid)
+        # The owner may apply ANY compatible operation to its own or recently emerged data.
+        owned=w['own']; offers=self.by_term.get(owned,())
+        if offers and w['own_cursor']<len(offers):
+            task=self.tasks[offers[w['own_cursor']]]; w['own_cursor']+=1; self.work(wid,task)
+        if w['pending'] and w['pending'][0][2]<=len(self.capacity):
+            task,source,needed=w['pending'].pop(0); self.work(wid,task,source)
+        if w['cursor']<len(self.tasks):
+            task=self.tasks[w['cursor']]; w['cursor']+=1; self.work(wid,task)
+    def find_value(self,name):
+        # Lookup only. A user's numeral never constructs an operand.
+        for k,a in enumerate(self.terms):
+            if a[0]!='q': continue
+            if label(a)==name: return k
+            try:
+                if decimal_alias(a)==name: return k
+            except Deferred: pass
+        return None
+    def parse_inquiry(self,text):
+        text=''.join(text.split())
+        if not text: raise ValueError('ask NUMBER or ask A + B (also *, -, /)')
+        # Explicit binary operator or single numeric designation. Fractions can be
+        # looked up with "ask value 1/2" (normalized by request()).
+        for i,ch in enumerate(text):
+            if i and ch in '+-*/':
+                a,b=text[:i],text[i+1:]
+                if not a or not b: raise ValueError('missing operand')
+                if not all(c in '0123456789.-' for c in a+b): raise ValueError('use numerical operand labels')
+                return (ch,a,b)
+        if not all(c in '0123456789.-' for c in text): raise ValueError('use numerical operand labels')
+        return ('value',text)
+    def request(self,text,record=True):
+        text=text.strip()
+        if text.startswith('value '):
+            key=('value',''.join(text[6:].split()))
+            if not key[1] or not all(c in '0123456789./-' for c in key[1]): raise ValueError('invalid value label')
+        else: key=self.parse_inquiry(text)
+        if record: self.request_log.append((self.wave,text))
+        r={'text':text,'key':key,'origin':'user','wave':self.wave,'state':'pending','proof':None,'result':None}
+        self.inquiries.append(r); self.resolve_inquiry(r)
+        return r
+    def resolve_inquiry(self,r):
+        if r['state']=='answered': return
+        key=r['key']; op=key[0]
+        if op=='value':
+            k=self.find_value(key[1])
+            if k is None: return
+            # Proof may be None for the original bootstrap values.
+            p=next((p for w,t,why,p in self.discovery if t==k),None)
+            r.update(state='answered',proof=p,result=k); return
+        a=self.find_value(key[1]); b=self.find_value(key[2])
+        if a is None or b is None: return
+        if op=='-':
+            # Use an already earned opposite operand; don't manufacture a negative.
+            opposite=neg(self.terms[b]); b=self.ids.get(opposite)
+            if b is None: return
+        name={'+':'M','-':'M','*':'R','/':'X'}[op]
+        task=(name,(a,b)); args=tuple(self.terms[k] for k in task[1])
+        if not self.eligible(name,args): return
+        if name=='R' and ('R',2) not in self.operations: return
+        if name=='X' and args[1]==ZERO: return
+        prior=self.witnesses.get((task,None))
+        if prior is None:
+            self.offer(*task)
+            prior=self.work('0',task,source=('user inquiry',r['text']),allow_branch=False)
+        if prior is None: return
+        out=self.proofs[prior][5]
+        if op=='/':
+            if out[0]!='group' or not out[1] or any(x!=out[1][0] for x in out[1]): return
+            out=out[1][0]  # the already witnessed equal piece, not a calculator division
+        r.update(state='answered',proof=prior,result=self.ids[out])
+    def follow_inquiries(self):
+        for r in self.inquiries:
+            if r['state']=='pending': self.resolve_inquiry(r)
+    def origin_curiosity(self):
+        # Revisit W0's last proven object through the existing shared offer list.
+        # No supplied target value and no separate arithmetic search.
+        w=self.wabbits['0']
+        if not w['paths']: return
+        # W0's own closed-turn evidence is a subject for its existing splitter.
+        # Test available nontrivial count structures, not a supplied angle answer.
+        k=w.get('closure_term')
+        if k is not None:
+            for j,a in enumerate(tuple(self.terms)):
+                task=('X',(k,j))
+                if not whole(a) or len(a[1])<2 or (task,None) in self.witnesses: continue
+                self.offer(*task)
+                proof=self.work('0',task,source=('origin curiosity',w['closure_proof']),allow_branch=False)
+                if proof is not None:
+                    self.curiosity.append((self.wave,w['closure_proof'],proof)); return
+        last=w['paths'][-1]; k=self.ids[self.proofs[last][5]]
+        for index in self.by_term.get(k,()):
+            task=self.tasks[index]
+            if task[0]=='P' or (task,None) in self.witnesses: continue
+            proof=self.work('0',task,source=('origin curiosity',last),allow_branch=False)
+            if proof is not None:
+                self.curiosity.append((self.wave,last,proof)); return
+    def show_inquiry(self,r):
+        if r['state']=='answered':
+            print(r['text'],'->',label(self.terms[r['result']]),'|',('P'+str(r['proof'])) if r['proof'] is not None else 'bootstrap evidence')
+        else: print(r['text'],'| pending: waiting for compatible earned data or proof; run N continues exploration')
+    def run(self,units=1):
+        for _ in range(units):
+            self.wave+=1; existing=list(self.wabbits)
+            for wid in existing: self.owner_work(wid)
+            # Bounded work per wave, persistent frontier. The worklist is shared, not a math routine.
+            for _ in range(320):
+                self.generate(24)
+                if self.qhead>=len(self.queue): continue
+                task=self.tasks[self.queue[self.qhead]]; self.qhead+=1
+                # Interleave ordinary backlog with new-data feedback, independent of operation names.
+                if self.freshhead<len(self.fresh):
+                    follow=self.fresh[self.freshhead]; self.freshhead+=1
+                    owners=list(self.wabbits); self.work(owners[self.freshhead%len(owners)],follow)
+                # Earlier owners stay active; newly born owners can participate immediately.
+                owners=list(self.wabbits); wid=owners[self.qhead%len(owners)]
+                self.counter_use(wid); self.work(wid,task)
+            self.origin_curiosity(); self.follow_inquiries()
+            self.history.append((self.wave,len(self.terms),len(self.proofs),len(self.wabbits),len(self.capacity)))
+    def verify(self):
+        for i,p in enumerate(self.proofs):
+            if self.proof_capacity[i][0]>self.proof_capacity[i][1]: return False,i
+            wave,wid,(op,ids),start,end,out,trace,before=p; args=tuple(self.terms[k] for k in ids)
+            if op=='P':
+                if motion(start,program_of(args[0]))!=(end,trace) or program_of(args[0])!=out: return False,i
+                executed,actual,used=self.executions[i]
+                if motion(start,executed)!=(end,actual): return False,i
+                rebuilt=[]; cursor=0
+                for lo,hi,p,pl,ph,b,bl,bh,piece in used:
+                    if not (cursor<=lo<hi<=len(out[1]) and p<i and b<i): return False,i
+                    original,other=self.proofs[p],self.proofs[b]
+                    if original[5][1][pl:ph]!=out[1][lo:hi] or original[6][pl:ph+1]!=trace[lo:hi+1]: return False,i
+                    if (other[6][bl],other[6][bh])!=(trace[lo],trace[hi]): return False,i
+                    if len(piece[1])>=hi-lo or motion(trace[lo],piece)[0]!=trace[hi]: return False,i
+                    raw_other=('program',other[5][1][bl:bh])
+                    if piece!=raw_other and (b,bl,bh,raw_other,piece) not in self.markings: return False,i
+                    rebuilt.extend(out[1][cursor:lo]); rebuilt.extend(piece[1]); cursor=hi
+                rebuilt.extend(out[1][cursor:])
+                if tuple(rebuilt)!=executed[1]: return False,i
+            elif self.apply(op,args)!=out: return False,i
+        for i,(compact,refs) in self.slot_executions.items():
+            if any(p>=i or self.proofs[p][2][0]=='P' for p in refs): return False,i
+            if self.apply('E',(compact,))!=self.proofs[i][5]: return False,i
+            original=self.terms[self.proofs[i][2][1][0]]
+            if self.execute_slots(original,limit=i)!=(self.proofs[i][5],compact,refs): return False,i
+        for wid,source,built,executed in self.constructions:
+            a,b=self.proofs[built],self.proofs[executed]
+            if not source<built<executed or a[2][0]!='M' or b[2][0]!='P' or program_of(a[5])!=b[5] or a[3]!=b[3]: return False,executed
+        for n,lo,hi,raw,compact in self.markings:
+            p=self.proofs[n]
+            if raw[1]!=p[5][1][lo:hi] or len(compact[1])>=len(raw[1]) or motion(p[6][lo],compact)[0]!=p[6][hi]: return False,n
+        for n,p,shortcut in self.reuses:
+            a,b,c=self.proofs[n],self.proofs[p],self.proofs[shortcut]
+            if not p<n or not shortcut<n or a[2]!=b[2] or a[5]!=b[5]: return False,n
+            if a[2][0]=='P' and (a[3],a[4])!=(c[3],c[4]): return False,n
+        for n,p in self.equivalences:
+            a,b=self.proofs[n],self.proofs[p]
+            if not p<n or (a[3],a[4])!=(b[3],b[4]): return False,n
+        for k,p,n in self.compositions:
+            if not p<n or self.apply('E',(self.terms[k],))!=self.proofs[n][5]: return False,n
+        for k,(p,packed) in self.symbols.items():
+            if self.proofs[p][2]!=('K',(k,)) or self.proofs[p][5]!=self.terms[packed] or expand(self.terms[packed])!=self.terms[k]: return False,p
+        for p,refs in self.symbol_uses:
+            if any(k not in self.symbols or self.symbols[k][0]>=p for k in refs): return False,p
+        return True,len(self.proofs)
+    def summary(self):
+        return 'wave %s | %s terms | %s paths | %s wabbits | %s slots | %s pending offers | %s failed/deferred trials'%(self.wave,len(self.terms),len(self.proofs),len(self.wabbits),len(self.capacity),len(self.queue)-self.qhead+len(self.streams)-self.streamhead,len(self.wait))
+    def state_hash(self):
+        return fingerprint(repr((self.terms,self.proofs,self.wabbits,self.tasks,self.wait,self.capacity,self.streams,self.streamhead,self.counter_events,self.core_uses,self.events,self.fresh,self.freshhead,self.proof_capacity,self.sectors,self.reuses,self.equivalences,self.compositions,self.route_marks,self.route_best,self.executions,self.markings,self.substitutions,self.marked_at,self.constructions,self.slot_executions,self.symbols,self.symbol_uses,self.symbol_cursor,self.inquiries,self.request_log,self.curiosity)))
+    def save(self,path):
+        requests=';'.join(str(w)+':'+text.encode('utf8').hex() for w,text in self.request_log)
+        payload=str(self.wave)+'|'+requests+'|'+self.state_hash()
+        line=FORMAT+'|'+payload+'|'+fingerprint(payload)+'\n'
+        with open(path,'a',encoding='utf8') as f: f.write(line); f.flush()
+    @classmethod
+    def load(cls,path):
+        e=cls()
+        try:
+            with open(path,encoding='utf8') as f: lines=f.readlines()
+        except FileNotFoundError: return e
+        for line in lines:
+            fields=line.strip().split('|')
+            if len(fields)!=5 or fields[0]!=FORMAT or fingerprint('|'.join(fields[1:4]))!=fields[4]: raise ValueError('journal damaged or incompatible; original retained')
+            target=int(fields[1]); requests=[]
+            for item in fields[2].split(';') if fields[2] else ():
+                w,text=item.split(':',1); requests.append((int(w),bytes.fromhex(text).decode('utf8')))
+            if target<e.wave or requests[:len(e.request_log)]!=e.request_log: raise ValueError('journal not monotonic')
+            for w,text in requests[len(e.request_log):]:
+                if not e.wave<=w<=target: raise ValueError('invalid inquiry wave')
+                e.run(w-e.wave); e.request(text)
+            e.run(target-e.wave)
+            if e.state_hash()!=fields[3]: raise ValueError('journal replay differs')
+        return e
+    def show_path(self,i):
+        wave,wid,(op,ids),start,end,out,trace,before=self.proofs[i]
+        print('P'+str(i),'wave',wave,'wabbit',wid,'| symbolic',op,' '.join(label(self.terms[k]) for k in ids),'->',label(out))
+        print('start:',pos(start),'end:',pos(end),'slots:',self.proof_capacity[i],'| references:',ids)
+        for n,p,route in self.reuses:
+            if n==i: print('Reused original proof P'+str(p),'| available route P'+str(route))
+        if i in self.slot_executions:
+            compact,refs=self.slot_executions[i]; print('Executed workspace:',label(compact),'| earned proof refs:',refs)
+        if op=='P':
+            executed,actual,used=self.executions[i]
+            print('Coordinate:',coordinate_alias(end),'| heading',label(end[1]),'| expanded:',label(out),'| executed:',label(executed),'| action slots',len(out[1]),'->',len(executed[1]))
+            for lo,hi,p,pl,ph,b,bl,bh,piece in used: print('  slots',lo,hi,'original span P'+str(p),'substituted from P'+str(b),label(piece))
+            for j,p in enumerate(trace): print(' ',j,pos(p))
+            # Terminal sketch of witnessed cardinal path (formal ray traces listed above).
+            pts=[]
+            for rays,h in trace:
+                xy=[0,0]; valid=True
+                for a,v in rays:
+                    if v[2]!='1' or label(a) not in ('0','1','2','3'): valid=False; break
+                    d=int(label(a)); xy[d%2]+=len(v[1]) if d<2 else -len(v[1])
+                if not valid: break
+                pts.append(tuple(xy))
+            if len(pts)==len(trace) and pts:
+                xs=[x for x,y in pts]+[0]; ys=[y for x,y in pts]+[0]
+                if max(xs)-min(xs)<=40 and max(ys)-min(ys)<=20:
+                    for y in range(max(ys),min(ys)-1,-1): print(''.join('*' if (x,y)==pts[-1] else 'o' if (x,y) in pts else '+' if (x,y)==(0,0) else '.' for x in range(min(xs),max(xs)+1)))
+    def show_wabbit(self,wid):
+        if wid not in self.wabbits:
+            matching=[name for name,v in self.wabbits.items() if v['own'] is not None and decimal_alias(self.terms[v['own']])==wid]
+            if matching:
+                for name in matching: self.show_wabbit(name)
+            else: print('No exact identity. Use operands or wabbit for index.')
+            return
+        w=self.wabbits[wid]; print('Wabbit',wid,'parent',w['parent'],'birth',pos(w['birth']),'current',pos(w['state']),'visits',w['visits'],'shared slots',len(self.capacity),'cursor',w['cursor'],'/',len(self.tasks),'pending',len(w['pending']))
+        print('Owned operand:',label(self.terms[w['own']]) if w['own'] is not None else 'none','| retained stack:',[label(self.terms[k]) for k in w['stack']]); print('Proof references:', ' '.join('P'+str(i) for i in w['paths']))
+    def lookup(self,s):
+        hits={k for k,a in enumerate(self.terms) if label(a)==s or decimal_alias(a)==s}
+        for i,p in enumerate(self.proofs):
+            if any(k in hits for k in p[2][1]) or self.ids.get(p[5]) in hits: self.show_path(i)
+
+HELP='''ask A + B | ask NUMBER | ask value FRACTION | requests | symbols | curiosity | help | status | bootstrap | run N | wabbit [ID] | NUMBER | expressions NUMBER | path PNUMBER | slots [ID] | operands | operations | discovered | recent N | sectors | shapes | shortcuts | rabbitholes [COORDINATE] | pending | save | clear | exit
+run N executes N new waves. NUMBER looks up operand expressions, wabbit ID shows its persistent identity. All paths use original proof references. debug help lists diagnostics.'''
+DEBUG='debug help | debug verify | debug state | debug pending | debug clear (screen only)'
+def main():
+    try: e=Genesis.load(ARCHIVE)
+    except ValueError as err: print(err); return
+    print(BUILD,'\n',e.summary(),'\nType help; debug help.')
+    while True:
+        try: raw=input('Genesis > ').strip(); a=raw.split(); cmd=a[0] if a else ''
+        except (EOFError,KeyboardInterrupt): break
+        try:
+            if cmd in ('exit','quit'): break
+            elif cmd=='help': print(HELP)
+            elif cmd=='status': print(e.summary())
+            elif cmd=='ask':
+                e.show_inquiry(e.request(raw[3:].strip())); e.save(ARCHIVE)
+            elif cmd=='requests':
+                for r in e.inquiries: e.show_inquiry(r)
+            elif cmd=='symbols':
+                for k,(proof,pack) in e.symbols.items(): print('@'+str(k),label(e.terms[k]),'expanded proof P'+str(proof),label(e.terms[pack]))
+                print('Actual reference-slot uses:',len(e.symbol_uses))
+            elif cmd=='curiosity':
+                for wave,parent,proof in e.curiosity: print('wave',wave,'W0 P'+str(parent),'-> P'+str(proof))
+            elif cmd=='bootstrap': print(*e.bootstrap,sep='\n')
+            elif cmd=='run':
+                n=int(a[1]) if len(a)>1 else 1
+                if len(a)==3:
+                    if n!=e.wave+1: raise ValueError('range must start at next wave')
+                    n=int(a[2])-n+1
+                if n<1: raise ValueError('positive count required')
+                for _ in range(n): e.run(); e.save(ARCHIVE); print(e.summary())
+            elif cmd=='wabbit': e.show_wabbit(a[1]) if len(a)>1 else print(' '.join(e.wabbits))
+            elif cmd=='path': e.show_path(int(a[1].lstrip('Pp')))
+            elif cmd in ('expressions','lookup'): e.lookup(a[1])
+            elif cmd=='slots': print('Shared slots:',len(e.capacity)); e.show_wabbit(a[1]) if len(a)>1 else None
+            elif cmd=='operands': print(*((k,label(t),t[0],decimal_alias(t)) for k,t in enumerate(e.terms)),sep='\n')
+            elif cmd=='operations': print(e.operations); print('Callable programs and packs:',[(k,label(t)) for k,t in enumerate(e.terms) if is_program(t)])
+            elif cmd in ('discovered','recent'):
+                since=e.wave-int(a[1])+1 if cmd=='recent' and len(a)>1 else 0
+                for w,k,why,p in e.discovery:
+                    if w>=since: print(w,k,label(e.terms[k]),why,p)
+            elif cmd=='sectors':
+                for n,wid,parts,start,boundaries in e.sectors: print('P'+str(n),wid,'split',label(parts),'starting',pos(start),'boundaries',[label(a)+' I' for a in boundaries])
+            elif cmd=='shapes':
+                for i,p in enumerate(e.proofs):
+                    if p[2][0]=='P' and len(p[6])>2: e.show_path(i)
+            elif cmd=='rabbitholes':
+                print('Coordinate markings:',len(e.markings),'executed substitutions:',len(e.substitutions))
+                for n,lo,hi,raw,compact in e.markings:
+                    state=e.proofs[n][6][hi]; coordinate=coordinate_alias(state)
+                    if len(a)==1 or a[1]==coordinate: print('P'+str(n),lo,hi,label(raw),'->',label(compact),'coordinate',coordinate,'heading',label(state[1]))
+                for n in e.substitutions:
+                    if len(a)==1 or a[1]==coordinate_alias(e.proofs[n][4]): print('P'+str(n),label(e.proofs[n][5]),'executed as',label(e.executions[n][0]))
+            elif cmd=='shortcuts':
+                print('Actual substituted constructions:',len(e.substitutions),'| core slot proof substitutions:',sum(bool(refs) for compact,refs in e.slot_executions.values()))
+                print('Proof reuses:',len(e.reuses),'alternative routes:',len(e.equivalences),'composed expressions:',len(e.compositions))
+                for n,p,route in e.reuses[-30:]: print('P'+str(n),'uses P'+str(p),'route P'+str(route))
+            elif cmd=='pending' or raw=='debug pending': print('Materialized unvisited offers:',len(e.queue)-e.qhead,'retained ordered rows:',len(e.streams)-e.streamhead,'remaining pair positions:',sum(limit-j for k,op,j,limit in e.streams[e.streamhead:]),'failed/deferred:',len(e.wait)); print(*e.wait[-20:],sep='\n')
+            elif raw=='debug verify': print(e.verify())
+            elif raw=='debug help': print(DEBUG)
+            elif raw=='debug state': print(e.summary())
+            elif cmd=='clear' or raw=='debug clear': print('\033[2J\033[H',end='')
+            elif cmd=='save': e.save(ARCHIVE)
+            elif len(a)==2 and all(v.isdigit() for v in a):
+                for v in range(int(a[0]),int(a[1])+1): e.lookup(str(v))
+            elif cmd: e.lookup(cmd)
+        except (ValueError,IndexError,KeyError,OSError) as err: print('Cannot complete:',err)
+if __name__=='__main__': main()
