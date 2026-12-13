@@ -1,0 +1,18 @@
+test_addition_observation (__main__.GenesisTests.test_addition_observation) ... ok
+test_batch_and_replay (__main__.GenesisTests.test_batch_and_replay) ... ok
+test_both_split_orders (__main__.GenesisTests.test_both_split_orders) ... ok
+test_fractional_identities (__main__.GenesisTests.test_fractional_identities) ... ok
+test_inheritance (__main__.GenesisTests.test_inheritance) ... ok
+test_navigation (__main__.GenesisTests.test_navigation) ... ok
+test_negative_and_cancel (__main__.GenesisTests.test_negative_and_cancel) ... ok
+test_no_arithmetic_imports (__main__.GenesisTests.test_no_arithmetic_imports) ... ok
+test_reopen_and_continue (__main__.GenesisTests.test_reopen_and_continue) ... ok
+test_repeat_repeat (__main__.GenesisTests.test_repeat_repeat) ... ok
+test_reverse_reuses_function (__main__.GenesisTests.test_reverse_reuses_function) ... ok
+test_tamper (__main__.GenesisTests.test_tamper) ... ok
+test_turn_closure (__main__.GenesisTests.test_turn_closure) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.676s
+
+OK

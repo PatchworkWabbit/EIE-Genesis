@@ -1,0 +1,165 @@
+UNIFIED ARCHIVE — read-only, no exploration
+0 / 1 / i / -2 / 2+3i — result archive with expressions, paths, shapes, coordinates and roles
+0 all — complete paged result archive plus separately labelled shared roles
+0 raw — exact original result records (JSON)
+0 summary — counts only
+0+ / i0 / -0 / -i0 — oriented zero
++ / - — plane coordinates; + all / - all — complete typed results in plane
+i / -i — numeric result plus separately labelled plane summary
+plane i / plane -i / plane + / plane - — oriented-plane coordinate list
+plane i all — complete typed results, paths and available roles for that orientation
+planes / planes all — all four planes, counts / complete result views
+state / state all — current archive head, explored bounds, frontiers, placements and family counts
+index / all index — available categories / complete category and family index
+complex index / complex 2 — complex-plane records / exact placement subset
+symbolic index / symbolic 2 — symbolic records / witnessed result subset
+concepts index / emerged concepts — earned roles and observed concepts
+operands index / operands 2 — original operand records for that placement
+patterns index / patterns 2 — recorded patterns / result-linked subset
+recipes index / recipes 2 — original paths and compressions
+operations index / operations 2 — recorded operations / result-linked subset
+calculus index / calculus 2 — explicit no-results notice until supported
+shapes index / shapes 2 — structural shape records (not inferred geometry)
+roles index / roles 2 — transformation roles / witnessed-result-linked roles
+wabbit index — permanent and earned counter owners
+related 0 — separate input/reference participation; not result archive
+next / prev / first / last / page 8 — paging, no phone scrollback required
+export state.txt — export complete current view (new file only)
+
+EIE — phone guide
+help all — all commands; next / prev to browse
+help lookup / help work / help debug / help files
+run 1 — explore one work slice, auto-save
+status — compact progress
+wabbits — primitive and earned counter owners
+wabbit 0 — Genesis sheet
+wabbit P+ — positive ray
+wabbit Z1 — positive primitive after count one is earned
+wabbit #5 — exact archive address
+0 / 1 / i — number archive
+0 all — result records, paged
+related 0 — separate linked information
+archive paths — witnessed paths
+who 22 — full record, paged
+next / prev — change page
+page 8 — set rows (4..80)
+export test.txt — save current view
+save / exit — save / leave
+
+READ-ONLY LOOKUP — examples
+Number lookups show witnessed result placements only.
+related 0 — separate operand/reference investigation
+related 0 operands — input participation
+related 0 all / related 0 raw — broad linked records.
+0 / 1 / -2 / i / 2+3i — numbers
+0+ / i0 / -0 / -i0 — exact oriented zero
+0 all — witnessed result IDs, paged
+0 raw — full witnessed result records, paged
+0 summary / 0 paths / 0 expressions / 0 evidence
+related 0 operands — input participation (not results)
+0 slots / 0 roles / 0 tangents / 0 divisions
+0 differences / 0 groups
+related 0 approaches / related 0 notation
+0 primitives / 0 visits / 0 feedback
+related 0 deadlocks / related 0 wanted
+routes S — recorded numeric placement
+wabbits / wabbits all — primitive and counter owners
+wabbits learning — earned counter owners (includes Z1)
+wabbits workspaces — auxiliary learning slots
+wabbits context — all contextual ZN records
+wabbits audit — publication audit
+wabbits 1 500 — contextual archive IDs in range
+wabbit 0 — Genesis
+wabbit P+ / Pi / P- / P-i — permanent ray identities
+wabbit Z1 / wabbit 1 — positive primitive, count one
+wabbit #1 / wabbit Z#1 — exact archive address
+wabbit Z1 -14 +14 — linked ID window
+wabbit Z1 -14 -14 — same before/after widths
+wabbit Z1 full — direct and reciprocal references
+wabbit Z1 inherited — shared original records
+wabbit Z1 roles — available shared roles
+wabbit Z1 raw — full legacy character sheet
+archive — populated families and counts
+archive families — all family names
+archive paths — latest paths
+archive all 1 14 — archive address range
+archive roles 1 500 — family in range
+show / show paths — families / records
+who 22 — full original record
+zero 2 / zn 2 / recall 2 / recall 2 5 — legacy views
+search recipe=S — character search
+master / master raw — Genesis compact / legacy
+traversals / patterns / discovery 22 / first-discoveries
+status / status full / role-status / zero-status / backlog
+next / prev / first / last / page 8 — page controls
+export test.txt — write full current view; new file only
+# = archive address; Z1 = earned count, not an ID.
+P+ and Z1 refer to the same owner after count one.
+
+EXPLORATION — work commands save automatically
+run 1 / explore 1 — work budget 1..256, not a target
+run — default 64, can be heavy on phones
+catchup 1 — existing backlog processing
+role-work 1 / expression-work 1 / shape-work 1
+want — list requests (read-only)
+want 4 / want SS — register request, not a discovery
+slot — list slots (read-only)
+slot SS I 7 — manual investigation, Z is empty
+zero-open [family] — open contextual workspace
+zn-open 5 [family] — open from witnessed origin
+zero-bind SLOT ID / zero-release SLOT / zero-reuse ID
+zero-work 1 — existing zero work
+shape-split ID / shape-merge SHAPE / shape-join SHAPE
+shape-evaluate SHAPE
+shape-apply SHAPE ROLE_SLOT OPERAND_SLOT [OPERAND_SLOT ...]
+role-apply ROLE_ID INPUT_ID [INPUT_ID ...]
+Manual commands use archive IDs, not count aliases.
+
+FILES AND VERIFICATION
+save — commit archive
+replay — independent exact rebuild (RAM intensive)
+receipt / verify-receipt PATH — checkpoint verification
+recover-preview FILE — read-only recovery preview
+version / rules — build and emergence contract
+exit / quit — leave
+COMMAND-LINE FLAGS (outside EIE prompt)
+--startup 0..256 (default 0 in Stage 89)
+--archive FILE / --import-archive OLD (new destination)
+--recovery-import FILE / --once / --legacy-status
+--version / --rules / --recover-preview FILE
+--repair-scan / --repair-expand ID
+--repair-work N [--retry] / --repair-export NEW
+--archive-check [--deep] / --archive-resync
+Keep JSON, receipt and sidecars together.
+
+DEBUG (read only): debug stats | debug number NUMBER | debug family FAMILY | debug record ID | debug trace ID | debug links ID | debug frontier | debug visits | debug feedback | debug check
+debug ordered / debug queue | debug family relations | debug family cycles
+debug core-definitions | version
+debug operational-reuse
+debug recursive-splitter
+debug recursive-merger
+debug local-pre-return
+debug master-update
+debug zn-inheritance
+debug execution-recovery
+debug emergence-audit [all]
+debug coordinate-readiness [all]
+debug operand-admission | debug family witnessed_operand_admissions
+debug holders [SHAPE_ID] | debug holder SLOT_ID
+debug zero-holder SLOT_ID | debug holders [SHAPE_ID]
+debug symbolic-wabbits [SLOT_ID]
+debug expression-imports [WABBIT_OR_WITNESS_ID] | debug expression-import RECEIPT_ID
+debug recursive-workspace [WABBIT_ID]
+debug four-plane-workspace
+debug emerged-functions
+debug mixed-order
+debug reciprocal-upgrades
+debug mixed-shortcuts
+debug component-composition
+debug shared-merger
+debug directional-shortcuts
+debug compatible-continuation
+debug local-wabbits
+debug path-shapes | debug path-shape PATH_ID
+debug verified-continuation
+debug recall OWNER RESOURCE | debug primitive-wabbits

@@ -1,0 +1,20 @@
+Ordinary run 1..10: 27 recipes; 161 slots; 101 discoveries; 24 turning recipes; 19 multi-leg suffixes; 24 distinct formal endpoints
+PASS counter progression
+PASS all recipes replay
+PASS all four cardinal step directions visited
+PASS three probes active
+PASS inherited mixed paths
+PASS multiple legs within new suffix
+PASS compression allows over-budget raw suffix
+PASS formal split directions actually traversed
+PASS slot capacity equals counter
+PASS paths unique
+PASS recorded operation reuse
+PASS merged endpoint records
+PASS archive reopening
+PASS resume 11..20, full replay: 57 recipes
+PASS replay-only range
+PASS navigation and non-destructive debug clear
+PASS raw path tampering detected
+PASS slot status tampering detected
+PASS checksum tampering detected

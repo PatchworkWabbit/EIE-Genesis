@@ -1,0 +1,33 @@
+# EIE Genesis — cumulative limitations
+
+## v0.1.0 / Stage 1 (initial independent build)
+
+**Build identity:** source header, active build constant, startup banner, revision history and default archive filename agree. Archive schema `genesis-1` is independent of prior EIE releases.
+
+### Implemented and tested
+
+- Successor-based counter words; inclusive run/lookup ranges, gap rejection, resumable runs and replay-only ranges.
+- Four seeded I orientations; deterministic replay of orientation closure; symbolic subdivision frontier.
+- Per-generation wabbit identity, parent, predecessor, founder/start/endpoint, symbolic split depth and shared slot records.
+- Parent-linked radial recipes and operational cached endpoint extension checked against full raw route replay.
+- Separate lookup classes, recent-run discovery filtering, cardinal path drawings, symbolic ray diagrams, debug commands and non-destructive debug clearing.
+- Atomic archive save, checksum verification, reopen/resume and tampered recipe checks.
+
+### Unresolved / supplied mechanisms
+
+1. The four-state I topology, cardinal square-lattice steps, reset to zero, and equal symbolic split operation are supplied. Closure is a property of the seed, not independent discovery of a circle or right angle. Subdivided directions use independent formal coordinates, not measured Euclidean angles.
+2. No proven radius/diameter/circumference relationship, arc length, pi approximation, fractional coordinate equivalence, general complex-plane arithmetic or multiplication/division emergence. An actual metric and a non-circular measurement procedure are still required.
+3. Search scheduling is supplied: every generation extends all existing radial paths, then uses the least-refined open arc for its new ray. A global archive prevents repeated mixed-route records, but independent self-directed general expressive U-slot scheduling and communication-driven relocation are not yet implemented. New rays use a recorded reset rather than a proven travel route from the founder. No physical agent concurrency.
+4. The 0 coordinator is a supplied control mechanism, not an earned general-purpose 0 function. S, I, splitter and merger should ultimately acquire genuinely reusable roles from proof. No general merger discovery is present; mixed cardinal routes use a supplied schedule and supplied lattice cancellation semantics.
+5. Parent-linked compression is a supplied candidate representation validated and used operationally. No learned general arithmetic shortcut or performance improvement established; full raw paths are retained, and validation incurs extra work. The displayed split count is symbolic lineage depth, not a measured count of equal pieces around a geometric circle.
+6. Python integers are used for indexing, display, bounds, coordinate bookkeeping and scheduling; successor words are the foundational mathematical counter. A future build must remove any dependency on supplied arithmetic if fully bottom-up counting is required.
+7. Replay validates raw/expanded paths, endpoints, selected lineage fields and checksums. It does not exhaustively audit ring/slot topology, validate every record field or prove mathematical theorems. A malicious writer able to recompute the checksum could alter evidence. No self-repair, recovered timestamps or multi-process locking.
+8. Prototype cap: 100 counters. Growth is at least quadratic in recipe records and more expensive in raw path storage. No full performance audit, archive migration, or Android-device-specific validation. Test execution was on a Linux Python runtime.
+
+### Evidence classification
+
+The tested runs are normal executions of this prototype's supplied scheduler, not separate hand-injected target examples. Their evidence establishes the operation of that scheduler and inherited routes only. The topology and arithmetic used to validate movement are seeded. No claim of autonomous mathematical emergence beyond these observations is warranted.
+
+### Next recommended stage
+
+Prove and replay the actual I-turn/split/merge travel paths, develop a metric independent of the desired circle result, and replace supplied scheduling with evidence-driven unresolved-slot selection. Retain raw records and this limitations log.

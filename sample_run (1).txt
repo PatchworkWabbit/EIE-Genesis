@@ -1,0 +1,19 @@
+
+EIE Genesis v0.4.0 / Stage 4 | counter 0 | paths 0 | functions 0 | wabbits 1 | archive /tmp/genesis4_delivery.json
+Type help or run 10
+Genesis > Run 1 | paths 5 | new functions 0 | shared 0 | saved
+Run 2 | paths 18 | new functions 8 | shared 8 | saved
+Run 3 | paths 85 | new functions 72 | shared 80 | saved
+Run 4 | paths 157 | new functions 74 | shared 154 | saved
+Run 5 | paths 169 | new functions 86 | shared 240 | saved
+Run 6 | paths 137 | new functions 54 | shared 294 | saved
+Run 7 | paths 137 | new functions 54 | shared 348 | saved
+Run 8 | paths 143 | new functions 52 | shared 400 | saved
+Run 9 | paths 135 | new functions 56 | shared 456 | saved
+Run 10 | paths 133 | new functions 54 | shared 510 | saved
+Genesis > REPLAY PASS | 1119 paths
+Genesis > STATS 1119 paths 510 callables 101 reused 931 wabbits
+P1041 REPEAT[10](REPEAT[10](S)) 100
+P1042 REPEAT[10](SPLIT[10](S)) 1
+P1043 SPLIT[10](REPEAT[10](S)) 1
+P1061 F494 -3/2-2i -3/2-2i 22

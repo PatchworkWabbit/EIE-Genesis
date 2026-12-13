@@ -1,0 +1,30 @@
+PASS fresh W0 lookup
+PASS help and debug menu
+PASS run 10 executes ten separate generations
+PASS first cardinal births
+PASS oriented zero and outward sweep
+PASS half/quarter/eighth identities
+PASS fractional lookup shows both halves and paths
+PASS simple wabbit 3 and numeric bounds
+PASS path and slots navigation
+PASS 10 / 1 and 10 / 10
+PASS 10/3 exact noninteger
+PASS ten 1/10 placements and actual reverse travel
+PASS inherited movement references verified split and function
+PASS function compression executed
+PASS workspace operation order actually remixed
+PASS exact equal-radius search
+PASS ordinary replay 10
+AT 10: {'wabbits': 83, 'paths': 74, 'functions': 12, 'splits': 14, 'divisions': 55, 'discoveries': 172, 'circle': 2}
+PASS archive reopen unchanged
+PASS second batch advances 11..30
+PASS replay through 30
+PASS recent one generation
+PASS debug clear preserves discovery count
+PASS non-destructive debug clear
+AT 30: {'wabbits': 295, 'paths': 258, 'functions': 40, 'splits': 30, 'divisions': 272, 'discoveries': 665, 'circle': 10}
+FUNCTION REUSE: 39 of 40
+PASS tampered endpoint detected
+PASS bad archive checksum rejected
+PASS inclusive bracket bounds still accepted
+26 checks passed

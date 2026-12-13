@@ -1,0 +1,85 @@
+
+======================================================
+ EIE Genesis v0.1.0 / Stage 1
+ Archive: /tmp/genesis_final_sample_499.json
+ Counter: 0 | next: 1
+ Directions: 0 | recipes: 0 | wabbits: 0
+ Discovery records: 0 | runs: 0 | roles: 0
+ Type help for commands; debug help for checks.
+======================================================
+Run 1 complete: 1..10 | 85 new discovery records | saved.
+
+======================================================
+ EIE Genesis v0.1.0 / Stage 1
+ Archive: /tmp/genesis_final_sample_499.json
+ Counter: 10 | next: 11
+ Directions: 10 | recipes: 59 | wabbits: 55
+ Discovery records: 85 | runs: 1 | roles: 5
+ Type help for commands; debug help for checks.
+======================================================
+
+======================================================
+ COUNTER 1 | SYMBOLIC CLASS: COUNTER GENERATION
+  Counter word: S | predecessor: 0
+  New direction: E | total split events: 0
+  Direction ring: E (open)
+  Recorded recipes: 1
+
+  RECIPE R1:E | radial | generation 1
+  SYMBOLIC DATA (not a numerical expression evaluator)
+    Expression : S[E] repeated by successor word S
+    Counter word: S
+    Search path: S[E]
+    Direction  : E
+    I address  : origin orientation E
+    Endpoint   : 1*x
+    Recipe form: direct symbolic repetition
+    Parent     : none
+    Replay     : verified | scheduled exploration / deterministic replay
+  WABBIT DATA
+    Identity   : W1:E | parent: none
+    Even splits: 0 (symbolic subdivision depth)
+    Founder at : 0 (origin)
+    Start at   : 0 (origin)
+    Update     : new ray from 0; founder inherited; symbolic reset if needed
+  PLANE (x,y; cardinal seed lattice; o=visited, *=end, O=origin)
+       +y
+   1   . | . .
+   0   - O * -
+  -1   . | . .
+       x from -1 to 2 (one step per column)  +x
+
+  RECIPE R5:A5 | radial | generation 5
+  SYMBOLIC DATA (not a numerical expression evaluator)
+    Expression : S[A5] repeated by successor word SSSSS
+    Counter word: SSSSS
+    Search path: S[A5] S[A5] S[A5] S[A5] S[A5]
+    Direction  : A5
+    I address  : I-split(E,N)
+    Endpoint   : 5*A5
+    Recipe form: direct symbolic repetition
+    Parent     : none
+    Replay     : verified | scheduled exploration / deterministic replay
+  WABBIT DATA
+    Identity   : W5:A5 | parent: W4:E
+    Even splits: 1 (symbolic subdivision depth)
+    Founder at : 4*x
+    Start at   : 0 (origin)
+    Update     : new ray from 0; founder inherited; symbolic reset if needed
+  SYMBOLIC RAY (not a measured geometric angle)
+  0 --o --o --o --o --o  END
+  Direction: A5  | endpoint: 5*A5
+  Direction address: I-split(E,N) | split depth: 1
+REPLAY PASS | counters 1..10 | 59 recipes
+
+=================== DEBUG HELP ===================
+  debug help                   This list
+  debug verify                 Replay all recorded counter recipes
+  debug replay [1 4]           Replay inclusive counter range
+  debug state                  Archive structural counts and checksum
+  debug slots                  Unresolved / filled subdivision slots
+  debug lineage W4:E           Follow wabbit parents to founder
+  debug log                    Show debug messages
+  debug clear                  Clear ONLY debug messages; save archive
+  debug limits                 Show active prototype limitations
+==================================================
