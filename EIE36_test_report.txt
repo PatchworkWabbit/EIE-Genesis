@@ -1,0 +1,53 @@
+FRESH wave 0 | 17 terms | 0 paths | 3 wabbits | 3 slots | 291 pending offers | 0 failed/deferred trials
+EXPLORE wave 2 | 3499 terms | 2516 paths | 362 wabbits | 27 slots | 42371 pending offers | 125 failed/deferred trials
+VERIFY (True, 2516)
+VISION
+Counter reports processed by W0: 8 / 8 | diameter witnesses: 8 | split/remerge witnesses: 24
+W0 remains at origin: True | circumference and area not inferred
+Beam 2 is the inherited angular increment; beams 0 and 1 are opposed sweeps.
+Z0 shared reports: 545 | reporting wabbits: 273 / 362 | witnessed turn paths: 178
+Earned radius opportunities: 8 | latest S radius: 8 | universally visible; not a circumference proof
+Mapped rotation applications: 54 / 54
+W0 movement reports 17 mapped applications 6
+W1 movement reports 19 mapped applications 6
+W2 movement reports 16 mapped applications 6
+FEEDBACK
+Counter reports processed by W0: 8 / 8 | diameter witnesses: 8 | split/remerge witnesses: 24
+W0 remains at origin: True | circumference and area not inferred
+MATH 4
+Mathematical expressions: 5 | executed witnesses: 6 | archive only; no new calculation
+3 + 1 = 4 | Wabbit counter.4 | P43 | 2 witness(es)
+2 + 2 = 4 | Wabbit a134.0 | P401 | 1 witness(es)
+2 * 2 = 4 | Wabbit a143.0 | P403 | 1 witness(es)
+1 + 3 = 4 | Wabbit 1/2 | P480 | 1 witness(es)
+-1 + 5 = 4 | Wabbit counter.2 | P2274 | 1 witness(es)
+Showing 1 - 5 of 5 | next / previous
+FIND
+Mathematical expressions: 1 | executed witnesses: 1 | archive only; no new calculation
+2 + 2 = 4 | Wabbit a134.0 | P401 | 1 witness(es)
+Showing 1 - 1 of 1 | next / previous
+IMAGINARY
+Mathematical expressions: 0 | executed witnesses: 0 | archive only; no new calculation
+No matching executed imaginary expression. Coordinate roles exist; complex arithmetic is not yet connected to M/R/X.
+Showing 0 - 0 of 0 | next / previous
+WABBIT
+Wabbit 1 | parent 0 | coordinate 1 | heading 5/2 I
+Roles: source observer, reverse/forward lighthouse and reconstruction
+Executed paths: 100 | movement reports to Z0: 19
+Witnessed functions: movement 19, count 1, expression 21, split 29, merge 30
+Use wabbit 1 math / wabbit 1 paths / wabbit 1 full
+FRACTION
+Mathematical expressions: 1 | executed witnesses: 1 | archive only; no new calculation
+1 / 2 = 1/2 | Wabbit 2 | P261 | 1 witness(es) | equal partition; value per part
+Showing 1 - 1 of 1 | next / previous
+VIEWER
+Mathematical expressions: 1 | executed witnesses: 1 | archive only; no new calculation
+2 + 2 = 4 | Wabbit a134.0 | P401 | 1 witness(es)
+Showing 1 - 1 of 1 | next / previous
+
+Source writing is CLI-only. Close the viewer first.
+
+SAVE True
+RELOAD PASS (True, 2516)
+READ-ONLY QUERIES PASS
+ALL TESTS PASS
