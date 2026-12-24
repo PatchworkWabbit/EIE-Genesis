@@ -1,0 +1,26 @@
+ordinary wave 1 PASS 910 proofs
+ordinary wave 2 PASS 2032 proofs
+ordinary wave 3 PASS 3503 proofs
+ordinary wave 4 PASS 5262 proofs
+ordinary wave 5 PASS 7346 proofs
+ordinary wave 6 PASS 9721 proofs
+ordinary wave 7 PASS 12346 proofs
+return r1 I S actions 8 closed outward True return remainder 0
+return r2 S I actions 8 closed outward True return remainder 0
+return r3 I[1/10] S[1/10] actions 16 closed outward False return remainder 0
+return r4 I[1/100] S[1/100] actions 16 closed outward False return remainder 0
+return r5 S S I actions 12 closed outward True return remainder 0
+return r6 S S S I actions 16 closed outward True return remainder 0
+return r7 S S S S I actions 20 closed outward True return remainder 0
+wave 7 | 12161 terms | 12346 paths | 1090 wabbits | 2587 slots | 150294 pending offers | 620 failed/deferred trials
+split checks 11 decimal witnesses [('I', 'I[1/100]'), ('S', 'S[1/100]')]
+W0 laps [('I', 4), ('I[1/2]', 8), ('I[1/4]', 16)]
+W0 current increment I[1/10] progress 12/5
+controlled angular primitive replay I[1/9] turns 36 unique headings 36
+controlled angular primitive replay I[1/90] turns 360 unique headings 360
+controlled derived report damage detected and reconstructed: PASS
+ordinary W0 duplicate movement proofs 0 all same-owner movement duplicates 237 recurrences 11
+slice occurrence references 156996 unique role/value index 18891
+controlled 40 turns: four W0 proofs, 36 recurrences PASS
+two-wave journal replay and unchanged save suppression PASS
+damaged journal rejected PASS

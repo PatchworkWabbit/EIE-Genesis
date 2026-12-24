@@ -1,0 +1,15 @@
+Wave 1 wave 1 | 1480 terms | 1039 paths | 166 wabbits | 19 slots | 18550 pending offers | 41 failed/deferred trials symbolic (True, 200)
+Wave 2 wave 2 | 2838 terms | 2177 paths | 307 wabbits | 22 slots | 35969 pending offers | 142 failed/deferred trials symbolic (True, 371)
+2-wave replay PASS
+Wave 3 wave 3 | 4763 terms | 3729 paths | 473 wabbits | 29 slots | 59833 pending offers | 269 failed/deferred trials symbolic (True, 688)
+Wave 4 wave 4 | 6582 terms | 5499 paths | 661 wabbits | 411 slots | 81771 pending offers | 363 failed/deferred trials symbolic (True, 970)
+Wave 5 wave 5 | 8394 terms | 7573 paths | 817 wabbits | 418 slots | 103494 pending offers | 456 failed/deferred trials symbolic (True, 1238)
+Wave 6 wave 6 | 10370 terms | 9922 paths | 987 wabbits | 425 slots | 127727 pending offers | 546 failed/deferred trials symbolic (True, 1498)
+Wave 7 wave 7 | 12540 terms | 12555 paths | 1165 wabbits | 434 slots | 153926 pending offers | 652 failed/deferred trials symbolic (True, 1770)
+W26 symbolic word: 01234567891011121314151617181920212223242526
+Typed states: 0 -> 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10 -> 11 -> 12 -> 13 -> 14 -> 15 -> 16 -> 17 -> 18 -> 19 -> 20 -> 21 -> 22 -> 23 -> 24 -> 25 -> 26 | payments: 26 | states: 27
+Echo: 26 -> 25 -> 24 -> 23 -> 22 -> 21 -> 20 -> 19 -> 18 -> 17 -> 16 -> 15 -> 14 -> 13 -> 12 -> 11 -> 10 -> 9 -> 8 -> 7 -> 6 -> 5 -> 4 -> 3 -> 2 -> 1 -> 0 | P refs: (9954, 9943, 7626, 7615, 7604, 7593, 5553, 5542, 5531, 5520, 3780, 3769, 3758, 3747, 2228, 2217, 2206, 2195, 1091, 1080, 1069, 1058, 48, 37, 26, 15)
+Tangent P9957 inverse P9958 | merged return P9955
+Symbolic result types {'group': 698, 'q': 174, 'coordinate': 245, 'blank': 29, 'program': 44, 'slots': 787, 'pack': 15}
+Observer event types {'birth': 1165, 'path': 3598, 'new': 5993, 'proof': 6965, 'jump': 1992}
+Observer extraction and trace alignment PASS; Pygame graphical runtime not tested.
