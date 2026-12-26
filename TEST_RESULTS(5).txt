@@ -1,0 +1,81 @@
+Research40 Wabbit Radar — local verification report
+
+Baseline: exact Research39 standalone engine copied and extended in a new
+folder. Original source SHA256:
+510c1d0a890f04d6dbbe41090d836ae1f6658e85df4eef46bc60746f8bd62a3f
+No prior journal loaded. Python standard library; no external API calls.
+The engine retains the inherited classes; not every Research39 behavior was
+retested. All tests below ran with the final Python source.
+
+1. Standalone CLI: fresh archive, /radar help, /game start, >> radar status,
+   >> debug verify (True, 0), exit. Passed. Both .py files compile.
+
+2. Controlled two-player radar and two frame experiments.
+   Ordinary budget 16, radar budget 8; auto radar off; game starts from Z0.
+   Wave 1 publishes T223=4/3, T3=2, T50=3, T18=4.
+   W0 source lap: T15 I, P1/P3/P5/P7. Second completed inherited lap:
+   T22 I[1/2], P397/P398/P400/P401/P402/P403/P405/P315.
+   Human scan diameter 4/3, radius 2/3. Diameter P1050 split, P1912 remerge.
+   Angular P1913 split, P1914 remerge. Directional split/remerge/move:
+   P2887/2888/2889, P3991/3992/3993, P5265/5266/5267,
+   P6809/6810/6811. Exact starting coordinate AND heading restored.
+   LLM slot (offline): diameter 2, radius 1. Split P1051, remerge P1915;
+   angular P1916/P1917. Radial movement P2892/P3996/P5270/P6814.
+   Both complete at wave 7, four oriented beam passes each.
+   W0 frame 3 slots: 6/6 actions, positive and negative extra-slot excursions,
+   exact return to its supplied structural frame. W1 frame 4 slots: 6/12
+   actions, retained pending at wave 7 (not a completed four-slot loop).
+   Full native+research verifier returned True each wave:
+     wave 1: 397
+     wave 2: 1052
+     wave 3: 1918
+     wave 4: 2893
+     wave 5: 3997
+     wave 6: 5271
+     wave 7: 6815
+   Saved after wave 3; loaded a new object from journal; exact state hash
+   matched, verifier (True,1918). Continued that restored object to wave 7.
+   Z0 native proof registry 6815/6815. Topology indexed 2688 proof rows,
+   141 distinct position nodes, 247 directed edges, 323 closed-walk candidates.
+   141 deferred tickets indexed at 1 exact checkpoint. Index is bounded and
+   not complete. No particular enclosed region or Euclidean theorem claimed.
+
+3. Explicit remote signpost rescue, independent fresh archive.
+   At Z0 human marks unfinished S. Companion independently executes S to +1.
+   Wave 1: verifier (True,391). Request rescue for companion; save/reload.
+   Wave 2: companion returns to Z0 via native P1038, claims signpost as
+   movement job 2; verifier (True,1045). Wave 3: signpost resolved;
+   verifier (True,1903). This is a controlled remote assignment, not proof
+   of spontaneous remote recruitment. Automatic rescue lane is bounded.
+
+4. Custom four-slot frame trial, independent archive. Earned T223=4/3;
+   F:0:3 S:T223 FI:0:3 executed in three waves. Frame coordinates become
+   (0,0,0,4/3), heading frame restored; final verifier (True,2886).
+   Saved/reloaded wave 4: exact state hash match, verifier (True,2886).
+   This demonstrates the supplied F primitive can act on selected structural
+   axes and preserve earned step magnitude. NOT a discovered spatial dimension.
+
+5. Actual loopback HTTP viewer test, independent fresh folder.
+   Authorized page and status OK; radar command dispatch OK; wave 1 ran
+   automatic descendant scan for wabbit 2 (398 native witnesses).
+   Saved adventure, conversation, research, technical and companion reports.
+   Research report contains Research40 radar section; viewer journal reload
+   and verify passed. No interactive browser rendering or Android test.
+
+LIMITATIONS
+- Automatic whole/fractional scans are eligible by positive owned q values;
+  only explicit fractional scan tested to completion. Default turn uses first
+  W0 lap, finer completed laps selectable; full finer-lap completion untested.
+- Directional splitting refers to native step programs at a witnessed heading,
+  not a generic spatial cut of a region; boundary work splits path structures.
+- New frame slots are explicit host infrastructure, not discovered axes.
+  Separate replayed records do not feed native arithmetic or slot credits.
+- Native Z0 registry includes native witnesses, not supplied frame traces.
+- Universal requester exchange is explicit and bounded; W0/W1 protected and
+  busy actors need handoff/pause. Arbitrary autonomous assignment conflicts and
+  radar-job succession remain unimplemented. Research39 movement succession
+  is retained, not separately retested here.
+- Blocked jobs persist, not all retry automatically. Remote route searches
+  remain bounded; only one controlled remote rescue tested.
+- Full backlog throughput, exhaustive inherited regression, live LLM API,
+  mobile RAM/CPU and arbitrary spatial geometry remain unverified.

@@ -1,0 +1,220 @@
+WABBIT QUEST | READABLE SESSION REPORT
+===========================================
+Source: game35_261226_160223.txt
+Original lines: 568
+
+SESSION TOTALS
+  Player requests: 8
+  API requests logged: 43
+  Completed API responses: 42
+  Workspace consultations: 8
+  Action-queue calls: 26
+  Final companion texts logged: 7
+  Local fallback replies: 0
+  Authentication failures: 0
+  HTTP request exception events: 11
+  Broken pipe messages: 14
+
+STARTUP / MODEL CHANGES
+  L1: Session key accepted locally; authentication not yet established.
+  L2: Local browser server address announced.
+  L3: Startup instruction: keep Termux open; avoid sharing a journal between running processes.
+  L6: Model fallback to gpt-4.1-mini. Reason not established by this line.
+
+WAVE-BY-WAVE ADVENTURE
+
+Wave 8 | Investigation 1287afb371e2 | lines 4-24
+  Models: gpt-5-mini, gpt-4.1-mini
+  7 API requests; 6 completed responses; 1 workspace consultations; 4 action-queue calls.
+  Outcome: Final companion text logged.
+    L4: You requested a companion investigation.
+    L5: EIE contacted gpt-5-mini.
+    L7: EIE contacted gpt-4.1-mini.
+    L8: API returned a completed response.
+    L9: Companion consulted the game workspace.
+    L10: EIE contacted gpt-4.1-mini.
+    L11: API returned a completed response.
+    L12: Companion called the action queue (execution not established).
+    L13: EIE contacted gpt-4.1-mini.
+    L14: API returned a completed response.
+    L15: Companion called the action queue (execution not established).
+    L16: EIE contacted gpt-4.1-mini.
+    L17: API returned a completed response.
+    L18: Companion called the action queue (execution not established).
+    L19: EIE contacted gpt-4.1-mini.
+    L20: API returned a completed response.
+    L21: Companion called the action queue (execution not established).
+    L22: EIE contacted gpt-4.1-mini.
+    L23: API returned a completed response.
+    L24: Companion final text received by the application.
+
+Wave 10 | Investigation 086316d23c55 | lines 25-43
+  Models: gpt-4.1-mini
+  6 API requests; 6 completed responses; 1 workspace consultations; 4 action-queue calls.
+  Outcome: Final companion text logged.
+    L25: You requested a companion investigation.
+    L26: EIE contacted gpt-4.1-mini.
+    L27: API returned a completed response.
+    L28: Companion consulted the game workspace.
+    L29: EIE contacted gpt-4.1-mini.
+    L30: API returned a completed response.
+    L31: Companion called the action queue (execution not established).
+    L32: EIE contacted gpt-4.1-mini.
+    L33: API returned a completed response.
+    L34: Companion called the action queue (execution not established).
+    L35: EIE contacted gpt-4.1-mini.
+    L36: API returned a completed response.
+    L37: Companion called the action queue (execution not established).
+    L38: EIE contacted gpt-4.1-mini.
+    L39: API returned a completed response.
+    L40: Companion called the action queue (execution not established).
+    L41: EIE contacted gpt-4.1-mini.
+    L42: API returned a completed response.
+    L43: Companion final text received by the application.
+
+Wave 10 | Investigation 9949c80369f1 | lines 166-178
+  Models: gpt-4.1-mini
+  4 API requests; 4 completed responses; 1 workspace consultations; 2 action-queue calls.
+  Outcome: Final companion text logged.
+    L166: You requested a companion investigation.
+    L167: EIE contacted gpt-4.1-mini.
+    L168: API returned a completed response.
+    L169: Companion consulted the game workspace.
+    L170: EIE contacted gpt-4.1-mini.
+    L171: API returned a completed response.
+    L172: Companion called the action queue (execution not established).
+    L173: EIE contacted gpt-4.1-mini.
+    L174: API returned a completed response.
+    L175: Companion called the action queue (execution not established).
+    L176: EIE contacted gpt-4.1-mini.
+    L177: API returned a completed response.
+    L178: Companion final text received by the application.
+
+Wave 11 | Investigation f298c3ddd1eb | lines 179-197
+  Models: gpt-4.1-mini
+  6 API requests; 6 completed responses; 1 workspace consultations; 4 action-queue calls.
+  Outcome: Final companion text logged.
+    L179: You requested a companion investigation.
+    L180: EIE contacted gpt-4.1-mini.
+    L181: API returned a completed response.
+    L182: Companion consulted the game workspace.
+    L183: EIE contacted gpt-4.1-mini.
+    L184: API returned a completed response.
+    L185: Companion called the action queue (execution not established).
+    L186: EIE contacted gpt-4.1-mini.
+    L187: API returned a completed response.
+    L188: Companion called the action queue (execution not established).
+    L189: EIE contacted gpt-4.1-mini.
+    L190: API returned a completed response.
+    L191: Companion called the action queue (execution not established).
+    L192: EIE contacted gpt-4.1-mini.
+    L193: API returned a completed response.
+    L194: Companion called the action queue (execution not established).
+    L195: EIE contacted gpt-4.1-mini.
+    L196: API returned a completed response.
+    L197: Companion final text received by the application.
+
+Wave 12 | Investigation bd81c594b8a5 | lines 198-216
+  Models: gpt-4.1-mini
+  6 API requests; 6 completed responses; 1 workspace consultations; 4 action-queue calls.
+  Outcome: Final companion text logged.
+    L198: You requested a companion investigation.
+    L199: EIE contacted gpt-4.1-mini.
+    L200: API returned a completed response.
+    L201: Companion consulted the game workspace.
+    L202: EIE contacted gpt-4.1-mini.
+    L203: API returned a completed response.
+    L204: Companion called the action queue (execution not established).
+    L205: EIE contacted gpt-4.1-mini.
+    L206: API returned a completed response.
+    L207: Companion called the action queue (execution not established).
+    L208: EIE contacted gpt-4.1-mini.
+    L209: API returned a completed response.
+    L210: Companion called the action queue (execution not established).
+    L211: EIE contacted gpt-4.1-mini.
+    L212: API returned a completed response.
+    L213: Companion called the action queue (execution not established).
+    L214: EIE contacted gpt-4.1-mini.
+    L215: API returned a completed response.
+    L216: Companion final text received by the application.
+
+Wave 14 | Investigation 093beaadbae0 | lines 249-267
+  Models: gpt-4.1-mini
+  6 API requests; 6 completed responses; 1 workspace consultations; 4 action-queue calls.
+  Outcome: Final companion text logged.
+    L249: You requested a companion investigation.
+    L250: EIE contacted gpt-4.1-mini.
+    L251: API returned a completed response.
+    L252: Companion consulted the game workspace.
+    L253: EIE contacted gpt-4.1-mini.
+    L254: API returned a completed response.
+    L255: Companion called the action queue (execution not established).
+    L256: EIE contacted gpt-4.1-mini.
+    L257: API returned a completed response.
+    L258: Companion called the action queue (execution not established).
+    L259: EIE contacted gpt-4.1-mini.
+    L260: API returned a completed response.
+    L261: Companion called the action queue (execution not established).
+    L262: EIE contacted gpt-4.1-mini.
+    L263: API returned a completed response.
+    L264: Companion called the action queue (execution not established).
+    L265: EIE contacted gpt-4.1-mini.
+    L266: API returned a completed response.
+    L267: Companion final text received by the application.
+
+Wave 15 | Investigation 8a7799463bf7 | lines 358-376
+  Models: gpt-4.1-mini
+  6 API requests; 6 completed responses; 1 workspace consultations; 4 action-queue calls.
+  Outcome: Final companion text logged.
+    L358: You requested a companion investigation.
+    L359: EIE contacted gpt-4.1-mini.
+    L360: API returned a completed response.
+    L361: Companion consulted the game workspace.
+    L362: EIE contacted gpt-4.1-mini.
+    L363: API returned a completed response.
+    L364: Companion called the action queue (execution not established).
+    L365: EIE contacted gpt-4.1-mini.
+    L366: API returned a completed response.
+    L367: Companion called the action queue (execution not established).
+    L368: EIE contacted gpt-4.1-mini.
+    L369: API returned a completed response.
+    L370: Companion called the action queue (execution not established).
+    L371: EIE contacted gpt-4.1-mini.
+    L372: API returned a completed response.
+    L373: Companion called the action queue (execution not established).
+    L374: EIE contacted gpt-4.1-mini.
+    L375: API returned a completed response.
+    L376: Companion final text received by the application.
+
+Wave 16 | Investigation 12b7486c0713 | lines 563-568
+  Models: gpt-4.1-mini
+  2 API requests; 2 completed responses; 1 workspace consultations; 0 action-queue calls.
+  Outcome: No final reply recorded.
+    L563: You requested a companion investigation.
+    L564: EIE contacted gpt-4.1-mini.
+    L565: API returned a completed response.
+    L566: Companion consulted the game workspace.
+    L567: EIE contacted gpt-4.1-mini.
+    L568: API returned a completed response.
+
+BROWSER / TECHNICAL ISSUES
+  L45-100: do_POST | BrokenPipeError x2.
+  L103-132: do_GET | BrokenPipeError x1.
+  L135-164: do_GET | BrokenPipeError x1.
+  L218-247: do_GET | BrokenPipeError x1.
+  L269-324: do_POST | BrokenPipeError x2.
+  L327-356: do_GET | BrokenPipeError x1.
+  L378-433: do_POST | BrokenPipeError x2.
+  L436-465: do_GET | BrokenPipeError x1.
+  L468-497: do_GET | BrokenPipeError x1.
+  L500-529: do_GET | BrokenPipeError x1.
+  L532-561: do_GET | BrokenPipeError x1.
+  Broken pipe: connection closed before a response could be written. Exact cause and engine persistence are not established by the error.
+
+EVIDENCE LIMITS
+  Queue calls do not prove action acceptance, execution, or discovery.
+  Completed API responses do not necessarily represent final companion messages.
+  Final text logged does not guarantee browser delivery.
+  Actual conversation and P/T witnesses require dialogue and engine archives.
+  This translator recognizes Game35/36-style communication lines; other formats may require additional rules.
+  Original raw log remains the technical record. No API calls made.
