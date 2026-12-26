@@ -1,0 +1,1742 @@
+#!/usr/bin/env python3
+"""EIE foundation v0.5 — separate experimental rebuild of Luke's rules.
+Archive-first discovery; no calculator interface. Core: structural S and I only. Host Python handles storage, search scheduling,
+metadata, display, validation and bounded enumeration, not numerical answers.
+No third-party packages. Original Dragon Z source and archive are not accessed.
+"""
+import json
+import os
+import time
+import hashlib
+import sys
+from collections import deque
+
+VERSION = 'EIE-foundation-v0.3'
+LEGACY_ARCHIVE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'eie_foundation_v0_3_archive.json')
+ARCHIVE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'eie_foundation_v0_4_archive.json')
+DIRECTIONS = ('0+', 'i0', '-0', '-i0')
+# Background rule: I moves to the next orientation in this ordered cycle.
+NEXT = dict(zip(DIRECTIONS, ('i0', '-0', '-i0', '0+')))
+OPPOSITE = dict(zip(DIRECTIONS, ('-0', '-i0', '0+', 'i0')))
+ROOT = ('0+', '', '', '', '')
+FAMILIES = ('events','paths','orientations','counter','plane','roles','slots',
+            'splitters','mergers','products','divisions','tangents','deadlocks',
+            'approaches','differences','groups','wanted','primitives',
+            'path_index','compressions','addition_routes','repeat_observations','operators','expression_slots','visits','feedback')
+
+# --------- mathematical kernel: no native numeric arithmetic ---------
+def S(state):
+    """Lay one unit in the current orientation, or cancel its opposite."""
+    direction, *units = state
+    bank = dict(zip(DIRECTIONS, units))
+    opposite = OPPOSITE[direction]
+    cancelled = bool(bank[opposite])
+    if cancelled:
+        bank[opposite] = bank[opposite][:-1]  # structural removal, not subtraction
+    else:
+        bank[direction] = ''.join((bank[direction], '1'))
+    return (direction, *(bank[d] for d in DIRECTIONS)), cancelled
+
+
+def I(state):
+    """One turn; orientation is retained even at zero magnitude."""
+    direction, *units = state
+    return (NEXT[direction], *units)
+
+
+def unit_counts(state):
+    return tuple(state[1:])
+
+
+def regroup(units, size, step=S):
+    """Physical splitting: count one unit per S, compare structurally."""
+    if not size:
+        return None
+    groups, remainder, quotient = [], ROOT, ROOT
+    for unit in units:
+        if unit != '1':
+            raise ValueError('Non-unit in split')
+        remainder, _ = step(remainder)
+        if remainder[1] == size:
+            groups.append(remainder[1])
+            quotient, _ = step(quotient)
+            remainder = ROOT
+    return {'groups': groups, 'quotient_units': quotient[1], 'remainder_units': remainder[1]}
+
+
+def display(state):
+    # Host display only; these lengths are never fed into core discoveries.
+    d, p, i, n, j = state
+    real = str(len(p)) if p else ('-' + str(len(n)) if n else '0')
+    imag = ('+' + str(len(i)) + 'i') if i else ('-' + str(len(j)) + 'i' if j else '')
+    return real + imag + ' [' + d + ']'
+
+
+def canonical(data):
+    return json.dumps(data, sort_keys=True, separators=(',', ':'), ensure_ascii=True)
+
+
+def digest(data):
+    return hashlib.sha256(canonical(data).encode('utf-8')).hexdigest()
+
+
+class Engine:
+    def __init__(self, replay=False, session=1):
+        self.replaying = replay
+        self.session = session
+        self.records = []
+        self.archives = {name: [] for name in FAMILIES}
+        self.keys = {}
+        self.paths = {}
+        self.states = {}
+        self.roles = {}
+        self.frontier = deque([''])
+        self.path_expanded = set()
+        self.counters = {}
+        self.wants = {}
+        self.visit_queue = deque()
+        self.visit_scheduled = set()
+        self.visit_cursor = 0
+        self.emit('paths', '', {'recipe':'','state':list(ROOT),'parent':None,'action':'Z0','cancelled':False})
+        self.paths[''] = self.records[-1]['gid']
+        self.states[''] = ROOT
+        self.emit('plane', canonical(list(ROOT)), {'state':list(ROOT),'path':self.paths['']})
+        self.establish()  # mandatory genesis, before any S execution
+
+    def emit(self, family, key, data):
+        """Z0: all records receive an ID, recipe/evidence and clock stamp here."""
+        k = (family, key)
+        if k in self.keys:
+            return self.keys[k]
+        gid = len(self.records) + 1  # host-only archive ID, never core arithmetic
+        record = {'gid':gid, 'z0_tick':gid, 'family':family, 'key':key, 'data':data}
+        if not self.replaying:
+            record['stamp'] = {'session':self.session, 'wall_ns':time.time_ns(),
+                               'monotonic_ns':time.monotonic_ns(), 'cpu_ns':time.process_time_ns()}
+            record['previous_hash'] = self.records[-1]['hash'] if self.records else 'GENESIS'
+            record['hash'] = digest(record)
+        self.records.append(record)
+        self.archives[family].append(record)
+        self.keys[k] = gid
+        return gid
+
+    def role(self, name, evidence, rule):
+        if name not in self.roles:
+            self.roles[name] = self.emit('roles', name, {'name':name,'evidence':evidence,'recognition_rule':rule})
+
+    def primitive(self, action, state, purpose):
+        """Every actual kernel invocation has a unique Z0 record; cache reads do not."""
+        if action == 'S':
+            if len(self.archives['orientations']) != len(DIRECTIONS) or 'full_turn' not in self.roles:
+                raise ValueError('S before orientation cycle completed')
+            after, cancelled = S(state)
+        elif action == 'I':
+            after, cancelled = I(state), False
+        else:
+            raise ValueError('Only S and I are core actions')
+        gid = self.emit('primitives',str(len(self.archives['primitives'])),
+            {'action':action,'before':list(state),'after':list(after),'cancelled':cancelled,'purpose':purpose})
+        return after,cancelled,gid
+
+    def walk(self, recipe):
+        if set(recipe)-{'S','I'}:
+            raise ValueError('Only S and I are core actions')
+        if recipe in self.paths:
+            return self.paths[recipe], self.states[recipe]
+        prefix = ''
+        for action in recipe:
+            next_recipe = ''.join((prefix, action))
+            if next_recipe not in self.paths:
+                old = self.states[prefix]
+                state,cancelled,execution = self.primitive(action,old,'path:'+next_recipe)
+                gid = self.emit('paths', next_recipe, {'recipe':next_recipe,'state':list(state),
+                    'parent':self.paths[prefix],'action':action,'cancelled':cancelled,'execution':execution})
+                self.paths[next_recipe], self.states[next_recipe] = gid, state
+                self.emit('plane', canonical(list(state)), {'state':list(state),'path':gid})
+                if cancelled:
+                    self.role('subtract', gid, 'An S unit meets an opposing unit and cancels')
+                if action == 'S' and prefix.endswith('S') and not cancelled and not self.records[self.paths[prefix]-1]['data']['cancelled']:
+                    self.role('add', gid, 'Consecutive S placements in the same direction without cancellation')
+                if state[3] or state[4]:
+                    self.role('negative', gid, 'A unit remains in a negative orientation')
+                if (state[1] or state[3]) and (state[2] or state[4]):
+                    self.role('plane', gid, 'Both axes retain units')
+            prefix = next_recipe
+        return self.paths[recipe], self.states[recipe]
+
+    def establish(self):
+        # Four ordered zero orientations before any nonzero walk.
+        recipe = ''
+        for direction in DIRECTIONS:
+            gid, state = self.walk(recipe)
+            if state[0] != direction or any(unit_counts(state)):
+                raise ValueError('Orientation cycle violated')
+            self.emit('orientations', direction, {'orientation':direction,'path':gid,'recipe':recipe})
+            recipe = ''.join((recipe,'I'))
+        gid, state = self.walk(recipe)
+        if state != ROOT:
+            raise ValueError('Four turns must return to starting orientation')
+        self.role('full_turn', gid, 'Four I actions returned to the original oriented zero')
+
+    def count(self, extent):
+        # range is only the host work quota. Each value is made by S.
+        recipe = ''
+        for _ in range(extent + 1):
+            gid, state = self.walk(recipe)
+            self.counters[state[1]] = self.emit('counter', state[1], {'units':state[1],'path':gid,'recipe':recipe})
+            # S walks along all four learned orientations.
+            turn_recipe = ''
+            for direction in DIRECTIONS:
+                path = ''.join((turn_recipe, recipe))
+                self.walk(path)
+                turn_recipe = ''.join((turn_recipe,'I'))
+            recipe = ''.join((recipe,'S'))
+
+    def expand(self, budget):
+        for _ in range(budget):
+            parent = self.frontier.popleft()
+            if parent in self.path_expanded:
+                raise ValueError('duplicate expansion')
+            self.path_expanded.add(parent)
+            for action in ('S','I'):
+                recipe = ''.join((parent,action))
+                self.walk(recipe)
+                self.frontier.append(recipe)
+
+    def split_template(self):
+        # The given template is notation, not a source of numerical answers.
+        template = '00404'
+        # Construct the display alphabet by enumerating already-walked counters.
+        lookup = dict(zip('0123456789', self.counters))  # display labels for ordered, already discovered counters
+        if any(c != '0' and c not in lookup for c in template):
+            return
+        expanded = ''.join('0' if c == '0' else lookup[c] for c in template)
+        parts = expanded.split('0')  # preserve empty groups from leading zeros
+        gid = self.emit('splitters',template,{'template':template,'expanded':expanded,'groups':parts,
+                          'evidence':[self.counters[lookup[c]] for c in template if c != '0']})
+        self.role('split',gid,'A zero separator creates distinct groups, including empty groups')
+        # Explore every mask of the three separator occurrences; keep all variants.
+        variants = [('','')]
+        for char in expanded:
+            if char == '0':
+                variants = [(a + mark, b + flag) for a,b in variants for mark,flag in (('0','keep'),('','join'))]
+            else:
+                variants = [(a + char,b) for a,b in variants]
+        for merged, mask in variants:
+            m = self.emit('mergers', mask, {'splitter':gid,'choices':mask,'symbols':merged})
+            if 'join' in mask:
+                self.role('merge',m,'A separator is removed and adjacent symbol sequences join')
+        self.emit('mergers','raw-digit-join',{'splitter':gid,'notation':'raw digits, not a numerical result','symbols':''.join(c for c in template if c != '0')})
+
+    def group_paths(self):
+        # Explore cumulative stacks of counted parts. This is a supplied exploration
+        # policy, not multiplication. Each new state must be walked before use.
+        total = ''
+        prior = None
+        for part in self.counters:
+            if not part:
+                continue
+            total = ''.join((total, part.replace('1','S')))
+            gid,state = self.walk(total)
+            g = self.emit('groups',part,{'part_units':part,'previous_group':prior,
+                'expanded_recipe':total,'path':gid,'total_units':state[1]})
+            if prior is not None:
+                self.role('group',g,'Counted part is stacked onto an existing whole')
+            prior = g
+
+    def operator(self, symbol, role):
+        # A symbol is a host notation for an earned role, never a kernel action.
+        if role not in self.roles:
+            raise ValueError('Operator not earned')
+        evidence = self.roles[role]
+        return self.emit('operators',symbol,{'symbol':symbol,'role':evidence,
+            'witness':self.records[evidence-1]['data']['evidence']})
+
+    def index_paths(self):
+        # Every distinct recipe is retained, even when another recipe has the
+        # same placement. State includes orientation; coordinates do not.
+        for recipe,path in self.paths.items():
+            st = self.states[recipe]
+            self.emit('path_index',recipe,{'path':path,'recipe':recipe,
+                'state':list(st),'placement':self.keys['plane',canonical(list(st))],
+                'coordinate_units':list(st[1:])})
+            runs = []
+            for action in recipe:
+                if runs and runs[-1][0] == action:
+                    runs[-1][1] = ''.join((runs[-1][1],'1'))
+                else:
+                    runs.append([action,'1'])
+            # Compress only using a previously counted magnitude. Preserve the
+            # literal route for any run whose count has not yet been archived.
+            tokens = []
+            for action,units in runs:
+                counter = self.counters.get(units)
+                tokens.append({'action':action,'units':units,'counter':counter,
+                    'expanded':units.replace('1',action),
+                    'notation':str(len(units))+action if counter is not None else units.replace('1',action)})
+            key = canonical([path,[t['counter'] for t in tokens]])
+            self.emit('compressions',key,{'path':path,'tokens':tokens,
+                'expanded_recipe':recipe,'state':list(st),
+                'notation': ' '.join(t['notation'] for t in tokens) or 'Z0',
+                'literal_score':(''.join('1'+a for a in recipe) + ('0I' if 'I' not in recipe else '')) if recipe else '0S0I'})
+
+    def addition_route(self, target, blocks, kind):
+        # Observe, don't calculate: a concatenation must exactly match a route
+        # that was already walked. Locks refer to counted paths, not integers.
+        recipe = ''.join(b.replace('1','S') for b in blocks)
+        if self.paths.get(recipe) != target:
+            raise ValueError('Addition observation must refer to existing path')
+        if 'add' not in self.roles:
+            return None
+        op = self.operator('+','add')
+        locks = [self.counters[b] for b in blocks]
+        key = canonical([target,locks])
+        gid = self.emit('addition_routes',key,{'target_path':target,'locks':locks,
+            'blocks':list(blocks),'expanded_recipe':recipe,'operator':op,'kind':kind,
+            'locked_paths':[self.records[k-1]['data']['path'] for k in locks]})
+        return gid
+
+    def observe_routes(self):
+        """Discover alternative expressions for *existing* straight S paths.
+        No walk, S, I, or product executor is invoked by this phase. Structural
+        splitting, repeated-block recognition and symbol conventions are given.
+        """
+        self.index_paths()
+        if 'subtract' in self.roles:
+            self.operator('-','subtract')
+        if 'add' not in self.roles:
+            return
+        self.operator('+','add')
+        parts = list(self.counters)
+        if not parts:
+            return
+        # Each observed pure-S route has a known target; no unobserved product
+        # is made just to populate an operand table.
+        targets = [(r,p) for r,p in self.paths.items() if not set(r)-{'S'}]
+        pending = []
+        for recipe,target in targets:
+            units = self.states[recipe][1]
+            # All ordered two-lock splits supported by counted operands.
+            for left in parts:
+                if units.startswith(left):
+                    right = units[len(left):]  # structural slicing only
+                    if right in self.counters:
+                        ar = self.addition_route(target,[left,right],'two_locks')
+                        self.emit('expression_slots',canonical(['+',left,right,target]),{
+                            'operator':'+','operator_record':self.keys['operators','+'],
+                            'locks':[self.counters[left],self.counters[right]],'target_path':target,
+                            'compressed_locks':[str(len(left))+'S',str(len(right))+'S'],
+                            'witness':ar,'expanded_recipe':recipe})
+            # Consume identical nonempty blocks from the already existing path.
+            for block in parts:
+                if not block or not units:
+                    continue
+                tail = units
+                repeat = []
+                while tail.startswith(block):
+                    tail = tail[len(block):]
+                    repeat.append(block)
+                if tail:
+                    continue
+                count = ''.join('1' for _ in repeat)
+                if count not in self.counters:
+                    continue
+                ar = self.addition_route(target,repeat,'repeated_locks')
+                obs = self.emit('repeat_observations',canonical([block,count]),{
+                    'block':block,'repeat_units':count,'target_path':target,
+                    'addition_route':ar,'expanded_recipe':recipe,'zero_case':False})
+                pending.append(obs)
+        # Zero products retain the distinct operand locks. Empty repetitions
+        # are an explicit structural background case, not an empirical factorization.
+        if '' in self.counters:
+            for block in parts:
+                for unit,count in ((block,''),('',block)):
+                    obs = self.emit('repeat_observations',canonical([unit,count]),{
+                        'block':unit,'repeat_units':count,'target_path':self.paths[''],
+                        'addition_route':None,'expanded_recipe':'','zero_case':True})
+                    pending.append(obs)
+        # Earn * only after a real repeated addition of nonempty units exists.
+        if 'multiply' not in self.roles:
+            for obs in pending:
+                d = self.records[obs-1]['data']
+                if not d['zero_case'] and d['repeat_units'].startswith('11'):
+                    self.role('multiply',obs,'Observed repeated identical counted locks on an already walked addition route')
+                    break
+        if 'multiply' not in self.roles:
+            return
+        op = self.operator('*','multiply')
+        for obs in pending:
+            d = self.records[obs-1]['data']
+            block,count = d['block'],d['repeat_units']
+            target = d['target_path']
+            locks = [self.counters[block],self.counters[count]]
+            key = canonical([block,count])
+            product = self.emit('products',key,{'block':block.replace('1','S'),
+                'repeat_units':count,'expanded_recipe':d['expanded_recipe'],
+                'result_units':self.records[target-1]['data']['state'][1],
+                'path':target,'method':'observed_existing_path','observation':obs,
+                'operator':op,'operands':locks})
+            self.emit('expression_slots',canonical(['*',block,count,target]),{
+                'operator':'*','operator_record':op,'locks':locks,'target_path':target,
+                'compressed_locks':[str(len(block))+'S',str(len(count))+'S'],
+                'witness':product,'expanded_recipe':d['expanded_recipe']})
+        for product in self.archives['products']:
+            d = product['data']
+            block,count = d['block'].replace('S','1'),d['repeat_units']
+            if not count:
+                continue
+            previous = self.keys.get(('products',canonical([block,count[:-1]])))
+            if previous is None:
+                continue
+            diff = self.emit('differences',canonical([previous,product['gid']]),{
+                'previous':previous,'next':product['gid'],'change_units':block,
+                'change_path':self.paths[block.replace('1','S')],
+                'evidence':self.counters[block]})
+            if block:
+                self.role('difference',diff,'Adjacent observed repeats differ by one already walked block')
+
+    def divisions(self):
+        parts = list(self.counters)
+        one = next((u for u in parts if u == '1'),None)
+        chain = []
+        for a in parts:
+            for b in parts:
+                key = canonical([a,b])
+                existing = self.keys.get(('divisions',key))
+                if existing is not None:
+                    if a == one: chain.append((b,existing))
+                    continue
+                if ('deadlocks',key) in self.keys:
+                    continue
+                def traced_step(state):
+                    after,cancelled,_ = self.primitive('S',state,'regroup:'+key)
+                    return after,cancelled
+                result = regroup(a,b,traced_step)
+                if result is None:
+                    self.emit('deadlocks',canonical([a,b]),{'rule':'Cannot form a group containing zero units','numerator_units':a,'group_units':b,
+                             'evidence':[self.counters[a],self.counters[b]]})
+                    continue
+                quotient_path,_ = self.walk(result['quotient_units'].replace('1','S'))
+                remainder_path,_ = self.walk(result['remainder_units'].replace('1','S'))
+                d = self.emit('divisions',canonical([a,b]),{'numerator_units':a,'group_units':b,
+                    'evidence':[self.counters[a],self.counters[b]],'quotient_path':quotient_path,'remainder_path':remainder_path,**result})
+                if result['groups']:
+                    self.role('divide',d,'A completed group is counted by a structural split')
+                if result['remainder_units']:
+                    self.role('remainder',d,'Unfilled group retains leftover units')
+                if a == one:
+                    chain.append((b,d))
+        # Fixed positive numerator, denominators increase by one unit; a finite
+        # witness of decreasing positive fractions, not a proof of an infinite limit.
+        if len(chain) >= 3 and all(new == ''.join((old,'1')) for (old,_),(new,_) in zip(chain,chain[1:])):
+            a = self.emit('approaches',canonical([b for b,_ in chain]),{'numerator_units':'1','denominator_units':[b for b,_ in chain],
+                'division_records':[d for _,d in chain],'target_units':'','rule':'Fixed positive numerator; strictly increasing positive denominators','finite_witness':True})
+            self.role('limit_candidate',a,'Finite sequence approaches zero without a zero numerator; no infinite limit asserted')
+
+    def tangents(self):
+        for units,counter in self.counters.items():
+            base = units.replace('1','S')
+            for kind,branch in (('turn','IS'),('back','IIS')):
+                recipe = ''.join((base,branch))
+                gid,state = self.walk(recipe)
+                self.emit('tangents',canonical([base,kind]),{'main_counter':counter,'branch':kind,'recipe':recipe,'path':gid,'state':list(state)})
+
+    def slot(self,left,right,depth):
+        # Independently explore a relative recipe from oriented Z0. Apply the
+        # same recipe to the locked left state to test closure against right.
+        # Retain all bounded recipes, even when placements coincide.
+        l, ls = self.walk(left)
+        r, rs = self.walk(right)
+        key = canonical([left,right,depth])
+        if ('slots',key) in self.keys:
+            return
+        queue = deque([''])
+        tested = []
+        closures = []
+        closed = None
+        while queue:
+            gap = queue.popleft()
+            root_path, relative = self.walk(gap)
+            applied_path, applied = self.walk(''.join((left,gap)))
+            tested.append({'gap_path':root_path,'application_path':applied_path})
+            if applied == rs:
+                witness = {'gap_recipe':gap,'gap_path':root_path,'gap_state':list(relative),'path':applied_path}
+                closures.append(witness)
+                if closed is None:
+                    closed = witness
+            if len(gap) >= depth:
+                continue
+            for action in ('S','I'):
+                g = ''.join((gap,action))
+                queue.append(g)
+        slot_id = self.emit('slots',key,{'left':l,'right':r,'left_state':list(ls),'right_state':list(rs),
+            'gap_initial':list(ROOT),'gap_origin_path':self.paths[''],'search_depth':depth,'tested_paths':tested,'closure':closed,'closures':closures,
+            'status':'closed' if closed is not None else 'unresolved_within_bound'})
+        if closed is not None:
+            self.role('slot_relation',slot_id,'Independent zero-root recipe closes the two locked states when applied to left')
+        else:
+            self.want(right_state=rs, source=slot_id, label='slot relation '+key, relation=[left,right])
+        self.resolve_wants()
+
+    def want(self,right_state,source=None,label='',relation=None):
+        key = canonical([list(right_state),source,label,relation])
+        if key not in self.wants:
+            gid = self.emit('wanted',key,{'status':'requested','target':list(right_state),'source':source,'label':label,'relation':relation})
+            self.wants[key] = (gid,tuple(right_state),relation)
+
+    def resolve_wants(self):
+        for key,(gid,state,relation) in self.wants.items():
+            if relation is None:
+                found = self.keys.get(('plane',canonical(list(state))))
+            else:
+                found = next((s['gid'] for s in self.archives['slots'] if s['data']['status']=='closed' and
+                    self.records[s['data']['left']-1]['data']['recipe']==relation[0] and
+                    self.records[s['data']['right']-1]['data']['recipe']==relation[1]),None)
+            if found is not None:
+                self.emit('wanted',key+':found',{'status':'found','request':gid,'evidence':found})
+
+    def queue_arrivals(self):
+        # A path recipe is never discarded merely because its destination is known.
+        # FIFO, one primitive child at a time; paths made by old events also enter.
+        paths = self.archives['paths']
+        while self.visit_cursor < len(paths):
+            recipe = paths[self.visit_cursor]['data']['recipe']
+            self.visit_cursor += 1
+            for action in ('S','I'):
+                child = recipe + action
+                if child not in self.visit_scheduled and child not in self.paths:
+                    self.visit_scheduled.add(child)
+                    self.visit_queue.append(child)
+
+    def archive_feedback(self, gid):
+        # Structural equality only: display arithmetic does not participate.
+        r = self.records[gid-1]['data']; st = tuple(r['state']); recipe = r['recipe']
+        peers = [p for p in self.archives['paths'] if p['gid'] != gid and tuple(p['data']['state']) == st]
+        if peers:
+            self.emit('feedback',canonical(['return',gid]),{'kind':'return','path':gid,'state':list(st),
+                'equivalent_paths':[p['gid'] for p in peers]})
+        # Revisit a pending slot using newly available path evidence. No new
+        # primitive is executed here. An original blocked slot is never edited.
+        for key,(request,target,relation) in self.wants.items():
+            if relation is None or ('wanted',key+':found') in self.keys: continue
+            left,right = relation
+            if not recipe.startswith(left) or st != target: continue
+            gap = recipe[len(left):]
+            if gap not in self.paths: continue
+            witness = self.emit('feedback',canonical(['slot_closure',request,gid]),{
+                'kind':'slot_closure','path':gid,'state':list(st),'request':request,
+                'left_path':self.paths[left],'right_path':self.paths[right],
+                'gap_path':self.paths[gap],'gap_recipe':gap,'gap_state':list(self.states[gap])})
+            self.emit('wanted',key+':found',{'status':'found','request':request,'evidence':witness})
+        # A new relative gap can also unlock an already recorded application.
+        for key,(request,target,relation) in self.wants.items():
+            if relation is None or ('wanted',key+':found') in self.keys: continue
+            left,right = relation; applied = left+recipe
+            if applied not in self.paths or self.states[applied] != target: continue
+            witness = self.emit('feedback',canonical(['slot_closure',request,self.paths[applied]]),{
+                'kind':'slot_closure','path':self.paths[applied],'state':list(target),'request':request,
+                'left_path':self.paths[left],'right_path':self.paths[right],
+                'gap_path':gid,'gap_recipe':recipe,'gap_state':list(st)})
+            self.emit('wanted',key+':found',{'status':'found','request':request,'evidence':witness})
+
+    def explore(self, extent, budget):
+        # Each work unit is one counter promotion OR one queued S/I child.
+        # Observe and index before the next new primitive; old bulk operations
+        # stay available via the legacy run event. FIFO prevents return loops
+        # from taking all the exploration budget.
+        self.queue_arrivals()
+        for turn in range(budget):
+            while self.visit_queue and self.visit_queue[0] in self.paths:
+                self.visit_queue.popleft()
+            units = next(reversed(self.counters), None)
+            # Alternate counter opportunities with FIFO branches. Counter uses
+            # structural append, and cannot exceed the requested host extent.
+            advance = (units is None or len(units)<extent) and (turn % 2 == 0 or not self.visit_queue)
+            if advance:
+                next_units = '' if units is None else units+'1'
+                recipe = next_units.replace('1','S')
+                kind = 'counter'
+            elif self.visit_queue:
+                # Existing paths are valid archive material, but not new walks.
+                recipe = self.visit_queue.popleft()
+                kind = 'branch'
+            else:
+                break
+            prior = self.paths.get(recipe)
+            gid, state = self.walk(recipe)
+            if kind=='counter':
+                self.counters[state[1]] = self.emit('counter',state[1],{'units':state[1],'path':gid,'recipe':recipe})
+                self.split_template()
+            self.observe_routes()
+            self.archive_feedback(gid)
+            self.resolve_wants()
+            self.emit('visits',str(len(self.archives['visits'])),{'kind':kind,'path':gid,
+                'state':list(state),'recipe':recipe,'previously_walked':prior is not None,
+                'counter_frontier':self.counters.get(state[1]) if kind=='counter' else None,
+                'pending_branches':len(self.visit_queue)})
+            self.queue_arrivals()
+
+    def event(self, command, args):
+        validate_event(command,args)
+        self.emit('events',str(len(self.archives['events'])),{'command':command,'args':args})
+        if command == 'run':
+            extent,budget,depth = args
+            self.establish()
+            self.count(extent)
+            self.expand(budget)
+            self.split_template()
+            self.group_paths()
+            self.divisions()
+            self.tangents()
+            for left,right in (('SS','I'),('S','II'),('I','III')):
+                self.slot(left,right,depth)
+        elif command == 'explore':
+            self.explore(*args)
+        elif command == 'slot':
+            self.slot(*args)
+        elif command == 'want':
+            recipe, = args
+            # Build query state in isolation; not an earned discovery. No walk is registered.
+            state = ROOT
+            for action in recipe:
+                state,_,_ = self.primitive(action,state,'query-only:'+recipe)
+            self.want(state,label=recipe)
+        else:
+            raise ValueError('Unknown event')
+        self.observe_routes()
+        self.resolve_wants()
+
+    def summary(self):
+        print('\nZ0 records:',len(self.records),'| events:',len(self.archives['events']))
+        for family in FAMILIES:
+            if family != 'events':
+                print(f'{family:14} {len(self.archives[family]):6}')
+        print('Roles:', ', '.join(self.roles))
+        for s in self.archives['slots']:
+            d=s['data']; print('Slot',display(d['left_state']),'->',display(d['right_state']),d['status'],d['closure'])
+
+
+def validate_event(command,args):
+    if command == 'run':
+        if len(args)!=3 or any(type(x) is not int for x in args): raise ValueError('Bad run event')
+        if not (4<=args[0]<=16 and 0<=args[1]<=1000 and 0<=args[2]<=8): raise ValueError('Run exceeds phone bounds')
+    elif command == 'explore':
+        if len(args)!=2 or any(type(x) is not int for x in args) or not (0<=args[0]<=16 and 1<=args[1]<=64): raise ValueError('Use explore [extent 0..16] [budget 1..64]')
+    elif command == 'slot':
+        if len(args)!=3 or type(args[2]) is not int or not 0<=args[2]<=8: raise ValueError('Bad slot event')
+        if any(not isinstance(p,str) or len(p)>100 or set(p)-{'S','I'} for p in args[:2]): raise ValueError('Bad slot recipe')
+    elif command == 'want':
+        if len(args)!=1 or not isinstance(args[0],str) or len(args[0])>100 or set(args[0])-{'S','I'}: raise ValueError('Bad want recipe')
+    else: raise ValueError('Unknown event')
+
+
+def replay(records):
+    """Independent rebuild from root and recorded commands, plus clock/hash validation."""
+    fresh = Engine(replay=True)
+    prev='GENESIS'; last_session=0; last_mono=0; last_cpu=0
+    for expected,record in enumerate(records,1):
+        if record['gid']!=expected or record['z0_tick']!=expected: raise ValueError('ID/tick mismatch')
+        if record['previous_hash']!=prev: raise ValueError('Broken hash link')
+        body={k:v for k,v in record.items() if k!='hash'}
+        if digest(body)!=record['hash']: raise ValueError('Record fingerprint mismatch')
+        prev=record['hash']; t=record['stamp']
+        if any(type(t[k]) is not int or t[k]<0 for k in ('session','wall_ns','monotonic_ns','cpu_ns')): raise ValueError('Bad clocks')
+        if t['session']<last_session or t['session']>last_session+1: raise ValueError('Bad session sequence')
+        if t['session']==last_session and (t['monotonic_ns']<last_mono or t['cpu_ns']<last_cpu): raise ValueError('Clock reversal within session')
+        last_session,last_mono,last_cpu=t['session'],t['monotonic_ns'],t['cpu_ns']
+        if record['family']=='events':
+            command,args=record['data']['command'],record['data']['args']
+            validate_event(command,args)
+            fresh.event(command,args)
+    actual=[{k:r[k] for k in ('gid','z0_tick','family','key','data')} for r in records]
+    if actual!=fresh.records:
+        for a,b in zip(actual,fresh.records):
+            if a!=b: raise ValueError('Rebuilt record differs at ID '+str(a['gid']))
+        raise ValueError('Rebuilt archive length differs')
+    return fresh
+
+
+def load(path):
+    with open(path,encoding='utf-8') as f: obj=json.load(f)
+    if obj['version']!=VERSION: raise ValueError('Archive version mismatch')
+    records=obj['records']
+    if obj['count']!=len(records) or obj['head']!=records[-1]['hash']: raise ValueError('Archive manifest mismatch')
+    e=replay(records)
+    if os.path.exists(path+'.head.json'): verify_checkpoint(records,read_receipt(path+'.head.json'))
+    e.records=records
+    e.archives={family:[] for family in FAMILIES}
+    for r in records: e.archives[r['family']].append(r)
+    e.replaying=False
+    e.session=records[-1]['stamp']['session']+1
+    return e
+
+
+def checkpoint(records):
+    return {'version':VERSION,'count':len(records),'head':records[-1]['hash'],
+            'last_stamp':records[-1]['stamp']}
+
+
+def verify_checkpoint(records, receipt):
+    n = receipt['count']
+    if receipt['version'] != VERSION or type(n) is not int or not 1 <= n <= len(records):
+        raise ValueError('Checkpoint version/count mismatch or archive rollback')
+    if records[n-1]['hash'] != receipt['head'] or records[n-1]['stamp'] != receipt['last_stamp']:
+        raise ValueError('Checkpoint history mismatch')
+    return True
+
+
+def write_atomic(path, obj):
+    with open(path+'.tmp','w',encoding='utf-8') as f:
+        json.dump(obj,f,separators=(',',':')); f.flush(); os.fsync(f.fileno())
+    os.replace(path+'.tmp',path)
+
+
+def read_receipt(path):
+    with open(path,encoding='utf-8') as f: return json.load(f)
+
+
+def save(e,path):
+    path = os.path.abspath(path)
+    lock = path+'.lock'
+    try:
+        fd = os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY,0o600)
+    except FileExistsError:
+        raise ValueError('Archive locked by another writer or interrupted save; inspect lock before manual removal')
+    try:
+        os.close(fd)
+        replay(e.records)
+        head_path = path+'.head.json'
+        if os.path.exists(head_path):
+            receipt = read_receipt(head_path)
+            if not os.path.exists(path): raise ValueError('Archive missing but checkpoint exists; recovery required')
+            verify_checkpoint(e.records,receipt)
+        if os.path.exists(path):
+            old_e = load(path)
+            if os.path.exists(head_path): verify_checkpoint(old_e.records,receipt)
+            verify_checkpoint(e.records,checkpoint(old_e.records))
+            if len(old_e.records)==len(e.records):
+                write_atomic(head_path,checkpoint(e.records))
+                return
+            with open(path,'rb') as old,open(path+'.bak.tmp','wb') as backup:
+                backup.write(old.read()); backup.flush(); os.fsync(backup.fileno())
+            os.replace(path+'.bak.tmp',path+'.bak')
+        obj={'version':VERSION,'count':len(e.records),'head':e.records[-1]['hash'],'records':e.records}
+        write_atomic(path,obj)
+        # Archive first: if interrupted before checkpoint write, the old receipt
+        # remains a valid prefix of the new archive. Next save advances it.
+        write_atomic(head_path,checkpoint(e.records))
+    finally:
+        os.unlink(lock)
+
+
+# --------- v0.3.1 navigation: read-only views of v0.3 records ---------
+UI_VERSION = 'EIE Foundation v0.4 (multi-purpose archive)'
+# VERSION intentionally stays v0.3 for deterministic legacy-prefix replay.
+# New explore events require this engine and are saved in a separate file.
+
+
+def number_query(text):
+    """Host notation only: parse coordinates, not arithmetic expressions."""
+    s = ''.join(text.lower().split()).replace('−','-')
+    if s in DIRECTIONS:
+        return (0,0),s
+    if s in ('z','z0','+0','0i'):
+        return (0,0),None
+    if not s or any(c not in '0123456789+-i' for c in s):
+        raise ValueError('Enter a number such as 0, 4, -2, i, -i or 2+3i')
+    def integer(t):
+        if not t or len(t.lstrip('+-'))>100 or not t.lstrip('+-').isdigit() or t.count('+')+t.count('-')>1:
+            raise ValueError('Invalid numeric placement')
+        return int(t)
+    if 'i' not in s:
+        return (integer(s),0),None
+    if s.count('i')!=1 or not s.endswith('i'):
+        raise ValueError('Use i after its magnitude, e.g. 2+3i')
+    t=s[:-1]
+    cut=next((k for k,c in enumerate(t) if k and c in '+-'),None)
+    real,imag=(0,t) if cut is None else (integer(t[:cut]),t[cut:])
+    return (real,1 if imag in ('','+') else -1 if imag=='-' else integer(imag)),None
+
+
+def coordinates(state):
+    # Readout only. No coordinate arithmetic is used to discover a path.
+    return len(state[1])-len(state[3]),len(state[2])-len(state[4])
+
+
+def number_name(xy):
+    x,y=xy
+    if not y: return str(x)
+    imaginary=('' if abs(y)==1 else str(abs(y)))+'i'
+    if not x: return ('-' if y<0 else '')+imaginary
+    return str(x)+('+' if y>0 else '-')+imaginary
+
+
+def path_name(recipe):
+    return recipe or 'Z0'
+
+
+def stamp_name(record):
+    t=record.get('stamp')
+    if not t: return 'replay (no original clock)'
+    seconds,ns=divmod(t['wall_ns'],1000000000)
+    return time.strftime('%Y-%m-%d %H:%M:%S',time.gmtime(seconds))+'.%09dZ'%ns
+
+
+def navigation(e, text, section='overview'):
+    if section=='all':
+        return archive_all(e,text)
+    xy,orientation=number_query(text)
+    title=number_name(xy)+((' ['+orientation+']') if orientation else '')
+    def rec(g): return e.records[g-1]
+    def path(g): return rec(g)['data']
+    def matches(state): return coordinates(state)==xy and (orientation is None or state[0]==orientation)
+    def matchpath(g): return matches(path(g)['state'])
+    def units(u): return str(len(u))
+    def scalar(u): return orientation is None and xy==(len(u),0)
+    def value(g): return number_name(coordinates(path(g)['state']))
+    def ids(gs): return ', '.join('#'+str(g) for g in gs)
+    def lock_matches(g): return matchpath(rec(g)['data']['path'])
+    def target_or_operand(target,locks):
+        return matchpath(target),any(lock_matches(g) for g in locks)
+    def tag(result,operand): return 'result + operand' if result and operand else 'result' if result else 'operand'
+    sections={k:[] for k in ('paths','expressions','operands','slots','roles','tangents','divisions','deadlocks','approaches','differences','groups','notation','wanted','primitives','visits','feedback')}
+    def put(sec,r,line): sections[sec].append((r['gid'],line))
+    found=[r for r in e.archives['paths'] if matches(r['data']['state'])]
+    path_ids={r['gid'] for r in found}
+    by_direction={d:[] for d in DIRECTIONS}
+    compressed={}
+    for r in e.archives['compressions']:
+        d=r['data']
+        if d['path'] in path_ids: compressed.setdefault(d['path'],[]).append(r)
+    for r in found:
+        by_direction[r['data']['state'][0]].append(r)
+    for direction, records in by_direction.items():
+        for r in records:
+            d=r['data']; variants=compressed.get(r['gid'],[])
+            forms='; '.join(v['data']['notation']+' / '+v['data']['literal_score']+' (#'+str(v['gid'])+')' for v in variants)
+            put('paths',r,'[%s] %s%s'%(direction,path_name(d['recipe']),(' | '+forms) if forms else ''))
+    # Keep each expression archive's ID while grouping duplicate notation.
+    expr={}
+    used_operator_ids=set()
+    def expression(r,op,blocks,target,locks):
+        result,operand=target_or_operand(target,locks)
+        if not (result or operand): return
+        op_id=e.keys.get(('operators',op))
+        if op_id is not None: used_operator_ids.add(op_id)
+        name=op.join(units(b) for b in blocks)+' = '+value(target)
+        key=(name,target)
+        entry=expr.setdefault(key,[result,operand,[]]);entry[2].append(r['gid'])
+    for r in e.archives['addition_routes']:
+        d=r['data'];expression(r,'+',d['blocks'],d['target_path'],d['locks'])
+    for r in e.archives['products']:
+        d=r['data'];expression(r,'*',[d['block'],d['repeat_units']],d['path'],d['operands'])
+    for r in e.archives['expression_slots']:
+        d=r['data'];expression(r,d['operator'],[rec(g)['data']['units'] for g in d['locks']],d['target_path'],d['locks'])
+    for (name,target),(result,operand,gs) in expr.items():
+        line=f'{name} | {tag(result,operand)} | path #{target} | records {ids(gs)}'
+        put('expressions' if result else 'operands',rec(gs[0]),line)
+    for r in e.archives['repeat_observations']:
+        d=r['data'];result=matchpath(d['target_path']);operand=scalar(d['block']) or scalar(d['repeat_units'])
+        if result or operand:
+            put('expressions' if result else 'operands',r,f"Repeat witness: {units(d['block'])} repeated {units(d['repeat_units'])} times | path #{d['target_path']}"+(' | structural zero case' if d['zero_case'] else ''))
+    for r in e.archives['slots']:
+        d=r['data']; left=matches(d['left_state']);right=matches(d['right_state'])
+        relevant=[c for c in d['closures'] if matches(c['gap_state']) or matchpath(c['path']) or left or right]
+        tests=[t for t in d['tested_paths'] if t['gap_path'] in path_ids or t['application_path'] in path_ids]
+        if left or right or relevant or tests:
+            put('slots',r,f"{display(d['left_state'])} -> {display(d['right_state'])} | {d['status']} | depth {d['search_depth']} | {len(d['closures'])} closures, {len(d['tested_paths'])} tests; {len(tests)} tests touch query (who {r['gid']} for full list)")
+            for c in relevant:
+                put('slots',r,f"  gap {path_name(c['gap_recipe'])} from Z0 -> {display(c['gap_state'])} (#{c['gap_path']}); applied path #{c['path']}")
+    for r in e.archives['orientations']:
+        d=r['data']
+        if matchpath(d['path']): put('roles',r,f"Oriented zero {d['orientation']} | {path_name(d['recipe'])} | path #{d['path']}")
+    for r in e.archives['counter']:
+        d=r['data']
+        if matchpath(d['path']): put('roles',r,f"Counted operand {units(d['units'])}S | {path_name(d['recipe'])} | path #{d['path']}")
+    for r in e.archives['plane']:
+        d=r['data']
+        if matches(d['state']): put('roles',r,f"Placement {display(d['state'])} | first path #{d['path']}")
+    for r in e.archives['tangents']:
+        d=r['data']; base=lock_matches(d['main_counter']); result=matches(d['state'])
+        if base or result: put('tangents',r,f"{d['branch']}: {path_name(d['recipe'])} -> {display(d['state'])} | path #{d['path']} | {tag(result,base)}")
+    for r in e.archives['divisions']:
+        d=r['data']; result=matchpath(d['quotient_path']) or matchpath(d['remainder_path']);operand=scalar(d['numerator_units']) or scalar(d['group_units'])
+        if result or operand: put('divisions',r,f"{units(d['numerator_units'])} split into groups of {units(d['group_units'])}: quotient {units(d['quotient_units'])}, remainder {units(d['remainder_units'])} | paths #{d['quotient_path']}, #{d['remainder_path']} | {tag(result,operand)}")
+    for r in e.archives['deadlocks']:
+        d=r['data']
+        if scalar(d['numerator_units']) or scalar(d['group_units']): put('deadlocks',r,f"{units(d['numerator_units'])} / {units(d['group_units'])} blocked | {d['rule']}")
+    for r in e.archives['approaches']:
+        d=r['data']
+        if any(scalar(u) for u in [d['numerator_units'],d['target_units'],*d['denominator_units']]):
+            put('approaches',r,', '.join(units(d['numerator_units'])+'/'+units(b) for b in d['denominator_units'])+' -> '+units(d['target_units'])+' | finite witness, not a limit proof')
+    for r in e.archives['differences']:
+        d=r['data']; old=rec(d['previous'])['data'];new=rec(d['next'])['data']
+        if matchpath(d['change_path']) or any(matchpath(p['path']) or any(lock_matches(g) for g in p['operands']) for p in (old,new)):
+            put('differences',r,f"{units(old['block'])}*{units(old['repeat_units'])} = {value(old['path'])} -> {units(new['block'])}*{units(new['repeat_units'])} = {value(new['path'])} | change {units(d['change_units'])} | products #{d['previous']}, #{d['next']}")
+    for r in e.archives['groups']:
+        d=r['data']; prev=rec(d['previous_group'])['data']['total_units'] if d['previous_group'] else ''
+        if matchpath(d['path']) or scalar(d['part_units']) or scalar(prev): put('groups',r,f"{units(prev)} with part {units(d['part_units'])} -> {units(d['total_units'])} | {path_name(d['expanded_recipe'])} | path #{d['path']}")
+    for r in e.archives['splitters']:
+        d=r['data']; relevant=orientation is None and xy[1]==0 and str(xy[0]) in d['template']
+        if relevant:
+            put('notation',r,f"Template {d['template']} -> {d['expanded']} (symbolic, not an arithmetic result)")
+            for m in e.archives['mergers']:
+                if m['data']['splitter']==r['gid']: put('notation',m,'Merge notation: '+m['data']['symbols'])
+    for r in e.archives['mergers']:
+        d=r['data']
+        if orientation is None and xy[1]==0 and d['symbols']==str(xy[0]) and not any(g==r['gid'] for g,_ in sections['notation']): put('notation',r,'Exact notation match: '+d['symbols']+' (not proof of a numeric placement)')
+    for r in e.archives['wanted']:
+        d=r['data']; req=rec(d['request'])['data'] if d['status']=='found' else d
+        if matches(req['target']): put('wanted',r,f"{d['status']} | {req['label']}"+(f" | evidence #{d['evidence']}" if d['status']=='found' else ''))
+    for r in e.archives['primitives']:
+        d=r['data']
+        if matches(d['before']) or matches(d['after']): put('primitives',r,f"{d['action']} {display(d['before'])} -> {display(d['after'])} | {d['purpose']}")
+    for family in ('visits','feedback'):
+        for r in e.archives[family]:
+            d=r['data']
+            if matches(d['state']) or ('gap_state' in d and matches(d['gap_state'])):
+                put(family,r,f"{d['kind']} | path #{d['path']} | {display(d['state'])}")
+    related={g for sec,rows in sections.items() if sec!='primitives' for g,_ in rows}|path_ids
+    for r in e.archives['roles']:
+        d=r['data']
+        if d['evidence'] in related or any(rec(g)['data']['role']==r['gid'] for g in used_operator_ids):
+            put('roles',r,f"{d['name']} | witness #{d['evidence']} | {d['recognition_rule']}")
+    role_ids={g for g,_ in sections['roles']}
+    for r in e.archives['operators']:
+        d=r['data']
+        if d['role'] in role_ids: put('roles',r,f"Operator {d['symbol']} earned | role #{d['role']} | witness #{d['witness']}")
+    if section=='summary': selected=[]
+    elif section=='overview': selected=[k for k in sections if k!='primitives']
+    elif section in sections: selected=[section]
+    else: raise ValueError('Unknown section. Type a number followed by summary, paths, expressions, operands, slots, roles, tangents, divisions, deadlocks, approaches, differences, groups, notation, wanted primitives, visits or feedback.')
+    print('\n=== '+title+' | DISCOVERY ARCHIVE ===')
+    print(f'{len(found)} recorded S/I paths | '+', '.join(d+': '+str(len(v)) for d,v in by_direction.items()))
+    if found: print('First arrival: #'+str(found[0]['gid'])+' | '+path_name(found[0]['data']['recipe'])+' | '+stamp_name(found[0]))
+    else: print('No recorded arrival at this placement. Related notation or requests are not proof of arrival.')
+    print('Sections: '+', '.join(k+' '+str(len(v)) for k,v in sections.items() if v))
+    if selected and not any(sections[k] for k in selected): print('No matching legacy records in requested section.' if getattr(e,'ordered_ready',False) else 'No matching records in requested section.')
+    for name in selected:
+        rows=sections[name]
+        if not rows: continue
+        print('\n'+name.upper()+' ('+str(len(rows))+')')
+        for gid,line in rows: print(f'  #{gid} {line}')
+    if section=='overview': print('\nRaw execution records: '+str(len(sections['primitives']))+'; type '+text+' all for the full, unabridged archive.')
+    print('Use who ID for original timestamps, evidence and full record. Lookup does not run discovery.')
+
+
+# Explicit reference fields for archive navigation. Never treat arbitrary
+# integers (counts, clock values) as global IDs. Reference traversal is optional.
+REF_FIELDS = {'parent','execution','path','placement','counter','target_path','operator_record',
+              'locked_paths','locks','operands','observation','addition_route','operator','witness',
+              'role','evidence','splitter','main_counter','quotient_path','remainder_path',
+              'division_records','previous','next','change_path','previous_group','left','right',
+              'gap_origin_path','gap_path','application_path','source','request','equivalent_paths',
+              'left_path','right_path','counter_frontier'}
+STATE_FIELDS = {'state','before','after','left_state','right_state','gap_state','gap_initial','target'}
+UNIT_FIELDS = {'units','block','repeat_units','result_units','numerator_units','group_units',
+               'quotient_units','remainder_units','target_units','denominator_units','change_units',
+               'part_units','total_units','blocks','groups','coordinate_units'}
+
+def references(record):
+    def scan(obj):
+        if isinstance(obj,dict):
+            for k,v in obj.items():
+                if k in REF_FIELDS:
+                    if type(v) is int: yield v
+                    elif isinstance(v,list):
+                        for x in v:
+                            if type(x) is int: yield x
+                if isinstance(v,(dict,list)): yield from scan(v)
+        elif isinstance(obj,list):
+            for v in obj:
+                if isinstance(v,(dict,list)): yield from scan(v)
+    return set(scan(record['data']))
+
+class ArchiveIndex:
+    """Read-only lookup of explicit coordinates, operands and typed links."""
+    def __init__(self,e):
+        self.e=e
+        self.records={r['gid']:r for r in e.records}
+        self.refs={g:references(r) for g,r in self.records.items()}
+        self.reverse={}
+        self.semantic_reverse={}
+        for g,rs in self.refs.items():
+            for ref in rs: self.reverse.setdefault(ref,set()).add(g)
+            # The universal Z0 gate is provenance, not a mathematical operand.
+            # Retain it in debug trace but do not flood unrelated results into 0 all.
+            data=self.records[g]['data']; semantic=references({'data':{k:v for k,v in data.items() if k!='zero_slot'}})
+            for ref in semantic:self.semantic_reverse.setdefault(ref,set()).add(g)
+
+    def direct(self,text):
+        xy,orientation=number_query(text)
+        def state_match(v):
+            return isinstance(v,(list,tuple)) and len(v)==5 and v[0] in DIRECTIONS and coordinates(v)==xy and (orientation is None or v[0]==orientation)
+        def unit_match(v):
+            return isinstance(v,str) and (not v or set(v)<={'1','S'}) and xy==(len(v),0) and orientation in (None,'0+')
+        def scan(d):
+            if isinstance(d,dict):
+                for k,v in d.items():
+                    if k in STATE_FIELDS and state_match(v): return True
+                    # coordinate_units is a vector, not a scalar operand.
+                    if k in UNIT_FIELDS-{'coordinate_units'}:
+                        if unit_match(v) or isinstance(v,list) and any(unit_match(x) for x in v): return True
+                    if isinstance(v,(dict,list)) and scan(v): return True
+            elif isinstance(d,list):
+                return any(scan(v) for v in d if isinstance(v,(dict,list)))
+            return False
+        # For oriented zero, scalar counts refer only to the positive orientation.
+        matches={g for g,r in self.records.items() if scan(r['data'])}
+        for r in self.e.archives['splitters']:
+            if orientation is None and xy[1]==0 and str(xy[0]) in r['data']['template']:
+                matches.add(r['gid'])
+        for r in self.e.archives['mergers']:
+            if orientation is None and xy[1]==0 and r['data']['symbols']==str(xy[0]): matches.add(r['gid'])
+        for r in self.e.archives['groups']:
+            d=r['data']; prior=d['previous_group']
+            if unit_match(self.records[prior]['data']['total_units'] if prior else ''): matches.add(r['gid'])
+        # One-hop incoming typed links, plus role/operator and slot associations.
+        # Do not recursively follow arbitrary related numbers: that would make
+        # every number match every record through the counter's shared root.
+        associated=set(matches)
+        for g in matches: associated.update(self.semantic_reverse.get(g,()))
+        # Expression, slot, role and notation families carry additional typed
+        # links. Two limited passes cover role->operator and witness->expression.
+        allowed={'roles','operators','expression_slots','addition_routes','products','repeat_observations','mergers','wanted','feedback','visits'}
+        for _ in range(2):
+            associated.update(h for g in tuple(associated) for h in self.semantic_reverse.get(g,()) if self.records[h]['family'] in allowed)
+        # Include direct evidence metadata without recursively pulling in the
+        # entire universe through shared root paths. Full ancestry: debug trace.
+        metadata={'roles','operators','counter','orientations','splitters','mergers','path_index','compressions'}
+        associated.update(h for g in tuple(associated) for h in self.refs[g] if h in self.records and self.records[h]['family'] in metadata)
+        event=None
+        for g,r in self.records.items():
+            if r['family']=='events': event=g
+            elif g in associated and event is not None: associated.add(event)
+        return matches,associated
+
+    def trace(self,gid):
+        if gid not in self.records: raise ValueError('Unknown global ID')
+        todo=[gid]; seen=set()
+        while todo:
+            g=todo.pop()
+            if g in seen or g not in self.records: continue
+            seen.add(g); todo.extend(self.refs[g]-seen)
+        return sorted(seen)
+
+
+def archive_all(e,text):
+    index=ArchiveIndex(e); direct,associated=index.direct(text)
+    print('\n=== '+text+' | ALL ARCHIVE RECORDS (UNABRIDGED) ===')
+    print(f'{len(direct)} explicit matches; {len(associated-direct)} typed linked records; {len(associated)} total.')
+    print('Includes full raw data, IDs, clocks and hashes. Links are not all mathematical results.')
+    for family in FAMILIES:
+        rows=[r for r in e.archives[family] if r['gid'] in associated]
+        if not rows: continue
+        print('\n'+family.upper()+' ('+str(len(rows))+')')
+        for r in rows:
+            print('#'+str(r['gid'])+(' [direct]' if r['gid'] in direct else ' [linked]'))
+            print(json.dumps(r,ensure_ascii=False,indent=2))
+    if not associated: print('No matching records. Use want NUMBER to register a request.')
+    print('END ALL | '+str(len(associated))+' full records | no discovery executed.')
+
+
+def debug_lookup(e,parts):
+    if not parts or parts[0]=='help':
+        print('DEBUG (read only): debug stats | debug number NUMBER | debug family FAMILY | debug record ID | debug trace ID | debug links ID | debug frontier | debug visits | debug feedback | debug check')
+        return
+    cmd=parts[0].lower(); args=parts[1:]
+    if cmd=='stats' and not args:
+        for family in FAMILIES: print(f'{family:22} {len(e.archives[family]):8}')
+        print('Checkpoint:',json.dumps(checkpoint(e.records)))
+    elif cmd=='number' and len(args)==1:
+        index=ArchiveIndex(e);direct,related=index.direct(args[0]); print('Direct IDs:',sorted(direct));print('Linked IDs:',sorted(related-direct))
+        for family in FAMILIES:
+            ids=[r['gid'] for r in e.archives[family] if r['gid'] in related]
+            if ids: print(f'{family}: {len(ids)} | IDs {ids}')
+    elif cmd in ('family','visits','feedback'):
+        family=args[0] if cmd=='family' and len(args)==1 else cmd if cmd!='family' and not args else None
+        if family not in e.archives: raise ValueError('Use debug family FAMILY; debug stats lists families')
+        for r in e.archives[family]: print(json.dumps(r,indent=2,ensure_ascii=False))
+    elif cmd in ('record','trace','links') and len(args)==1:
+        g=int(args[0].lstrip('#')); index=ArchiveIndex(e)
+        if g not in index.records: raise ValueError('Unknown global ID')
+        if cmd=='links': print('Evidence IDs:',sorted(index.refs[g])); print('Referenced by:',sorted(index.reverse.get(g,())))
+        else:
+            ids=[g] if cmd=='record' else index.trace(g)
+            for x in ids: print(json.dumps(index.records[x],indent=2,ensure_ascii=False))
+            print('Records:',len(ids))
+    elif cmd=='frontier' and not args:
+        print('Legacy BFS queue:',len(e.frontier),'| placement queue:',len(e.visit_queue),'| paths awaiting enqueue:',len(e.archives['paths'])-e.visit_cursor)
+        print('Next queued placement recipes (first 20):',list(e.visit_queue)[:20]);print('Next legacy recipes:',list(e.frontier)[:20])
+    elif cmd=='check' and not args:
+        replay(e.records);print('PASS: deterministic replay (isolated); active archive unchanged')
+    else: raise ValueError('Invalid debug command; type debug help')
+
+def help_text():
+    print('''
+NUMBER LOOKUP (read only)
+  0, 4, -2, i, 2+3i     readable recorded routes and associations
+  0 all / 4 all        ALL matching raw records; no output cap
+  debug help           technical lookup and provenance commands
+  0+, i0, -0, -i0       one exact oriented zero
+  4 summary / 4 paths / 4 expressions / 4 operands
+  0 slots / 0 roles / 0 tangents / 0 divisions / 0 deadlocks
+  0 approaches / 0 differences / 0 groups / 0 notation
+  0 wanted / 0 primitives / 0 visits / 0 feedback   individual sections
+  who ID                 full original record and timestamps
+  show FAMILY            raw archive records (advanced)
+  routes RECIPE          lookup existing recipe's numeric placement
+  slot                   list slot relationships
+  want                   list wanted requests and resolutions
+  status                 compact archive summary
+  help                   this guide
+DISCOVERY (writes new records)
+  run / explore [extent budget]  placement-driven exploration; e.g. run 6 16
+  run EXTENT BUDGET DEPTH       legacy batch exploration (old syntax)
+      e.g. run 4 64 7 fills legacy division/group/slot libraries
+  slot LEFT RIGHT [depth]    S/I recipes, Z = empty; e.g. slot SS I
+  want NUMBER or RECIPE     record an explicit request if not found
+INTEGRITY
+  replay | save | receipt | verify-receipt PATH | quit
+''')
+
+
+def want_recipe(text):
+    s=text.upper()
+    if s=='Z': return ''
+    if s and not set(s)-{'S','I'}: return s
+    xy,orientation=number_query(text)
+    x,y=xy
+    if abs(x)+abs(y)>96: raise ValueError('Wanted recipe exceeds the 100-action phone limit')
+    recipe=''; direction='0+'
+    for n,pos,neg in ((x,'0+','-0'),(y,'i0','-i0')):
+        if n:
+            target=pos if n>0 else neg
+            while direction!=target: recipe+='I';direction=NEXT[direction]
+            recipe+='S'*abs(n)
+    if orientation:
+        while direction!=orientation: recipe+='I';direction=NEXT[direction]
+    if len(recipe)>100: raise ValueError('Wanted recipe exceeds the 100-action phone limit')
+    return recipe
+
+
+def compact_status(e):
+    print(f"\n{len(e.records):,} Z0 records | {len(e.archives['events'])} events | {len(e.paths):,} S/I paths")
+    print(f"{len(e.archives['plane'])} oriented placements | {len(e.archives['roles'])} roles | {len(e.archives['expression_slots'])} expression slots | {len(e.archives['products'])} products")
+    print('Type a number for a readable lookup, NUMBER all for every raw record, or debug help.')
+
+
+# --- v0.5: one ordered discovery scheduler; legacy events remain replayable ---
+# The host manages finite work slices, IDs, queues and notation. Numerical
+# placements are only made by the inherited structural S/I kernel.
+LegacyEngine = Engine
+legacy_validate = validate_event
+legacy_navigation = navigation
+legacy_debug = debug_lookup
+legacy_help = help_text
+LEGACY_V4 = ARCHIVE
+ARCHIVE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'eie_foundation_v0_5_archive.json')
+UI_VERSION = 'EIE Foundation v0.5 (ordered discovery)'
+FAMILIES += ('operands_all','relations','cycles','work')
+REF_FIELDS.update(('operand_paths','turn_evidence','factor_paths','addition_witness','product_witness','opposite_path','root_gap','result_path','prior_path','cycle_paths','source_paths','operand_records','gap_witness','split_witness','remainder_path','approach_target','gap_path','zero_slot','turn_witness'))
+STATE_FIELDS.update(('operand_state','result_state'))
+
+class Engine(LegacyEngine):
+    def __init__(self, replay=False, session=1):
+        super().__init__(replay,session)
+        self.ordered_ready=False
+        self.ordered_units=''
+        self.ordered_spine=''
+        self.ordered_turn=''
+        self.ordered_stage='spine'
+        self.ordered_lane='cycle'
+        self.ordered_observed=0
+        self.ordered_compress_cursor=0
+        self.operand_by_units={}
+        self.operand_by_state={}
+        self.operand_recipes=[]
+        self.rays={}
+        self.pair_shell=0
+        self.pair_offset=0
+        self.active_pair=None
+        self.completed_pairs={}
+        self.pending_splits={}
+        self.pending_additions=[]
+        self.relation_products={}
+        self.add_witnesses={}
+        self.subtraction_waiting={}
+        self.subtraction_role_waiting=[]
+        self.seen_by_state={}
+        self.ordered_groups={}
+        self.ordered_approach=[]
+
+    def record_relation(self, kind, key, paths, result, **details):
+        # Every mathematical operand and result points at an actual root path.
+        data={'kind':kind,'operand_paths':list(paths), 'result_path':result, **details}
+        if kind in ('addition','subtraction','multiplication','division','slot'):
+            data['zero_slot']=self.paths['']
+        if result is not None:
+            data['result_state']=list(self.records[result-1]['data']['state'])
+            data['result_recipe']=self.records[result-1]['data']['recipe']
+        return self.emit('relations',canonical([kind,key]),data)
+
+    def _compress_one(self, recipe):
+        path=self.paths[recipe]; st=self.states[recipe]
+        self.emit('path_index',recipe,{'path':path,'recipe':recipe,'state':list(st),
+            'placement':self.keys['plane',canonical(list(st))],'coordinate_units':list(st[1:])})
+        runs=[]
+        for action in recipe:
+            if runs and runs[-1][0]==action: runs[-1][1]+='1'
+            else: runs.append([action,'1'])
+        tokens=[]
+        for action,units in runs:
+            counter=self.counters.get(units)
+            tokens.append({'action':action,'units':units,'counter':counter,
+                'expanded':units.replace('1',action),'notation':str(len(units))+action if counter is not None else units.replace('1',action)})
+        self.emit('compressions',canonical([path,[t['counter'] for t in tokens]]),{'path':path,'tokens':tokens,
+            'expanded_recipe':recipe,'state':list(st),'notation':' '.join(t['notation'] for t in tokens) or 'Z0',
+            'literal_score':(''.join('1'+a for a in recipe)+('0I' if 'I' not in recipe else '')) if recipe else '0S0I'})
+
+    def _observe_arrival(self, recipe):
+        path=self.paths[recipe]; state=self.states[recipe]; units=unit_counts(state)
+        self._compress_one(recipe)
+        # Each oriented placement is a distinct operand candidate. Keep one
+        # canonical coordinate witness only for matching numeric opposites.
+        self.emit('operands_all',canonical(list(state)),{'state':list(state),'path':path})
+        if state not in self.operand_by_state:
+            self.operand_by_state[state]=recipe
+            self.operand_recipes.append(recipe)
+        if units not in self.operand_by_units:
+            self.operand_by_units[units]=recipe
+            for ar in self.subtraction_waiting.pop(units,[]):self._consider_subtraction(ar)
+        # Branches and cancellation observations are explicit records.
+        if recipe:
+            parent=self.paths[recipe[:-1]]
+            if recipe.endswith('I') or (recipe.endswith('S') and 'I' in recipe):
+                self.record_relation('tangent',recipe,[parent],path,expanded_recipe=recipe)
+            if self.records[path-1]['data']['cancelled']:
+                self.record_relation('cancellation',recipe,[parent],path,expanded_recipe=recipe,
+                                     execution=self.records[path-1]['data']['execution'])
+        # Detect roots of all four rays from actual ordered I/S paths only.
+        prefix=recipe[:len(recipe)-len(recipe.lstrip('I'))]
+        tail=recipe[len(prefix):]
+        changed=False
+        if prefix in ('','I','II','III') and not set(tail)-{'S'}:
+            d=self.states[prefix][0]; count=tail.replace('S','1')
+            if (d,count) not in self.rays:
+                self.rays[d,count]=recipe; changed=True
+        # Keep every equivalent arrival without rescanning every earlier path.
+        peers=self.seen_by_state.setdefault(state,[])
+        if peers:self.emit('feedback',canonical(['return',path]),{'kind':'return','path':path,'state':list(state),'equivalent_paths':list(peers)})
+        peers.append(path)
+        if self.wants:self.archive_feedback(path)
+        self.resolve_wants()
+        self._observe_splits(recipe)
+        self._observe_subtractions()
+        if changed:
+            self._observe_rays()
+
+    def _observe_splits(self,recipe):
+        # Every prefix/suffix split is considered. The relative displacement
+        # starts at oriented zero; a missing root witness waits for later arrivals.
+        for cut in range(1,len(recipe)):
+            left=recipe[:cut]; suffix=recipe[cut:]
+            heading=self.states[left][0]
+            turns,evidence=self._turn_chain('0+',heading)
+            root=turns+suffix
+            if root in self.paths:
+                self._observed_addition(left,root,recipe,evidence)
+            else:
+                self.pending_splits.setdefault(root,[]).append((left,recipe,evidence))
+        for left,target,evidence in self.pending_splits.pop(recipe,[]):
+            self._observed_addition(left,recipe,target,evidence)
+        if 'add' in self.roles and self.pending_additions:
+            pending=self.pending_additions;self.pending_additions=[]
+            for left,right,target,evidence in pending:self._observed_addition(left,right,target,evidence)
+
+    def _observed_addition(self,left,right,target,evidence):
+        if 'add' not in self.roles:
+            self.pending_additions.append((left,right,target,evidence));return
+        lp,rp,tp=self.paths[left],self.paths[right],self.paths[target]
+        ar=self.record_relation('addition',['path_split',lp,rp,tp],[lp,rp],tp,
+            operator_record=self.operator('+','add'),root_gap=rp,turn_evidence=evidence,
+            expanded_recipe=target,method='observed prefix and independently rooted directional suffix')
+        self.add_witnesses[lp,rp,tp]=ar
+        self._consider_subtraction(ar)
+
+    def _next_pair(self):
+        # Lazy diagonal enumeration: all ordered pairs, O(1) queue storage.
+        if self.pair_shell>=len(self.operand_recipes):return None
+        n=self.pair_shell;k=self.pair_offset
+        if k<n: a,b=k,n
+        elif k<n+n:a,b=n,k-n
+        else:a=b=n
+        if k==n+n:self.pair_shell+=1;self.pair_offset=0
+        else:self.pair_offset+=1
+        return self.operand_recipes[a],self.operand_recipes[b]
+
+    def pending_pairs(self):
+        return len(self.operand_recipes)**2-self.pair_shell**2-self.pair_offset
+
+    def _drain_arrivals(self):
+        paths=self.archives['paths']
+        while self.ordered_observed<len(paths):
+            recipe=paths[self.ordered_observed]['data']['recipe'];self.ordered_observed+=1
+            self._observe_arrival(recipe)
+        self.queue_arrivals()
+
+    def _turn_chain(self, start, end):
+        # Read the ordered zero turn cycle; no modulo/sign multiplication table.
+        direction=start; recipe=''; witnesses=[]
+        while direction!=end:
+            witnesses.append(self.keys['orientations',direction]);direction=NEXT[direction];recipe+='I'
+        witnesses.append(self.keys['orientations',direction])
+        return recipe,witnesses
+
+    def _compose_directions(self, a,b):
+        turns,evidence=self._turn_chain('0+',b)
+        direction=a
+        for action in turns:
+            evidence.append(self.keys['orientations',direction]);direction=NEXT[direction]
+        evidence.append(self.keys['orientations',direction])
+        return direction,evidence
+
+    def _observe_rays(self):
+        # Factor existing ray paths by consuming identical structural blocks.
+        # Rotation of a repeated block by a multiplier's orientation is a
+        # supplied background interpretation, not independently invented algebra.
+        # No new S/I execution is allowed in this observer.
+        if 'add' in self.roles: self.operator('+','add')
+        if 'subtract' in self.roles: self.operator('-','subtract')
+        rays=self.rays
+        for (direction,units),recipe in tuple(rays.items()):
+            target=self.paths[recipe]
+            if units and (direction,units[:-1]) in rays and (direction,'1') in rays:
+                prior=self.paths[rays[direction,units[:-1]]];one=self.paths[rays[direction,'1']]
+                gid=self.record_relation('difference',[direction,units],[prior,one],target,prior_path=prior,expanded_recipe=recipe)
+                if 'difference' not in self.roles:self.role('difference',gid,'Observed neighboring ray arrivals differ by one S unit')
+            if units and 'add' in self.roles:
+                for (d,block),br in tuple(rays.items()):
+                    if d!=direction or not units.startswith(block):continue
+                    other=units[len(block):]
+                    if (d,other) not in rays:continue
+                    ap,bp=self.paths[br],self.paths[rays[d,other]]
+                    ar=self.record_relation('addition',[ap,bp,target],[ap,bp],target,operator_record=self.operator('+','add'),expanded_recipe=recipe,method='observed ray partition')
+                    if block and other:
+                        self.record_relation('group',[ap,bp,target],[ap,bp],target,addition_witness=ar,expanded_recipe=recipe)
+                        if 'group' not in self.roles:self.role('group',ar,'Two nonempty observed blocks form one recorded ray')
+            if not units:continue
+            # Positive counts from the same observed ray; all direction pairs
+            # are considered only if both factor placements already exist.
+            for (d,block),br in tuple(rays.items()):
+                if d!=direction or not block:continue
+                tail=units; count=''; partitions=[]
+                while tail.startswith(block):
+                    tail=tail[len(block):];count+='1';partitions.append(block)
+                if tail or ('0+',count) not in rays:continue
+                if 'add' not in self.roles:continue
+                witness=self.record_relation('repeat',[direction,block,count],[self.paths[br]]*len(partitions),target,
+                    expanded_recipe=recipe,blocks=partitions,operator_record=self.operator('+','add'))
+                if count.startswith('11') and 'multiply' not in self.roles:
+                    self.role('multiply',witness,'Identical observed directional S blocks partition an already reached ray')
+                if 'multiply' not in self.roles:continue
+                op=self.operator('*','multiply')
+                for a in DIRECTIONS:
+                    if (a,block) not in rays:continue
+                    for b in DIRECTIONS:
+                        if (b,count) not in rays:continue
+                        combined,turns=self._compose_directions(a,b)
+                        if combined!=direction:continue
+                        ap,bp=self.paths[rays[a,block]],self.paths[rays[b,count]]
+                        p=self.record_relation('multiplication',[ap,bp,target],[ap,bp],target,operator_record=op,
+                            addition_witness=witness,turn_evidence=turns,expanded_recipe=recipe,
+                            method='observed repeated blocks + learned turn composition')
+                        self.relation_products[ap,bp]=p
+        # Empty repetition is a supplied structural case, not a new numeric walk.
+        if 'multiply' in self.roles:
+            op=self.operator('*','multiply')
+            for (a,block),ar in tuple(rays.items()):
+                for b in DIRECTIONS:
+                    if (b,'') not in rays:continue
+                    direction,turns=self._compose_directions(a,b)
+                    if (direction,'') not in rays:continue
+                    zero=self.paths[rays[direction,'']];ap,bp=self.paths[ar],self.paths[rays[b,'']]
+                    for x,y,order in ((ap,bp,(a,b)),(bp,ap,(b,a))):
+                        _,ordered_turns=self._compose_directions(*order)
+                        p=self.record_relation('multiplication',[x,y,zero],[x,y],zero,operator_record=op,
+                            turn_evidence=ordered_turns,expanded_recipe=rays[direction,''],method='structural empty repetition')
+                        self.relation_products[x,y]=p
+        # Exact inverse routes are earned from an existing product; the empty
+        # denominator remains a deadlock. No quotient generator is called.
+        for (ap,bp),product in tuple(self.relation_products.items()):
+            target=self.records[product-1]['data']['result_path']
+            for divisor,quotient in ((ap,bp),(bp,ap)):
+                divisor_state=self.records[divisor-1]['data']['state']
+                if not any(divisor_state[1:]):
+                    self.record_relation('deadlock',['division',target,divisor],[target,divisor],None,
+                        product_witness=product,rule='A zero divisor cannot identify a unique inverse')
+                    continue
+                split=self.record_relation('inverse_split',[product,divisor,quotient],[target,divisor],quotient,
+                    product_witness=product,method='reverse an already observed product')
+                pd=self.records[product-1]['data']; repeat=pd.get('addition_witness')
+                if 'divide' not in self.roles and repeat is not None and len(self.records[repeat-1]['data']['blocks'])>=2:
+                    self.role('divide',split,'An observed repeated nonempty block partition has an exact inverse split')
+                if 'divide' in self.roles:
+                    self.record_relation('division',[target,divisor,quotient],[target,divisor],quotient,
+                        product_witness=product,split_witness=split,operator_record=self.operator('/','divide'))
+        # Non-exact splits of observed oriented rays by positive group counts.
+        # Consume units structurally; both quotient and remainder need observed rays.
+        for (direction,units),recipe in tuple(rays.items()):
+            if not units:continue
+            for (d,size),divisor in tuple(rays.items()):
+                if d!='0+' or not size:continue
+                tail=units;count=''
+                while tail.startswith(size): tail=tail[len(size):];count+='1'
+                if not tail or (direction,count) not in rays or (direction,tail) not in rays:continue
+                target=self.paths[recipe];dp=self.paths[divisor];q=self.paths[rays[direction,count]];rem=self.paths[rays[direction,tail]]
+                rid=self.record_relation('remainder',[target,dp],[target,dp],q,remainder_path=rem,method='structural split; signed directional remainder, not fractional placement')
+                if 'remainder' not in self.roles:self.role('remainder',rid,'A structural split leaves unmatched units')
+        # Finite approach witnesses from the original positive unit and observed denominators.
+        den=[u for (d,u) in rays if d=='0+' and u]
+        den.sort(key=len)
+        if len(den)>=3 and all(b==a+'1' for a,b in zip(den,den[1:])):
+            paths=[self.paths[rays['0+',u]] for u in den]
+            rid=self.record_relation('approach',den,paths,None,approach_target=self.paths[''],finite_witness=True,
+                rule='1/n candidates with increasing observed denominator; not proof of an infinite limit or a fractional coordinate')
+            if 'limit_candidate' not in self.roles:self.role('limit_candidate',rid,'Finite ordered denominator sequence')
+        self.split_template()
+
+    def _one_path(self, recipe):
+        # At most one actual primitive between archive observation passes.
+        if recipe not in self.paths:
+            prefix=''
+            for action in recipe:
+                prefix+=action
+                if prefix not in self.paths:
+                    self.walk(prefix);break
+        self._drain_arrivals()
+        return recipe in self.paths
+
+    def _init_ordered(self):
+        if self.ordered_ready:return
+        self.ordered_ready=True
+        cycle_path=self.paths['IIII']
+        self.emit('compressions',canonical(['turn-cycle',cycle_path]),{'path':cycle_path,'tokens':[{'action':'I','units':'1111','counter':None,'turn_witness':cycle_path,'expanded':'IIII','notation':'4I'}],
+            'expanded_recipe':'IIII','state':list(ROOT),'notation':'4I 0S','literal_score':'1I1I1I1I0S'})
+        self._drain_arrivals()
+        self.emit('work','ordered-genesis',{'kind':'scheduler','rule':'ordered spine, ray, then fair root branches and operand slots; no numerical target'})
+
+    def _cycle_tick(self):
+        pure=self.ordered_units.replace('1','S');spine=self.ordered_spine
+        # The physical backbone continues from the prior fourth I, then S.
+        # Root-ray recipes are independently explored as reusable operands.
+        recipe=spine+self.ordered_turn if self.ordered_stage=='spine' else self.ordered_turn+pure
+        if not self._one_path(recipe):return
+        if self.ordered_stage=='spine':
+            if self.ordered_turn=='IIII':
+                self.emit('cycles',self.ordered_units,{'units':self.ordered_units,
+                    'cycle_paths':[self.paths[spine+t] for t in ('','I','II','III','IIII')],
+                    'source_paths':[self.paths[t+pure] for t in ('','I','II','III')],
+                    'state':list(self.states[recipe]),'expanded_recipe':recipe})
+                self.ordered_units+='1';self.ordered_spine=recipe+'S';self.ordered_turn='';self.ordered_stage='spine';self.ordered_lane='branch';return
+            self.ordered_stage='ray'
+        else:
+            if not self.ordered_turn and self.ordered_units not in self.counters:
+                p=self.paths[pure]
+                self.counters[self.ordered_units]=self.emit('counter',self.ordered_units,{'units':self.ordered_units,'path':p,'recipe':pure})
+                for r in tuple(self.paths):self._compress_one(r)
+                self.split_template()
+            self.emit('work',canonical(['orientation',self.ordered_units,self.ordered_turn]),{'kind':'orientation_visit','path':self.paths[recipe],
+                'source_paths':[self.paths[spine+self.ordered_turn],self.paths[recipe]],'state':list(self.states[recipe])})
+            self.ordered_turn+='I';self.ordered_stage='spine';self.ordered_lane='branch'
+
+    def _branch_tick(self):
+        while self.visit_queue and self.visit_queue[0] in self.paths:self.visit_queue.popleft()
+        if self.visit_queue:
+            recipe=self.visit_queue[0]
+            if self._one_path(recipe):self.visit_queue.popleft()
+        self.ordered_lane='pair'
+
+    def _pair_tick(self):
+        # Reuse all emerged coordinate operands in both orders; the gap itself
+        # is explored independently at Z0 before being applied to the left.
+        if self.active_pair is None:
+            pair=self._next_pair()
+            if pair is not None:
+                left,right=pair
+                alignment,turns=self._turn_chain(self.states[left][0],'0+')
+                self.active_pair=(left,right,alignment+right,turns)
+        if self.active_pair is not None:
+            left,right,gap,turns=self.active_pair
+            if self._one_path(gap) and self._one_path(left+gap):
+                lp,rp,tp=self.paths[left],self.paths[right],self.paths[left+gap]
+                self.completed_pairs[lp,rp]=(tp,self.paths[gap],turns,left+gap)
+                slot=self.record_relation('slot',[lp,rp,tp],[lp,rp],tp,root_gap=self.paths[gap],expanded_recipe=left+gap)
+                if 'slot_relation' not in self.roles:self.role('slot_relation',slot,'Independently rooted slot recipe applied to an existing operand')
+                self.active_pair=None
+        if 'add' in self.roles:
+            for (lp,rp),(tp,gap,turns,recipe) in self.completed_pairs.items():
+                if (lp,rp,tp) in self.add_witnesses:continue
+                ar=self.record_relation('addition',['pair',lp,rp,tp],[lp,rp],tp,operator_record=self.operator('+','add'),
+                    root_gap=gap,turn_evidence=turns,expanded_recipe=recipe,method='open operand concatenation, heading aligned to operand')
+                self.add_witnesses[lp,rp,tp]=ar
+                self._consider_subtraction(ar)
+        self._observe_subtractions()
+        self.ordered_lane='cycle'
+
+    def _consider_subtraction(self,ar):
+        if 'subtract' not in self.roles:
+            self.subtraction_role_waiting.append(ar);return
+        data=self.records[ar-1]['data'];lp,rp=data['operand_paths'];target=data['result_path']
+        state=self.records[rp-1]['data']['state'];bank=dict(zip(DIRECTIONS,state[1:]));opposite=tuple(bank[OPPOSITE[d]] for d in DIRECTIONS)
+        r=self.operand_by_units.get(opposite)
+        if r is None:
+            self.subtraction_waiting.setdefault(opposite,[]).append(ar);return
+        rr=self.paths[r]
+        self.record_relation('subtraction',[lp,rr,target,ar],[lp,rr],target,operator_record=self.operator('-','subtract'),
+            opposite_path=rp,addition_witness=ar,expanded_recipe=self.records[target-1]['data']['recipe'],
+            method='observed addition of the opposing directional operand')
+
+    def _observe_subtractions(self):
+        if 'subtract' not in self.roles:return
+        pending=self.subtraction_role_waiting;self.subtraction_role_waiting=[]
+        for ar in pending:self._consider_subtraction(ar)
+
+    def ordered(self,budget):
+        self._init_ordered()
+        for _ in range(budget):
+            if self.ordered_lane=='cycle':self._cycle_tick()
+            elif self.ordered_lane=='branch':self._branch_tick()
+            else:self._pair_tick()
+        self.resolve_wants()
+
+    def event(self,command,args):
+        if command!='ordered':
+            super().event(command,args)
+            if self.ordered_ready:self._drain_arrivals()
+            return
+        validate_event(command,args)
+        self.emit('events',str(len(self.archives['events'])),{'command':command,'args':args})
+        self.ordered(*args)
+
+
+def validate_event(command,args):
+    if command=='ordered':
+        if len(args)!=1 or type(args[0]) is not int or not 1<=args[0]<=256:
+            raise ValueError('Use run [work budget 1..256]; no counter target')
+    else:legacy_validate(command,args)
+
+
+def navigation(e,text,section='overview'):
+    # Keep the v0.4 read-only navigation, add direct readable oriented relations.
+    if section=='all':return archive_all(e,text)
+    legacy_navigation(e,text,section)
+    if section not in ('overview','summary','expressions','operands','slots','divisions','deadlocks','tangents','approaches','groups','differences','roles'):return
+    xy,orientation=number_query(text)
+    def matches(g):
+        if g is None:return False
+        s=e.records[g-1]['data']['state'];return coordinates(s)==xy and (orientation is None or s[0]==orientation)
+    def val(g):
+        if g is None:return 'blocked'
+        return number_name(coordinates(e.records[g-1]['data']['state']))
+    symbols={'addition':'+','subtraction':'-','multiplication':'*','division':'/'}
+    groups={'slots':{'slot'},'divisions':{'division','remainder','inverse_split'},'deadlocks':{'deadlock'},'tangents':{'tangent'},'approaches':{'approach'},'groups':{'group'},'differences':{'difference'}}
+    rows=[]
+    for r in e.archives['relations']:
+        d=r['data'];kind=d['kind'];result=matches(d['result_path']);operand=any(matches(g) for g in d['operand_paths'])
+        if not (result or operand or matches(d.get('remainder_path')) or matches(d.get('approach_target'))):continue
+        if section=='expressions' and (not result or kind not in symbols):continue
+        if section=='operands' and not operand:continue
+        if section in groups and kind not in groups[section]:continue
+        if section=='roles' and kind not in symbols:continue
+        names=[val(g) for g in d['operand_paths']]
+        expr=(' '+symbols[kind]+' ').join(names) if kind in symbols else ', '.join(names)
+        rows.append((r['gid'],kind,expr,('toward '+val(d['approach_target'])+' (not reached)' if kind=='approach' else val(d['result_path'])),d.get('expanded_recipe',d.get('result_recipe',''))))
+    print('Ordered discovery relations:',len(rows))
+    if section!='summary':
+        for gid,kind,expr,result,recipe in rows:print(f'  #{gid} {kind}: {expr} -> {result}'+(f' | {recipe or "Z0"}' if recipe else ''))
+
+
+def debug_lookup(e,parts):
+    if parts and parts[0] in ('ordered','queue'):
+        print('Counter phase:',len(e.ordered_units),'S | turn:',e.ordered_turn or '0I','| stage:',e.ordered_stage,'| lane:',e.ordered_lane)
+        print('Completed cycles:',len(e.archives['cycles']),'| pending root branches:',len(e.visit_queue),'| pending ordered operand pairs:',e.pending_pairs())
+        print('Active pair:',e.active_pair);return
+    legacy_debug(e,parts)
+    if not parts or parts[0]=='help':print('debug ordered / debug queue | debug family relations | debug family cycles')
+
+
+def help_text():
+    print('DISCOVERY: run [budget 1..256] (default 64); work slice, NOT a target.\n'
+          'Number lookups: 0, 0 all, -2, i, 4 expressions, 4 operands, 0 slots, 0 divisions.\n'
+          'debug ordered | debug help | debug family relations | debug family cycles\n'
+          'who ID | show FAMILY | want NUMBER | slot LEFT RIGHT [depth] (manual investigation)\n'
+          'status | replay | receipt | verify-receipt PATH | save | quit. Legacy events replay, not default exploration.')
+
+
+def compact_status(e):
+    counts={}
+    for r in e.archives['relations']:
+        kind=r['data']['kind'];counts[kind]=counts.get(kind,0)+1
+    print(f"\n{len(e.records):,} Z0 records | {len(e.paths):,} S/I paths | {len(e.archives['cycles'])} completed ordered cycles")
+    print(f"{len(e.archives['plane'])} oriented placements | {len(e.roles)} roles | {len(e.archives['relations'])} ordered relations")
+    print('New relation records: '+', '.join(k+' '+str(counts.get(k,0)) for k in ('addition','subtraction','multiplication','division','slot','deadlock','group','difference','approach','tangent')))
+    if e.archives['products'] or e.archives['divisions']:print(f"Legacy products {len(e.archives['products'])} | legacy divisions {len(e.archives['divisions'])} (preserved)")
+    print('Operators:', ' '.join(r['data']['symbol'] for r in e.archives['operators']) or '(none yet)')
+    print('Type a number, NUMBER all, debug ordered, or run [work budget].')
+
+
+# v0.6 stage 1: independent, read-only Z0 reconstruction and recovery preview.
+# No historical metadata is fabricated; no source or archive is rewritten.
+UI_VERSION = 'EIE Foundation v0.6-stage1 (Z0 reconstruction)'
+
+def structural_record(record):
+    return {k:record[k] for k in ('gid','z0_tick','family','key','data')}
+
+def zero_out(e, gid):
+    """Resolve a record's typed evidence graph into independently checked root paths."""
+    index=ArchiveIndex(e)
+    ancestry=index.trace(gid)
+    paths=[]
+    for ref in ancestry:
+        record=index.records[ref]
+        if record['family']!='paths': continue
+        d=record['data']; state=ROOT
+        for action in d['recipe']:
+            if action=='I': state=I(state)
+            elif action=='S': state=S(state)[0]
+            else: raise ValueError('Invalid path action')
+        if list(state)!=d['state']: raise ValueError('Path fails reconstruction: '+str(ref))
+        paths.append({'gid':ref,'recipe':d['recipe'],'state':list(state),'stamp':record.get('stamp')})
+    return {'record':index.records[gid], 'evidence_ids':ancestry, 'verified_paths':paths,
+            'scope':'Read-only path verification; not new discovery or a proof of every relation.'}
+
+def recover_preview(obj):
+    """Rebuild structural records from surviving complete event log, even if storage order changes.
+    This is diagnostic only; recovered structural data is not an authentic historical record.
+    """
+    if obj['version']!=VERSION: raise ValueError('Archive version mismatch')
+    count=obj['count']; survivors={}
+    if type(count) is not int or count<1: raise ValueError('Invalid manifest count')
+    for record in obj['records']:
+        g=record['gid']
+        if type(g) is not int or not 1<=g<=count or g in survivors: raise ValueError('Invalid or duplicate ID')
+        if record['z0_tick']!=g or digest({k:v for k,v in record.items() if k!='hash'})!=record['hash']:
+            raise ValueError('Surviving record fingerprint mismatch at '+str(g))
+        survivors[g]=record
+    events=sorted((r for r in survivors.values() if r['family']=='events'),key=lambda r:r['gid'])
+    fresh=Engine(replay=True)
+    for n,event in enumerate(events):
+        if event['key']!=str(n): raise ValueError('Event missing: cannot safely reconstruct')
+        d=event['data']; fresh.event(d['command'],d['args'])
+    if len(fresh.records)!=count: raise ValueError('Rebuilt count differs: event history or manifest incomplete')
+    for g,r in survivors.items():
+        if structural_record(r)!=fresh.records[g-1]: raise ValueError('Rebuilt content differs at '+str(g))
+        if g==1 and r['previous_hash']!='GENESIS': raise ValueError('Invalid genesis link')
+        if g-1 in survivors and r['previous_hash']!=survivors[g-1]['hash']: raise ValueError('Broken surviving link')
+        if g==count and r['hash']!=obj['head']: raise ValueError('Manifest head mismatch')
+    missing=[r for r in fresh.records if r['gid'] not in survivors]
+    return {'status':'structural reconstruction only' if missing else 'no missing structural records',
+            'expected_count':count,'surviving_count':len(survivors),'missing_count':len(missing),
+            'missing_structural_records':missing,
+            'warning':'Missing original stamps and hashes cannot be recovered by event replay. No source files modified; do not use this report as an original archive.'}
+
+
+def main():
+    if "--recover-preview" in sys.argv:
+        with open(sys.argv[sys.argv.index("--recover-preview")+1],encoding="utf-8") as f: print(json.dumps(recover_preview(json.load(f)),indent=2))
+        return
+    path=ARCHIVE
+    if '--archive' in sys.argv:
+        path=sys.argv[sys.argv.index('--archive')+1]
+    if not os.path.exists(path) and path==ARCHIVE and (os.path.exists(LEGACY_V4) or os.path.exists(LEGACY_ARCHIVE)):
+        if os.path.exists(path+'.head.json'): raise ValueError('New archive missing; checkpoint retained')
+        e=load(LEGACY_V4 if os.path.exists(LEGACY_V4) else LEGACY_ARCHIVE); save(e,path)
+        print('Imported verified earlier history into separate v0.5 archive; original untouched.')
+    else:
+        e=load(path) if os.path.exists(path) else Engine()
+    if not os.path.exists(path) and os.path.exists(path+'.head.json'): raise ValueError('Archive missing; checkpoint retained')
+    print(UI_VERSION,'| archive:',path)
+    if not e.archives['events']:
+        e.event('ordered',[64]); save(e,path)
+    compact_status(e)
+    if '--once' in sys.argv: return
+    while True:
+        try:
+            parts=input('EIE> ').strip().split()
+            if not parts: continue
+            cmd=parts[0].lower()
+            if cmd in ('quit','exit'): return
+            if cmd in ('help','?'): help_text(); print('zero ID | recover-preview FILE (read-only)'); continue
+            if cmd=='zero':
+                if len(parts)!=2: raise ValueError('Use zero ID')
+                print(json.dumps(zero_out(e,int(parts[1].lstrip('#'))),indent=2)); continue
+            if cmd=='recover-preview':
+                if len(parts)<2: raise ValueError('Use recover-preview FILE')
+                with open(' '.join(parts[1:]),encoding='utf-8') as f: print(json.dumps(recover_preview(json.load(f)),indent=2))
+                continue
+            if cmd=='status': compact_status(e); continue
+            if cmd=='debug': debug_lookup(e,parts[1:]); continue
+            if cmd=='replay': replay(e.records); print('PASS: full deterministic rebuild and hash/clock checks'); continue
+            if cmd=='save': save(e,path); print('Saved'); continue
+            if cmd=='receipt': print(json.dumps(checkpoint(e.records),indent=2)); continue
+            if cmd=='verify-receipt':
+                if len(parts)<2: raise ValueError('Use verify-receipt PATH')
+                verify_checkpoint(e.records,read_receipt(' '.join(parts[1:]))); print('PASS: checkpoint matches archive prefix'); continue
+            if cmd=='show':
+                if len(parts)==1: print('Families:',', '.join(FAMILIES)); continue
+                if parts[1] not in e.archives: raise ValueError('Unknown archive family; type show for list')
+                for record in e.archives[parts[1]]: print(json.dumps(record,ensure_ascii=False))
+                continue
+            if cmd=='who':
+                if len(parts)!=2: raise ValueError('Use who ID')
+                gid=int(parts[1].lstrip('#'))
+                if not 1<=gid<=len(e.records): raise ValueError('Unknown global ID')
+                print(json.dumps(e.records[gid-1],indent=2)); continue
+            if cmd in ('run','explore'):
+                cmd='ordered'; args=[int(x) for x in parts[1:]] or [64]
+            elif cmd=='slot':
+                if len(parts)==1:
+                    for r in e.archives['slots']:
+                        d=r['data'];print(f"#{r['gid']} {display(d['left_state'])} -> {display(d['right_state'])} | {d['status']} | {len(d['closures'])} closures")
+                    print('Use who ID for all tests; or type a number followed by slots. To explore: slot SS I 7.');continue
+                if len(parts) not in (3,4): raise ValueError('Use slot LEFT RIGHT [depth], e.g. slot SS I 7; Z = empty')
+                args=[x.upper().replace('Z','') for x in parts[1:3]]+[int(parts[3]) if len(parts)>3 else 7]
+            elif cmd=='routes':
+                if len(parts)!=2: raise ValueError('Use routes RECIPE, e.g. routes SSSS; or type a number directly')
+                recipe=parts[1].upper().replace('Z','')
+                if recipe not in e.paths: print('Path not yet discovered'); continue
+                navigation(e,number_name(coordinates(e.states[recipe]))); continue
+            elif cmd=='want':
+                if len(parts)==1:
+                    for r in e.archives['wanted']:
+                        d=r['data']; print(f"#{r['gid']} {d['status']} | "+(display(d['target'])+' | '+d['label'] if d['status']=='requested' else 'request #'+str(d['request'])+' -> evidence #'+str(d['evidence'])))
+                    if not e.archives['wanted']: print('No wanted requests recorded.')
+                    print('To register a request, type want NUMBER or want RECIPE.');continue
+                if len(parts)!=2: raise ValueError('Use want NUMBER or want RECIPE')
+                try: xy,orientation=number_query(parts[1])
+                except ValueError: xy=None;orientation=None
+                if xy is not None and any(coordinates(st)==xy and (orientation is None or st[0]==orientation) for st in e.states.values()):
+                    navigation(e,parts[1],'summary'); print('Already discovered; no new request needed.');continue
+                args=[want_recipe(parts[1])]
+                if args[0] in e.paths:
+                    st=e.states[args[0]]
+                    navigation(e,number_name(coordinates(st)),'summary'); print('Recipe already discovered; no new request needed.');continue
+                print('Registering oriented recipe '+path_name(args[0])+' (not a discovered path).')
+            else:
+                if len(parts)>2: raise ValueError('Use NUMBER [section] or help')
+                navigation(e,parts[0],parts[1].lower() if len(parts)==2 else 'overview');continue
+            validate_event(cmd,args)
+            before=len(e.records)
+            try:
+                e.event(cmd,args); save(e,path)
+            except Exception:
+                e=load(path)
+                raise
+            print(f'{len(e.records)-before} new Z0 records saved.')
+            compact_status(e)
+        except (ValueError,KeyError,IndexError) as ex: print('ERROR:',ex)
+        except (EOFError,KeyboardInterrupt): print('\nExiting; last completed saved event retained.'); return
+
+if __name__=='__main__':
+    main()

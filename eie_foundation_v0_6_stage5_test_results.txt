@@ -1,0 +1,13 @@
+PASS 5269 Stage 4 records preserved exactly including stamps and hashes
+PASS all four earned observation roles rejected as numerical transformations
+PASS 40 independently checked applications including complex product, cancellation, oriented zero and slot composition
+MIXED (1+i)*(1+i) -> SISSIS (0, 2) application 6339
+PASS division, remainder and difference replay actual earned witnesses; remainder retains both outputs
+PASS full turn and grouping executed; incompatible empty grouping remains unresolved
+PASS split -> all 8 merge masks -> split again; empty groups and every mask preserved
+PASS automatic role lane processes additional work, frames independently earned unit streams, and composes split and merge without a target
+PASS complete hash/clock replay, save/load continuation, and original Stage 4 unchanged
+PASS role application and transformation clock on character sheet; independent timestamp imprints
+PASS exact recovery of role application and enabling event with one witness store destroyed
+FINAL {"enabled": true, "earned_executable": ["full_turn", "add", "subtract", "group", "slot_relation", "multiply", "split", "merge", "divide", "remainder", "difference"], "observation_only": ["negative", "limit_candidate", "plane", "variable"], "applications": 104, "typed_values": 15, "pending_context": null, "schedule": "one role work tick per eight ordinary ticks, or explicit work; supplied quota, no target"}
+DONE all assertions passed

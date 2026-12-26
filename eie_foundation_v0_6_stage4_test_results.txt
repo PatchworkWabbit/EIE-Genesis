@@ -1,0 +1,12 @@
+PASS 1118 original records and stamps preserved; Stage 3 byte-identical
+PASS reciprocal stamped identity, peer and interaction imprints; first-discovery index
+PASS three missing records including event; one whole witness store deleted; resumable repair, original full hash chain and all clocks recovered
+PASS damaged source remains unchanged
+PASS structural path reconstruction with original timestamp imprint candidate but no original full record
+PASS no surviving timestamp: neighbour observations only; no fabricated original
+PASS targeted S/I rediscovery from surviving oriented state; not falsely marked exact
+PASS incomplete history cannot be exported as an original archive
+PASS corrupted record detected by fingerprint and recovered against original checkpoint
+FINAL original records 1118 roles 10 relations 447
+STORAGE archive 590833 characters 6901760 discoveries 2953216
+DONE all assertions passed
