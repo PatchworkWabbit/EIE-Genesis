@@ -1,0 +1,6 @@
+Companion moved: +:1 (heading 0 I) [(0, 1, 1158)]
+WAVE 3 2235 (True, 2235) 0
+WAVE 4 3305 (True, 3305) 0
+WAVE 5 4488 (True, 4488) 1
+SPLICE ((3301, 1), (4486, 5)) P4487 0 (heading 0 I) -> +:1 (heading 0 I) at +:1/2 (heading 0 I) S[1/2] S[1/2] S[1/2] S[1/2] S[-1/2] S[-1/2]
+NATIVE TRAVERSAL z54 T5494 complete [(0, 6, 5738)] +:1 (heading 0 I) (True, 5838)

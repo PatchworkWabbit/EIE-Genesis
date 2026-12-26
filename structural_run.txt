@@ -1,0 +1,5 @@
+MID REPLAY 3c6e6fe8 (True, 1918)
+WAVE 4 [{'owner': 'player.llm', 'term': 708, 'source': 'requested', 'state': 'complete', 'created': 1, 'reason': '', 'trigger': -1, 'mode': 'structural', 'replay': 1, 'selected_trial': 0, 'trial': 1}, {'owner': 'player.human', 'term': 2819, 'source': 'requested', 'state': 'replaying', 'created': 3, 'reason': '', 'trigger': -1, 'mode': 'frame', 'replay': 1}]
+WAVE 5 [{'owner': 'player.llm', 'term': 708, 'source': 'requested', 'state': 'complete', 'created': 1, 'reason': '', 'trigger': -1, 'mode': 'structural', 'replay': 1, 'selected_trial': 0, 'trial': 1}, {'owner': 'player.human', 'term': 2819, 'source': 'requested', 'state': 'replaying', 'created': 3, 'reason': '', 'trigger': -1, 'mode': 'frame', 'replay': 1}]
+WAVE 6 [{'owner': 'player.llm', 'term': 708, 'source': 'requested', 'state': 'complete', 'created': 1, 'reason': '', 'trigger': -1, 'mode': 'structural', 'replay': 1, 'selected_trial': 0, 'trial': 1}, {'owner': 'player.human', 'term': 2819, 'source': 'requested', 'state': 'complete', 'created': 3, 'reason': '', 'trigger': -1, 'mode': 'frame', 'replay': 1}]
+FRAME AND STRUCTURAL RECALL (True, 5280)

@@ -1,0 +1,5 @@
+WAVE 1 proofs 1198 terms 1780 wabbits 192 pending 13411 hits 126 consumed 1 savings 198 rotations 1 secs 0.7
+WAVE 2 proofs 2655 terms 3597 wabbits 384 pending 26911 hits 626 consumed 2 savings 1486 rotations 2 secs 1.51
+WAVE 3 proofs 4588 terms 6119 wabbits 582 pending 45885 hits 1372 consumed 3 savings 3663 rotations 3 secs 3.59
+USES [(1, 0, '-1', 16, 1197, 1113, 1197, (1, 1, 59), 2), (2, 1, '4', 15, 2654, 1111, 2654, (1, 1, 59), 2), (3, 2, 'counter.1', 21, 4587, 3959, 4587, (1, 1, 121), 20)] ROTATIONS [{'source': 3, 'mode': 'operand order', 'rows': (('M', ('T476', '$')),), 'owner': '4', 'wave': 1, 'state': 'different', 'job': 4, 'reason': '', 'costs': ((1, 2, 65), (1, 2, 65))}, {'source': 4, 'mode': 'operand order', 'rows': (('M', ('$', 'T476')),), 'owner': 'counter.1', 'wave': 2, 'state': 'different', 'job': 10, 'reason': '', 'costs': ((1, 2, 65), (1, 2, 65))}, {'source': 9, 'mode': 'operand order', 'rows': (('R', ('T476', '$')),), 'owner': 'counter.1.echo', 'wave': 3, 'state': 'pending', 'job': 18, 'reason': ''}]
+REPLAY 531a17be (True, 4588) Z0 4588

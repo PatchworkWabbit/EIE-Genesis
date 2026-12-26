@@ -1,0 +1,18 @@
+Research43 local verification, actual Python execution. No live API or Android.
+
+Ordinary three-wave run (default budgets, game identities created; no manual composition selection):
+wave 1: 1198 proofs, 1780 terms, 192 wabbits, 13411 pending, 126 exact scheduled hits, 1 new recall witness, 198 recorded movement action savings.
+wave 2: 2655 proofs, 3597 terms, 384 wabbits, 26911 pending, 626 hits, 2 recall witnesses, 1486 action savings.
+wave 3: 4588 proofs, 6119 terms, 582 wabbits, 45885 pending, 1372 hits, 3 recall witnesses, 3663 action savings.
+All waves verified; journal replay 531a17be (True,4588), Z0 4588. Inherited radar upgrades and exact family coverage asserted. Native wabbits -1, 4, counter.1 consumed references via P1197, P2654, P4587 respectively. Two completed operand-order comparisons returned different exact terms; third pending. Action savings count raw vs recorded executed instructions across native movement witnesses, not elapsed time; inherited shortcuts contribute too.
+
+Controlled recipe selection:
+Job 0 X:$ M:$, job 1 X:$ M:$ X:$ M:$ both reproduce T16 (S). Work proxies (2,2,104) vs (4,4,208). Automatic selection chose job 0 at wave 4 and scheduled job 7 for another native wabbit. Job 7 completed by wave 6, reproducing T16 (assertion passed before final reload). Rotating binary M operand order yielded different outputs; stage order variants started, still pending/blocked. Explicit request for T16 consumed P347 through new native P396.
+Mid-replay wave 2 hash 39edbced (True,1060). Wave 6 verifier (True,5324). Final full replay did not complete within the tool runtime allowance. No final replay pass claimed.
+
+Structural and experimental frame reference reuse:
+Companion replayed structural T708, original U0 -> U1, exact term. Human replayed frame T2819, original frame -> frame 1. Both complete by wave 6. Mid-replay hash 3c6e6fe8 (True,1918); final verifier (True,5280). Frame evidence remains separate from native planar math.
+
+Standalone CLI fresh empty folder: pass, (True,1197). Local HTTP viewer wave 1: pass, 1198 proofs. All five report exports: pass. API tools implemented, no live API invocation. Browser test checks HTTP state/HTML, not actual Android rendering.
+
+Limits: pending queue continues growing; no global shortest path guarantee outside indexed spans; costs are not timing measurements; automatic exploration samples only; pure exact scheduled recall inherited, not a new operation on every reference; structural/frame recall tested via explicit requests; no general proof of dimensional independence; older journals retained but not migrated. No full inherited regression sweep. See logs for evidence.

@@ -1,0 +1,27 @@
+WAVE 1 proofs 1196 terms 1767 wabbits 192 pending 13388 topology lag 18 ticket lag 0 boundary complete 8 intersections 0 connected 0 time 0.39
+SCANS [('4/3', '4/3', 4, 0, 'active'), ('2', '2', 4, 0, 'active')]
+UPGRADES [] FRAMES [(0, 'counter.3.echo', 'active', 1)] FRAME WORKSPACE [] REUSE []
+FLOW (1, (291, 0, 0, 0, 0), (13804, 416, 40, 28, 12), 5250, 4685852, 18)
+WAVE 2 proofs 2651 terms 3574 wabbits 384 pending 26881 topology lag 22 ticket lag 0 boundary complete 16 intersections 0 connected 0 time 0.89
+SCANS [('4/3', '4/3', 8, 0, 'active'), ('2', '2', 8, 0, 'active')]
+UPGRADES [(2, 0, (15, (1, 3, 5, 7), None), (22, (1196, 1197, 1199, 1200, 1201, 1202, 1204, 1066), None)), (2, 1, (15, (1, 3, 5, 7), None), (22, (1196, 1197, 1199, 1200, 1201, 1202, 1204, 1066), None))] FRAMES [(0, 'counter.3.echo', 'active', 2)] FRAME WORKSPACE [] REUSE []
+FLOW (2, (13804, 416, 40, 28, 12), (27713, 832, 80, 106, 24), 10671, 19165621, 22)
+WAVE 3 proofs 4582 terms 6081 wabbits 582 pending 45845 topology lag 22 ticket lag 0 boundary complete 24 intersections 0 connected 0 time 2.05
+SCANS [('4/3', '4/3', 8, 1, 'active'), ('2', '2', 8, 1, 'active')]
+UPGRADES [(2, 0, (15, (1, 3, 5, 7), None), (22, (1196, 1197, 1199, 1200, 1201, 1202, 1204, 1066), None)), (2, 1, (15, (1, 3, 5, 7), None), (22, (1196, 1197, 1199, 1200, 1201, 1202, 1204, 1066), None))] FRAMES [(0, 'counter.3.echo', 'active', 3)] FRAME WORKSPACE [] REUSE []
+FLOW (3, (27713, 832, 80, 106, 24), (47093, 1248, 120, 216, 36), 18192, 55477440, 22)
+VERIFY (True, 4582)
+WAVE 4 proofs 6790 terms 8360 wabbits 771 pending 62930 topology lag 22 ticket lag 0 boundary complete 32 intersections 0 connected 0 time 2.95
+SCANS [('4/3', '4/3', 8, 2, 'active'), ('2', '2', 8, 2, 'active')]
+UPGRADES [(2, 0, (15, (1, 3, 5, 7), None), (22, (1196, 1197, 1199, 1200, 1201, 1202, 1204, 1066), None)), (2, 1, (15, (1, 3, 5, 7), None), (22, (1196, 1197, 1199, 1200, 1201, 1202, 1204, 1066), None))] FRAMES [(0, 'counter.3.echo', 'active', 4)] FRAME WORKSPACE [] REUSE []
+FLOW (4, (47093, 1248, 120, 216, 36), (64594, 1664, 160, 305, 48), 25029, 104847833, 22)
+WAVE 5 proofs 9283 terms 10904 wabbits 954 pending 82233 topology lag 22 ticket lag 0 boundary complete 40 intersections 0 connected 0 time 3.28
+SCANS [('4/3', '4/3', 8, 3, 'active'), ('2', '2', 8, 3, 'active')]
+UPGRADES [(2, 0, (15, (1, 3, 5, 7), None), (22, (1196, 1197, 1199, 1200, 1201, 1202, 1204, 1066), None)), (2, 1, (15, (1, 3, 5, 7), None), (22, (1196, 1197, 1199, 1200, 1201, 1202, 1204, 1066), None))] FRAMES [(0, 'counter.3.echo', 'active', 5)] FRAME WORKSPACE [] REUSE []
+FLOW (5, (64594, 1664, 160, 305, 48), (84313, 2080, 200, 381, 60), 32661, 178363492, 22)
+WAVE 6 proofs 12096 terms 13839 wabbits 1138 pending 104517 topology lag 22 ticket lag 0 boundary complete 48 intersections 0 connected 0 time 5.25
+SCANS [('4/3', '4/3', 8, 4, 'active'), ('2', '2', 8, 4, 'active')]
+UPGRADES [(2, 0, (15, (1, 3, 5, 7), None), (22, (1196, 1197, 1199, 1200, 1201, 1202, 1204, 1066), None)), (2, 1, (15, (1, 3, 5, 7), None), (22, (1196, 1197, 1199, 1200, 1201, 1202, 1204, 1066), None))] FRAMES [(0, 'counter.3.echo', 'complete', 6), (1, '-1', 'active', 0)] FRAME WORKSPACE [{'term': 13838, 'source_frame': 0, 'label': 'FRAME(3 slots; 6 actions; supplied frame)'}] REUSE [(6, 13838, 0, 1, '-1')]
+FLOW (6, (84313, 2080, 200, 381, 60), (107013, 2496, 240, 446, 72), 41463, 287257926, 22)
+VERIFY (True, 12096)
+Z0 12096 BOUNDARY HELPERS 48

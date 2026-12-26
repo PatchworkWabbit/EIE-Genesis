@@ -1,0 +1,6 @@
+WAVE 1 proofs 1197 terms 1777 wabbits 192 pending 13396 jobs 4 complete 3 blocked 1 family members 17 covered 17 family recall 4 family new 0 secs 0.5
+WAVE 2 proofs 2652 terms 3594 wabbits 384 pending 26897 jobs 9 complete 7 blocked 2 family members 53 covered 36 family recall 11 family new 0 secs 1.31
+WAVE 3 proofs 4584 terms 6115 wabbits 582 pending 45877 jobs 16 complete 9 blocked 5 family members 81 covered 39 family recall 18 family new 0 secs 2.71
+INHERITED RADAR [('4/3', '4/3', 8), ('2', '2', 8)]
+VERIFY (True, 4584) Z0 4584 family records [(3, 0, 2, 11, 'counter.1', 61, 'exact recall', 4583), (3, 3, 2, 14, 'counter.2', 146, 'exact recall', 4583), (3, 4, 1, 768, 'counter.2', 89, 'exact recall', 4583), (3, 5, 1, 772, '3', 2588, 'exact recall', 4583), (3, 6, 1, 23, 'counter.2.echo', None, 'state-dependent; retained for ordinary movement', 4583), (3, 7, 1, 24, 'counter.2.tangent', 169, 'exact recall', 4583), (3, 8, 0, 7, 'counter.2.tangent', 133, 'exact recall', 4583), (3, 9, 0, 8, 'counter.3', 135, 'exact recall', 4583)] order comparisons [{'jobs': (10, 11), 'state': 'pending', 'outputs': None}] recall {1771, 1772}
+REPLAY a16b56de (True, 4584)

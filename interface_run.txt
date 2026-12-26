@@ -1,0 +1,7 @@
+STANDALONE CLI PASS ['  ]', '}', 'EIE + LLM > (True, 1196)', 'EIE + LLM > ']
+REPORT research PASS
+REPORT adventure PASS
+REPORT conversation PASS
+REPORT technical PASS
+REPORT companion PASS
+HTTP VIEWER PASS wave 1 proofs 1196 composition 5

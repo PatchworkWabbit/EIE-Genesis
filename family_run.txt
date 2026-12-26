@@ -1,0 +1,3 @@
+INITIAL UNRESOLVED FAMILIES 8
+FAMILY EXECUTION [(2, 0, 0, 5239, '2', 1012, 'new witness', 1012), (2, 1, 0, 5236, '-1', 1013, 'new witness', 1013), (2, 2, 0, 5235, '4', 1014, 'new witness', 1014), (2, 3, 0, 5234, 'counter.1', 1015, 'new witness', 1015), (2, 4, 0, 5233, 'counter.1.echo', 1016, 'new witness', 1016), (2, 5, 0, 5232, 'counter.1.tangent', 1017, 'new witness', 1017), (2, 6, 0, 5207, 'counter.2', 1018, 'new witness', 1018), (2, 7, 0, 5204, '3', 1019, 'new witness', 1019)]
+VERIFY (True, 1021) COVERAGE 8 NEW 8 RETAINED TASKS 12526

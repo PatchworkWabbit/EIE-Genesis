@@ -1,0 +1,8 @@
+START 1 diameter 3 arity 50 player states [((), ('q', '', '1', False)), ((), ('q', '', '1', False))]
+WAVE 2 1271 (True, 1271) scans [('player.human', 'merge', 0), ('player.llm', 'merge', 0)] intersections 0 connected 0 frames {} []
+WAVE 3 2237 (True, 2237) scans [('player.human', 'rays', 0), ('player.llm', 'rays', 0)] intersections 0 connected 0 frames {3006: 0} []
+WAVE 4 3311 (True, 3311) scans [('player.human', 'rays', 1), ('player.llm', 'rays', 1)] intersections 4 connected 4 frames {3006: 0} [(3, 3006, 0, 1, 'player.llm')]
+WAVE 5 4501 (True, 4501) scans [('player.human', 'rays', 2), ('player.llm', 'rays', 2)] intersections 8 connected 8 frames {3006: 0} [(3, 3006, 0, 1, 'player.llm')]
+REPLAY 75fff964 (True, 4501)
+INTERSECTIONS [((0, 1), ((3303, 1), (3306, 1)), 'connected', 3307), ((0, 1), ((3303, 2), (3306, 2)), 'connected', 3308), ((0, 1), ((3303, 5), (3306, 5)), 'connected', 3309), ((0, 1), ((3303, 6), (3306, 6)), 'connected', 3310), ((0, 1), ((4493, 1), (4496, 1)), 'connected', 4497), ((0, 1), ((4493, 2), (4496, 2)), 'connected', 4498), ((0, 1), ((4493, 5), (4496, 5)), 'connected', 4499), ((0, 1), ((4493, 6), (4496, 6)), 'connected', 4500)]
+FRAME [(3006, 0, 'FRAME(3 slots; 2 actions; supplied frame)')] [(3, 3006, 0, 1, 'player.llm')]

@@ -1,0 +1,6 @@
+Native witness 738 owner z59 raw actions 16 executed actions 0 substitutions 2
+Start 0 (heading 0 I) end 0 (heading 0 I) executed end 0 (heading 0 I)
+Raw I S I S I S I S S[-1] I[-1] S[-1] I[-1] S[-1] I[-1] S[-1] I[-1]
+Executed empty path
+VERIFY (True, 1198)
+VALUE 4 references [(18, 14)]

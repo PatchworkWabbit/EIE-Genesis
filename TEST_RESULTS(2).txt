@@ -1,0 +1,43 @@
+RESEARCH42 — actual local test results
+
+1. Ordinary default-budget run (ordinary_run.txt): three waves, 4,584 native
+witnesses, 6,115 terms, 582 wabbits, 45,877 materialized pending proposals.
+16 composition jobs, 9 complete, 5 blocked (2 pending), 81 family members,
+39 exact covered, 18 family execution exact recalls. Two automatically
+reused recipes recorded. Fractional radar 4/3 and whole radar 2 inherited
+W0's eight-turn lap. Z0 native registry 4,584/4,584. Exact three-wave journal
+replay: a16b56de, (True, 4584).
+
+2. Controlled test (controlled_run.txt): clean Z0, reduced ordinary budget,
+explicit recipe requests, no live LLM. All seven waves passed verifier,
+ending at 6,884 native witnesses. One-wave checkpoint replay matched
+56f9e9fb. Final verified hash 438e3628. Human split/remerge/rotate/execute;
+companion nested recipe and selected-component replacement/remerge/execution;
+W0 repeated recipe K/E roundtrip; frame split/remerge/replay; F vs W produced
+different supplied-frame coordinates (0,0,1) vs (0,1,0); X->W vs W->X had
+different exact typed outputs; direct vs nested split/remerge both returned
+T16. Invalid component index stayed blocked after independent helper review.
+11 of 12 explicitly requested jobs complete. Final seven-wave full restart
+was not completed within the initial test runtime; optional --full-replay
+in test_composition.py permits a longer verification locally. Do not conflate
+intermediate replay with final full replay.
+
+3. Controlled family test (family_run.txt): eight unresolved ordinary task
+families selected, eight new native witnesses P1012..P1019 produced via
+compressed template bindings. Eight exact covered instances. Original
+12,526 task records retained. Native verifier (True, 1021).
+
+4. Standalone/HTTP test (interface_run.txt): copy only core to empty temporary
+folder; terminal launched, composition command executed and verified 1,196
+native witnesses; own journal created. Matching optional viewer served page,
+accepted composition request, committed wave 1, exposed composition status.
+All five report types saved through actual localhost HTTP. No API.
+
+5. Source scope: Research41 complete core and viewer retained with subclass
+extensions and new build/journal headers. New typed structural records are
+verified by independent re-execution; native proofs continue to use the
+inherited verifier. Controlled results are not evidence of spontaneous general
+law discovery. No full inherited regression suite, live API or Android
+performance test. New frame experiments remain supplied structural geometry;
+no established independent spatial dimension. Automatic family search and
+operation experiments are bounded. Backlog growth remains unresolved.

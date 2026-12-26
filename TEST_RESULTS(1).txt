@@ -1,0 +1,65 @@
+Research41 Connected Radar — verified local results
+Baseline Research40 core SHA256:
+f4e198d4aa80e108d16f5ab6fb4754083bb3ed82831b696e22dfeae2cc31709f
+Final Research41 core SHA256:
+b6c95dfef68a10a19cfa8b67eb494bdcc31d8a46d757b3136560c44f680a577f
+Original source not modified; standalone inherited source plus ConnectedGenesis
+and ConnectedBridge; separate format. No live API; no Android performance test.
+
+1. Ordinary six waves, default budget, game identities started from Z0.
+Wave 1: 1196 proofs, automatic native wabbits 4/3 and 2 assigned radar.
+Wave 2: 2651 proofs; both assignments adopt T22 I[1/2] from T15 I,
+W0 lap refs (1196,1197,1199,1200,1201,1202,1204,1066); eight vs four turns.
+Wave 3: verifier (True,4582); both scans execute first directional rays.
+Wave 4: 6790 proofs; two directional rays each.
+Wave 5: 9283 proofs; three rays each.
+Wave 6: verifier (True,12096); Z0 registry 12096/12096; 13839 terms,
+1138 wabbits; 4 of 8 rays per scan (not yet complete). 48 completed boundary
+split/remerge investigations with 48 distinct helpers. 22 proof rows left to
+index; no ticket indexing lag. No ordinary scan intersection in this run.
+Frame 0 counter.3.echo completes all six supplied-frame actions; typed shared
+T13838 published. Native descendant -1 automatically starts replay frame 1
+in wave 6; that replay is still pending at the end of the ordinary run.
+
+2. Controlled overlapping scans and frame replay; ordinary budget 16,
+extra FIFO 96, radar budget 8, auto off. Fresh Z0; both player identities
+created at wave 1 and request pinned unit-I radars at a common origin.
+W0 frame plan F:0:2 S:T3 (earned 2) publishes shared T3006 at wave 3.
+LLM player explicitly replays the same frame recipe across waves 4 and 5;
+complete relative endpoint agrees. Each frame has a native anchor record.
+Wave 5: eight exact shared non-centre scan positions, eight native merged
+route candidates. Verifier (True,4501); save and exact replay hash 75fff964,
+verifier (True,4501). This is a controlled test, not a live LLM experiment.
+
+3. Distinct-centre controlled run. Companion moves to +1 via P1158.
+Human radar at Z0, companion radar +1; both have diameter 2 and unit I.
+Wave 5: exact shared +1/2 point, P3301 trace index 1 and P4486 index 5.
+Native merge P4487 constructs a candidate route Z0 -> +1, with same heading.
+Wave 6: native descendant z54 explicitly given published T5494 and executes
+all six actions via movement witness P5738, ending +1 heading 0 I.
+Verifier (True,5838). This establishes an actual route execution in the
+formal coordinate system; not just geometric projection or merged structure.
+
+4. Backlog comparison, separate automatic six-wave runs.
+Research40 original run log: 11905 native proofs, 118241 materialized pending,
+2304 indexed proofs (9601 lag), 12 completed boundary reconstructions.
+Research41: 12096 native proofs, 104517 materialized pending, 12074 indexed
+(22 lag), 48 completed boundary reconstructions. Ordinary FIFO budget still
+320; added 96 FIFO attempts -> 416 per wave. 11.6% fewer pending offers at
+wave 6 in these runs, not a controlled performance benchmark. Other research
+scheduling changed, and no claim of CPU speedup. The raw ordered pair stream
+has 287257926 remaining positions at wave 6 (includes invalid/duplicate pairs).
+No steady-state solution; pending materialized queue still grows.
+
+5. Standalone CLI from an empty temporary folder: -- default new journal,
+/game start, /radar help, >> radar status, >> debug verify (True,0), exit.
+Both Python files compile. Optional viewer served actual HTTP page locally;
+GameSession snapshot and new browser command radar lane frontier 32 worked.
+Inherited report interface remains present, not all five exports retested.
+
+Limitations: not every inherited feature regression-tested. No native extra-slot
+motion embedding, native planar arithmetic on frame references, automatic actual
+traversal of every merged intersection, or arbitrary closed-solid measurement.
+Deferred/ordinary streams remain bounded and growing. Mid-ray lap upgrades use
+finish-then-refine rather than altering existing trace; ordinary experiment tested
+pre-ray upgrade, not the finish-then-refine branch. No Android or live API test.
