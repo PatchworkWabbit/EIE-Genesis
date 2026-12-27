@@ -1,0 +1,24 @@
+test_determinism (test_studio.StudioTests.test_determinism) ... ok
+test_fresh_and_persistent (test_studio.StudioTests.test_fresh_and_persistent) ... ok
+test_realms_and_recall (test_studio.StudioTests.test_realms_and_recall) ... ok
+test_recipe_and_rejection (test_studio.StudioTests.test_recipe_and_rejection) ... ok
+test_576_actions_persistence_reuse (test_tea_party.TeaTests.test_576_actions_persistence_reuse) ... ok
+test_assembly_random (test_tea_party.TeaTests.test_assembly_random) ... ok
+test_pause (test_tea_party.TeaTests.test_pause) ... ok
+test_tamper_and_invalid (test_tea_party.TeaTests.test_tamper_and_invalid) ... ok
+test_assets (test_modular.Modular.test_assets) ... ok
+test_dna_seed_and_edits (test_modular.Modular.test_dna_seed_and_edits) ... ok
+test_event_reconnect_and_dedup (test_modular.Modular.test_event_reconnect_and_dedup) ... ok
+test_launcher_actions (test_modular.Modular.test_launcher_actions) ... ok
+test_machine_replay_recall_tamper (test_modular.Modular.test_machine_replay_recall_tamper) ... ok
+test_snapshot_copy_fixture (test_modular.Modular.test_snapshot_copy_fixture) ... ok
+test_studio_link_and_persistence (test_modular.Modular.test_studio_link_and_persistence) ... ok
+test_synthetic_snapshot_projection (test_modular.Modular.test_synthetic_snapshot_projection) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.323s
+
+OK
+PASS HTTP: launcher create, machine assembly and recall, catalogue, connected Studio launch/sync/select/cast, assets, restart, separate offline Studio launch.
+
+JavaScript syntax checks: Studio and Launcher PASS (node --check).

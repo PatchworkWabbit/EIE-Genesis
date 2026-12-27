@@ -1,0 +1,26 @@
+Wabbit Industries v0.6 — executed verification
+
+python -m unittest test_studio test_tea_party test_modular test_v04 test_v05 test_v06
+......................................
+----------------------------------------------------------------------
+Ran 38 tests in 5.377s
+
+OK
+
+python smoke_http_v06.py
+Connected launcher + Studio HTTP: batch, wiring, cog control and fictional guardian interaction passed.
+Consortium HTTP: 16-part Zord, recursive jobs, release and control passed.
+
+python -u test_route44_v06.py
+Ordinary native wave 1 proofs 1201 Wabbits 193
+Workshop native references 71
+Request responses: [('found', 0), ('found', 136)]
+Actual route replay, Studio response, restart, original bytes unchanged.
+Native route attached to verified portal assembly: 136 ; game construction not native proof.
+
+node --check extracted studio_v06.html script: passed
+EIE44 SHA256 (both uploaded and packaged):
+df2b9791f4d7a9e4a38738eed9a27165c1506ddae6874566ae4135053923a0ea  native_reference/EIE44_Evolution_Core.py
+df2b9791f4d7a9e4a38738eed9a27165c1506ddae6874566ae4135053923a0ea  /mnt/data/EIE44_Evolution_Core.py
+
+Browser visual/Android performance tests not performed.

@@ -1,0 +1,19 @@
+...............................
+----------------------------------------------------------------------
+Ran 31 tests in 1.090s
+
+OK
+Ordinary native wave 1 proofs 1201 Wabbits 193
+Workshop native references 71
+Request responses: [('found', 0), ('found', 136)]
+Actual route replay, Studio response, restart, original bytes unchanged.
+Connected launcher + Studio HTTP: batch, wiring, cog control and fictional guardian interaction passed.
+Studio JS syntax: passed
+{
+  "ok": true,
+  "assets": 43,
+  "errors": [],
+  "style": "PatchworkWabbit \u2014 Ink & Amber Wonderland"
+}
+df2b9791f4d7a9e4a38738eed9a27165c1506ddae6874566ae4135053923a0ea  native_reference/EIE44_Evolution_Core.py
+Desktop browser test: blocked by administrator policy (ERR_BLOCKED_BY_ADMINISTRATOR); visual rendering and Android unverified.

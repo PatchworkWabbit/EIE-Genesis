@@ -1,0 +1,7 @@
+Native ordinary wave 1 proofs 1201 wabbits 193 active releases 0
+Native ordinary wave 2 proofs 2664 wabbits 387 active releases 1
+Native ordinary wave 3 proofs 4611 wabbits 585 active releases 2
+Verified native journal replay and export: 71 movement witnesses; 100 identity records; 2 active releases
+Animation references 71 WorldRoot regions 26 routes 71 DNA identities 100
+Studio projection: 71 imported edges; 100 profiles; restart passed.
+Original core and journal unchanged; native release metadata preserved.

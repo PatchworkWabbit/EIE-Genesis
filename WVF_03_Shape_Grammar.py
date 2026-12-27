@@ -1,0 +1,388 @@
+#!/usr/bin/env python3
+"""Wabbit Visual Foundry — Build 01 / Style Memory Core.
+Standalone archive, reference observer and approval ledger. Game-side only.
+Pillow is optional for the engine, required for new pixel observations.
+"""
+import argparse, collections, hashlib, html, io, json, math, os, pathlib, tempfile, zipfile
+from datetime import datetime, timezone
+BUILD='WVF 01 / v0.1.0 / Style Memory Core'
+SCHEMA='wabbit.visual.style-memory/1'
+DEFAULT='wvf01_data'
+STYLE={
+ 'name':'PatchworkWabbit — Ink & Amber Wonderland',
+ 'authored_rules':{
+ 'linework':['Hand-inked silhouettes','Crosshatching and etched surface detail','Readable outlines at gameplay scale'],
+ 'character':['Long rabbit ears','Patchwork seams and stitched details','Layered clothing and accessories','Stable identity across poses'],
+ 'world':['Root tunnels','Mushrooms','Lanterns','Gears','Arches','Floating islands','Illustrated parchment frames'],
+ 'lighting':['Warm amber pools','Deep ink shadows','Violet and cyan magical accents'],
+ 'animation':['Keep identity and anchor points stable','Preserve silhouette and readable poses','Prefer reusable motion recipes'],
+ 'publication':['No automatic canon replacement','Retain candidates and previous assets','Human approval required for publication']},
+ 'authored_palettes':{'ink_amber':['#191410','#483024','#9d7146','#e1ba77','#f2dfb7'], 'dream_sky':['#19152c','#51458b','#a275c6','#70c9e0','#e8d6ef']},
+ 'note':'Rules and palette seeds are supplied design guidance, not independently discovered aesthetics.'}
+# Categories are explicit initial tags derived from manifest filenames, not image recognition.
+TAGS={ 'original_title':'ui','origin':'world','cast':'character','underland':'world','gameplay':'world','world_map':'world','player_sheet':'character','character_select':'character','character_builder':'character','spell_bible':'design','skybound_gate':'world','dreamwalker_bridge':'world','skyland_progression':'world','system_flow':'ui','underland_hub':'world','clockwork_constructor':'prop','living_library':'prop','wabbit_families':'character','dna_template':'design','emberpatch_sheet':'character','canonical_cast_reference':'character','patchwork_emblem':'identity','rabbit_tattoo':'identity','fantasy_landscape':'world','player':'character','portrait':'character','scenery':'prop','opening':'ui'}
+MAX_BYTES=30_000_000; MAX_PIXELS=20_000_000; SAMPLE=128; MAX_FRAMES=9
+
+def stable(x): return json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False)
+def digest(x): return hashlib.sha256(x if isinstance(x,bytes) else stable(x).encode()).hexdigest()
+def timestamp(): return datetime.now(timezone.utc).isoformat(timespec='seconds')
+def atomic(path,obj):
+    path=pathlib.Path(path); path.parent.mkdir(parents=True,exist_ok=True)
+    fd,tmp=tempfile.mkstemp(dir=path.parent,prefix='.wvf-')
+    try:
+        with os.fdopen(fd,'w',encoding='utf8') as f:
+            json.dump(obj,f,indent=2,ensure_ascii=False,allow_nan=False); f.flush(); os.fsync(f.fileno())
+        os.replace(tmp,path)
+    finally:
+        if os.path.exists(tmp): os.unlink(tmp)
+def category(name):
+    stem=pathlib.PurePosixPath(name).stem.lower()
+    for key in sorted(TAGS,key=len,reverse=True):
+        if key in stem: return TAGS[key]
+    return 'uncategorised'
+def color(h): return tuple(int(h[i:i+2],16) for i in (1,3,5))
+def hexc(rgb): return '#%02x%02x%02x'%rgb
+def quant(rgb): return tuple(min(255,(v//32)*32+16) for v in rgb)
+def lum(rgb): return (299*rgb[0]+587*rgb[1]+114*rgb[2])/1000
+
+def observe(data):
+    if len(data)>MAX_BYTES: raise ValueError('Image byte limit exceeded')
+    try: from PIL import Image
+    except ImportError: raise RuntimeError('Pixel observation requires Pillow: python -m pip install Pillow')
+    with Image.open(io.BytesIO(data)) as im:
+        w,h=im.size
+        if w*h>MAX_PIXELS: raise ValueError('Image pixel limit exceeded')
+        frames=getattr(im,'n_frames',1); indexes=sorted(set(round(i*(frames-1)/max(1,min(frames,MAX_FRAMES)-1)) for i in range(min(frames,MAX_FRAMES))))
+        hist=collections.Counter(); n=dark=light=edges=links=0; lsum=l2=0.; frame_stats=[]
+        for i in indexes:
+            im.seek(i); thumb=im.convert('RGBA'); thumb.thumbnail((SAMPLE,SAMPLE),Image.Resampling.LANCZOS)
+            ww,hh=thumb.size; px=list(thumb.get_flattened_data() if hasattr(thumb,"get_flattened_data") else thumb.getdata()); fn=0; framehist=collections.Counter()
+            for k,(r,g,b,a) in enumerate(px):
+                if a<128: continue
+                rgb=(r,g,b); q=quant(rgb); hist[q]+=1; framehist[q]+=1; fn+=1; n+=1; l=lum(rgb); lsum+=l; l2+=l*l; dark+=l<64; light+=l>=192
+                for j in ((k+1) if k%ww+1<ww else -1,(k+ww) if k+ww<len(px) else -1):
+                    if j>=0 and px[j][3]>=128:
+                        links+=1; edges+=abs(l-lum(px[j][:3]))>=30
+            frame_stats.append({'index':i,'duration_ms':im.info.get('duration',0),'opaque_samples':fn,'dominant':hexc(framehist.most_common(1)[0][0]) if fn else None})
+        if not n: raise ValueError('No sufficiently opaque pixels')
+        return {'observer':'quantised-rgb-128/v1','width':w,'height':h,'format':im.format,'frames':frames,'sampled_frames':frame_stats,'samples':n,'histogram':{hexc(k):v for k,v in sorted(hist.items())},'palette':[{'hex':hexc(k),'share':round(v/n,6)} for k,v in hist.most_common(12)],'mean_luminance':round(lsum/n,4),'luminance_sd':round(math.sqrt(max(0,l2/n-(lsum/n)**2)),4),'dark_share':round(dark/n,6),'light_share':round(light/n,6),'edge_proxy':round(edges/max(1,links),6)}
+
+def profile(rows):
+    if not rows: return {'references':0,'palette':[],'ranges':{}}
+    h=collections.Counter()
+    for r in rows:
+        o=r['observation']; h.update({k:v/o['samples'] for k,v in o['histogram'].items()})
+    metrics=('mean_luminance','luminance_sd','dark_share','light_share','edge_proxy')
+    return {'references':len(rows),'palette':[{'hex':k,'share':round(v/len(rows),6)} for k,v in sorted(h.items(),key=lambda kv:(-kv[1],kv[0]))[:12]],'ranges':{k:{'min':min(r['observation'][k] for r in rows),'max':max(r['observation'][k] for r in rows),'mean':round(sum(r['observation'][k] for r in rows)/len(rows),6)} for k in metrics}}
+
+def profiles(assets):
+    refs=[r for _,r in sorted(assets.items()) if r['role']=='reference']; cats=sorted({r['category'] for r in refs})
+    return {'all':profile(refs),'categories':{c:profile([r for r in refs if r['category']==c]) for c in cats}}
+
+def compare(o,p):
+    if not p['references']: raise ValueError('Observe reference artwork first')
+    # Distance to nearest observed palette colour, weighted by candidate pixel frequencies.
+    pal=[color(v['hex']) for v in p['palette']]; dist=0.
+    for k,v in o['histogram'].items():
+        rgb=color(k); dist+=v*min(math.dist(rgb,c) for c in pal)
+    palette_distance=dist/o['samples']/math.sqrt(3*255**2)
+    metrics={k:{'value':o[k],'in_reference_range':v['min']<=o[k]<=v['max']} for k,v in p['ranges'].items()}
+    return {'palette_distance':round(palette_distance,6),'metrics':metrics,'reference_count':p['references'],'interpretation':'Descriptive pixel similarity only; not aesthetic or semantic verification.'}
+
+class Foundry:
+    def __init__(self,root=DEFAULT):
+        self.root=pathlib.Path(root); self.path=self.root/'wvf_style_memory.json'
+        if self.path.exists():
+            obj=json.loads(self.path.read_text(encoding='utf8')); self.data=obj['data']
+            if obj['sha256']!=digest(self.data): raise ValueError('Archive checksum mismatch')
+            if self.data['schema']!=SCHEMA: raise ValueError('Unsupported archive schema')
+            self.verify()
+        else: self.data={'schema':SCHEMA,'build':BUILD,'style':STYLE,'assets':{},'events':[]}; self.save()
+    def save(self): atomic(self.path,{'sha256':digest(self.data),'data':self.data})
+    def event(self,kind,**payload):
+        e={'seq':len(self.data['events']),'kind':kind,'at':timestamp(),'prev':self.data['events'][-1]['hash'] if self.data['events'] else None,**payload}; e['hash']=digest(e); self.data['events'].append(e)
+    def register(self,data,name,role,cat=None,expected=None):
+        key=digest(data)
+        if expected and expected!=key: raise ValueError('Manifest hash mismatch: '+name)
+        if role not in ('reference','candidate'): raise ValueError('Invalid asset role')
+        cat=cat or category(name); old=self.data['assets'].get(key)
+        if old:
+            if old['role']!=role: raise ValueError('Existing content has a different role; no implicit promotion')
+            return key,False
+        o=observe(data)
+        r={'sha256':key,'source':name,'role':role,'category':cat,'tag_source':'authored manifest/filename or operator tag','observation':o,'observation_sha256':digest(o),'status':'reference' if role=='reference' else 'candidate'}
+        if role=='candidate':
+            p=profiles(self.data['assets']); cohort=p['categories'].get(cat,p['all']); r['comparison']=compare(o,cohort); r['comparison']['cohort']=cat if cat in p['categories'] else 'all'; r['comparison']['reference_ids']=sorted(k for k,a in self.data['assets'].items() if a['role']=='reference' and (r['comparison']['cohort']=='all' or a['category']==cat))
+        self.data['assets'][key]=r; self.event('observe',asset=key,role=role,observation_sha256=r['observation_sha256'],record=digest(r)); self.save(); return key,True
+    def import_package(self,path,include_runtime=False):
+        path=pathlib.Path(path); out={'references':0,'candidates':0,'reused':0,'skipped':0,'errors':[]}
+        with zipfile.ZipFile(path) as z:
+            names=[n for n in z.namelist() if pathlib.PurePosixPath(n).name=='ART_MANIFEST.json']
+            if len(names)!=1: raise ValueError('Expected exactly one ART_MANIFEST.json')
+            manifest=names[0]; prefix=manifest[:-len('ART_MANIFEST.json')]; m=json.loads(z.read(manifest)); rows=m['assets']
+            rows=sorted(rows,key=lambda a: a['role'] not in ('concepts','originals'))
+            for a in rows:
+                ref=a['role'] in ('concepts','originals')
+                if not ref and not include_runtime: out['skipped']+=1; continue
+                name=a['path']; pure=pathlib.PurePosixPath(name)
+                if pure.is_absolute() or '..' in pure.parts: raise ValueError('Unsafe manifest path')
+                try:
+                    zi=z.getinfo(prefix+name)
+                    if zi.file_size>MAX_BYTES: raise ValueError('Image byte limit')
+                    key,new=self.register(z.read(zi),path.name+'!/'+name,'reference' if ref else 'candidate',expected=a['sha256'])
+                    out[('references' if ref else 'candidates') if new else 'reused']+=1
+                except Exception as exc: out['errors'].append({'path':name,'error':str(exc)})
+        return out
+    def resolve(self,short):
+        matches=[k for k in self.data['assets'] if k.startswith(short.lower())]
+        if len(matches)!=1: raise ValueError('Asset ID must uniquely match one record')
+        return matches[0]
+    def review(self,short,status,note):
+        key=self.resolve(short); r=self.data['assets'][key]; before=r['status']
+        allowed={'candidate':('verified','rejected'),'verified':('published','rejected'),'rejected':('candidate',),'published':()}
+        if status not in allowed.get(before,()): raise ValueError('Invalid review transition')
+        if not note.strip(): raise ValueError('A human review note is required')
+        r['status']=status; self.event('review',asset=key,previous=before,status=status,note=note); self.save(); return r
+    def verify(self):
+        previous=None; rebuilt={}; assets=self.data['assets']
+        for i,e in enumerate(self.data['events']):
+            h=e['hash']; base={k:v for k,v in e.items() if k!='hash'}
+            if e['seq']!=i or e['prev']!=previous or digest(base)!=h: raise ValueError('Event chain mismatch at '+str(i))
+            previous=h; key=e['asset']; r=assets[key]
+            if e['kind']=='observe':
+                if key in rebuilt or digest(r['observation'])!=e['observation_sha256'] or key!=r['sha256']: raise ValueError('Observation mismatch')
+                initial='reference' if r['role']=='reference' else 'candidate'; original=dict(r,status=initial)
+                if digest(original)!=e['record']: raise ValueError('Asset record mismatch')
+                rebuilt[key]=initial
+                if r['role']=='candidate':
+                    c=r['comparison']; cohort=[assets[k] for k in c['reference_ids']]
+                    if not all(x['role']=='reference' for x in cohort) or not all(k in rebuilt for k in c['reference_ids']): raise ValueError('Reference chronology mismatch')
+                    calc=compare(r['observation'],profile(sorted(cohort,key=lambda a:a['sha256'])))
+                    if any(c[k]!=v for k,v in calc.items()): raise ValueError('Comparison replay mismatch')
+            elif e['kind']=='review':
+                allowed={'candidate':('verified','rejected'),'verified':('published','rejected'),'rejected':('candidate',),'published':()}
+                if rebuilt.get(key)!=e['previous'] or e['status'] not in allowed.get(e['previous'],()) or not e['note'].strip(): raise ValueError('Review chronology mismatch')
+                rebuilt[key]=e['status']
+            else: raise ValueError('Unknown event')
+        if rebuilt!={k:r['status'] for k,r in assets.items()}: raise ValueError('Asset state mismatch')
+        return {'result':'PASS','assets':len(assets),'events':len(self.data['events']),'archive_sha256':digest(self.data)}
+    def catalogue(self):
+        p=profiles(self.data['assets']); counts=dict(collections.Counter(r['status'] for r in self.data['assets'].values()))
+        return {'schema':'wabbit.visual.catalogue/1','build':BUILD,'style':self.data['style'],'profiles':p,'counts':counts,'assets':list(self.data['assets'].values()),'archive_sha256':digest(self.data),'provenance':'game-side pixel observations and authored style guidance; no native EIE proof claimed'}
+    def export(self):
+        self.verify(); c=self.catalogue(); atomic(self.root/'wvf_canon_catalogue.json',c); self.report(c); return {'catalogue':str(self.root/'wvf_canon_catalogue.json'),'report':str(self.root/'style_report.html'),'counts':c['counts']}
+    def report(self,c):
+        esc=lambda x:html.escape(str(x)); p=c['profiles']; parts=[]
+        for name,row in [('All references',p['all']),*p['categories'].items()]:
+            sw=''.join(f'<div class="sw"><i style="background:{esc(x["hex"])}"></i>{esc(x["hex"])}<small>{x["share"]:.1%}</small></div>' for x in row['palette'])
+            parts.append(f'<section><h2>{esc(name)} · {row["references"]} references</h2><div class="palette">{sw}</div></section>')
+        rules=''.join(f'<h3>{esc(k.title())}</h3><p>{esc(" · ".join(v))}</p>' for k,v in c['style']['authored_rules'].items())
+        rows=''.join(f'<tr><td>{esc(a["source"].split("!/")[-1])}<small>{a["sha256"][:12]}</small></td><td>{esc(a["category"])}</td><td>{esc(a["status"])}</td><td>{a["observation"]["width"]}×{a["observation"]["height"]}</td><td>{a["observation"]["frames"]}</td><td>{a.get("comparison",{}).get("palette_distance","—")}</td></tr>' for a in c['assets'])
+        doc='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WVF 01 · Style Memory</title><style>body{background:#191410;color:#f2dfb7;font:16px Georgia,serif;margin:0 auto;max-width:1050px;padding:22px}h1{font-size:clamp(28px,6vw,48px);margin:8px 0}h2{font-size:22px}h3{color:#e1ba77;margin-bottom:0}section{background:#251d17;border:1px solid #63492e;border-radius:10px;padding:16px;margin:14px 0}.palette{display:flex;flex-wrap:wrap;gap:10px}.sw{font:12px monospace;width:76px}.sw i{display:block;height:48px;border:1px solid #8b7353;border-radius:5px;margin-bottom:4px}small{display:block;color:#bdac91;margin-top:4px}table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:8px;text-align:left;border-bottom:1px solid #63492e}p{line-height:1.5}.scroll{overflow-x:auto}.tag{color:#e1ba77;letter-spacing:.12em;font-size:12px}</style><div class="tag">PATCHWORKWABBIT · VISUAL FOUNDRY · BUILD 01</div><h1>Ink &amp; Amber — Style Memory</h1>'''
+        doc+=f'<p>{esc(c["counts"])}. Observations are measured colour and contrast proxies, not artistic judgement. Reference categories are authored tags.</p><section><h2>Canon design guidance</h2>{rules}</section>'+''.join(parts)+f'<section><h2>Observation ledger</h2><div class="scroll"><table><tr><th>Asset / ID</th><th>Category</th><th>Status</th><th>Size</th><th>Frames</th><th>Palette distance</th></tr>{rows}</table></div></section><p>Archive {esc(c["archive_sha256"])}</p></html>'
+        (self.root/'style_report.html').write_text(doc,encoding='utf8')
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__); p.add_argument('--data',default=DEFAULT); s=p.add_subparsers(dest='command',required=True)
+    for cmd in ('init','status','verify','export'): s.add_parser(cmd)
+    z=s.add_parser('import-package'); z.add_argument('zip'); z.add_argument('--include-runtime',action='store_true')
+    for cmd in ('reference','candidate'):
+        x=s.add_parser(cmd); x.add_argument('image'); x.add_argument('--category')
+    x=s.add_parser('review'); x.add_argument('asset'); x.add_argument('status',choices=['candidate','verified','rejected','published']); x.add_argument('--note',required=True)
+    x=s.add_parser('show'); x.add_argument('asset')
+    a=p.parse_args(); f=Foundry(a.data)
+    if a.command=='import-package': r=f.import_package(a.zip,a.include_runtime)
+    elif a.command in ('reference','candidate'):
+        path=pathlib.Path(a.image); key,new=f.register(path.read_bytes(),path.name,a.command,a.category); r={'asset':key,'new':new,'record':f.data['assets'][key]}
+    elif a.command=='review': r=f.review(a.asset,a.status,a.note)
+    elif a.command=='show': r=f.data['assets'][f.resolve(a.asset)]
+    elif a.command=='verify': r=f.verify()
+    elif a.command=='export': r=f.export()
+    else:
+        c=f.catalogue(); r={'build':BUILD,'archive':str(f.path),'counts':c['counts'],'profiles':c['profiles']}
+    print(json.dumps(r,indent=2,ensure_ascii=False)); return 1 if a.command=='import-package' and r['errors'] else 0
+# ============================================================
+# WVF 03 — Shape Grammar Core. Build 01 embedded above unchanged
+# except entry dispatch. All shape seeds and evaluation rules are authored.
+# ============================================================
+import itertools, sys
+STYLE_MAIN=main
+GRAMMAR_BUILD='WVF 03 / v0.3.0 / Shape Grammar Core'
+GRAMMAR_SCHEMA='wabbit.visual.shape-grammar/1'
+FAMILIES=('wabbit','lantern','mushroom','tree','bridge')
+ROLES=('observer','linework','painter','builder','verifier','archivist')
+# Local coordinates, anchor at (0,0). Bounds are authored conservative envelopes.
+# Child origin is joined to a named parent anchor. SVG paths are the initial alphabet.
+def part(name,bounds,anchors,body):
+    return {'name':name,'bounds':bounds,'anchors':anchors,'body':body}
+PARTS={p['name']:p for p in [
+part('coat',[-54,-51,54,73],{'head':[0,-44],'arm_l':[-35,-26],'arm_r':[35,-26],'leg_l':[-20,57],'leg_r':[20,57],'scarf':[0,-40]},'''<path d="M-27 -43 Q-43 -29 -42 9 L-51 58 Q-28 71 0 61 Q28 71 51 58 L42 9 Q43 -29 27 -43 Z" fill="{cloth}"/><path d="M-26 -34 L0 5 L26 -34 M0 5 L0 61 M-34 32 Q-17 41 -9 32 M34 32 Q17 41 9 32" fill="none" stroke="{ink}"/><path d="M-24 -18 L-9 2 L-14 19 L-31 12 Z" fill="{metal}"/><path d="M-27 -14 L-12 5 M-28 -7 L-16 9 M-29 0 L-21 12" stroke="{ink}" stroke-width="1"/><path d="M12 22 L33 26 L30 46 L10 42 Z" fill="{shadow}"/><path d="M13 25 L29 30 M12 30 L28 35 M11 35 L27 40" stroke="{paper}" opacity=".65" stroke-width="1"/><circle cy="13" r="3" fill="{gold}"/><circle cy="26" r="3" fill="{gold}"/><circle cy="39" r="3" fill="{gold}"/>'''),
+part('head',[-57,-64,57,16],{'ear_l':[-23,-46],'ear_r':[23,-46]},'''<path d="M-45 -35 Q-41 -62 0 -60 Q41 -62 45 -35 Q56 -16 39 -1 Q20 14 0 7 Q-20 14 -39 -1 Q-56 -16 -45 -35 Z" fill="{paper}"/><path d="M-40 -36 Q-33 -49 -17 -49 M-44 -21 L-32 -12 M-43 -15 L-33 -6 M-40 -9 L-29 0 M34 -42 L41 -34 M31 -46 L39 -38" fill="none" stroke="{shadow}" stroke-width="1.3"/><path d="M0 -59 Q-5 -46 0 -35 M-6 -55 L4 -52 M-6 -48 L3 -45 M-5 -41 L3 -38" stroke="{shadow}" fill="none" stroke-width="1.3"/><ellipse cx="-17" cy="-26" rx="8" ry="10" fill="{ink}"/><ellipse cx="17" cy="-26" rx="8" ry="10" fill="{ink}"/><circle cx="-19" cy="-29" r="2" fill="{paper}" stroke="none"/><circle cx="15" cy="-29" r="2" fill="{paper}" stroke="none"/><path d="M-5 -13 Q0 -16 5 -13 L0 -8 Z M0 -8 V-3 M0 -3 Q-6 2 -10 -2 M0 -3 Q6 2 10 -2" fill="{ink}" stroke-width="1.5"/><path d="M-33 -12 l7 3 m-5 -6 l-2 6 M30 -11 l7 -3 m-4 0 l2 6" stroke="{shadow}" fill="none" stroke-width="1"/>'''),
+part('ear',[-24,-81,24,8],{},'''<path d="M-10 5 Q-22 -26 -13 -58 Q-6 -79 5 -64 Q22 -42 10 4 Z" fill="{paper}"/><path d="M-5 -4 Q-12 -30 -7 -54 Q-4 -63 1 -55 Q11 -33 5 -4 Z" fill="{metal}" stroke-width="1.3"/><path d="M-10 -36 l6 7 m-7 1 l6 7 m-7 1 l6 7 M-11 -7 l20 0 M-7 -12 v9 M0 -12 v9 M7 -12 v9" fill="none" stroke="{shadow}" stroke-width="1"/>'''),
+part('arm',[-41,-11,12,50],{'hand':[-28,36]},'''<path d="M-6 -5 Q-20 -9 -28 12 L-38 37 Q-29 47 -18 41 L4 13 Q10 0 -6 -5 Z" fill="{cloth}"/><path d="M-32 29 L-17 36 L-23 44 L-36 38 Z" fill="{metal}"/><path d="M-25 12 L-15 18 M-28 17 L-18 23 M-31 22 L-21 28" stroke="{paper}" opacity=".6" stroke-width="1"/><path d="M-35 40 Q-38 48 -28 48 Q-20 46 -20 40" fill="{paper}"/>'''),
+part('boot',[-26,-9,19,52],{},'''<path d="M-13 -5 L12 -5 L10 24 Q17 34 13 44 Q-8 50 -21 40 Q-24 32 -13 26 Z" fill="{shadow}"/><path d="M-15 30 Q-2 35 11 28 M-20 40 Q-3 45 13 39 M-10 6 L9 6 M-10 13 L9 13 M-11 20 L9 20" fill="none" stroke="{gold}" stroke-width="1.4"/>'''),
+part('scarf',[-42,-9,61,55],{},'''<path d="M-35 -7 Q0 5 35 -7 L39 9 Q5 22 -40 9 Z" fill="{accent}"/><path d="M22 9 Q39 23 59 42 L40 39 L42 53 Q26 35 12 13 Z" fill="{accent}"/><path d="M-31 1 Q0 12 27 1 M-28 7 Q0 18 25 7 M28 18 L45 37 M34 22 L49 39" fill="none" stroke="{paper}" opacity=".65" stroke-width="1.1"/>'''),
+part('lantern_frame',[-46,-68,46,65],{'hook':[0,-63],'glass':[0,0]},'''<path d="M-40 -38 L0 -66 L40 -38 L31 -29 L31 46 L43 57 L-43 57 L-31 46 L-31 -29 Z" fill="{metal}"/><path d="M-36 -38 L36 -38 M-39 52 L39 52 M-40 59 L40 59 M-27 -46 L0 -60 L27 -46" stroke="{gold}" fill="none"/><path d="M-36 49 L-27 38 M-33 51 L-23 38 M25 38 L36 49 M20 39 L31 50" stroke="{ink}" stroke-width="1"/>'''),
+part('lantern_glass',[-29,-29,29,45],{},'''<rect x="-28" y="-28" width="56" height="72" rx="4" fill="{gold}"/><path d="M-20 -23 L-20 39 M0 -26 V44 M20 -23 V39" stroke="{shadow}" fill="none" stroke-width="3"/><path d="M-11 31 Q-20 17 -4 1 Q0 14 8 -10 Q21 14 10 31 Z" fill="{paper}" stroke="{accent}"/><path d="M-23 -20 L-8 -25 M-23 -14 L-4 -22 M8 37 L24 29 M12 42 L24 35" stroke="{paper}" stroke-width="1.2"/>'''),
+part('hook',[-20,-39,20,5],{},'''<path d="M0 0 V-7 Q-15 -8 -15 -20 Q-15 -34 0 -34 Q15 -34 15 -20 Q15 -11 8 -9" fill="none" stroke="{ink}" stroke-width="7"/><path d="M0 0 V-7 Q-15 -8 -15 -20 Q-15 -34 0 -34 Q15 -34 15 -20 Q15 -11 8 -9" fill="none" stroke="{gold}" stroke-width="3"/>'''),
+part('mushroom_stem',[-40,-9,40,86],{'cap':[0,0]},'''<path d="M-15 -5 Q-10 20 -20 54 Q-38 84 0 83 Q38 84 20 54 Q10 20 15 -5 Z" fill="{paper}"/><path d="M-11 10 Q-5 36 -15 65 M-5 16 Q0 40 -9 72 M-18 57 l10 9 m-13 -2 l10 9 m22 -12 l8 -8" fill="none" stroke="{shadow}" stroke-width="1.3"/>'''),
+part('mushroom_cap',[-85,-85,85,27],{},'''<path d="M-81 8 Q-70 -16 -49 -39 Q-9 -83 29 -57 Q65 -43 81 8 Q50 24 0 20 Q-50 24 -81 8 Z" fill="{accent}"/><path d="M-79 8 Q0 -9 79 8 Q51 25 0 20 Q-51 25 -79 8 Z" fill="{metal}"/><path d="M-65 9 L-25 17 M-45 4 L-15 19 M-20 2 L-5 19 M20 2 L5 19 M45 4 L15 19 M65 9 L25 17" fill="none" stroke="{ink}" stroke-width="1"/><g fill="{paper}" stroke-width="1"><ellipse cx="-42" cy="-23" rx="10" ry="6"/><ellipse cx="0" cy="-42" rx="12" ry="7"/><ellipse cx="36" cy="-25" rx="9" ry="6"/><ellipse cx="-14" cy="-15" rx="7" ry="4"/></g><path d="M-67 -2 l13 -17 m-8 20 l14 -19 M53 -16 l12 17 m-6 -19 l12 18" stroke="{paper}" stroke-width="1" fill="none"/>'''),
+part('trunk',[-59,-11,59,126],{'crown':[0,0]},'''<path d="M-18 -8 L23 -8 Q11 37 22 81 L56 120 L17 111 L0 124 L-14 111 L-55 120 L-23 84 Q-11 37 -18 -8 Z" fill="{metal}"/><path d="M-12 4 Q6 34 -9 76 L-26 108 M12 1 Q-5 39 9 78 L26 108 M-2 28 Q15 42 0 55 Q-12 44 -2 28 Z M-1 34 Q6 43 0 48" fill="none" stroke="{shadow}" stroke-width="2"/><path d="M-21 72 l12 10 m-16 -3 l12 10 m-17 -3 l12 10 m29 -13 l12 -9 m-9 16 l13 -9" stroke="{ink}" stroke-width="1"/>'''),
+part('crown',[-106,-108,106,38],{},'''<path d="M-89 -3 Q-100 -33 -71 -48 Q-79 -77 -43 -77 Q-18 -106 9 -87 Q42 -105 55 -75 Q85 -78 83 -46 Q104 -25 87 -1 Q67 23 34 12 Q0 36 -30 13 Q-62 29 -89 -3 Z" fill="{cloth}"/><path d="M-63 -16 Q-35 -57 -10 -22 Q4 -64 34 -29 Q53 -63 72 -24 M-48 -61 Q-18 -85 0 -62 Q24 -85 45 -59" stroke="{gold}" fill="none" stroke-width="1.7"/><path d="M-71 -21 l15 -14 m-11 20 l15 -14 m-10 19 l15 -14 m88 -17 l14 14 m-19 -10 l14 14 m-20 -10 l14 14" stroke="{paper}" fill="none" opacity=".7" stroke-width="1.1"/><circle cx="-38" cy="-40" r="4" fill="{gold}"/><circle cx="23" cy="-62" r="4" fill="{gold}"/><circle cx="50" cy="-12" r="4" fill="{gold}"/>'''),
+part('bridge_deck',[-124,-77,124,65],{'rail_l':[-102,-7],'rail_r':[102,-7]},'''<path d="M-121 38 Q0 -75 121 38 L121 56 Q0 -36 -121 56 Z" fill="{metal}"/><path d="M-120 39 Q0 -75 120 39 M-120 56 Q0 -36 120 56" fill="none" stroke="{ink}" stroke-width="3"/><path d="M-96 20 L-96 39 M-72 3 L-72 26 M-48 -8 L-48 15 M-24 -15 L-24 9 M0 -18 L0 7 M24 -15 L24 9 M48 -8 L48 15 M72 3 L72 26 M96 20 L96 39" stroke="{shadow}"/><path d="M-88 41 L-78 32 M-64 30 L-54 21 M-40 21 L-30 12 M30 12 L40 21 M54 21 L64 30 M78 32 L88 41" stroke="{paper}" stroke-width="1"/>'''),
+part('bridge_post',[-11,-44,11,43],{},'''<path d="M-8 39 L-7 -34 L0 -42 L7 -34 L8 39 Z" fill="{shadow}"/><circle cy="-28" r="5" fill="{gold}"/><path d="M-4 -18 L4 -18 M-4 -12 L4 -12 M-4 15 L4 15 M-4 21 L4 21" stroke="{gold}" stroke-width="1.2"/>''')]}
+# Rigs are authored connection templates. Exploration changes proportions, colour and mirrored geometry.
+RIGS={
+'wabbit': [('coat',None,None,1),('boot',0,'leg_l',1),('boot',0,'leg_r',-1),('arm',0,'arm_l',1),('arm',0,'arm_r',-1),('head',0,'head',1),('ear',5,'ear_l',1),('ear',5,'ear_r',-1),('scarf',0,'scarf',1)],
+'lantern':[('lantern_frame',None,None,1),('hook',0,'hook',1),('lantern_glass',0,'glass',1)],
+'mushroom':[('mushroom_stem',None,None,1),('mushroom_cap',0,'cap',1)],
+ 'tree':[('trunk',None,None,1),('crown',0,'crown',1)],
+ 'bridge':[('bridge_deck',None,None,1),('bridge_post',0,'rail_l',1),('bridge_post',0,'rail_r',-1)]}
+ROOTS={'wabbit':(160,177),'lantern':(160,171),'mushroom':(160,147),'tree':(160,155),'bridge':(160,160)}
+# Explicit bounded exploration grid; each family sees every combination before any repeat.
+VARIANTS=list(itertools.product((.86,1.,1.08),(.88,1.,1.12),(0,1,2),(False,True)))
+FALLBACK=['#191410','#483024','#705050','#907050','#b09070','#d0b090','#f2dfb7']
+def palette_for(style,family,variant):
+    category='character' if family=='wabbit' else 'prop' if family=='lantern' else 'world'
+    cohort=style['profiles']['categories'].get(category,style['profiles']['all'])
+    colors=[x['hex'] for x in cohort['palette']]
+    colors=sorted(set(colors or FALLBACK),key=lambda h:(lum(color(h)),h))
+    if len(colors)<4: colors=FALLBACK[:]
+    n=len(colors); v=variant%3
+    return {'ink':colors[0], 'shadow':colors[1], 'cloth':colors[min(n-2,2+v)],'metal':colors[min(n-2,n//2+v-1)],'paper':colors[-1], 'gold': '#e1ba77', 'accent': ['#84454d','#51458b','#47645e'][v]}, {'category':category,'references':cohort['references'],'source':'measured palette plus authored gold/accent roles' if cohort['references'] else 'authored fallback; no references'}
+
+def recipe(family,index,style):
+    scale,detail,v,mirror=VARIANTS[index]
+    pal,source=palette_for(style,family,v); nodes=[]
+    for i,(kind,parent,anchor,flip) in enumerate(RIGS[family]):
+        p=PARTS[kind]; size=scale if parent is None else detail if kind in ('ear','mushroom_cap','crown','scarf','hook') else 1.
+        if parent is None: x,y=ROOTS[family]; sx=size*(-1 if mirror else 1); sy=size
+        else:
+            par=nodes[parent]; ax,ay=PARTS[par['kind']]['anchors'][anchor]; x=par['x']+ax*par['sx']; y=par['y']+ay*par['sy']; sx=par['sx']*size*flip; sy=par['sy']*size
+        nodes.append({'id':i,'kind':kind,'component':digest(p),'parent':parent,'anchor':anchor,'x':round(x,5),'y':round(y,5),'sx':round(sx,5),'sy':round(sy,5)})
+    return {'family':family,'variant':index,'palette':pal,'palette_source':source,'nodes':nodes,'style_archive':style['archive_sha256'],'grammar':GRAMMAR_ID}
+GRAMMAR_ID=digest({'parts':PARTS,'rigs':RIGS,'roots':ROOTS,'variants':VARIANTS})
+
+def check_recipe(r):
+    issues=[]; allbounds=[]; nodes=r['nodes']
+    if len(nodes)!=len(RIGS[r['family']]): issues.append('node count')
+    for i,n in enumerate(nodes):
+        p=PARTS[n['kind']]; a,b,c,d=p['bounds']; xx=[n['x']+a*n['sx'],n['x']+c*n['sx']]; yy=[n['y']+b*n['sy'],n['y']+d*n['sy']]; box=[min(xx),min(yy),max(xx),max(yy)]; allbounds.append(box)
+        if min(box[:2])<3 or max(box[2:])>317: issues.append('canvas envelope:'+str(i))
+        if n['component']!=digest(p): issues.append('component hash:'+str(i))
+        if n['parent'] is not None:
+            par=nodes[n['parent']]; ax,ay=PARTS[par['kind']]['anchors'][n['anchor']]
+            if abs(n['x']-(par['x']+ax*par['sx']))>0.001 or abs(n['y']-(par['y']+ay*par['sy']))>0.001: issues.append('joint:'+str(i))
+    # Local envelopes are conservative design checks, not semantic image recognition.
+    overall=[min(b[0] for b in allbounds),min(b[1] for b in allbounds),max(b[2] for b in allbounds),max(b[3] for b in allbounds)]
+    contrast=round(abs(lum(color(r['palette']['paper']))-lum(color(r['palette']['ink']))),3)
+    if contrast<45: issues.append('ink/paper contrast proxy')
+    return {'pass':not issues,'issues':issues,'bounds':[round(x,3) for x in overall],'connections':len(nodes)-1,'contrast_proxy':contrast,'assessment':'authored envelopes, joints and colour contrast; not aesthetic approval'}
+
+def render(r):
+    # Rear limbs and ears before the overlapping body/head. Anchor list remains in dependency order.
+    order=[1,2,3,4,0,6,7,5,8] if r['family']=='wabbit' else list(range(len(r['nodes'])))
+    out=['<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img">',f'<title>{r["family"]} grammar candidate {r["variant"]}</title>']
+    for i in order:
+        n=r['nodes'][i]; p=PARTS[n['kind']]; body=p['body'].format(**r['palette']); out.append(f'<g id="part{i}" transform="translate({n["x"]} {n["y"]}) scale({n["sx"]} {n["sy"]})" stroke="{r["palette"]["ink"]}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{body}</g>')
+    return ''.join(out)+'</svg>'
+
+def filewrite(path,data):
+    path=pathlib.Path(path); path.parent.mkdir(parents=True,exist_ok=True); fd,tmp=tempfile.mkstemp(dir=path.parent,prefix='.wvf-')
+    try:
+        with os.fdopen(fd,'wb') as f: f.write(data); f.flush(); os.fsync(f.fileno())
+        os.replace(tmp,path)
+    finally:
+        if os.path.exists(tmp): os.unlink(tmp)
+
+class ShapeFoundry:
+    def __init__(self,root='wvf03_data',style_root=None):
+        self.root=pathlib.Path(root); self.path=self.root/'shape_archive.json'
+        if style_root is not None and not (pathlib.Path(style_root)/'wvf_style_memory.json').is_file(): raise ValueError('Style archive does not exist; use a valid WVF 01 folder or omit --style-data for fallback')
+        if self.path.exists():
+            obj=json.loads(self.path.read_text()); self.data=obj['data'];
+            if obj['sha256']!=digest(self.data): raise ValueError('Grammar archive checksum mismatch')
+            self.verify()
+            if style_root is not None and Foundry(style_root).catalogue()['archive_sha256']!=self.data['style']['archive_sha256']: raise ValueError('Style snapshot differs; create a new grammar archive to preserve replay')
+        else:
+            base=Foundry(style_root if style_root is not None else self.root/'style_memory').catalogue()
+            self.data={'schema':GRAMMAR_SCHEMA,'grammar':GRAMMAR_ID,'style':{k:base[k] for k in ('archive_sha256','profiles','style')},'events':[],'recipes':{},'cursor':0}; self.save()
+    def save(self): atomic(self.path,{'sha256':digest(self.data),'data':self.data})
+    def add_event(self,kind,**kw):
+        es=self.data['events']; e={'kind':kind,'seq':len(es),'prev':es[-1]['hash'] if es else None,**kw}; e['hash']=digest(e); es.append(e)
+    def explore(self,n):
+        if not 0<=n<=len(FAMILIES)*len(VARIANTS): raise ValueError('invalid exploration budget')
+        made=[]
+        for _ in range(n):
+            cursor=self.data['cursor']; total=len(FAMILIES)*len(VARIANTS)
+            if cursor>=total: break
+            family=FAMILIES[cursor%len(FAMILIES)]; ix=cursor//len(FAMILIES); r=recipe(family,ix,self.data['style']); key=digest(r); assessment=check_recipe(r); svg=render(r); row={'recipe':r,'assessment':assessment,'svg_sha256':digest(svg.encode()),'state':'candidate' if assessment['pass'] else 'structural_reject','roles':list(ROLES),'parent_recipe':None}
+            if ix: row['parent_recipe']=digest(recipe(family,ix-1,self.data['style']))
+            self.data['recipes'][key]=row; self.data['cursor']+=1; self.add_event('trial',id=key,record=digest(row)); made.append(key)
+        self.save(); return {'new_trials':len(made),'ids':made,**self.status()}
+    def status(self):
+        rows=self.data['recipes']; counts=collections.Counter(r['state'] for r in rows.values()); parts=collections.Counter(n['component'] for r in rows.values() if r['assessment']['pass'] for n in r['recipe']['nodes']); links=sum(r['assessment']['connections'] for r in rows.values() if r['assessment']['pass']);
+        return {'build':GRAMMAR_BUILD,'cursor':self.data['cursor'],'total_alternatives':len(FAMILIES)*len(VARIANTS),'counts':dict(counts),'unique_components':len(parts),'component_instances':sum(parts.values()),'repeated_component_uses':sum(max(0,n-1) for n in parts.values()),'checked_candidate_joints':links,'style_references':self.data['style']['profiles']['all']['references'],'archive':str(self.path)}
+    def review(self,short,state,note):
+        keys=[k for k in self.data['recipes'] if k.startswith(short)];
+        if len(keys)!=1: raise ValueError('Recipe ID must be unique')
+        k=keys[0]; row=self.data['recipes'][k]; old=row['state']; allowed={'candidate':('verified','rejected'),'verified':('published','rejected'),'rejected':('candidate',)}
+        if state not in allowed.get(old,()) or not note.strip(): raise ValueError('Invalid review or empty note')
+        row['state']=state; self.add_event('review',id=k,previous=old,state=state,note=note); self.save(); return {'id':k,'state':state}
+    def verify(self):
+        d=self.data
+        if d['schema']!=GRAMMAR_SCHEMA or d['grammar']!=GRAMMAR_ID: raise ValueError('Grammar identity mismatch')
+        prev=None; states={}; trials=0
+        for i,e in enumerate(d['events']):
+            if e['seq']!=i or e['prev']!=prev or digest({k:v for k,v in e.items() if k!='hash'})!=e['hash']: raise ValueError('Grammar event chain mismatch')
+            prev=e['hash']; key=e['id']; row=d['recipes'][key]
+            if e['kind']=='trial':
+                r=recipe(FAMILIES[trials%len(FAMILIES)],trials//len(FAMILIES),d['style']); a=check_recipe(r); state='candidate' if a['pass'] else 'structural_reject'
+                if key in states or key!=digest(r) or r!=row['recipe'] or a!=row['assessment'] or digest(render(r).encode())!=row['svg_sha256'] or digest(dict(row,state=state))!=e['record']: raise ValueError('Grammar trial replay mismatch')
+                parent=row['parent_recipe']; ix=r['variant']; expected=digest(recipe(r['family'],ix-1,d['style'])) if ix else None
+                if parent!=expected or row['roles']!=list(ROLES): raise ValueError('Grammar provenance mismatch')
+                if parent is not None and parent not in states: raise ValueError('Missing predecessor')
+                states[key]=state; trials+=1
+            elif e['kind']=='review':
+                allowed={'candidate':('verified','rejected'),'verified':('published','rejected'),'rejected':('candidate',)}
+                if states.get(key)!=e['previous'] or e['state'] not in allowed.get(e['previous'],()) or not e['note'].strip(): raise ValueError('Review replay mismatch')
+                states[key]=e['state']
+            else: raise ValueError('Unknown grammar event')
+        if trials!=d['cursor'] or states!={k:r['state'] for k,r in d['recipes'].items()}: raise ValueError('Grammar state mismatch')
+        return {'result':'PASS','trials':trials,'events':len(d['events']),'archive_sha256':digest(d)}
+    def export(self,png=False):
+        self.verify(); out=self.root/'exports'; out.mkdir(parents=True,exist_ok=True); entries=[]; htmlcards=[]
+        if png:
+            try: import cairosvg
+            except ImportError: raise RuntimeError('PNG export optionally requires CairoSVG and native Cairo. SVG needs no dependencies.')
+        for k,row in self.data['recipes'].items():
+            r=row['recipe']; name=f'{r["family"]}_{r["variant"]:02d}_{k[:10]}'; folder='published' if row['state']=='published' else 'candidates'; rel=f'{folder}/{name}.svg'; svg=render(r).encode(); filewrite(out/rel,svg); entry={'id':k,'family':r['family'],'variant':r['variant'],'state':row['state'],'svg':rel,'sha256':digest(svg),'anchors':r['nodes'],'assessment':row['assessment'],'parent_recipe':row['parent_recipe']}
+            if png:
+                raster=cairosvg.svg2png(bytestring=svg); path=f'{folder}/{name}.png'; filewrite(out/path,raster); entry.update(png=path,png_sha256=digest(raster))
+            entries.append(entry)
+            htmlcards.append(f'<article><img src="{rel}" alt="{r["family"]} candidate"><h2>{r["family"].title()} {r["variant"]:02d}</h2><p>{row["state"]} · {len(r["nodes"])} parts · {row["assessment"]["connections"]} joints</p><code>{k[:12]}</code></article>')
+        # Only current explicitly published entries may be consumed by the game.
+        atomic(out/'manifest.json',{'schema':'wabbit.visual.shape-export/1','build':GRAMMAR_BUILD,'archive_sha256':digest(self.data),'entries':entries,'publication_note':'Only state=published is game-approved; old files are retained.'})
+        atomic(out/'components.json',{'grammar':GRAMMAR_ID,'components':{digest(p):p for p in PARTS.values()},'authored':True})
+        atomic(out/'recipes.json',self.data['recipes'])
+        report='''<!doctype html><html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WVF 03 Shape Grammar</title><style>body{margin:auto;max-width:1200px;padding:20px;background:#1c1713;color:#f0d5a8;font:16px Georgia,serif}h1{font-size:clamp(28px,5vw,48px)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}article{border:1px solid #806345;border-radius:10px;background:#30271f;padding:12px}img{width:100%;background:radial-gradient(#b99d79,#6b5440);border-radius:6px}h2{font-size:20px;margin:8px 0}p{line-height:1.5}code{color:#d8aa75}</style><h1>Wabbit Visual Foundry · Shape Grammar</h1><p>Procedural drawing candidates. Authored shape vocabulary, measured reference palettes, replayable geometry. Human approval required before game publication.</p><div class="grid">'''+''.join(htmlcards)+'</div></html>'
+        filewrite(out/'gallery.html',report.encode()); return {'exports':len(entries),'gallery':str(out/'gallery.html'),'manifest':str(out/'manifest.json')}
+
+def grammar_main():
+    if len(sys.argv)>1 and sys.argv[1]=='style':
+        del sys.argv[1]; return STYLE_MAIN()
+    p=argparse.ArgumentParser(description=GRAMMAR_BUILD); p.add_argument('--data',default='wvf03_data'); p.add_argument('--style-data',help='Existing WVF 01 archive folder; used only as a read-only style snapshot'); s=p.add_subparsers(dest='command',required=True)
+    for cmd in ('init','status','verify'): s.add_parser(cmd)
+    a=s.add_parser('explore'); a.add_argument('count',type=int,nargs='?',default=15)
+    a=s.add_parser('export'); a.add_argument('--png',action='store_true')
+    a=s.add_parser('review'); a.add_argument('id'); a.add_argument('state',choices=['candidate','verified','rejected','published']); a.add_argument('--note',required=True)
+    args=p.parse_args(); f=ShapeFoundry(args.data,args.style_data)
+    if args.command=='explore': result=f.explore(args.count)
+    elif args.command=='verify': result=f.verify()
+    elif args.command=='export': result=f.export(args.png)
+    elif args.command=='review': result=f.review(args.id,args.state,args.note)
+    else: result=f.status()
+    print(json.dumps(result,indent=2,ensure_ascii=False)); return 0
+if __name__=='__main__':
+    try: raise SystemExit(grammar_main())
+    except (ValueError,RuntimeError,OSError,KeyError,zipfile.BadZipFile) as exc: raise SystemExit('WVF: '+str(exc))

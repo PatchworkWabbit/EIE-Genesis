@@ -1,0 +1,6 @@
+----------------------------------------------------------------------
+Ran 21 tests in 0.840s
+
+OK
+PASS HTTP: launcher create, machine assembly and recall, catalogue, connected Studio launch/sync/select/cast, assets, restart, separate offline Studio launch.
+PASS JavaScript syntax (not visual browser test)
