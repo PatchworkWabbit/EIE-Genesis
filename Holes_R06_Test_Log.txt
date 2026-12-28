@@ -1,0 +1,9 @@
+ordinary wave 1 | 1836 terms | 1236 Holes | 204 wabbits | 20 slots | 19253 pending offers | 48 failed/deferred trials
+verify (True, 1236)
+frame witness 10
+alias equality, native frame trace, Hole output: PASS
+routing, listings, coordinates: PASS
+invalid reference rejection: PASS
+typed LLM tools and frame filter: PASS
+independent save/reload/verify: PASS
+elapsed 4.98

@@ -1,0 +1,33 @@
+EIE45 SIP NATIVE FRAME — VERIFICATION LOG
+Source SHA256: 9892c006ee909f6c7154407cdc6fa8638dc46c6d246955b2837c22ff45d4f65f
+
+Fresh standalone exploration:
+EIE + LLM > wave 1 | 1836 terms | 1236 paths | 204 wabbits | 20 slots | 19253 pending offers | 48 failed/deferred trials
+wave 2 | 3802 terms | 2757 paths | 418 wabbits | 72 slots | 39756 pending offers | 168 failed/deferred trials
+wave 3 | 6020 terms | 4679 paths | 630 wabbits | 151 slots | 62934 pending offers | 275 failed/deferred trials
+EIE + LLM > Native SIP | W0: S=0 | I=3 | P=0 | effective=3 | rays=() | completed P laps: 3 | P increment: P[1/4] | shared P-bearing terms: 38
+wave 2 term T31 P[1/2] proofs ('P1246', 'P1247', 'P1248', 'P1249', 'P1250', 'P1251', 'P1252', 'P1253') closed True S=0 | I=1/2 | P=0 | effective=1/2 | rays=()
+wave 3 term T1846 P[1/4] proofs ('P2768', 'P2769', 'P2770', 'P2771', 'P2772', 'P2773', 'P2774', 'P2775', 'P2776', 'P2777', 'P2778', 'P2779', 'P2780', 'P2781', 'P2782', 'P2783') closed True S=0 | I=11/4 | P=0 | effective=11/4 | rays=()
+split witnesses [('P', 'P17', 'P[1/2]'), ('P[1/2]', 'P1257', 'P[1/4]')]
+EIE + LLM > (True, 4679)
+
+Independent verification and controlled parity tests:
+Forge R05 parity, native inverse and SIP encoding: 363 /363
+Fractional and negative replay: 5/5
+Distinct complete-state identity: PASS
+Journal replay: 3 (True, 4679) ae2fc617
+Wave3 paths: 4679 P-bearing: 94 mixed SIP: 42 W0 laps: 3 Z0 registered: 4679 shared P terms: 38
+W0 P proof positions unchanged; descendant mix: [(16, 'sip.0'), (233, '-2'), (330, 'z16'), (1188, 'nx.3.0'), (1256, 'sip.1'), (1310, 'b1310')]
+Exact coordinate filter matches: 14
+Altered frame proof rejected: PASS
+Corrupt journal rejected, original preserved: PASS
+
+Fourth wave and native coordinate commands:
+Trace matches: 14 | page 0 | 24 per page
+EIE + LLM > P16 Wsip.0 P I[1/2] S
+EIE + LLM > Controlled replay; no ordinary proof publication: P S
+EIE + LLM > wave 4 | 8562 terms | 7033 paths | 851 wabbits | 579 slots | 89542 pending offers | 399 failed/deferred trials
+EIE + LLM > (True, 7033)
+
+Wave4 internal verification output observed; command session hit a timeout after the prompt. Wave4 reload not verified.
+Android and connected Seed adapters not tested. EIE44 source left unchanged.

@@ -1,0 +1,177 @@
+test_01_shared_native_and_specialists (__main__.Tests.test_01_shared_native_and_specialists) ... ORDINARY RECIPROCAL {"new": 71, "recipes": 3, "physics_recipes": 0, "applications": 71, "by_domain": {"geometry": {"sources": 32, "hits": 300}, "dialogue": {"sources": 32, "hits": 0}, "construction": {"sources": 1, "hits": 0}, "animation": {"sources": 6, "hits": 56}}, "native_shared_spans": 36, "classification": "shared adapter applications; not automatic native scheduler pruning", "lookups": 677, "hits": 392, "native_K_searches": 0, "native_R_calls": 392}
+ok
+test_02_physics (__main__.Tests.test_02_physics) ... PHYSICS NATIVE + LABELLED TOY CONTROLS {"new": 9, "questions": 3, "experiments": 12, "pending": 0, "models": {"orbit": 8, "wave": 2, "particles": 2}, "closed_native_routes": 5, "motifs": 4}
+ok
+test_03_physics_feedback (__main__.Tests.test_03_physics_feedback) ... PHYSICS FEEDBACK + RECIPROCAL {"new": 71, "recipes": 4, "physics_recipes": 4, "applications": 142, "by_domain": {"geometry": {"sources": 64, "hits": 600}, "dialogue": {"sources": 64, "hits": 0}, "construction": {"sources": 2, "hits": 0}, "animation": {"sources": 12, "hits": 112}}, "native_shared_spans": 72, "classification": "shared adapter applications; not automatic native scheduler pruning", "lookups": 678, "hits": 393, "native_K_searches": 0, "native_R_calls": 393}
+
+--- Resumed verification on persisted fixture after process timeout ---
+Resuming interrupted test on persisted fixture; no new results claimed before checks.
+test_03 continued: verified all 142 receipts and unchanged native journals: PASS
+test_04_tamper (test_curiosity_R04.Tests.test_04_tamper) ... ok
+test_05_permission (test_curiosity_R04.Tests.test_05_permission) ... ok
+test_06_cycle (test_curiosity_R04.Tests.test_06_cycle) ... CYCLE {"physics": {"new": 2, "questions": 5, "experiments": 15, "pending": 0, "models": {"orbit": 11, "wave": 2, "particles": 2}, "closed_native_routes": 5, "motifs": 4}, "dreaming": {"new": 0, "schema": "dreaming/1", "snapshot": {"core": "df2b9791f4d7a9e4a38738eed9a27165c1506ddae6874566ae4135053923a0ea", "sha": "931e934713acf708cf25c0a21811396a5f1b50ff9e6a55e7023cc51a88336396", "bytes": 54, "wave": 1}, "processed": 71, "pending": 0, "domains": {"geometry": 32, "dialogue": 32, "construction": 1, "animation": 6}, "window_trials": 679, "motifs": 4, "cross_domain_motifs": 3, "classification": "structural applications only; shared domain labels do not prove independent discovery or meaning"}, "reciprocal": {"new": 0, "recipes": 4, "physics_recipes": 4, "applications": 142, "by_domain": {"geometry": {"sources": 64, "hits": 600}, "dialogue": {"sources": 64, "hits": 0}, "construction": {"sources": 2, "hits": 0}, "animation": {"sources": 12, "hits": 112}}, "native_shared_spans": 72, "classification": "shared adapter applications; not automatic native scheduler pruning", "lookups": 0, "hits": 0, "native_K_searches": 0, "native_R_calls": 0}, "note": "Each stage has its own new-work budget; full archive verification is additional."}
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 19.738s
+
+OK
+
+--- Final input-validation and console smoke checks ---
+Invalid model configuration rejected before archive write; list IDs accessible: PASS
+Post-change physics verification (15) and reusable symbolic application: PASS
+{
+  "jobs": [
+    {
+      "id": "083ee893a4587d5905b046019ed501d589399bf2fc369716cec04c75d5c19e83",
+      "question": "Which witnessed routes close in full state and admit exact inverse replay?",
+      "model": "orbit",
+      "trials": 8,
+      "completed": 8
+    },
+    {
+      "id": "69ca3d2a432510de1750ba7b0742001ffd927c4c63f2d94d1b592eb9bc3b7d39",
+      "question": "How do starting states affect the recurrence of an authored binary lattice?",
+      "model": "wave",
+      "trials": 2,
+      "completed": 2
+    },
+    {
+      "id": "bab919999fc8db2c6a9a6589e9e5308fa09e918f90f2d5a32c3ac7f18650d688",
+      "question": "How does initial separation affect collisions under a supplied periodic lattice rule?",
+      "model": "particles",
+      "trials": 2,
+      "completed": 2
+    },
+    {
+      "id": "12f0a6b2722dc8c7ab89aec1a447ac082c098d3f348c550e3ee279a41698d17a",
+      "question": "Which witnessed routes close in full state and admit exact inverse replay?",
+      "model": "orbit",
+      "trials": 1,
+      "completed": 1
+    },
+    {
+      "id": "f90f1f4a08680a67c0526038199dfc25ae4ae6c37ac11284393b9925e2505799",
+      "question": "Which witnessed routes close in full state and admit exact inverse replay?",
+      "model": "orbit",
+      "trials": 2,
+      "completed": 2
+    }
+  ],
+  "recent_experiments": [
+    {
+      "id": "21735c3a7b3818c74e610149b3b08e68b304452e1704892e7246f44842864fe0",
+      "model": "orbit",
+      "worker": "Physicist",
+      "motifs": 3
+    },
+    {
+      "id": "07190911a64fc25cb216349531b7e424c0b3724e65a25a95162d617bc0a2a532",
+      "model": "wave",
+      "worker": "Physicist",
+      "motifs": 1
+    },
+    {
+      "id": "e27d3b465aa5304e3fc981d4306dc4befb16639b1f9c9930fe5a261d43312efd",
+      "model": "particles",
+      "worker": "Physicist",
+      "motifs": 0
+    },
+    {
+      "id": "619379c16701ec6f40d129662fab54fd0ef6d9b6d07837140dd4dd6b98d35e8b",
+      "model": "orbit",
+      "worker": "Cartographer",
+      "motifs": 3
+    },
+    {
+      "id": "9e0f00f7a39b4ddd7eea5836e56c677e7bfe7ae77079e22a6f449f9c8a1e198c",
+      "model": "wave",
+      "worker": "Cartographer",
+      "motifs": 0
+    },
+    {
+      "id": "f7dbe975b4bbafbff78fae6a1ee3ac5723fc7d6f298b29d8582e405aacfd5d87",
+      "model": "particles",
+      "worker": "Cartographer",
+      "motifs": 0
+    },
+    {
+      "id": "b108b1c5d354f9edd447c1fb6002747f0fe864362c6db529d86316da4ea9ec1f",
+      "model": "orbit",
+      "worker": "Observer",
+      "motifs": 3
+    },
+    {
+      "id": "866dff1035e8192526ebb40932d6ddecbc900ea5b38f7867d98ab9e692c4bcd9",
+      "model": "orbit",
+      "worker": "Recall",
+      "motifs": 3
+    },
+    {
+      "id": "0cceec58b3c19a4b89af6b56d2ba4c764d7878fa45a7a3e7a1a0c448427991d2",
+      "model": "orbit",
+      "worker": "Physicist",
+      "motifs": 3
+    },
+    {
+      "id": "fd7d575512cacefe2b0df82b472abc0714015c02d79f08d377cc63e012608f76",
+      "model": "orbit",
+      "worker": "Cartographer",
+      "motifs": 3
+    },
+    {
+      "id": "a4296d49d71e7f528e73d302a34f88af8af2749317b92bce57a0fa42192746c5",
+      "model": "orbit",
+      "worker": "Observer",
+      "motifs": 2
+    },
+    {
+      "id": "487e5efc8e2555ee680d63ecb0b83a254cd5ee8543cc56c9b9cf9d0057c2be23",
+      "model": "orbit",
+      "worker": "Recall",
+      "motifs": 3
+    },
+    {
+      "id": "01c64305b93323b280d98e2bdcac3183e0d550370b91703aaff1ff4dc0f5fa58",
+      "model": "orbit",
+      "worker": "Physicist",
+      "motifs": 3
+    },
+    {
+      "id": "75a28576958fd2a81b9fa1162d93f8c57bcfc9c3fb9acee5b51b9834464b7cb9",
+      "model": "orbit",
+      "worker": "Physicist",
+      "motifs": 3
+    },
+    {
+      "id": "8e603e67b2f55c7eebc1b9a35b174356df3b1be7c0dae337873cd5977b5a34df",
+      "model": "orbit",
+      "worker": "Cartographer",
+      "motifs": 3
+    }
+  ]
+}
+{
+  "motif": "784199995df50ff30f8b9cff0d3dc70ede3834448ec5813e9ceaa611a5f5e174",
+  "output": [
+    "sample0",
+    "sample1",
+    "sample0",
+    "sample1",
+    "sample0",
+    "sample1",
+    "sample0",
+    "sample1"
+  ],
+  "bindings": [
+    "sample0",
+    "sample1"
+  ],
+  "native_R": {
+    "id": 170,
+    "hash": "443b56a75ad5d96439ad45cab3b5c1fd531985c5c68620a37decc8febfd755c2"
+  },
+  "K_searches": 0,
+  "native_proof": false
+}
+New console commands: PASS

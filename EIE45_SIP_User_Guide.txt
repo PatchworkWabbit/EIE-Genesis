@@ -1,0 +1,65 @@
+EIE GENESIS CORE v0.45.0 — SIP NATIVE FRAME
+Designer: PatchworkWabbit | Stage45
+
+INSTALLATION
+Copy EIE45_SIP_Core.py into a NEW folder on your phone. It is a complete
+standalone source, not a patch. No earlier script or journal is required.
+In Termux, cd to that folder and run:
+  termux-wake-lock
+  python -u EIE45_SIP_Core.py 2>&1 | tee eie45_$(date +%y%m%d_%H%M%S).txt
+
+The new default archive is eie_genesis_core_v0_45_sip.journal.
+Keep EIE44 and its explore.journal unchanged. Stage45 does not migrate
+Stage44 proof IDs or journals; they remain independently readable in EIE44.
+Do not pass a Stage44 journal to Stage45. Do not rename the source after
+creating an archive if editing its contents; source observation is part of
+its deterministic state. No API key is needed for direct native commands.
+
+ENTER THESE AT THE EIE + LLM PROMPT
+  >> run 1                 First ordinary exploration wave
+  >> sip help              New SIP command help
+  >> sip status            W0 state and P increment
+  >> sip spinner           W0 P laps and splitter proofs
+  >> sip programs          P-bearing movement proofs (24 per page)
+  >> sip programs 1        Next page
+  >> sip path P16          Exact trace of a proof (example from fresh test)
+  >> sip wabbit 0          W0 full current S/I/P state
+  >> sip wabbit sip.0      First scheduled SIP descendant
+  >> sip coords            All witnessed movement trace states, page 0
+  >> sip coords 0 0 1      Position 0, heading I=0, frame P=1
+  >> sip coords i * *      Position i, any heading and frame
+  >> sip coords * * 1/2    Any position/heading, local frame P=1/2
+  >> sip coords * 1/2 2 1  Heading I=1/2, frame P=2, second page
+  >> sip run P S           Controlled from-origin replay, no proof publication
+  >> sip run P[1/2] I S    Controlled fractional replay
+  >> debug verify          Full internal verification
+  >> save                  Save current archive
+  exit                     Close and save
+
+COORDINATES
+S is formal position (sum of witnessed rays). I is heading. P is the
+independent local frame angle. S steps along the effective heading I+P,
+wrapped around the four-quarter-turn period. A frame of zero retains the
+historical two-field state representation; nonzero P adds a third field.
+I and P are distinct even when their effective directions agree. Full-state
+proof and path compression keys retain the frame. Quarter-turn units:
+1 = 90 degrees, 1/2 = 45 degrees, 1/4 = 22.5 degrees. Formal non-cardinal
+rays are not converted into Euclidean x/y lengths. P adds an orientation
+coordinate, not an independently demonstrated third spatial axis.
+The old P proof prefix and P execute-path workspace opcode are unchanged.
+
+NATIVE LEARNING
+W0 observes complete P laps in the same proof registry, refines P using
+an earned two-count and native split/remerge checks, and passes observed
+frame states to descendants. The host schedules ordered S/I/P combinations;
+no resulting coordinates are supplied. Native ordinary scheduling can
+reuse these shared program terms. Complete W0 P laps are currently capped
+at 16 steps; finer fractions can still be constructed via ordinary splits.
+The legacy binary recipe view now also uses code 2 for P (0=I, 1=S).
+
+LIMITS
+Four ordinary waves verified on desktop. Three-wave journal replay matched
+its saved state hash. Wave 4 verification passed; its reload was not tested.
+Not yet tested on Android, against the actual Wave11 archive, or through a
+live paid LLM. Existing Seed v0.6 connectors still target EIE44 and need
+separate compatibility upgrades before consuming EIE45 journals.

@@ -1,0 +1,103 @@
+Seed v0.8 Command Centre R07 | ACTIVE MODE: HOLES
+
+EXPLORATION AND SESSION (local)
+  >> run [N]             # N new waves; default 1
+  >> run FIRST LAST      # inclusive range; FIRST must be next wave
+  >> status | bootstrap | z0 | version | --version | save | clear | exit
+  >> pending | discovered | recent N
+  >> debug help | debug verify | debug state | debug pending | debug clear
+WABBIT IDENTITIES AND OBSERVATION
+  >> wabbit | wabbit ID | wabbit ID full | wabbit ID math
+  >> wabbit ID paths | wabbit ID roles | wabbit-index
+  >> wabbit 1 source | watch | report | snapshot | candidate
+  >> vision report | feedback | ranges | wabbit ID | reuse
+  >> dragon report | source | watch | candidate | snapshot
+  (Repeat the family prefix for each alternative; candidate/snapshot write files.)
+ARCHIVES, MATH AND RECIPES
+  >> math [VALUE or EXPRESSION] | math operands VALUE | math result VALUE
+  >> find EXPRESSION | expressions EXPRESSION | lookup VALUE
+  >> NUMBER | FIRST LAST (integer lookup range) | EXPRESSION
+  >> ask EXPRESSION | ask value FRACTION | requests
+  (ask can submit a controlled inquiry; some complex expressions are lookups.)
+  >> value VALUE [all] | coordinate VALUE [all] | role VALUE [all]
+  >> i [all] | -i [all] | role-report | term TNUMBER | recipe TEXT
+  >> index [all] | complex-index | symbolic-index | roles-index
+  >> calculus-index | recipe-index | wabbit-index | nexus-index | coverage
+  >> next | previous | operands | operations | slots [ID]
+  >> symbolic [ID] | counter-chain [N] | spinner | returns | return-check ID
+  >> entropy | coordinates | symbols | relationships | rates | peers | groups
+  >> curiosity | feedback | learned | sectors | shapes | shortcuts
+  >> rabbitholes [COORDINATE] | recovery [NUMERIC_ID]
+GAME, RESEARCH AND REPORTING (local unless marked API)
+  /game tutorial | /game start | /game choices | /game status
+  /game choose N | /game queue OP ID [ID] | /game wave | /game llm (API)
+  /research help | /research status | /research objective NAME on/off
+  /research home ACTOR | /research goto ACTOR T/H | /research auto ACTOR on/off
+  /research cancel ACTOR | /research package ACTOR T | /research compose ACTOR OP T [T]
+  /research expand TPACK or TBASE TCOUNT | /research resume JOB
+  /report help | /report KIND [all|WAVE] [OFFSET] [save|export]
+    KIND: adventure, conversation, research, technical, companion
+LLM AND LOCAL RESEARCH WORKSPACE
+  /help | /help all | /read | /lab | /quit | /exit | llm chat
+  /key | /keyfile | /keyclear | /keystatus | /model [NAME]
+  /models (API) | /test (API) | /ask QUESTION (API, read-only)
+  llm lab QUESTION (API, bounded research) | /review (API) | /retry (API, read-only)
+  /trace | /receipt | /reset | /history [OFFSET]
+  /project [GOAL] | /projects | /use ID | /workspace [OFFSET] | /note TEXT
+  /think [QUESTION] (API) | /collab [QUESTION] (API)
+  /sources | /context | /github list | /github sync REPO (network)
+  /threads import PATH | /threads search TEXT
+  Normal conversation may call the API; never paste a credential into chat.
+
+ADVANCED CORE RESEARCH (slash prefix; repeat family prefix for each alternative)
+  /continuity help
+  /continuity status | budget NAME N | compress on/off | move ACTOR T | build ACTOR T OP:REF[:REF] ... | rerun ACTOR JOB T | handoff ACTOR HOME/H/T | assist TICKET | resume/cancel move/build/assist JOB. REF=$ (previous stage), T123 (published term), J0 (completed job result). Advance waves. /research retains home/goto/auto/objective/expand commands.
+  /tangent help
+  /tangent status | auto on/off | mark MOVEMENT_JOB | claim SIGNPOST ACTOR. Mark pauses an unfinished movement. Claim requires exact checkpoint and heading; navigate there first. Automatic retries require changed relevant evidence and an eligible native actor already there. Advance waves. /continuity handoff still supports newborn relief.
+  /radar help
+  /radar status | auto on/off | budget N | scan REQUESTER ACTOR TDIAMETER [W0_LAP_INDEX] | frame REQUESTER ACTOR TARITY | frameplan REQUESTER ACTOR TARITY F:0:2 S:TID FI:0:2 | rescue REQUESTER ACTOR SIGNPOST | pause SCAN | resume SCAN. Frame F is a supplied quarter-turn of labelled basis slots; it does not establish physical dimensionality. Earned native terms only. | balance on/off | lane topology/tickets/boundary/intersection/frame_recall/frontier N | frameuse REQUESTER ACTOR TFRAME
+  /compose help
+  /compose status | help | auto on/off | budget N | recipe OP:REF... | build ACTOR TINPUT OP:REF... | run ACTOR TINPUT TRECIPE | compare ACTOR TINPUT TRECIPE TRECIPE | resume JOB | family TASKINDEX TASKINDEX ... | inspect TID. Refs: $ previous, @ input, Jn earlier local stage, Tn existing term. Native C X M K E R P, supplied F basis turn, W workspace turn, GET SET, CALL. Use CALL:$:Trecipe for nested recipes. All indexes zero based.
+  /recall help
+  recall status | inspect TID-or-value [page] | use ACTOR TID-or-value | rotate JOB | auto on/off | budget N
+  /evolution help
+  evolution status | primes | auto on/off | budget N | propose JOB | use WABBIT RELEASE | sources | export VERSION
+
+NATIVE SIP AND HOLES (EIE45.1)
+  >> H16 | hole H16 | path H16 | path P16 (legacy alias in SAME archive)
+  >> holes [PAGE] | binary H16 | slices [H16] | chain [H16] | associations [H16]
+  >> sip help | sip status | sip spinner | sip programs [PAGE]
+  >> sip hole H16 | sip path H16 | sip wabbit ID | sip verify
+  >> sip coords [POSITION|*] [I|*] [P|*] [PAGE]
+  >> sip coords 0 * 1/2   # origin, any heading, half-frame
+  >> sip coords * * * 1   # second page; 24 trace rows per page
+  >> sip run P[1/2] I S  # controlled replay; no ordinary proof publication
+  S=step, I=heading turn, P=frame turn; H=archived witness, T=term.
+  Turns are quarter-turn units. IDs are archive-specific. P inside SIP is not H.
+
+CONNECTED WORKSHOP DIRECTORY (NOT ACTIVE in this session)
+  Start a separate session: python Wabbit_Command_Centre_R07.py --mode forge --archive explore.journal
+
+LEGACY EIE44 AND CONNECTED WORKSHOPS (Forge R05 mode only)
+  >> path P16 | binary P16 | slices [P16] | chain [P16] | associations [P16]
+  Native EIE44 uses S/I. P frame rotation belongs to the independent guided Forge.
+  /workshops help | /workshops list | /workshops status | /workshops inspect KEY
+  /workshops route PNUMBER | /workshops handoff | /workshops publish [N]
+  /workshops advance [N] | /workshops research [N] | /workshops allow | /workshops deny
+  /dream help | /dream status | /dream run [N] | /dream verify | /dream inspect ID
+  /physics help | /physics status | /physics list | /physics discover [N]
+  /physics demo | /physics run [N] | /physics verify | /physics inspect ID
+  /physics ask MODEL "question" 'JSON trial list'
+  /shared help | /shared status | /shared run [N] | /shared verify
+  /shared path PNUMBER | /shared apply JSON | /cycle [N]
+  /guided help | /guided status | /guided run [N] | /guided submit SIP
+  /guided program 'JSON AST' | /guided inspect ID | /guided import PNUMBER
+  /guided physics [N] | /guided bind SIP | /guided share | /guided shared [N]
+  /guided sharedverify | /guided path PNUMBER | /guided verify
+  Handoff first for imported-archive work. Workshop writes by LLM require allow + lab.
+  Local commands may modify their own saves. Native and guided evidence stay separate.
+
+  Do NOT pass a 45.1 journal to Forge. EIE45.1 specialist migration is pending.
+
+[] optional; | alternatives; uppercase parameters are placeholders. No API used to print help.
+

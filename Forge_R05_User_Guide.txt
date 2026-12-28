@@ -1,0 +1,44 @@
+WABBIT QUEST — SEED v0.6 / FORGE R05
+Designer: PatchworkWabbit
+Two independently initialized EIE execution contexts; previous sources unchanged.
+
+Start in a newly extracted folder. Keep your Wave 11 archive backed up. No API key needed for local commands.
+
+STANDALONE GUIDED CORE (no free explorer journal required):
+  python -u Wabbit_Guided_Core_R05.py --data forge_data status
+  python -u Wabbit_Guided_Core_R05.py --data forge_data run 8
+  python -u Wabbit_Guided_Core_R05.py --data forge_data submit 'S[1/2] P I[-1/2] S P[-1]'
+  python -u Wabbit_Guided_Core_R05.py --data forge_data verify
+
+CONNECTED CONSOLE (use a COPY of your saved native journal):
+  python -u Wabbit_Forge_Connect_R05.py --archive explore.journal
+  /guided status
+  /guided run 8
+  /guided submit SIP SIP SIP
+  /guided inspect ID
+  /guided verify
+  /workshops handoff
+  /guided import P55
+  /guided share
+  /guided shared
+  /guided bind IPS IPS IPS
+  /guided path P55
+  /guided shared 8
+  /guided sharedverify
+  /physics discover 1
+  /physics run 1
+  /guided physics 1
+
+P55 is an example from the fresh Wave 1 tests; use your own compatible proof ID. Shared bind succeeds only if the supplied sequence matches a verified motif. Shared bridge needs an imported archive with earned group K/E/R. No handoff needed for local guided construction.
+
+PROGRAM LANGUAGE: actions (list of exact typed action/amount pairs), ref (full prior recipe ID), concat (list of AST nodes), repeat ([count, node]), inverse (node). Use /guided program followed by single-quoted JSON. For example, after inspecting a recipe, replace FULL_ID with its actual 64-digit ID:
+  /guided program '{"concat":[{"ref":"FULL_ID"},{"inverse":{"ref":"FULL_ID"}}]}'
+Programmatic API: from Wabbit_Guided_Core_R05 import Guided, literal
+  w=Guided('connected_data')
+  a=w.submit('engineer','Test a frame',literal('SIP'))
+  b=w.submit('physicist','Round trip',{'concat':[{'ref':a['id']},{'inverse':{'ref':a['id']}}]})
+  print(w.verify())
+
+S = native unit step. I = native heading turn. P = game-side frame rotation (not a new EIE44 native primitive). The guided adapter lowers P to an effective native I and tracks the local frame separately. Fractional/negative arguments use existing formal rays and unary quantities; no noncardinal Euclidean projection inferred. The blank guided program registry has no preloaded custom programs, but the native kernel includes its usual structural bootstrap. Its native instance remains Wave 0: it executes directed programs and stores separate receipts, not native wave proofs. It never rewrites Python source or invokes the ordinary free-explorer scheduler. Recipes are visible to all guided authors. The four rotating guide strategies are authored, sequential policies; actual Physicist orbit records can also feed the guided core via /guided physics. Existing Dreaming and Physics motifs can be used via /guided bind. Guided motifs are reverified using the imported free core's earned K/E/R and can feed explicit native/shared adapters via /guided share, /guided path and /guided shared. These are not automatic free scheduler changes. No unrestricted self-modification, external code execution, parallel agents, or continuous background operation. LLM tools require /lab and /workshops allow; one authorized action per message. Live API and Android not tested.
+
+Limits: 512 expanded actions per program, 256 directed records per archive, 1..16 guide decisions per pass, 1..4 actual physics proposals per pass, bounded typed AST, numerator/denominator caps for action arguments. Inverse extra test is skipped above 256 actions; primary replay always required. Verification and motif scans may grow costly. All changes saved under guided/ and forge/ plus append-only Nexus events in the chosen data folder; single writer recommended. Original native journals not changed by guided tools. Keep copies of all journals and data folders. Legacy console may save its own active free journal normally. Existing older launchers unchanged; use Forge launcher for new functions. Native proof classifications remain distinct from directed receipts and from empirical physical claims.

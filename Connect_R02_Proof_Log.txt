@@ -1,0 +1,39 @@
+wave 2 | 3653 terms | 2662 paths | 385 wabbits | 31 slots | 38183 pending offers | 147 failed/deferred trials
+VERIFY (True, 2662)
+PROOF 1349
+P1349 wave 2 wabbit g2 | symbolic P I[1/2] S I[1/2] S I[1/2] S -> I[1/2] S I[1/2] S I[1/2] S
+start: 0 (heading 1 I) end: -:1 ray[3/2 I]:1 ray[5/2 I]:1 (heading 5/2 I) slots: (2, 769) | references: (256,)
+Coordinate: -1+1@3/2I+1@5/2I | heading 5/2 | expanded: I[1/2] S I[1/2] S I[1/2] S | executed: I[1/2] S I[1/2] S I[1/2] S | action slots 6 -> 6
+  0 0 (heading 1 I)
+  1 0 (heading 3/2 I)
+  2 ray[3/2 I]:1 (heading 3/2 I)
+  3 ray[3/2 I]:1 (heading 2 I)
+  4 -:1 ray[3/2 I]:1 (heading 2 I)
+  5 -:1 ray[3/2 I]:1 (heading 5/2 I)
+  6 -:1 ray[3/2 I]:1 ray[5/2 I]:1 (heading 5/2 I)
+APPLICATION {"proof": 1349, "wave": 2, "owner": "g2", "application": {"type": "route", "proof": 1349, "proof_hash": "aaf5bcda127b447acd89f42f87e86161e7021275ca97865d23dc98a2dab787ef", "program": ["program", [["I", ["q", "1", "11", false]], ["S", ["q", "1", "1", false]], ["I", ["q", "1", "11", false]], ["S", ["q", "1", "1", false]], ["I", ["q", "1", "11", false]], ["S", ["q", "1", "1", false]]]], "start": [[], ["q", "1", "1", false]], "end": [[[["q", "11", "1", false], ["q", "1", "1", false]], [["q", "111", "11", false], ["q", "1", "1", false]], [["q", "11111", "11", false], ["q", "1", "1", false]]], ["q", "11111", "11", false]], "trace": [[[], ["q", "1", "1", false]], [[], ["q", "111", "11", false]], [[[["q", "111", "11", false], ["q", "1", "1", false]]], ["q", "111", "11", false]], [[[["q", "111", "11", false], ["q", "1", "1", false]]], ["q", "11", "1", false]], [[[["q", "11", "1", false], ["q", "1", "1", false]], [["q", "111", "11", false], ["q", "1", "1", false]]], ["q", "11", "1", false]], [[[["q", "11", "1", false], ["q", "1", "1", false]], [["q", "111", "11", false], ["q", "1", "1", false]]], ["q", "11111", "11", false]], [[[["q", "11", "1", false], ["q", "1", "1", false]], [["q", "111", "11", false], ["q", "1", "1", false]], [["q", "11111", "11", false], ["q", "1", "1", false]]], ["q", "11111", "11", false]]], "executed": ["program", [["I", ["q", "1", "11", false]], ["S", ["q", "1", "1", false]], ["I", ["q", "1", "11", false]], ["S", ["q", "1", "1", false]], ["I", ["q", "1", "11", false]], ["S", ["q", "1", "1", false]]]], "substitution_count": 0, "raw_actions": 6, "executed_actions": 6, "geometry": {"status": "deferred_noncardinal", "points": [["0", "0"], ["0", "0"], null, null, null, null, null], "svg_sha256": null}, "animation": {"status": "mapped", "phases": ["turn", "step", "turn", "step", "turn", "step"], "durations": "authored game durations; exact native states retained", "recipe": "e3263e45d5802bbe98e5a99446a0dca8914dbd8e831c576854a646dfca297de9"}, "classification": "native replay / authored presentation adapters"}, "svg_available": false, "classification": "native replay and authored application interpretation"}
+PROOF 1365
+P1365 wave 2 wabbit 12 | symbolic P I S I S I S I S S[-1] I[-1] S[-1] I[-1] S[-1] I[-1] S[-1] I[-1] -> I S I S I S I S S[-1] I[-1] S[-1] I[-1] S[-1] I[-1] S[-1] I[-1]
+start: 0 (heading 1 I) end: 0 (heading 1 I) slots: (2, 769) | references: (87,)
+Coordinate: 0i | heading 1 | expanded: I S I S I S I S S[-1] I[-1] S[-1] I[-1] S[-1] I[-1] S[-1] I[-1] | executed: S[-1] I[-1] S[-1] I[-1] S[-1] I[-1] S[-1] I[-1] | action slots 16 -> 8
+  slots 0 8 original span P1327 substituted from P66 empty path
+  0 0 (heading 1 I)
+  1 0 (heading 2 I)
+  2 -:1 (heading 2 I)
+  3 -:1 (heading 3 I)
+  4 -:1 -i:1 (heading 3 I)
+  5 -:1 -i:1 (heading 0 I)
+  6 -i:1 (heading 0 I)
+  7 -i:1 (heading 1 I)
+  8 0 (heading 1 I)
+  9 -i:1 (heading 1 I)
+  10 -i:1 (heading 0 I)
+  11 -:1 -i:1 (heading 0 I)
+  12 -:1 -i:1 (heading 3 I)
+  13 -:1 (heading 3 I)
+  14 -:1 (heading 2 I)
+  15 0 (heading 2 I)
+  16 0 (heading 1 I)
+o*
+oo
+APPLICATION {"proof": 1365, "wave": 2, "owner": "12", "application": {"type": "route", "proof": 1365, "proof_hash": "2405f59591e3c29d79eed0e46742ce2d6e7c9d3d0047178325b28e8bc236afab", "program": ["program", [["I", ["q", "1", "1", false]], ["S", ["q", "1", "1", false]], ["I", ["q", "1", "1", false]], ["S", ["q", "1", "1", false]], ["I", ["q", "1", "1", false]], ["S", ["q", "1", "1", false]], ["I", ["q", "1", "1", false]], ["S", ["q", "1", "1", false]], ["S", ["q", "1", "1", true]], ["I", ["q", "1", "1", true]], ["S", ["q", "1", "1", true]], ["I", ["q", "1", "1", true]], ["S", ["q", "1", "1", true]], ["I", ["q", "1", "1", true]], ["S", ["q", "1", "1", true]], ["I", ["q", "1", "1", true]]]], "start": [[], ["q", "1", "1", false]], "end": [[], ["q", "1", "1", false]], "trace": [[[], ["q", "1", "1", false]], [[], ["q", "11", "1", false]], [[[["q", "11", "1", false], ["q", "1", "1", false]]], ["q", "11", "1", false]], [[[["q", "11", "1", false], ["q", "1", "1", false]]], ["q", "111", "1", false]], [[[["q", "11", "1", false], ["q", "1", "1", false]], [["q", "111", "1", false], ["q", "1", "1", false]]], ["q", "111", "1", false]], [[[["q", "11", "1", false], ["q", "1", "1", false]], [["q", "111", "1", false], ["q", "1", "1", false]]], ["q", "", "1", false]], [[[["q", "111", "1", false], ["q", "1", "1", false]]], ["q", "", "1", false]], [[[["q", "111", "1", false], ["q", "1", "1", false]]], ["q", "1", "1", false]], [[], ["q", "1", "1", false]], [[[["q", "111", "1", false], ["q", "1", "1", false]]], ["q", "1", "1", false]], [[[["q", "111", "1", false], ["q", "1", "1", false]]], ["q", "", "1", false]], [[[["q", "11", "1", false], ["q", "1", "1", false]], [["q", "111", "1", false], ["q", "1", "1", false]]], ["q", "", "1", false]], [[[["q", "11", "1", false], ["q", "1", "1", false]], [["q", "111", "1", false], ["q", "1", "1", false]]], ["q", "111", "1", false]], [[[["q", "11", "1", false], ["q", "1", "1", false]]], ["q", "111", "1", false]], [[[["q", "11", "1", false], ["q", "1", "1", false]]], ["q", "11", "1", false]], [[], ["q", "11", "1", false]], [[], ["q", "1", "1", false]]], "executed": ["program", [["S", ["q", "1", "1", true]], ["I", ["q", "1", "1", true]], ["S", ["q", "1", "1", true]], ["I", ["q", "1", "1", true]], ["S", ["q", "1", "1", true]], ["I", ["q", "1", "1", true]], ["S", ["q", "1", "1", true]], ["I", ["q", "1", "1", true]]]], "substitution_count": 1, "raw_actions": 16, "executed_actions": 8, "geometry": {"status": "rendered_cardinal", "points": [["0", "0"], ["0", "0"], ["-1", "0"], ["-1", "0"], ["-1", "-1"], ["-1", "-1"], ["0", "-1"], ["0", "-1"], ["0", "0"], ["0", "-1"], ["0", "-1"], ["-1", "-1"], ["-1", "-1"], ["-1", "0"], ["-1", "0"], ["0", "0"], ["0", "0"]], "svg_sha256": "8c02c383bd7f7b71bfcdbc0adf0bef653a1ac2c446f8e7e46c838555ffd3f088"}, "animation": {"status": "mapped", "phases": ["turn", "step", "turn", "step", "turn", "step", "turn", "step", "step", "turn", "step", "turn", "step", "turn", "step", "turn"], "durations": "authored game durations; exact native states retained", "recipe": "3f481ce9dacbbce688b0c026481395563fa2a6da173f02de4822dc95daf56c54"}, "classification": "native replay / authored presentation adapters"}, "svg_available": true, "classification": "native replay and authored application interpretation"}

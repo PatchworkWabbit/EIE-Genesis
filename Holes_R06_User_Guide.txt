@@ -1,0 +1,66 @@
+WABBIT QUEST SEED v0.7 — HOLES R06
+EIE Genesis 45.1 / Native SIP / Hole naming
+
+PURPOSE
+H means Hole: a numbered archived proof/witness, whether a movement
+route or a structural operation. H is NOT a new movement primitive.
+S = step; I = heading rotation; P = local frame rotation.
+T = published term. H10:3 = trace state 3 inside Hole 10.
+
+START
+Extract the entire ZIP into a new directory. From the extracted
+Wabbit_Quest_Seed_Holes directory, run:
+  python -u EIE45_1_Holes_Core.py
+No previous build or journal is required. It starts from Z0 and
+creates eie_genesis_core_v0_45_1_holes.journal in the working folder.
+Keep EIE44 and EIE45 journals and source files intact. Do NOT rename
+an old journal to the new format: source observations are versioned.
+
+DIRECT COMMANDS (no LLM call)
+  >> run 1
+  >> H10                 full original witness
+  >> hole H10            same witness
+  >> path H10            familiar command, new ID
+  >> path P10            legacy ID alias within THIS archive
+  >> holes               first page of archived Holes
+  >> holes 1             second page (24 per page, zero-based)
+  >> sip hole H10        full S/I/P trace for that Hole
+  >> sip programs        list P-bearing movement witnesses
+  >> sip spinner         W0's witnessed frame rotations and splits
+  >> sip coords          list exact witnessed SIP coordinates
+  >> sip coords 0 * 1    origin; any I; P frame 1
+  >> sip coords * * 1/2  any position and I; P frame 1/2
+  >> sip run P[1/2] I S  controlled replay, not ordinary discovery
+  >> debug verify
+  >> save
+  >> exit
+
+H10 is a real frame-rotation witness in the tested fresh Wave 1
+archive. IDs are local to a specific archive/build: H10 in another
+build is not automatically the same record. A legacy P10 alias
+in this core resolves to the same current numeric index as H10.
+
+LLM INTERFACE
+New read-only tools: hole_detail(hole_id,offset,limit) and
+sip_coordinates(position,heading,frame,page). Use * as wildcard.
+The original proof_detail tool and numeric proof_id fields survive.
+The internal legacy operation code P still means execute movement
+at the dispatcher level; inside a movement program P means frame
+rotation. The new Hole tool supplies operation_name and namespace
+fields to separate these two uses. Existing data are not globally
+rewritten. No API key is needed for local commands. Actual LLM API
+use requires a key and may incur charges.
+
+PACKAGE BOUNDARY
+All 62 files from Seed v0.6 Forge are preserved byte-for-byte.
+Original EIE45 and its guide/log are included as references.
+EIE45.1 is the new standalone core. Legacy Forge and specialist
+launchers still use their original EIE44 interfaces and naming;
+this is not yet a full EIE45.1 integration or journal migration.
+
+VERIFICATION
+The included test exercises fresh Wave 1, verification of 1,236
+witnesses, identical legacy/new lookups, native P traces, rejection
+of invalid IDs, local LLM dispatch and coordinate filters, and
+save/reload with identical state hash. Android performance and live
+API calls were not tested. See Holes_R06_Test_Log.txt.

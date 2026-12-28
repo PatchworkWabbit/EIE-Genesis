@@ -1,0 +1,85 @@
+WABBIT QUEST — SEED v0.4 DREAMING R03
+PatchworkWabbit / development assistance Milo (ChatGPT)
+
+The Dreaming Wabbit investigates existing discoveries. No new native waves
+are needed for a Dreaming pass. EIE44 and all previous Connect R02 files are
+preserved unchanged. Source-only: no learned data, art or API keys included.
+
+1. Extract into a NEW folder. Save and exit your old console. Copy (do not
+   move) explore.journal from the old folder to the new folder. Keep your
+   original Wave 11 journal and all old connected_data directories intact.
+   This edition does not migrate divergent native histories or game saves.
+
+2. Start in Termux from inside the extracted folder:
+   termux-wake-lock
+   python -u Wabbit_Dream_Connect_R03.py --archive explore.journal
+
+3. In the EIE + LLM prompt, no API required:
+   /workshops handoff
+   /workshops publish 1
+   /workshops advance 16
+   /workshops research 16
+   /dream run 16
+   /dream status
+   /dream verify
+   /workshops inspect dreaming
+   Repeat bounded publish, advance and research passes to grow the available
+   specialist source material. Dreaming can use the native movement archive
+   after handoff even before workshop publication finishes. Start small.
+   /dream run uses the imported connected snapshot, not unsaved live changes.
+   After native growth, save and handoff again (append-only history required).
+   The native engine's >> commands and Connect R02 commands are retained.
+
+4. Offline CLI, from the Termux shell (exit console first):
+   python Wabbit_Dreaming_R03.py dream --budget 16
+   python Wabbit_Dreaming_R03.py status
+   python Wabbit_Dreaming_R03.py verify
+   python Wabbit_Dreaming_R03.py inspect MOTIF_ID
+   python Wabbit_Dreaming_R03.py recall MOTIF_ID --bindings-json '["lantern","root"]'
+   The last example requires a shared motif with exactly two distinct symbols;
+   use a complete motif ID from status. This recall is an experiment, not a
+   new native proof or an automatically published result. Alternate saves:
+   --data PATH before the command; use same path for the R02/R03 launcher.
+
+5. Optional LLM (may incur API charges): /lab then /workshops allow.
+   Ask the model for one bounded Dreaming pass. /workshops deny revokes it.
+   Default read-only. Dreaming and existing workshop actions share the one-pass
+   per message guard; max 16 new sources from model tool. Manual 1..256.
+   New tools: dream_status, dream_advance. No live paid API test performed.
+
+6. Research details: exact native movement actions and amounts, shared WEDE
+   tokens, verified Da Vinci part types, animation phases (including mapped
+   Wellspring routes). Source lengths 4..64; full sequence and sliding windows
+   of 4/6/8 symbols. These are supplied exploration choices, not emerged laws.
+   First-occurrence symbolic renaming, then earned K/E/R group/pack templates.
+   Exact ordered concrete reconstruction required. All-identical and all-unique
+   candidates excluded. Receipts retain source fingerprints, native proof IDs,
+   offsets and motif hashes. Sources with no motif are retained as investigated.
+   Cross-domain matches publish one abstract recipe per motif to Nexus; no raw
+   dialogue or private observations published. Recall can rebind a shared pack
+   using E/R without rediscovering K. Existing engines are not yet automatically
+   consuming these new Nexus events. This is a reusable interface, not a claim
+   of semantic understanding, music generation, or native proof promotion.
+
+7. Limits: no running in background after exit, no automatic sleep scheduler.
+   No music adapter yet; construction and dialogue input supported but broad
+   independently emerged cross-domain associations unverified. Budget caps new
+   sources, not the cost of loading/verifying the native snapshot, verifying
+   source archives or replaying existing receipts. Large Wave 11 archive may be
+   slow. Use a charged phone, single writer, preserve files. JSON receipt store
+   and full replay are initial implementation; incremental optimization remains.
+   Sources >64 or <4 symbols are outside this version's search scope. Pending
+   counts refer only to eligible sources in last scanned snapshot, not all EIE
+   proofs/offers. Status is retained receipt inspection, not deep replay; use
+   verify for that. The native journal is read, not mutated by Dreaming.
+   No Android or actual user Wave 11 test yet. Artist upload remains outstanding.
+
+8. Tests: python -s test_dream_R03.py (fresh temporary saves, no network).
+   Ordinary run: 71 eligible sources (32 geometry, 32 dialogue, 1 construction,
+   6 animation), 679 windows, 4 motifs, 3 cross-domain geometry/animation motifs.
+   Animation was derived from native paths: not independent discovery evidence.
+   Controlled examples add shared dialogue and animation; private input excluded.
+   73 total receipts verified; 681 windows; existing motif recalled with new
+   bindings, same original journal bytes, idempotent Nexus, tamper detection,
+   permission gate. See accompanying test log. Native templates P1139 K, P131 E,
+   P170 R are from this specific test lineage, not universally fixed IDs.

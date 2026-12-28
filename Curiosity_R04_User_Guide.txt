@@ -1,0 +1,94 @@
+WABBIT QUEST SEED v0.5 — CURIOSITY / RECIPROCAL R04
+Designer: PatchworkWabbit | Development assistance: Milo (ChatGPT)
+
+INSTALL: Extract into a NEW folder. Keep all older builds and journals. Save
+and exit your old engine, COPY explore.journal into this folder. Do not move
+or overwrite your original. For a fresh Z0, omit the copy and run one native
+wave before attempting research. Use the existing connected_data only if it
+belongs to exactly this append-only journal lineage; otherwise start fresh.
+No API key, new packages or downloaded assets needed for local tests.
+
+Termux, inside the new folder:
+  termux-wake-lock
+  python -u Wabbit_Curiosity_Connect_R04.py --archive explore.journal
+
+Inside EIE + LLM:
+  >> status
+  /workshops handoff
+  /workshops publish 1
+  /workshops advance 16
+  /workshops research 16
+  /dream run 16
+  /physics discover 8
+  /physics run 8
+  /shared run 16
+  /physics list
+  /shared status
+
+Repeat bounded passes to continue. /cycle 8 submits up to 8 native orbit
+trials, runs up to 8 pending physics trials, 8 Dreaming sources, and 8 shared
+adapter sources. It does NOT advance EIE native waves or the other workshops.
+After new native growth, save and handoff again. All research uses imported
+committed state, not unsaved live changes. Start with modest budgets on mobile.
+
+PHYSICIST: /physics demo queues FOUR authored model experiments: two wave
+and two particle starting configurations. /physics run 4 runs pending trials
+in round-robin question order. If other trials are pending, repeat until done.
+/physics list shows question IDs and recent experiment IDs.
+/physics inspect FULL_ID shows exact native or simulation traces and receipts.
+/physics verify independently replays experiment records from their configs.
+To pose a question and specify alternative conditions (one line):
+  /physics ask wave "Does initial symmetry affect recurrence?" '[{"cells":[1,0,1,0],"steps":12},{"cells":[1,0,0,0],"steps":12}]'
+Other models: orbit trial {"proof":1349} (must exist and be a P record);
+particles trial {"size":8,"particles":[[0,1],[4,-1]],"steps":16}.
+Wave model is supplied XOR cellular lattice; particles are supplied periodic
+lattice movement/collision rules. Neither is a validated physical theory.
+Native orbits are exact formal-state movement and inverse-replay checks.
+Gravity, continuous physical wave equations, empirical comparisons, and
+unrestricted AI hypothesis generation are not implemented. Question text is
+stored locally; the chosen model/config defines the experiment, not the prose.
+Cooperative seats rotate independent trials sequentially; no parallel CPU
+speedup or recursive dependency-aware Tea Party implementation claimed.
+
+SHARING: /shared status shows available verified recipes and application counts.
+Commands:
+  /shared apply ["lantern","root","lantern","root"]
+  /shared path P1349
+  /shared verify
+A binding may return no match until the appropriate recipe is witnessed.
+The native-path adapter reconstructs exact action tokens using shared native R
+and then calls native motion and its existing optimizer, checking full trace.
+It does not rewrite proofs or alter EIE's normal exploration scheduling.
+Specialist adapters inspect existing shared dialogue, construction and animation
+sources. Exact compatible patterns reuse native R without K search during the
+lookup; the ordinary specialist engines do not yet automatically replace their
+internal computations. Physics publishes verified motifs, including a motif
+that was not in the previous Dreaming shared catalogue in the fresh test.
+All accessible adapters can use the same index without owner restrictions.
+Native and specialist originals remain untouched. No private WEDE data indexed.
+Historical receipt counts include repeated sources under new recipe revisions.
+The recorded native optimizer action count is historical (may change as EIE
+learns); verify checks exact trace, motif and receipt integrity but does not
+recompute that historical cost against a historical snapshot.
+
+Standalone workshop commands (after handoff, from shell, console closed):
+  python Wabbit_Physicist_R04.py status
+  python Wabbit_Physicist_R04.py discover 8
+  python Wabbit_Physicist_R04.py run 8
+  python Wabbit_Reciprocal_R04.py run 16
+  python Wabbit_Reciprocal_R04.py verify
+Both use --data PATH before the command for alternate connected saves.
+
+Optional LLM: /lab then /workshops allow authorizes at most one bounded
+curiosity_advance OR existing workshop action per model message. Read tools
+physics_status, physics_list, physics_inspect, shared_status, shared_native_path.
+/workshops deny revokes model workshop writes.
+No live API test. Local processing does not require API access.
+
+LIMITATIONS: The package preserves all 51 v0.4 files byte-for-byte. This is an
+additive release and still uses EIE44, not an EIE45 rewrite. No ordinary EIE
+scheduler pruning, automatic internal adoption by all specialists, GPU or
+measured end-to-end acceleration, or completed graphical lab. Full source and
+archive verification and physics replay may dominate new-work budgets. Large
+Wave 11 and Android tests not performed. Do not run concurrent writers on the
+same research save. No work occurs when the application is closed.

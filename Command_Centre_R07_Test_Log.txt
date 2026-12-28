@@ -1,0 +1,14 @@
+R07 actual checks, clean temporary working directories, local Python
+PASS: --commands prints both modes without loading a journal.
+PASS: interactive >> help all in EIE45.1 and legacy Forge.
+PASS: interactive /help all alias in EIE45.1.
+PASS: native sip help and legacy workshops/guided help still work.
+PASS: empty-start debug verify in both modes: (True, 0).
+PASS: EIE45.1 ordinary Wave 1: 1,236 Holes, 1,836 terms, 204 Wabbits.
+PASS: Wave 1 debug verify (True, 1236).
+PASS: reload, help all, H10 lookup, SIP frame 1 lookup (15 trace matches),
+      debug verify (True, 1236); journal SHA256 unchanged.
+PASS: all original ZIP members preserved byte-for-byte (see package check).
+The directory was audited against dispatcher branches and existing help.
+Not every listed command was executed; no Android or live API test.
+No native changes, no new scientific claims, no journal migration.

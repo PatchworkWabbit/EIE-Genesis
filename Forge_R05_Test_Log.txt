@@ -1,0 +1,18 @@
+test_blank_and_collective (__main__.Tests.test_blank_and_collective) ... BLANK CORE, 8 PROGRAMS, 4 ROLES, NEXUS, REPLAY AND DECISION TAMPER PASS
+ok
+test_bridge_permission (__main__.Tests.test_bridge_permission) ... ok
+test_exchange (__main__.Tests.test_exchange) ... FORGE SHARED {"published_guided_motif_witnesses": 41, "recipes": 6, "physics_recipes": 0, "applications": 0, "by_domain": {}, "native_shared_spans": 0, "classification": "shared adapter applications; not automatic native scheduler pruning", "guided_recipes": 6, "guided_only_recipes": 6}
+EXCHANGE NATIVE REPLAY {"proof": 55, "proof_hash": "349029e6fcacd5b499aecd275ce7caf4a34a5f8560b009be12299b5628f84dc4", "shared_spans": [{"offset": 0, "length": 8, "motif": "784199995df50ff30f8b9cff0d3dc70ede3834448ec5813e9ceaa611a5f5e174"}], "raw_actions": 8, "native_optimizer_actions": 0, "endpoint": [[], ["q", "", "1", false]], "native_proof": false, "classification": "shared recipe reconstruction consumed by native motion and existing optimizer; no scheduler modification"}
+GUIDED ARCHIVE 11
+ACTUAL PHYSICIST PROPOSAL [{'experiment': '4eee5deb3b9df0617b1f626eb66a2ae77157c852ae2f792c92dac82944a94221', 'program': '50c9c761359ebc762c28af3244e89a37e316236af8ae5d808bda97c833e26d43', 'closed': True}]
+ok
+test_fraction_and_reuse (__main__.Tests.test_fraction_and_reuse) ... ok
+test_sip_equivalence (__main__.Tests.test_sip_equivalence) ... INTEGER SIP EQUIVALENCE 363
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 19.352s
+
+OK
+
+PACKAGED CLEAN FOLDER: standalone run and reload verified 4 recipes at native wave 0; connected console status/run/verify/exit passed with new free journal. 57 previous files retained byte-for-byte. No Android or live API test.

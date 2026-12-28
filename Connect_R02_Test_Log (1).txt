@@ -1,0 +1,15 @@
+test_01_registry (__main__.ConnectTests.test_01_registry) ... ok
+test_02_handoff (__main__.ConnectTests.test_02_handoff) ... ok
+test_03_publish (__main__.ConnectTests.test_03_publish) ... ok
+test_04_workshops (__main__.ConnectTests.test_04_workshops) ... WORKSHOPS {'dna': 191, 'world': {'regions': 68, 'routes': 160}, 'motion': 160, 'construction_releases': 0, 'dialogue': {'build': 'WEDE 09 / v0.9.0', 'events': 34, 'characters': 0, 'observations': 32, 'shared': 32, 'private': 0, 'vocabulary': 44, 'repeated_chunks': 51, 'patterns': 1, 'composition_candidates': 0, 'pair_trials': 32, 'pending_pairs': 464, 'reported_facts': 0, 'turns': 0, 'native_paths': 0, 'nexus_receipts': 81, 'native_snapshots': 3}, 'dialogue_verify': {'ok': True, 'events': 34, 'head': 'c59a3cfb9aee417aab10c07493de2030b98ecee9b9616096aa3e8baee998ee09', 'native_deep_replayed': 0, 'pair_trials': 32}, 'visual': {'build': 'WVF 11 / v0.11.0 / Nexus Integration', 'connected': True, 'cursor': 100, 'receipts': 100, 'types': {'native_snapshot': 3, 'identity': 97}, 'jobs': {'pending': 100}, 'catalogues': 0, 'settings': {'quality': 'standard', 'style': 'original', 'discovery': 'background', 'effects': 60, 'preview': False, 'scale': [3, 4], 'fps': 24, 'effective_effects': 60, 'job_budget': 1}}, 'note': 'Bounded consumer pass; PRIME and rendering are not advanced by this command'}
+ok
+test_05_research (__main__.ConnectTests.test_05_research) ... RESEARCH {'newly_indexed': 1195, 'new_applications': 16, 'schema': 'wellspring/1', 'wave': 1, 'indexed': 1195, 'operations': {'C': 48, 'E': 275, 'K': 6, 'M': 460, 'P': 160, 'R': 96, 'X': 150}, 'application_types': {'route': 8, 'expression': 8}, 'details': {'rendered_cardinal': 8, 'legacy_animation_mapped': 8, 'native_route_actions': 8, 'native_executed_actions': 8, 'earned_matched': 8, 'alternative_not_attempted': 3, 'alternative_replayed': 5}, 'pending_proofs': 1179, 'consumers': {'new': 8, 'verified_receipts': 8, 'by_consumer': {'WEDE09': 4, 'Da Vinci': 4}, 'pending_sources': 28}}
+ok
+test_06_bridge (__main__.ConnectTests.test_06_bridge) ... ok
+test_07_permission_gate (__main__.ConnectTests.test_07_permission_gate) ... ok
+test_08_reimport_and_reject (__main__.ConnectTests.test_08_reimport_and_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 14.839s
+
+OK
