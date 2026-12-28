@@ -1,0 +1,54 @@
+{
+  "status": {
+    "build": "WEDE 09 / v0.9.0",
+    "events": 164,
+    "characters": 3,
+    "observations": 42,
+    "shared": 39,
+    "private": 3,
+    "vocabulary": 54,
+    "repeated_chunks": 81,
+    "patterns": 19,
+    "composition_candidates": 64,
+    "pair_trials": 741,
+    "pending_pairs": 0,
+    "reported_facts": 3,
+    "turns": 3,
+    "native_paths": 36,
+    "nexus_receipts": 1,
+    "native_snapshots": 1
+  },
+  "verification": {
+    "ok": true,
+    "events": 164,
+    "head": "8dffa6a4c9712dfb3c22130131f0e14f9220d41eb77ad02b6ee60d389527bc2b",
+    "native_deep_replayed": 36,
+    "pair_trials": 741
+  },
+  "native_snapshot": {
+    "wave": 1,
+    "proofs": 1195,
+    "motion_witnesses": 69,
+    "journal_sha256": "931e934713acf708cf25c0a21811396a5f1b50ff9e6a55e7023cc51a88336396",
+    "event_id": "e10eded150c33cfbb2068d375b854f408e61ad014222ffb7d0a73210b0910d97"
+  },
+  "holdout_matched": 9,
+  "holdout_total": 9,
+  "negative_matched": 0,
+  "native_actions": 8176,
+  "native_chunks": 65,
+  "compression": [
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      9,
+      3
+    ]
+  ]
+}
