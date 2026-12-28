@@ -1,0 +1,19 @@
+test_01_empty_standalone (__main__.CreatorTests.test_01_empty_standalone) ... ok
+test_02_reopen_and_stable_identity (__main__.CreatorTests.test_02_reopen_and_stable_identity) ... ok
+test_03_all_families_and_motion (__main__.CreatorTests.test_03_all_families_and_motion) ... ok
+test_04_quality_independent_pose (__main__.CreatorTests.test_04_quality_independent_pose) ... ok
+test_05_reversible_approval (__main__.CreatorTests.test_05_reversible_approval) ... ok
+test_06_lock_and_best (__main__.CreatorTests.test_06_lock_and_best) ... ok
+test_07_runtime_scene_candidate (__main__.CreatorTests.test_07_runtime_scene_candidate) ... ok
+test_08_discovery_independent_of_quality (__main__.CreatorTests.test_08_discovery_independent_of_quality) ... ok
+test_09_scene_quality_only (__main__.CreatorTests.test_09_scene_quality_only) ... ok
+test_10_tamper_detection (__main__.CreatorTests.test_10_tamper_detection) ... ok
+test_11_invalid_input (__main__.CreatorTests.test_11_invalid_input) ... ok
+test_12_svg_integrity (__main__.CreatorTests.test_12_svg_integrity) ... ok
+test_13_source_preservation (__main__.CreatorTests.test_13_source_preservation) ... ok
+test_14_studio_save_and_bus (__main__.CreatorTests.test_14_studio_save_and_bus) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 18.566s
+
+OK

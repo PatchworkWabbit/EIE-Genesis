@@ -1,0 +1,2 @@
+STANDALONE HTTP PASS: authorized dialogue, rejected bad token, holdout pattern, replay
+STUDIO HTTP PASS: authorized dialogue, rejected bad token, holdout pattern, replay, actual SVG atlas SHA-256 and game link
