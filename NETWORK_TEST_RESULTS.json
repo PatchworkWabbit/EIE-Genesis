@@ -1,0 +1,72 @@
+{
+  "personal_architect": {
+    "wave": 1,
+    "terms": 1886,
+    "holes": 1280,
+    "wabbits": 214,
+    "slots": 20,
+    "pending": 19758
+  },
+  "personal_dialogue": {
+    "wave": 0,
+    "terms": 18,
+    "holes": 0,
+    "wabbits": 3,
+    "slots": 3,
+    "pending": 297
+  },
+  "native_sync": {
+    "new_native_workspaces": 211,
+    "native_population": 214,
+    "snapshot": "v48-5ad9aa68e5a2aab39c431684"
+  },
+  "network": {
+    "verified": true,
+    "protocol": "eie48.workspace/1",
+    "core_sha": "9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17",
+    "workspaces": 220,
+    "native_mini": 214,
+    "specialist_mini": 6,
+    "shared_witnesses": 10,
+    "actions": 7,
+    "personal_journals": [
+      "dialogue",
+      "architect"
+    ],
+    "roles": [
+      "librarian",
+      "tech-writer",
+      "dialogue",
+      "architect",
+      "animator",
+      "physicist"
+    ],
+    "jobs": 1
+  },
+  "checks": [
+    "independent native journals",
+    "replay after reload",
+    "same-start dedup",
+    "different-start witness",
+    "native Hole recall",
+    "dependency-ordered assembly",
+    "native population sync",
+    "no duplicate mini workspaces",
+    "tampered witness rejected",
+    "master state isolated"
+  ],
+  "http_checks": [
+    "network page",
+    "authenticated sync/explore/adopt",
+    "WEDE09 Tech Writer draft linked to three specialist experiments",
+    "network audit",
+    "previous workshop release and interaction regression"
+  ],
+  "http_result": "PASS",
+  "original_package_files_preserved": 21,
+  "modified_previous_files": [
+    "Librarium/README.md",
+    "Librarium/index.html",
+    "Librarium/master_library.py"
+  ]
+}

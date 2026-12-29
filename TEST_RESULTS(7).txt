@@ -1,0 +1,28 @@
+full native menu entries: 91
+wave 1 verified wave 1 | 1886 terms | 1280 Holes | 214 wabbits | 20 slots | 19758 pending offers | 51 failed/deferred trials
+original human page
+Showing 1 - 1 of 1 | next / previous
+read status 1
+read workload 3
+read cohort 2 9
+read wabbit-index 214
+read wabbit 0 full 3
+read wabbit 1 paths 51
+read term T1 246
+read hole H16 7
+read math 4 4
+read find 2+2 1
+read vision report 9
+read vision reuse 21
+read operations 9
+read counter-chain 4
+read pending 21
+read sip status 1
+read sip coords * * * 0 25
+read architect status 5
+read shortcuts 32
+read coverage 4
+read groups 31
+read role-report 11
+read recipe IS 10
+PASS: command catalog, actual native help, read-only allowlist, 23 native inspections, cursor isolation, pending filters, spell, state unchanged, native verification and replay
