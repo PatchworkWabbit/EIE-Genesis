@@ -1,0 +1,100 @@
+WABBIT QUEST — DEVELOPMENT THREAD RECOVERY CHECKPOINT
+30 December 2026 (Australia/Perth)
+This is a reconstructed project continuation record, not an export of the original conversation.
+
+RELEASE LINEAGE
+48: earned workload and cohorts
+48.1: Documentation Wabbit (Librarian)
+48.2: Operational Magic / native command discovery
+48.3: Shared Spellbook / user and LLM authoring
+48.4: Babel operational command language
+Librarium v0.1: version-qualified Master Library
+v0.2: Game Tech Writer and world workshop
+v0.3: personal EIE and mini SIP workspaces
+v0.4: operational lookup
+v0.5: shared spellbook
+v0.6: WEDE10 Babel
+v0.7: WEDE11 Babel operational language + EIE48.4
+v0.8: Ray Vision (latest verified package availability)
+
+DESIGN RULES
+Preserve standalone engines, original journals, native identity and birth mechanisms. No new population cap. Share earned compatible knowledge universally; retain original evidence and distinguish controlled tests from ordinary exploration. Personal workspaces with shared knowledge. W0 Spinner: red eye, broken ear, rotating rings; W1 Wabbit Prime: feminine PI character, source observer; W2 Twin Types are distinct from numbered observer 2 in the engine. Babel is the linguist. Canonical art: PatchworkWabbit — Ink & Amber Wonderland. These are game designs, not proof of native birth semantics.
+
+NEXT RESEARCH CHECKPOINT (proposed, not implemented)
+Upgrade ray tasks to native SIP-backed scan traversal, coordinate provenance, boundary analysis and cooperative structural assembly. Let Babel associate player-taught names with verified fingerprints, and let Da Vinci investigate reconstruction. Preserve unknown/ambiguous results. Compare supplied raster baseline with native execution using held-out symbols, translation, rotation, scaling, incomplete observations and corrupt receipts. Do not claim emergent recognition from supplied algorithms alone.
+
+LATEST ARCHIVE INTEGRITY CHECKS (current turn; not fresh execution tests)
+Wabbit_Multiworld_Librarium_v08_Ray_Vision.zip
+  ZIP integrity: PASS
+  SHA256: b1e01e73b2049decfd05ae13ce4092f3cfd2b9a11ddf5158a0e7567c6a0f3ce9
+Wabbit_Multiworld_Librarium_v07_Babel_Operational.zip
+  ZIP integrity: PASS
+  SHA256: 6e8b56e3a31dc8ccbe958ccbcea707620b36bdb317b7762272e9edc153c2d130
+EIE48_4_Babel_Operational.zip
+  ZIP integrity: PASS
+  SHA256: c0c514dfc3cd9b91db6a9af88f87c278603fea741a6e526d406939e7bf264a14
+WEDE11_Babel_Wabbit.zip
+  ZIP integrity: PASS
+  SHA256: 74858f282e393e8f81578652f262ae8039cebe2a673d408c45fde937bfc8cff1
+Wabbit_Multiworld_Librarium_v05_Spellbook.zip
+  ZIP integrity: PASS
+  SHA256: f34eb45c0b1eaafdc5cc9bbb238bd354c203e8a31220e3161a6d2a68ddf239d3
+
+RAY VISION ORIGINAL MANUAL
+# Multiworld Librarium v0.8 — Ray Vision seed
+
+Ray Vision is a game-side shared raster observation subsystem. It retains the v0.7 native cores, Babel11, network and spellbook. It does not introduce a native mathematical primitive or change EIE births. Native and specialist identities are assigned host-side ray tasks; they do not yet independently execute these tasks using S/I/P or run in parallel.
+
+## Offline quick start
+From the Librarium folder, with the multiplayer server stopped:
+
+```sh
+python ray_vision.py start vision_samples/ring.grid
+```
+Copy the returned `scan` identifier (replace SCAN below with that identifier):
+
+```sh
+python ray_vision.py step SCAN --budget 32
+python ray_vision.py status SCAN
+python ray_vision.py step SCAN --budget 10000
+python ray_vision.py finish SCAN
+python ray_vision.py teach SCAN ring --lang en
+python ray_vision.py teach SCAN anneau --lang fr
+python ray_vision.py recognize SCAN --lang fr
+python ray_vision.py receipts SCAN --limit 5
+python ray_vision.py verify SCAN
+```
+Use `python ray_vision.py list` to recover identifiers, or `python ray_vision.py --help` for all commands. The `--data PATH` global option selects an independent data folder; put it before the command. Stop any other process writing that folder first. Each step commits its receipts; restarting resumes the outstanding assignments. A population snapshot is fixed for each scan; future scans can use subsequently born Wabbits. Each ray and every assigned identity must have a receipt before publication. On a tiny glyph, extra identities rescan existing rays rather than inventing additional unique rays. Task budgets are per invocation and are not population limits.
+
+Text grid format: `#` or `1` for ink, `.` or `0` for background; rectangular, max 128 by 128. Optional PNG/JPEG input requires Pillow (`python -m pip install Pillow`); it is converted to a white-background grayscale thumbnail and thresholded. `--threshold` defaults to 128. Recognition concerns the resulting cropped binary raster, not the original full-resolution photograph. Blank images are rejected. Horizontal, vertical and both diagonal ray families encode foreground runs; horizontal rays reconstruct the raster, other families cross-check it. Features include components, enclosed background regions, row/column occupancy and 16×16 samples. These supplied algorithms do not independently infer lines, curves, or mathematical theorems. Ray receipts are replayable and hash checked. Exact cropped raster matches recall player-taught Babel labels; different fingerprints only produce uncalibrated similarity candidates. No automatic labeling of unknown or ambiguous shapes. No training a neural net, full OCR, general scene understanding or public multiplayer ray execution in this seed. Local database stores scans, receipts and labels; Babel's lessons remain in its own existing archive. The native journal is not changed by vision.
+
+## Regression
+`python TEST_RAY_VISION.py` runs in a temporary data folder. Verified at wave 1: 214 native identities + 6 specialist identities, 16 unique rays for a 3×3 ring, 220 assigned tasks including redundant observations, exact reconstruction, resume after restart, multilingual labels, ambiguity, tamper rejection and unchanged native core/state. Optional photographic input has not been benchmarked. See RAY_VISION_TEST_RESULTS.json.
+
+RECORDED RAY TEST RESULTS
+{
+  "status": "PASS",
+  "native_workers": 214,
+  "specialist_workers": 6,
+  "ring_rays": 16,
+  "ring_assignments": 220,
+  "checks": [
+    "budgeted scan",
+    "incomplete rejection",
+    "restart/resume",
+    "exact raster reconstruction",
+    "cross-direction replay",
+    "topology",
+    "Babel taught labels and multilingual recall",
+    "unknown similarity candidates",
+    "ambiguous label handling",
+    "receipt tamper rejection",
+    "native state and core preservation"
+  ]
+}
+
+RECORDED BABEL CORE TEST RESULTS
+PASS: typed template induction from two player examples; held-out reference blocked until explicit publication
+PASS: five languages, typed references, taught fictional language, ambiguity and unknown abstention, blocked mutations, unchanged Z0
+PASS: native wave 1, verified 1280 Holes, reload, teaching persistence and tamper rejection wave 1 | 1886 terms | 1280 Holes | 214 wabbits | 20 slots | 19758 pending offers | 51 failed/deferred trials
+PASS: actual offline >> CLI, help and old spellbook retained

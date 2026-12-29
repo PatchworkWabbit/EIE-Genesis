@@ -1,0 +1,168 @@
+WABBIT QUEST — THREAD RECONSTRUCTION AND RELEASE AUDIT
+30 December 2026 (Australia/Perth)
+
+Scope: visible conversation, supplied screenshots and available local release files. This is a reconstruction, not an original chat export. No access to deletion/audit logs or device journals. No evidence establishing that a person or company deleted a message or file. Exact unobserved text cannot be restored.
+
+RECOVERED DEVELOPMENT SEQUENCE
+Seed 15 — Architect; Seed 16 — Structural/Visual DNA and art pack; Seed 17 — earned cohorts; Seed 18 — EIE48 earned workload.
+48.1 — Documentation Wabbit, version-aware manuals; 48.2 — Operational Magic, native help/command gateway; 48.3 — Shared Spellbook, reusable native/LLM inspection recipes; 48.4 — Babel Operational Core, taught commands and typed pattern induction.
+Librarium v0.1 — Master Library; v0.2 — Tech Writer; v0.3 — personal EIE / mini SIP workspace network; v0.4 — Operational Magic; v0.5 — Shared Spellbook; v0.6 — WEDE10 Babel; v0.7 — WEDE11 Babel operational language; v0.8 — Ray Vision.
+
+ART AND CHARACTER CANON
+PatchworkWabbit — Ink & Amber Wonderland. W0 red eye, broken ear, bolted gyrating rings. W1 Wabbit Prime is the feminine PI character and source observer; do not depict W0 twice or confuse PI with a proved numerical pi. W2 Twin Types are game characters based on the earned two-member family; retain distinct native IDs. Librarian lives within an expanding book; Babel is language weaver. Names should follow language and witnessed achievements; profession/art roles are not native birth identities.
+
+LAST RECOVERABLE DEVELOPMENT REQUEST
+“I want ray scanning of structure shared and manageable between wabbits! The seed of image recognitons? Calls all rabbits to anylssyse the shape and structure of symbols!”
+The v0.8 prototype assigns ray observations to Wabbit identities; supplies raster sampling and fingerprinting; stores/replays receipts; lets Babel learn labels. This is not autonomous native SIP vision. The screenshots and current conversation support the v0.7 and v0.8 messages. No additional post-v0.8 completed release was located. v0.9 Native SIP Vision is a proposed next step, not a recovered completed build.
+
+PACKAGE COMPARISON
+v0.7 entries: 61; v0.8 entries: 67; removed: 0; changed by SHA256: 0; added: 6.
+Added:
+Librarium/RAY_VISION_README.md
+Librarium/RAY_VISION_TEST_RESULTS.json
+Librarium/TEST_RAY_VISION.py
+Librarium/ray_vision.py
+Librarium/vision_samples/cross.grid
+Librarium/vision_samples/ring.grid
+
+Seed 18 Python filenames: 62; v0.8 Python filenames: 34; Seed 18 names absent from v0.8: 55. This is a package-scope difference, not proof of deletion; adapters may cover related functions, not equivalent implementations. Original modules are preserved in Seed 18.
+Animation_Archive_v0_1.py
+ArtVault_v0_2.py
+DNA_DEMO.py
+Da_Vinci_Consortium_v0_1.py
+DreamDirector_v0_1.py
+DreamDirector_v0_2.py
+Engineer_Wabbit_v0_1.py
+GenesisBridge_v0_3.py
+GenesisBridge_v0_4.py
+Mega_Wabbit_v0_1.py
+Motion_Core_v0_1.py
+PRIME_Battle_02.py
+START.py
+TEST_COHORTS.py
+TEST_DNA.py
+TEST_WORKLOAD.py
+WCC_08_Character_Creator.py
+WVF_11_Nexus_Integration.py
+Wabbit_Architect_R01.py
+Wabbit_Capability_Consumers_R01.py
+Wabbit_Command_Centre_R07.py
+Wabbit_Connect_R02.py
+Wabbit_Curiosity_Connect_R04.py
+Wabbit_DNA_Art_R01.py
+Wabbit_DNA_R02.py
+Wabbit_DNA_R03.py
+Wabbit_DNA_R04.py
+Wabbit_DNA_v0_1.py
+Wabbit_Director_R01.py
+Wabbit_Dream_Connect_R03.py
+Wabbit_Dreaming_R03.py
+Wabbit_Forge_Connect_R05.py
+Wabbit_Guided_Core_R05.py
+Wabbit_Launcher_v0_10.py
+Wabbit_Motion_Engine_R01.py
+Wabbit_Nexus_v0_1.py
+Wabbit_Physicist_R04.py
+Wabbit_Reciprocal_R04.py
+Wabbit_Seed.py
+Wabbit_Seed_Convergence.py
+Wabbit_Studio_v0_10.py
+Wabbit_Studio_v0_4.py
+Wabbit_Studio_v0_5.py
+Wabbit_Studio_v0_6.py
+Wabbit_Studio_v0_7.py
+Wabbit_Studio_v0_8.py
+Wabbit_Studio_v0_9.py
+Wabbit_United_Connect_R08.py
+Wabbit_United_Core_R08.py
+Wabbit_Wellspring.py
+Wabbit_Workshop_v0_1.py
+WorldRoot_v0_1.py
+World_Interactions_v0_1.py
+sip_tea_party.py
+studio_connection_v04.py
+
+RECONSTRUCTION PLAN (NOT IMPLEMENTED)
+1. Preserve every standalone engine, original journal, art asset and previous release; keep separate versioned interfaces. No population cap or ownership gates. Do not overwrite phone saves with the bundled seed journal.
+2. Restore complete module availability using Seed 18 alongside Librarium v0.8. Do not blindly merge directories or call this integration complete. Identify compatible Studio, Da Vinci, motion, dream, DNA, world and Nexus interfaces; test each independently and together.
+3. Native SIP Vision: use S/I/P traversal with recorded start/end coordinates and pixel observations; distribute bounded tasks to mini workspaces; verify replay and coverage; retain unresolved alternatives. Investigate boundary/shape programs; compare supplied raster baseline against native controlled runs and ordinary discovery separately.
+4. Babel: link names and multilingual examples to witnessed fingerprints; handle unknown/ambiguous recognition; evaluate unseen, translated, rotated, scaled and incomplete glyphs. Da Vinci: test visual reconstruction, preserve recipes and provenance. Librarian: publish compatible evidence globally.
+5. Test recovery from incomplete scans and corrupted receipts, independent journals, universal adoption, legacy command interface and no native regression. Preserve all existing features.
+6. Live mobile exploration journal at wave 5 reported 10,520 Holes, 11,765 terms, 1,279 Wabbits, 1,024 slots, 122,501 pending and 639 failed/deferred. This comes from user-pasted output; the user's live journal itself is not established as recovered. Do not replace it.
+
+ORIGINAL RAY VISION MANUAL
+# Multiworld Librarium v0.8 — Ray Vision seed
+
+Ray Vision is a game-side shared raster observation subsystem. It retains the v0.7 native cores, Babel11, network and spellbook. It does not introduce a native mathematical primitive or change EIE births. Native and specialist identities are assigned host-side ray tasks; they do not yet independently execute these tasks using S/I/P or run in parallel.
+
+## Offline quick start
+From the Librarium folder, with the multiplayer server stopped:
+
+```sh
+python ray_vision.py start vision_samples/ring.grid
+```
+Copy the returned `scan` identifier (replace SCAN below with that identifier):
+
+```sh
+python ray_vision.py step SCAN --budget 32
+python ray_vision.py status SCAN
+python ray_vision.py step SCAN --budget 10000
+python ray_vision.py finish SCAN
+python ray_vision.py teach SCAN ring --lang en
+python ray_vision.py teach SCAN anneau --lang fr
+python ray_vision.py recognize SCAN --lang fr
+python ray_vision.py receipts SCAN --limit 5
+python ray_vision.py verify SCAN
+```
+Use `python ray_vision.py list` to recover identifiers, or `python ray_vision.py --help` for all commands. The `--data PATH` global option selects an independent data folder; put it before the command. Stop any other process writing that folder first. Each step commits its receipts; restarting resumes the outstanding assignments. A population snapshot is fixed for each scan; future scans can use subsequently born Wabbits. Each ray and every assigned identity must have a receipt before publication. On a tiny glyph, extra identities rescan existing rays rather than inventing additional unique rays. Task budgets are per invocation and are not population limits.
+
+Text grid format: `#` or `1` for ink, `.` or `0` for background; rectangular, max 128 by 128. Optional PNG/JPEG input requires Pillow (`python -m pip install Pillow`); it is converted to a white-background grayscale thumbnail and thresholded. `--threshold` defaults to 128. Recognition concerns the resulting cropped binary raster, not the original full-resolution photograph. Blank images are rejected. Horizontal, vertical and both diagonal ray families encode foreground runs; horizontal rays reconstruct the raster, other families cross-check it. Features include components, enclosed background regions, row/column occupancy and 16×16 samples. These supplied algorithms do not independently infer lines, curves, or mathematical theorems. Ray receipts are replayable and hash checked. Exact cropped raster matches recall player-taught Babel labels; different fingerprints only produce uncalibrated similarity candidates. No automatic labeling of unknown or ambiguous shapes. No training a neural net, full OCR, general scene understanding or public multiplayer ray execution in this seed. Local database stores scans, receipts and labels; Babel's lessons remain in its own existing archive. The native journal is not changed by vision.
+
+## Regression
+`python TEST_RAY_VISION.py` runs in a temporary data folder. Verified at wave 1: 214 native identities + 6 specialist identities, 16 unique rays for a 3×3 ring, 220 assigned tasks including redundant observations, exact reconstruction, resume after restart, multilingual labels, ambiguity, tamper rejection and unchanged native core/state. Optional photographic input has not been benchmarked. See RAY_VISION_TEST_RESULTS.json.
+
+
+ORIGINAL RECORDED RAY TEST RESULTS (not freshly rerun)
+{
+  "status": "PASS",
+  "native_workers": 214,
+  "specialist_workers": 6,
+  "ring_rays": 16,
+  "ring_assignments": 220,
+  "checks": [
+    "budgeted scan",
+    "incomplete rejection",
+    "restart/resume",
+    "exact raster reconstruction",
+    "cross-direction replay",
+    "topology",
+    "Babel taught labels and multilingual recall",
+    "unknown similarity candidates",
+    "ambiguous label handling",
+    "receipt tamper rejection",
+    "native state and core preservation"
+  ]
+}
+
+
+RELEASE INTEGRITY
+EIE48_1_Documentation_Wabbit.zip | 7 entries | PASS | SHA256 52b4dfcf683aa89e4966da80184beddb0359b24eb6145b71b45b097dab237721
+EIE48_2_Operational_Magic.zip | 8 entries | PASS | SHA256 2cd7df321d1781867e288eae0378cc6e0c49e6378b110460b2cea4bf2e3bb9ff
+EIE48_3_Shared_Spellbook.zip | 7 entries | PASS | SHA256 d45f88fbdda0d16bb7f49f8ea78e9578a8e892e80fb21b72619d1b6104e3571e
+EIE48_4_Babel_Operational.zip | 7 entries | PASS | SHA256 c0c514dfc3cd9b91db6a9af88f87c278603fea741a6e526d406939e7bf264a14
+WEDE10_Babel_Wabbit.zip | 9 entries | PASS | SHA256 0bda6ecd3cb05ff4e609602df939861c4b35dba3624a9f1357f2acf95fe0e795
+WEDE11_Babel_Wabbit.zip | 12 entries | PASS | SHA256 74858f282e393e8f81578652f262ae8039cebe2a673d408c45fde937bfc8cff1
+Wabbit_Master_Library_v01.zip | 16 entries | PASS | SHA256 427c66b341d3f7fd176c806d5edd1ea13648aa73b958f8cd01af3b88e2d1d14c
+Wabbit_Multiworld_Librarium_v02.zip | 24 entries | PASS | SHA256 b260d8761802b3f922d04c7ef40e4d8759ca2da7490ed1c4e2d7eec8f111aaa4
+Wabbit_Multiworld_Librarium_v03_Network.zip | 36 entries | PASS | SHA256 4a70602cf50cb0cce1e77a194791bcaac3a02211127cb26b62dd7d434dea6413
+Wabbit_Multiworld_Librarium_v04_Operational.zip | 40 entries | PASS | SHA256 1373b77195cd321bb00ba91c6d80f3473d3a0d472109a4a6c8e69daabdec62c3
+Wabbit_Multiworld_Librarium_v05_Spellbook.zip | 45 entries | PASS | SHA256 f34eb45c0b1eaafdc5cc9bbb238bd354c203e8a31220e3161a6d2a68ddf239d3
+Wabbit_Multiworld_Librarium_v06_Babel.zip | 57 entries | PASS | SHA256 5ed30f0ce835394ada0a9880cf8510a4f29298dd20c0bbdcff3fcf8db450c634
+Wabbit_Multiworld_Librarium_v07_Babel_Operational.zip | 61 entries | PASS | SHA256 6e8b56e3a31dc8ccbe958ccbcea707620b36bdb317b7762272e9edc153c2d130
+Wabbit_Multiworld_Librarium_v08_Ray_Vision.zip | 67 entries | PASS | SHA256 b1e01e73b2049decfd05ae13ce4092f3cfd2b9a11ddf5158a0e7567c6a0f3ce9
+Wabbit_Seed_15_Architect.zip | 54 entries | PASS | SHA256 bfb2e34b1127c136defb2f4fe85f48ea6c8e92c17293cb34a4d59aa812e91774
+Wabbit_Seed_16_DNA_ArtPack.zip | 24 entries | PASS | SHA256 0eda8a0add5306cf8d964be9845964092880c8c5f99e2f17d767d5ef38e3ebf5
+Wabbit_Seed_16_DNA_Core.zip | 61 entries | PASS | SHA256 e880e86c638705dc3a8b735a53cabd058dd56e55538a12b8d259158cc8991de0
+Wabbit_Seed_17_Cohort_Release.zip | 66 entries | PASS | SHA256 abe79485dc813a0aa1b1f079c54c585c6af8cca00fefca5ca0e702a9419cbda6
+Wabbit_Seed_17_Earned_Cohorts.zip | 67 entries | PASS | SHA256 1496eb24f013cfedb7c5430acc926192eae71015fea0961370c49ac824c4f8e6
+Wabbit_Seed_18_Workload.zip | 71 entries | PASS | SHA256 359f0cc8950d0190073ca9324ed00a8c9b5c74b7520b6a1ae3f980270bb1cbbc

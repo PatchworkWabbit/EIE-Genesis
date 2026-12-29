@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "native_workers": 214,
+  "specialist_workers": 6,
+  "ring_rays": 16,
+  "ring_assignments": 220,
+  "checks": [
+    "budgeted scan",
+    "incomplete rejection",
+    "restart/resume",
+    "exact raster reconstruction",
+    "cross-direction replay",
+    "topology",
+    "Babel taught labels and multilingual recall",
+    "unknown similarity candidates",
+    "ambiguous label handling",
+    "receipt tamper rejection",
+    "native state and core preservation"
+  ]
+}
