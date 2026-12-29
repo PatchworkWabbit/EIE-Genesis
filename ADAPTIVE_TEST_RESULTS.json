@@ -1,0 +1,43 @@
+{
+  "population": {
+    "status": "PASS",
+    "population": {
+      "version": "0.12.0",
+      "candidate_count": 5,
+      "readers_with_attempts": 236,
+      "states": {
+        "applied": 270,
+        "already_known": 1
+      },
+      "catalog_cursor": 15,
+      "last_reader": "role:librarian",
+      "native_population": 214,
+      "policy": "supplied compatibility + exact program novelty; no autonomous goal invention"
+    },
+    "verification": {
+      "status": "PASS",
+      "adoption_receipts": 271,
+      "native_workspace_audit": "PASS",
+      "exchange_integrity": "PASS"
+    },
+    "deduplicated_replayed_endpoints": true,
+    "restart_no_duplicate": true,
+    "tamper_rejected": true,
+    "master_unchanged": true,
+    "budget": 32
+  },
+  "recovery": {
+    "status": "PASS",
+    "failed_action_retry": true,
+    "late_language_opt_in": true,
+    "automatic_animation_replay": true,
+    "watch_loop": true,
+    "master_unchanged": true,
+    "verification": {
+      "status": "PASS",
+      "adoption_receipts": 48,
+      "native_workspace_audit": "PASS",
+      "exchange_integrity": "PASS"
+    }
+  }
+}

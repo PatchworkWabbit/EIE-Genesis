@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "requests": 4,
+  "released": 3,
+  "reused": 1,
+  "recursive_request": true,
+  "source_composition": true,
+  "tea_assembly": true,
+  "universal_reader": true,
+  "automatic_adoptions": 9,
+  "native0_replay": true,
+  "personal": {
+    "wave": 1,
+    "terms": 1886,
+    "holes": 1280,
+    "wabbits": 214,
+    "slots": 20,
+    "pending": 19758
+  },
+  "master_unchanged": true,
+  "restart": true,
+  "tamper_rejected": true,
+  "verification": {
+    "status": "PASS",
+    "requests": 4,
+    "processed": 4,
+    "roles": 3
+  }
+}

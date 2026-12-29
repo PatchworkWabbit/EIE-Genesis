@@ -1,0 +1,648 @@
+{
+  "preserved": {
+    "Wabbit_Multiworld_Librarium_v09_Chronicler.zip": 85,
+    "Wabbit_Seed_18_Workload.zip": 71
+  },
+  "files": {
+    "Librarium/BABEL11_README.md": {
+      "sha256": "9f1c569a6250d7680dac8920822ad41de358136349e8062840a163a19920f6da",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/BABEL_CORE_README.md": {
+      "sha256": "ce538d889e679c6fb39d389270213e2cc72cca8fc9d8a452a6615ba0abe1cc84",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/BABEL_CORE_TEST_RESULTS.txt": {
+      "sha256": "57821a4c7eed2cd91066b4f42b11989a1875e667e5fdcff41a0d5ef476b494f6",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/BABEL_NETWORK_TEST_RESULTS.txt": {
+      "sha256": "682466ea758b76dbf64cf27675f781788dd74617f3ed1394ac7ddcb02e36cb10",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/BABEL_README.md": {
+      "sha256": "bafef0f5c28f3b3ef9cfcdacbeca2b51768a3dfeb0af2378759e45d57aca5852",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/BABEL_TEST_RESULTS.json": {
+      "sha256": "03d50f57eefd00344ee3347d5cd604f7799161ff7d0c3f190248bcf374ef8b07",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/EIE48_2_Operational_Core.py": {
+      "sha256": "9dad52e14b5e4609b12f8487e9e258245926de8a03e1564b3abc94c83f391635",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/EIE48_3_Spellbook_Core.py": {
+      "sha256": "f093574d8d23db4385dd4b7a61b5a2a45c58a451bc2c802ab9f0b84f8154cb9a",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/EIE48_4_Babel_Core.py": {
+      "sha256": "bc27b394b10e09e8bb7a90fa70dfa8078a3950a143c5a27bee388dcf97dfa830",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/NETWORK_README.md": {
+      "sha256": "6dfea8d7c86acd5e4cc502ffdd5c4e03cd271397e4b1b41fe311b09ecfd692f5",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/NETWORK_TEST_RESULTS.json": {
+      "sha256": "3a96aaabef522c74592753c5a41e56c466bb1258b8c78148d83e1b109a779e1e",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/OPERATIONAL_NETWORK_README.md": {
+      "sha256": "810d4febf3431bff96f894f03e88d8ab674314650044154a3c3f173f025ad1af",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/OPERATIONAL_NETWORK_TEST_RESULTS.txt": {
+      "sha256": "7851fb0c860c963ab60078eace298c8d27469c617adb779ef458d028b86a7413",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/RAY_VISION_README.md": {
+      "sha256": "ef6d13ad15dd60f2ed8920b25e0df34d8efb5b1a89ab62db1da81dbd43874689",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/RAY_VISION_TEST_RESULTS.json": {
+      "sha256": "eebd348429eef4e6cfac110a7db651d0c4e9515669823644734fc466929b5ce4",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/README.md": {
+      "sha256": "f356f6c52b82cbce9981ff927b3b7499ad5a9d3b57c0ce7252b46ef6ea1a2f84",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/SEED_RESULTS.json": {
+      "sha256": "09c9775cd1278b2b990a64b090c5b8f264973e58c981f828bab16afdc7235c70",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/SPELLBOOK_NETWORK_README.md": {
+      "sha256": "c813578c5ed90585a55786bce9493c5adf1e40fc28f55da1a5eb8543d8ac2c52",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/SPELLBOOK_NETWORK_TEST_RESULTS.txt": {
+      "sha256": "5d4deca20701552b495de911cbb6ef880559b9cbaec5ce33a6a12ee70067e715",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/SPELLBOOK_STANDALONE_README.md": {
+      "sha256": "b98d067306454893ab156b4b70f5c9cf35951cb6ffc587444fdc3dcfa8e767d1",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/SPELLBOOK_V07_REGRESSION.txt": {
+      "sha256": "66b8c5ff6df642e529e98e40bcc9cb2cd3d3542d1a27dd115361d9fbaa3c0727",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TECH_WRITER_README.md": {
+      "sha256": "3cf9d4124245224390ed47bdff482bdb15a80729ff02a7df3ad304ae3c4ce93e",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TECH_WRITER_TEST_RESULTS.json": {
+      "sha256": "2daf09fc8efd36befe1b3ce5b99aaf1ea767fffa366a9d17f9a6b9d09e15a73c",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_BABEL.py": {
+      "sha256": "efb421ec8b159ef6f3de527a402ae31c0e56930adde1d37f8d398f4805602e31",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_BABEL_CORE.py": {
+      "sha256": "462795fd193cebc4c5f826ddc9d7d090bf9c459b2319279fdf19d3c121f83fb0",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_BABEL_NETWORK.py": {
+      "sha256": "768cfd088f6db184590535f6a6e59bf8fa7d30fbd041dc09f91adf84ac9e79ac",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_MASTER_LIBRARY.py": {
+      "sha256": "d14831f7b53a08eb060322f017355ede3e54de78bde26653f16bdf137c4f1e80",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_NETWORK.py": {
+      "sha256": "2c084d37717d20ef99d94e1f2c5a1700274194acd8a84722949e8308ae6f277d",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_NETWORK_HTTP.py": {
+      "sha256": "e29c9897c26548878bbcb8165c4e5df3696c253618f4d4ee6cca2b0b6233161a",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_OPERATIONAL_NETWORK.py": {
+      "sha256": "6886c3e9027a4ffea92f0e6a59b5c8535862fd590b989f305b72522393d16a01",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_RAY_VISION.py": {
+      "sha256": "8550728bb0f8764197a5d6cccc838bcf6a552362679b6aca78ad27ab2a7bae0f",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_RESULTS.json": {
+      "sha256": "16aea1b5da5f0f2e981299a46a284099a6c62fe29c058cfc08d601fe395a511f",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_SHARED_SPELLS.py": {
+      "sha256": "0674f5d4c0b8a0c065c4299985700c7a177c931ff5585c10be994fac8422e638",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_TECH_HTTP.py": {
+      "sha256": "c9a78148c3a904efd944d0280da6e9f2940ef56e77484280fba1be2e6adfe49c",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_TECH_WRITER.py": {
+      "sha256": "cd279a0505500161633250c12affede2b1ecfe4d19e647b22b264a925bae15bc",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/WEDE10_REGRESSION.json": {
+      "sha256": "03d50f57eefd00344ee3347d5cd604f7799161ff7d0c3f190248bcf374ef8b07",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/cores/EIE44_Evolution_Core.py": {
+      "sha256": "df2b9791f4d7a9e4a38738eed9a27165c1506ddae6874566ae4135053923a0ea",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/cores/EIE45_1_Holes_Core.py": {
+      "sha256": "a0a8598ae5a3c87a39e8749b36e27ac7677f55e2e0023caadc2c8f9b8b8feaba",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/cores/EIE46_Architect_Core.py": {
+      "sha256": "99bb4e8db569c0a2afe24bdb6f1927cf5525767bc7b22821e957f8c296681575",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/cores/EIE47_Cohort_Core.py": {
+      "sha256": "9f93103c25d2a6ffbce4e704f594b10dbff59199d0448ec5bcd22c342baffa6b",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/cores/EIE48_Workload_Core.py": {
+      "sha256": "9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/data/MasterLibrary.sqlite3": {
+      "sha256": "95693aa1fc5331053f89794a4eea9e7202b7aeab03a0de036087e6d1c0b6c7e2",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/data/shared48.journal": {
+      "sha256": "ffd1ac0acc7b8bbaa06d64053876eb45d64dcf528752ec7a38b95f538fde3d69",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/docs/README.md": {
+      "sha256": "953d17f69fc46f20cc6f97b8ea7cfe5d1fd4ce3cd7b8bee705fd39db76bb3f8f",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/docs/manual-index.json": {
+      "sha256": "8166ae217e3be5b362c286708ccd21da2950cebc69625672616d66a60fae93ca",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/docs/stage-48-manual.md": {
+      "sha256": "953d17f69fc46f20cc6f97b8ea7cfe5d1fd4ce3cd7b8bee705fd39db76bb3f8f",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/index.html": {
+      "sha256": "7af747b0f0b0b109126e1fbb5e4d82e511f71b8a0d8bc50a9032befa6e655ae7",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/master_library.py": {
+      "sha256": "669609b5a39b07ac447d2851124ceeceb5cb7d2408dc59cb63f4ed572cba0a30",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/network.html": {
+      "sha256": "893be133c89e9c2864d539759608fb151e842210c5751c5548375bc68b4e6a75",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/ray_vision.py": {
+      "sha256": "a2fb39e3efaf61216f2b9f6c5295e68fae4d64e4f6604b702f6a6cfac22a188d",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/specialists/animator_wabbit.py": {
+      "sha256": "ae796a9f25cccf813ea20430d13f73497ce0b2a8cf8feab7ec8db5a171e4c228",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/specialists/architect_wabbit.py": {
+      "sha256": "ce4cfc4e14d02ae9793d31a6b8fd84857eb7e45619e25d3b0ac3c8faa4b67310",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/specialists/babel_wabbit.py": {
+      "sha256": "fde49c6ccefb811bf2c891647b654b54bb8a5e5ced69e3283f4d4a77ac571dad",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/specialists/dialogue_wabbit.py": {
+      "sha256": "ef208ee6a77aa3b0e91822dd074d3b5dd4175613af33f7ad5ffa3842acf66ca1",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/specialists/librarian_wabbit.py": {
+      "sha256": "514ba1cb2f1fe8ebbdf818df4fff8c3a291c4b14662a5f0914533ffd7c1182c5",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/specialists/physicist_wabbit.py": {
+      "sha256": "f917c53248f3da89c783267f787886c16242b2aafb1ffede2780adbd5265b354",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/specialists/tech_writer_wabbit.py": {
+      "sha256": "ce49b0fd3d12eadaf9f1b2f813931edba541bc5bf2b0f27c689ae82d6d427e3c",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/tech.html": {
+      "sha256": "b41dd3c1deed68665162072b4d08e22b697e1ba8200cda86e4a3fa87a52c2537",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/tech_writer.py": {
+      "sha256": "63e11305f0b838d7da2d2e140bc329006551c7913839b83e78a38b93193aca52",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/vision_samples/cross.grid": {
+      "sha256": "765e807f48b73d760e52694cfb32fb266ea3821b80a8e506fca09f27da73f7b8",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/vision_samples/ring.grid": {
+      "sha256": "038bb9b90dea0e9bc966ec47dd780d16581ef114df71ccdf24e7910c504daad4",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/wabbit_network.py": {
+      "sha256": "dbcde87f2f844c8b3cb4fc22264a4face6e393e1e44de962d69c8c42895350d1",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/workshop/WEDE_09_Emergent_Dialogue.py": {
+      "sha256": "2e8669abd8139fe0d04513c327910e7dae70b90fd1412fe6ac529254d13f57cb",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/workshop/WEDE_10_Babel_Wabbit.py": {
+      "sha256": "0905efb9da4566e7568664e2ee17ede919fb9e8d3b38a855a5f9df5e880a5b48",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/workshop/WEDE_11_Babel_Wabbit.py": {
+      "sha256": "ddfe7106492d6f20b38ecf99279974c616b0802f9535ff80170ce66ec3d29eaf",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/workshop/babel_lessons.json": {
+      "sha256": "1abc25f8a650d6a0d2163a247aa7b650b29e06f6dcbb26bd722525e253f27a00",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/workshop/wabbit_common.py": {
+      "sha256": "3c42f29863ba5202f9d22c7efabce2fc6d544a9403d34ad0a6d10132bc296c32",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/EIE48_5_Chronicler_Core.py": {
+      "sha256": "b79c244bbb42e4b2f65f095fb6f5631f1caa8fc6eacdd8264e19740d4d081bca",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/CHRONICLER_SCRIBE_TEST_RESULTS.txt": {
+      "sha256": "a48bb0099ea64dd518578a69c1f2d921d59b9e64640b1f55763cd07bdbd3fb7c",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/CHRONICLER_BABEL_REGRESSION_RESULTS.txt": {
+      "sha256": "57821a4c7eed2cd91066b4f42b11989a1875e667e5fdcff41a0d5ef476b494f6",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/TEST_SCRIBE.py": {
+      "sha256": "ba9aca7253c87e246c143f4cf38139b9b4e158a8b015916803e699c6ef118a4e",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/CHRONICLER_BUILD_PROVENANCE.txt": {
+      "sha256": "7aa2b1e0dac3294759e4ee23103583792161c66e6a2c9b368e096fe569033080",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/CHRONICLER_README.md": {
+      "sha256": "c3f1dd54b4b920d9fe7be26bf444c5d3226a85475c5f212d1bdf88410760a208",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/specialists/scribe_wabbit.py": {
+      "sha256": "d5bbcc03155693e4cd03f676ccaeaa4e6946e9d55358f6c362d02766c0576c6e",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/scribe_browser/recorder.py": {
+      "sha256": "86b613c1d268d36568ca52b7db4c25ad69b357bec43fca8d83cdbe8d97c4004f",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/scribe_browser/README.md": {
+      "sha256": "7aed618372240db56c0d399ccf02bf890c39c6e339aa16e3c7802ad929b5274b",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/scribe_browser/TEST_RECORDER.py": {
+      "sha256": "f5db675f75faac6863372502feddab9a6b4b3aeee036fed79c7ffc69fd660c8a",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/scribe_browser/TEST_BROWSER.py": {
+      "sha256": "6bf0c6847fefeae7f30cdf710ccd17a611daa98ce51dd34513af1b7dc9b24bc0",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/scribe_browser/TEST_RESULTS.txt": {
+      "sha256": "1c02db0a0f270e7c2a3011040d59575bf4b86cc4f28c05cb7acdafddda63297f",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/scribe_browser/extension/capture.js": {
+      "sha256": "c314dc6d8f31658f9fb079e2e2a0a8ff011b74bec43916a84d1fef01ab2a7d50",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/scribe_browser/extension/popup.html": {
+      "sha256": "16f9ea69dcb93a681ddfea45ad40ea84a7a0b5f1762c71ec5f00b6ce50714464",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/scribe_browser/extension/popup.js": {
+      "sha256": "66ad6927bce1afc92740542309b02eef1752dd8686b866abf489781e1e75a7fd",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/scribe_browser/extension/worker.js": {
+      "sha256": "b3c8cc9e3682c0f70232da7ac82e037d604429b4f837ed14c54e3d87069a389f",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/scribe_browser/extension/manifest.json": {
+      "sha256": "567843662d43fe2939b2401aa116c7aa5dc64ed3bb1d2d5b745f82c3069ef8b4",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Librarium/scribe_browser/RECOVERY_NOTE.txt": {
+      "sha256": "062a50c546f7a64e4ef1d77eccd5fb8fb6b36c6b8173382f5dc3cce70c5d7371",
+      "source": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip"
+    },
+    "Wabbit_Seed_18_Workload/COHORT_START_HERE.txt": {
+      "sha256": "fd8ea965c538fcefff62e5efca3f082406438bc38adf950d9076a04502c8832f",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/COHORT_TEST_RESULTS.json": {
+      "sha256": "26902911a5ded278c1c0f90b151481924d325ecf058e55e36316f2c5f58bb379",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/DNA_DEMO.py": {
+      "sha256": "47ac5fba1553eb2adfdfc87e6d15db4d54f32df9ce6a781a1b31fb22a7d1c830",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/DNA_START_HERE.txt": {
+      "sha256": "5e6b5352087dbf65bc4e481e43da0bcb5cf83216a0889683e8a66ab67b8c3667",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/DNA_TEST_RESULTS.json": {
+      "sha256": "ed1bbbeba692038961c0323c24c3c1059c4ad06fdff2fb094772d9cd93dba1d8",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/START.py": {
+      "sha256": "1e152d634b5ab7c2edb6b954f98c21cb6c4e88772d6f3ea8da1c12e1bd60dccb",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/START_HERE.txt": {
+      "sha256": "91f960d466dbe41a6ed7bd3e508a4e2f62071ba60b33d60e970e25510a922c3f",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/TEST_COHORTS.py": {
+      "sha256": "5626b0c32733e6509182b5faa5b8f3ce69edc84ea8c9110fb0572b83f3479039",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/TEST_DNA.py": {
+      "sha256": "f3cd8cee72a66effabb4911b4701676aa702624c579394c3d508af0e87283910",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/TEST_WORKLOAD.py": {
+      "sha256": "5eae35852f8cc65e5f4639727b117cd962372f6d23678e46ccf65932102de94b",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/WORKLOAD_START_HERE.txt": {
+      "sha256": "18a9e872a51aeeccd1b2d10c8eb9e5c1686425c8e2951526224636031a9a9612",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/WORKLOAD_TEST_RESULTS.json": {
+      "sha256": "adb5efff25c466d7c9afd9bf2e4851dfb0881cc2a16354b17c3021b727c36576",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Animation_Archive_v0_1.py": {
+      "sha256": "bbc059492ebda4c52b673242e184e9b07c3984a1aee349ea28a19a0aaf93883d",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/ArtVault_v0_2.py": {
+      "sha256": "13250e7935b1906732bf0090b90a44e81e055af626027c61ff44937647e373d3",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Da_Vinci_Consortium_v0_1.py": {
+      "sha256": "a0253d186cec2fdf8bd5a867687d2fd465109aaa2b387c2160a648029442880f",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/DreamDirector_v0_1.py": {
+      "sha256": "370135f814a50d9b301c79c3b51f0acd3ba59e89209b279994c1c26745a8da2d",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/DreamDirector_v0_2.py": {
+      "sha256": "24b6d3684dcc217f019b6c9a53d2ac355c584e97f4d7d0b10acf898d8b5aa29a",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/EIE45_1_Holes_Core.py": {
+      "sha256": "a0a8598ae5a3c87a39e8749b36e27ac7677f55e2e0023caadc2c8f9b8b8feaba",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/EIE46_Architect_Core.py": {
+      "sha256": "99bb4e8db569c0a2afe24bdb6f1927cf5525767bc7b22821e957f8c296681575",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/EIE47_Cohort_Core.py": {
+      "sha256": "9f93103c25d2a6ffbce4e704f594b10dbff59199d0448ec5bcd22c342baffa6b",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/EIE48_Workload_Core.py": {
+      "sha256": "9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Engineer_Wabbit_v0_1.py": {
+      "sha256": "5eb41c9964ceb75e43ba2d4c0c0a85e99aa5de765dbc06847b69e6ffaa95ee07",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/GenesisBridge_v0_3.py": {
+      "sha256": "2e4b9cc6c402e52dbc65b3a89f7ea3630948a614494ac8a222731e710302fe8e",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/GenesisBridge_v0_4.py": {
+      "sha256": "defa067aa7d5d7010f7c902655a2e708f2636ac7dc6b898ad400f9da40901fdd",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Mega_Wabbit_v0_1.py": {
+      "sha256": "4df08238fb0f40b69c5846ab72be596d0598c05233f4701b00e7b6793e650928",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Motion_Core_v0_1.py": {
+      "sha256": "3724a99ca96e7a8a2b1f781d00898dc1ba042d3c55e500b618718999e93184b8",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/PRIME_Battle_02.py": {
+      "sha256": "a07c10832635eba507a05d9462c935456b472853c7c03db6cba2f5281d668ce5",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/WCC_08_Character_Creator.py": {
+      "sha256": "002c3044dceb15dbc201b48bd980baff9249f15db2e572553d1afddfd8a0bac6",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/WEDE_09_Emergent_Dialogue.py": {
+      "sha256": "2e8669abd8139fe0d04513c327910e7dae70b90fd1412fe6ac529254d13f57cb",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/WVF_11_Nexus_Integration.py": {
+      "sha256": "48ca56c000fedb9f6d4a925e3ef2ab67f62cfe83e16c1de68a89b6f9b7940bf4",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Architect_R01.py": {
+      "sha256": "365bfe10cb64c3e2598b2e41ac47a6ed024bc1828699f032ac6a0e031c70fc9b",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Capability_Consumers_R01.py": {
+      "sha256": "bf1dd4acee1e83c9d4d6ad2033e9241da3d6c2b1c46fb1eb1765e4ad7495d00d",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Command_Centre_R07.py": {
+      "sha256": "6fe53ed2c9cc6765d012404e1e67fcbad755a2650d7c6d052d01b0badfe5adcc",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Connect_R02.py": {
+      "sha256": "1252e6ecb06c2d6395973decf6778ee0745609be0b1eb3dd949792427db70aa5",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Curiosity_Connect_R04.py": {
+      "sha256": "9a41b59e909a04f5bcb04b385bf8035b9614a01e68b516a1d900b85e8adb9f1b",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_DNA_Art_R01.py": {
+      "sha256": "e5725792b49a08e0f066c0e6d2f13a12b6f8a1a4f558344c7521ace59d71695c",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_DNA_R02.py": {
+      "sha256": "ed42379736f0dce6759e0073b47fa37544eaf5e8ec390b48634c449bbae07783",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_DNA_R03.py": {
+      "sha256": "95acfdafa014bab6922e28ce1bb1e19b8e25c6a21b2faf3db6d5d4991b5c9d2f",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_DNA_R04.py": {
+      "sha256": "b6d38d95501485a34677d1f1b7a1690215fb83d59b02680971779ff5b0ab6f87",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_DNA_v0_1.py": {
+      "sha256": "21ed92878f97c75056c2479b42b13235e86f6286579063806ae7708592be3f3c",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Director_R01.py": {
+      "sha256": "078b3440aa6918993bfb14a2d4e3703fe9a269ff128e614bb14c9841d8e80ee2",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Dream_Connect_R03.py": {
+      "sha256": "456f166a1580aa54605175cfbeaf560e4c2e71b8e6dfe71cba94a664a1c4df83",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Dreaming_R03.py": {
+      "sha256": "3d3a0756c229545b049bbfe768f1dbde3ff92b60ee6995e718122cfd225ae676",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Forge_Connect_R05.py": {
+      "sha256": "3b0d045c41db231001a978b36371cd42838ee714afedf5ea24d0879a63982459",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Guided_Core_R05.py": {
+      "sha256": "ea6b663bff1e2897f4fe0ba64bb3a86d50e3a4839007abe7f78b7c58d2ae699e",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Launcher_v0_10.py": {
+      "sha256": "f4d29b033344c7bdd2721aac72b4fafe9de36a69dd6106bab48bcc46cb93be8f",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Motion_Engine_R01.py": {
+      "sha256": "061cfb415ee1da4ba7845a83bd0c3cfde9affaa9fc240d0dcce538e75b25a57f",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Nexus_v0_1.py": {
+      "sha256": "8ae89b439d62cac67a5487d40b2385c5045f7d589b6d04dd452af5a8898e411c",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Physicist_R04.py": {
+      "sha256": "466db4f0a970f3b11cedda69b25f8f3b623fdb2e6a8ec72f24b38286894f3af9",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Reciprocal_R04.py": {
+      "sha256": "2244b1087ef3d4973fea040f54720e71f212ccce403ff298563c89b4ca36de86",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Seed.py": {
+      "sha256": "e07a67dca0725cb6b9898ffdb12830e85b3340416197decceab3199b86095752",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Seed_Convergence.py": {
+      "sha256": "84c89a11e73eb73e5009a4e08f339f288294c1b58a7a8dc544ca4b2dc3f2c4f6",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Studio_v0_10.py": {
+      "sha256": "1846718a808bf558a65da124fb93ea2bf4e6acfe156b455fbd1d513d0f282cef",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Studio_v0_4.py": {
+      "sha256": "233f5ab6db4252802cd4e02cc9b1416bd87ae6ba96dec481870488c862f38541",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Studio_v0_5.py": {
+      "sha256": "5f10f539d683fc987c3016ea098e7daacac6f14e31b603858a6c5ca831b5cd10",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Studio_v0_6.py": {
+      "sha256": "77d7c89a2c190478248246b8bdd9d011af34501ece9c5a7d2fff72f55af36740",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Studio_v0_7.py": {
+      "sha256": "233d40a868ba73fe0497ae91b848ff23f69b853bedafd6e2d80c5e734e7b75cf",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Studio_v0_8.py": {
+      "sha256": "b7d7c83af4a18e10d14866efc6d3d5dba4ee939495b34fe87d997c45256b2753",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Studio_v0_9.py": {
+      "sha256": "5569e4d1c3f94a3e51b1dd21db0b1ac6ebc0a3ee81b3c32aafe5e837b154a2d9",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_United_Connect_R08.py": {
+      "sha256": "7b4b837ee4f87840f0d6ad81767f16a9460109e4f75f54ea00688589edbceda7",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_United_Core_R08.py": {
+      "sha256": "0ef8ee351dde78d689d6cdb5f3e6fd539b973d6ca9853d02622f8de1b292522e",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Wellspring.py": {
+      "sha256": "3892b23682d92e643759a7d10b6c08941016963fb9bb48d6056eb0412bd5b0be",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/Wabbit_Workshop_v0_1.py": {
+      "sha256": "6ef4e662f10985a0c77e6b274ba101ebf52ae60be28833aee7a06b24f8b2b218",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/WorldRoot_v0_1.py": {
+      "sha256": "d0acabe2a05aa8cc1823666134db0bc71cb65cbfc30273150459b21cf80377dc",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/World_Interactions_v0_1.py": {
+      "sha256": "1b503248ad9d38087977fee51ae0ca8a6b333a70b2501253c89c4db3fad5bbf3",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/dna_art/manifest.json": {
+      "sha256": "849887dee721accf6d827618ac1be3da63a89ee5d35f6d2143189d6c07e4703c",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/native_reference/EIE44_Evolution_Core.py": {
+      "sha256": "df2b9791f4d7a9e4a38738eed9a27165c1506ddae6874566ae4135053923a0ea",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/sip_tea_party.py": {
+      "sha256": "800179dc2cddda053b7fb13efacbf6f53a4310265176d0b3df6b0cca7c9085b6",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/studio_connection_v04.py": {
+      "sha256": "c5874180c8d874158a83f2365f815a45e1c4f809d2a24c79a30c18601a460eb5",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/studio_v10.html": {
+      "sha256": "0660adf55b9c76e34e187cdfe7cde3e07f197ffa53e4319c69e9a732dfab49ea",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Wabbit_Seed_18_Workload/engine/wabbit_common.py": {
+      "sha256": "3c42f29863ba5202f9d22c7efabce2fc6d544a9403d34ad0a6d10132bc296c32",
+      "source": "Wabbit_Seed_18_Workload.zip"
+    },
+    "Librarium/reunion.py": {
+      "sha256": "5b5f3caf85b872753037e43b768b3a71ff6843491a316ed05cef2d449f65333a",
+      "source": "Reunion v0.10"
+    },
+    "Librarium/TEST_REUNION.py": {
+      "sha256": "a9aef14f4fedadd87fed95686ef122bdc12728cefe646e5089d8d141b14f35ba",
+      "source": "Reunion v0.10"
+    },
+    "Librarium/REUNION_README.md": {
+      "sha256": "dfeb363cdd90bf7e697c119ff422d44b58136d1bfca24d84833ed1bf720d8f0e",
+      "source": "Reunion v0.10"
+    },
+    "Librarium/REUNION_TEST_RESULTS.json": {
+      "sha256": "9832e1e4ac18dc13506ca0f9018f89d3681fec9415c7e8d193e4e1997406650e",
+      "source": "Reunion v0.10"
+    }
+  }
+}

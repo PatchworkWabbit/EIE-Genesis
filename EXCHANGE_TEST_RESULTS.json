@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "initial": {
+    "new_records": 14,
+    "adapters": {
+      "babel": {
+        "state": "imported",
+        "lesson_count": 1,
+        "processed": 1
+      },
+      "da-vinci": {
+        "state": "imported",
+        "imported_constructions": 0,
+        "cursor": 14
+      },
+      "studio": {
+        "state": "imported",
+        "imported_constructions": 0,
+        "cursor": 24
+      },
+      "dialogue": {
+        "state": "imported",
+        "imported_contexts": 10,
+        "cursor": 24
+      }
+    },
+    "version": "0.11.0",
+    "available_records": 14,
+    "indexed_through": 14,
+    "registered_readers": 236,
+    "readers_acknowledged": 0,
+    "receipts": {
+      "imported_lesson": 1
+    },
+    "categories": {
+      "librarium.babel.lesson": 1,
+      "librarium.game.release": 1,
+      "librarium.native.snapshot": 7,
+      "librarium.scribe.build": 1,
+      "librarium.sip.witness": 1,
+      "librarium.spell.revision": 1,
+      "librarium.vision.label": 1,
+      "librarium.vision.shape": 1
+    },
+    "language_sharing": true,
+    "private_transcripts_shared": false,
+    "adapter_checkpoints": {
+      "babel": {
+        "head": 14,
+        "lesson_count": 1,
+        "processed": 1
+      },
+      "da-vinci": {
+        "head": 14,
+        "cursor": 14,
+        "imported_constructions": 0
+      },
+      "studio": {
+        "head": 14,
+        "cursor": 24,
+        "imported_constructions": 0
+      },
+      "dialogue": {
+        "head": 14,
+        "cursor": 24,
+        "imported_contexts": 10
+      }
+    }
+  },
+  "final": {
+    "version": "0.11.0",
+    "available_records": 27,
+    "indexed_through": 66,
+    "registered_readers": 236,
+    "readers_acknowledged": 5,
+    "receipts": {
+      "cast_spell": 1,
+      "imported_construction": 2,
+      "imported_dialogue_context": 11,
+      "imported_lesson": 1,
+      "reconstructed_shape": 1,
+      "replayed_animation": 1,
+      "replayed_sip": 2,
+      "retested_game": 1,
+      "translated_lesson": 1
+    },
+    "categories": {
+      "animation.recipe": 9,
+      "consortium.release": 1,
+      "librarium.babel.lesson": 1,
+      "librarium.game.release": 1,
+      "librarium.native.snapshot": 7,
+      "librarium.scribe.build": 1,
+      "librarium.sip.witness": 2,
+      "librarium.spell.revision": 2,
+      "librarium.vision.label": 1,
+      "librarium.vision.shape": 1,
+      "world.region": 1
+    },
+    "language_sharing": true,
+    "private_transcripts_shared": false,
+    "adapter_checkpoints": {
+      "babel": {
+        "head": 66,
+        "lesson_count": 1,
+        "processed": 1
+      },
+      "da-vinci": {
+        "head": 41,
+        "cursor": 41,
+        "imported_constructions": 1
+      },
+      "studio": {
+        "head": 41,
+        "cursor": 41,
+        "imported_constructions": 1
+      },
+      "dialogue": {
+        "head": 41,
+        "cursor": 41,
+        "imported_contexts": 11
+      }
+    }
+  },
+  "actual_consumers": [
+    "Babel",
+    "Da Vinci",
+    "Studio 0.7",
+    "WEDE09"
+  ],
+  "native_state_unchanged": true,
+  "periodic_publication": true,
+  "private_event_excluded": true,
+  "receipt_tamper_rejected": true,
+  "read_acknowledgement": true,
+  "http_smoke": "PASS: loopback authenticated HTTP server, periodic publication of an actual HTTP-created SIP witness, native wave unchanged",
+  "previous_files_preserved": 161
+}

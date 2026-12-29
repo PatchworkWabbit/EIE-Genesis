@@ -1,0 +1,2 @@
+PASS: actual bridge dispatch capture, source identity, credential redaction, prior session recovery, unchanged native state, tamper rejection, public gate and local Git push/retry
+PASS: standalone offline CLI; native 1280-Hole wave verified, Babel and spellbook retained, transcript export and replay wave 1 | 1886 terms | 1280 Holes | 214 wabbits | 20 slots | 19758 pending offers | 51 failed/deferred trials

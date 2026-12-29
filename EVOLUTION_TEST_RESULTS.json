@@ -1,0 +1,104 @@
+{
+  "native_and_capability": {
+    "status": "PASS",
+    "wave1": {
+      "wave": 1,
+      "terms": 1886,
+      "holes": 1280,
+      "wabbits": 214,
+      "slots": 20,
+      "pending": 19758
+    },
+    "wave2": {
+      "wave": 2,
+      "terms": 3950,
+      "holes": 2908,
+      "wabbits": 463,
+      "slots": 72,
+      "pending": 41184
+    },
+    "assisted_requests": [
+      {
+        "source": "0dbeee614e45b1cb5fad5498af53fcae747f8c2a431025edc936dd9393a294ca",
+        "term": 45,
+        "owner": "-1",
+        "job": 5,
+        "command": "@r42 build -1 T45 P:$",
+        "state": "complete",
+        "holes": [
+          2819
+        ]
+      },
+      {
+        "source": "19bd2b2068e22566bc7fe911d8859269c2dc82b8629302ade5636151697f9e31",
+        "term": 16,
+        "owner": "4",
+        "job": 6,
+        "command": "@r42 build 4 T16 P:$",
+        "state": "complete",
+        "holes": [
+          2820
+        ]
+      }
+    ],
+    "verification": {
+      "status": "PASS",
+      "revisions": 3,
+      "casts": 4,
+      "native_sources": 64
+    },
+    "steps": [
+      4,
+      2
+    ],
+    "babel_goal": 2,
+    "specialists": 22,
+    "rollback": true,
+    "trace_preserved": true,
+    "journal_replay": true,
+    "tamper_rejected": true
+  },
+  "peer": {
+    "status": "PASS",
+    "sender": {
+      "sent": 1,
+      "received": 1,
+      "cursor": 1,
+      "publication": "local native-kernel replay; run adaptive/evolution refresh to distribute"
+    },
+    "receiver": {
+      "sent": 0,
+      "received": 1,
+      "cursor": 1,
+      "publication": "local native-kernel replay; run adaptive/evolution refresh to distribute"
+    },
+    "remote_adoptions": {
+      "applied": 12
+    },
+    "integrated_cycle": {
+      "sent": 0,
+      "received": 1,
+      "cursor": 2,
+      "publication": "local native-kernel replay; run adaptive/evolution refresh to distribute"
+    },
+    "unauthorized_rejected": true,
+    "invalid_payload_rejected": true,
+    "unencrypted_remote_rejected": true,
+    "restart_deduplicated": true,
+    "tamper_rejected": true,
+    "transport": "local real HTTP; remote TLS deployment not tested"
+  },
+  "all_specialists": {
+    "status": "PASS",
+    "specialists": 22,
+    "activated": 22,
+    "repeat_no_duplicate": true,
+    "studio_endpoint_cast": true,
+    "verification": {
+      "status": "PASS",
+      "revisions": 22,
+      "casts": 1,
+      "native_sources": 0
+    }
+  }
+}

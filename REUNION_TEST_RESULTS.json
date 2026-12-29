@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "initial_events": 14,
+  "final_events": 25,
+  "registered_readers": 236,
+  "tested_readers": 5,
+  "categories": [
+    "librarium.babel.lesson",
+    "librarium.game.release",
+    "librarium.native.snapshot",
+    "librarium.scribe.build",
+    "librarium.sip.witness",
+    "librarium.spell.revision",
+    "librarium.vision.label",
+    "librarium.vision.shape"
+  ],
+  "legacy_da_vinci_import": true,
+  "legacy_studio7_import": true,
+  "legacy_dialogue_import": true,
+  "unchanged_native_state": true
+}
