@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "initial_readers": 236,
+  "readers_including_new_foundry_specialist": 237,
+  "browser_and_native_recorders": true,
+  "explicit_private_consent": true,
+  "owner_only": true,
+  "exact_revision_consent": true,
+  "future_messages_excluded": true,
+  "scope_change_rejected": true,
+  "duplicate_approval_idempotent": true,
+  "revoke": true,
+  "restart": true,
+  "source_tamper_rejected": true,
+  "catalog_tamper_rejected": true,
+  "nexus_exclusion": true,
+  "peer_schema_rejection": true,
+  "master_unchanged": true,
+  "consent_audit_before_tamper": {
+    "verified": true,
+    "active_collections": 2,
+    "audit_events": 4,
+    "head": "a454ce0b10bf5150a6522ef82ffbb911bb654fb00c532011e1359796a3e46e9c"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "native_wave": 1,
+  "observed_goal": true,
+  "chronicle_verified": true,
+  "comparison_states": 8,
+  "revocation_rechecked": true,
+  "explicit_release": true,
+  "idempotent_release": true,
+  "owner_only_excluded": true,
+  "human_llm_invites": true,
+  "human_proposal": true,
+  "llm_proposal_simulated": true,
+  "rejected_proposal": true,
+  "decline": true,
+  "opt_out": true,
+  "wabbit_provider": true,
+  "private_text_excluded": true,
+  "master_unchanged": true,
+  "restart": true,
+  "tamper_rejection": true,
+  "ledger": {
+    "verified": true,
+    "players": 3,
+    "tasks": 3,
+    "events": 17,
+    "local_only": true
+  }
+}

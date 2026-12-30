@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "automatic_invitations": 2,
+  "human_accept": true,
+  "wrong_proposal_rejected": true,
+  "simulated_llm_proposal": true,
+  "llm_consent_required": true,
+  "llm_payload_fields": [
+    "kind",
+    "program"
+  ],
+  "native_comparisons": 8,
+  "private_text_excluded": true,
+  "explicit_release_idempotent": true,
+  "babel_taught_translation": {
+    "role": "architect",
+    "translation": {
+      "state": "taught_recall",
+      "text": "architecte",
+      "lessons": [
+        1
+      ]
+    },
+    "scope": "role label only"
+  },
+  "motion": {
+    "timeline": [
+      [
+        "anticipate",
+        0,
+        350
+      ],
+      [
+        "step",
+        350,
+        550
+      ],
+      [
+        "glyph",
+        900,
+        650
+      ]
+    ],
+    "duration": 1550,
+    "recipe": "2815d24e05a7705ad7957e0ea57db41755f25525cc3c1e9e5fb668fefd1faeb5"
+  },
+  "studio": {
+    "version": "0.7.0",
+    "mode": "demo",
+    "realm": "Underland",
+    "location": "Z0 \u00b7 The Root",
+    "evidence": "independent Studio 0.7 world projection; not native world"
+  },
+  "master_unchanged": true,
+  "private_wede_dialogue": true,
+  "http_real": true,
+  "http_authorization_rejection": true,
+  "restart": true,
+  "desk": {
+    "verified": true,
+    "players": 2,
+    "tasks": 1,
+    "events": 10,
+    "local_only": true,
+    "dialogue": {
+      "ok": true,
+      "events": 8,
+      "head": "65db193c30f7fc5a3543a86ee511af864cf4f8bd95016da91af85edfa83d67e0",
+      "native_deep_replayed": 0,
+      "pair_trials": 0
+    }
+  }
+}

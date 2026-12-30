@@ -1,0 +1,59 @@
+{
+  "goal_regression": {
+    "status": "PASS",
+    "observed_goal": true,
+    "original_steps": 6,
+    "candidate_steps": 3,
+    "comparison_cases": 8,
+    "existing_provider_reused": true,
+    "recursive_request": true,
+    "unresolved_retained": true,
+    "unknown_dialogue_not_executed": true,
+    "profile_count": 4,
+    "master_unchanged": true,
+    "persistence": true,
+    "idempotence": true,
+    "tamper_rejected": true,
+    "verification": {
+      "verified": true,
+      "events": 20,
+      "version": "0.15.0",
+      "goals": 7,
+      "resolved": 6,
+      "profiles": 4,
+      "native_wave": 0
+    }
+  },
+  "native_cycle_regression": {
+    "status": "PASS",
+    "native_wave": {
+      "wave": 1,
+      "terms": 1886,
+      "holes": 1280,
+      "wabbits": 214,
+      "slots": 20,
+      "pending": 19758
+    },
+    "native_verified": true,
+    "native_unchanged_after_curiosity_and_exchange": true,
+    "automatic_native_mini_goal": true,
+    "exchange_attempts": 4,
+    "raw_nexus_profiles_readable": true,
+    "profiles": [
+      {
+        "id": "role:foundry-9acdf986d701040547e33d05",
+        "name": "Willow Amberleaf \u2014 programmer",
+        "visual_check": true
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "events": 3,
+      "version": "0.15.0",
+      "goals": 1,
+      "resolved": 1,
+      "profiles": 1,
+      "native_wave": 1
+    }
+  }
+}
