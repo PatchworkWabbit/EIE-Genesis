@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "researcher": "role:foundry-9acdf986d701040547e33d05",
+  "name": "Willow Amberleaf \u2014 programmer",
+  "candidate_trials": [
+    {
+      "graph": [
+        {
+          "call": "motion",
+          "args": [
+            "start",
+            "sample"
+          ]
+        }
+      ],
+      "passed": 0
+    },
+    {
+      "graph": [
+        {
+          "call": "origin",
+          "args": []
+        },
+        {
+          "call": "motion",
+          "args": [
+            "start",
+            "sample"
+          ]
+        }
+      ],
+      "passed": 0
+    },
+    {
+      "graph": [
+        {
+          "call": "origin",
+          "args": []
+        },
+        {
+          "call": "motion",
+          "args": [
+            "v0",
+            "sample"
+          ]
+        }
+      ],
+      "passed": 0
+    },
+    {
+      "graph": [
+        {
+          "call": "sip_parse",
+          "args": [
+            "text"
+          ]
+        },
+        {
+          "call": "motion",
+          "args": [
+            "start",
+            "sample"
+          ]
+        }
+      ],
+      "passed": 0
+    },
+    {
+      "graph": [
+        {
+          "call": "sip_parse",
+          "args": [
+            "text"
+          ]
+        },
+        {
+          "call": "motion",
+          "args": [
+            "start",
+            "v0"
+          ]
+        }
+      ],
+      "passed": 11
+    }
+  ],
+  "full_trace_comparisons": 11,
+  "held_out_programs": 3,
+  "verified": {
+    "verified": true,
+    "recipes": 1,
+    "applications": 3,
+    "workspaces": 26
+  },
+  "master_unchanged": true,
+  "invalid_calls_rejected": true,
+  "budget_exhaustion_retained_as_unresolved": true,
+  "restart": true,
+  "tamper_rejected": true,
+  "portal_launch_verified": true,
+  "catalog_launch_verified": true
+}
