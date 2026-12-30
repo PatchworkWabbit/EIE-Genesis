@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "objectives": 5,
+  "registered_actor_ids": [
+    "role:architect",
+    "role:engineer",
+    "role:tech-writer",
+    "role:animator"
+  ],
+  "native_routes": 27,
+  "compression_original_instructions": 8,
+  "compression_block_instructions": 2,
+  "arena_steps": 2,
+  "arena_events": 15,
+  "arena_choices": 28,
+  "arena_native_witness_choices": 28,
+  "learned_contexts": 6,
+  "native_state_unchanged": true,
+  "reopen": true,
+  "phase_tick_and_arena_resume": true,
+  "native_identity_read": true,
+  "tamper_rejected": true,
+  "http_prompt": true,
+  "read_only_mutation_rejected": true
+}

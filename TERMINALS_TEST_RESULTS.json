@@ -1,0 +1,72 @@
+{
+  "terminals": {
+    "status": "PASS",
+    "jobs": 6,
+    "job_order": [
+      "role:animator",
+      "role:architect",
+      "role:babel",
+      "native:0",
+      "role:animator",
+      "role:babel"
+    ],
+    "discover_comparisons": 11,
+    "verified": {
+      "verified": true,
+      "version": "0.20.0",
+      "states": {
+        "done": 6
+      },
+      "jobs": 6,
+      "workspaces": 25,
+      "recipes": 1,
+      "lab": {
+        "verified": true,
+        "recipes": 1,
+        "applications": 3,
+        "workspaces": 25
+      },
+      "note": "Search metadata is historical, not a proof; interrupted jobs require owner review."
+    },
+    "master_unchanged": true,
+    "restart": true,
+    "tamper_rejected": true,
+    "duplicate_queue_suppressed": true,
+    "private_chronicle_not_queued": true,
+    "invalid_action_rejected": true,
+    "council_http": true,
+    "terminals_http": true,
+    "unauthorized_http_rejected": true,
+    "loom_http_roundtrip": true,
+    "loom_http_syntax_rejected": true
+  },
+  "loom": {
+    "status": "PASS",
+    "repeated_source": {
+      "id": "11d9f6885d804b02c09f7ea55f4e6083d754d2b96f12df447e1d22b2f06083c1",
+      "source_bytes": 1127,
+      "recipe_bytes": 486,
+      "K_packs": 2,
+      "line_count": 102,
+      "exact": true,
+      "syntax": true
+    },
+    "latin1_tabs_crlf": true,
+    "multiline_string_spaces": true,
+    "syntax_rejected": true,
+    "automatic_observation": true,
+    "restart": true,
+    "tamper_rejected": true,
+    "master_unchanged": true,
+    "shared_recall": true
+  },
+  "real_source": {
+    "id": "efa794b5226062d2c0e493544c5af44d1f488c36f5dd6b2543ff4fa735d79891",
+    "source_bytes": 9409,
+    "recipe_bytes": 13830,
+    "K_packs": 7,
+    "line_count": 129,
+    "exact": true,
+    "syntax": true
+  }
+}

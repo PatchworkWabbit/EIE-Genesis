@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "native": {
+    "wave": 1,
+    "terms": 1886,
+    "holes": 1280,
+    "wabbits": 214,
+    "slots": 20,
+    "pending": 19758
+  },
+  "full_records": 1280,
+  "proof_linked_discoveries": 1732,
+  "operations": {
+    "P": 191,
+    "X": 159,
+    "M": 474,
+    "C": 51,
+    "E": 293,
+    "R": 101,
+    "K": 11
+  },
+  "unlinked_publications": 136,
+  "exact_tuple_comparison": true,
+  "all_traces_operands_outputs": true,
+  "all_merge_references_checked": true,
+  "full_wave_print": true,
+  "reload_hash_matches": true,
+  "mini_separation": true,
+  "ansi_plain": true,
+  "http_council_terminals_readout_guide": true,
+  "unauthorized_and_stale_rejected": true
+}
