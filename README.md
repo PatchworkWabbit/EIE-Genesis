@@ -1,3 +1,31 @@
+# 🐇 EIE Genesis · Wabbit Quest
+
+## Downloads
+
+**[Download Build 41 · PatchworkWabbit](https://github.com/PatchworkWabbit/EIE-Genesis/releases/download/v0.41/WabbitQuest41_PatchworkWabbit.zip)** — Ink & Amber Wonderland, with 12 reference artworks. Start here for the complete package.
+
+[Build 40](https://github.com/PatchworkWabbit/EIE-Genesis/releases/download/v0.41/WabbitQuest40.zip) is the previous edition. Both packages share the [v0.41 release](https://github.com/PatchworkWabbit/EIE-Genesis/releases/tag/v0.41). Choose one named ZIP. GitHub’s automatic source archives contain the repository snapshot.
+
+Extract into a fresh writable folder to keep earlier saves separate. For Build 41, open a terminal in the extracted folder and run `py -3.13 -u START.py portal` on Windows. See `START_HERE.txt` for more options.
+
+## Standalone programs
+
+Each file below can start in its own writable folder with Python 3.13. The Quest build number and the Genesis core number follow separate sequences.
+
+| Quest build | Genesis core | Windows command |
+| --- | --- | --- |
+| 41 | [EIE57 · Creator Gateway](EIE57_Creator_Gateway_Core.py) | `py -3.13 -u EIE57_Creator_Gateway_Core.py` |
+| 40 | [EIE56 · Children of Limbo](EIE56_Children_of_Limbo_Core.py) | `py -3.13 -u EIE56_Children_of_Limbo_Core.py` |
+| 39 | [EIE55 · Birth Signatures](EIE55_Birth_Signatures_Core.py) | `py -3.13 -u EIE55_Birth_Signatures_Core.py` |
+
+**[Scientia 41](Scientia41.py)** is a separate research lab. Run `py -3.13 Scientia41.py explore --budget 18`, then `py -3.13 Scientia41.py verify` in the same folder to check the saved trials.
+
+---
+
+## Historical guide · Research 43
+
+The commands and version details below describe the earlier Universal Reference Recall edition.
+
 🐇 EIE GENESIS
 
 WABBIT QUEST
@@ -247,7 +275,7 @@ The archive becomes an active resource for exploration.
 
 11 — Insert cartridge
 
-Current Genesis research edition
+Research 43 edition
 
 Download these matching files:
 
