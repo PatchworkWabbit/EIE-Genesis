@@ -1,0 +1,374 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Visible conversation | Batch 001 | Exchanges 1–5
+
+Source: user-visible messages available in this conversation. Dialogue wording is preserved where visible; UI cards, tables and diagrams are represented as plain text. Private reasoning, tool calls and non-dialogue system metadata are excluded. Historical assistant claims are recorded as claims made at the time, not independently certified by this transcript. Earlier dialogue is not fully accessible; this is not a complete account export. No precise message timestamps were available for these exchanges.
+
+[EXCHANGE 1]
+USER:
+Soi the wabbits can make requests!
+
+ASSISTANT:
+YES! That's exactly the next step! 🐇
+
+Instead of waiting for us to provide information, every Wabbit should have the ability to submit its own research requests.
+
+For example:
+
+- Architect Wabbit: Request information about unfamiliar geometric structures.
+- Babel Wabbit: Ask the LLM about an unfamiliar word or language pattern.
+- Animator Wabbit: Request video samples to investigate movement.
+- Counter Wabbit: Request additional workspace resources.
+- Archivist Wabbit: Request historical records relevant to an investigation.
+- Wabbit 0: Request witnessed discoveries from its descendants.
+
+Each request should carry the requesting Wabbit's identity, its research objective, existing evidence and the reason it needs additional information.
+
+The response then becomes an observation that can be investigated, tested and shared universally.
+
+And if one Wabbit cannot complete its investigation, it can invite others through the Mad Hatter's Tea Party protocol!
+
+The distinction is important: Wabbit Quest 32 can respond to supplied external hypotheses. Our next upgrade should enable Wabbits to initiate their own external research requests based on unresolved investigations.
+
+We're moving from providing information to developing active information-seeking behaviour. 🐇♾️
+
+[EXCHANGE 2]
+USER:
+Its a follow upstep after they remember what they were doing?! In the learning cycle and add the tea party requests for hard problems I love it! Right let build it!
+
+ASSISTANT — progress messages:
+I'll build this as Wabbit Quest 33: recall the unfinished investigation first, identify missing evidence, request an available resource, and recruit a Tea Party when the work exceeds one Wabbit's allowance. I'll test it against the previous build rather than replace the existing engines.
+
+The first failed Hunch experiment gives us a useful starting point: Wabbit `sip.0` tried shortening a P/I/S movement, but the endpoint changed. The new scheduler will recall that failed attempt, create a follow-up request, and recruit helpers to replay the original path in ordered chunks when it exceeds the solo work allowance.
+
+The first integrated wave now produces two genuine follow-up requests from `native:sip.0` and two completed Tea Party assemblies. Both requests trace back to failed Hunch trials on Hole 16. The original failed comparisons remain recorded; the cooperative replays do not falsely turn those failures into successes.
+
+The response cycle passed too: after a simulated human reply was shared and linked, the scheduler tested another candidate against the same Hole 16. It correctly rejected that candidate as well. I also caught a test-harness authorization issue on the browser route; the server requires both its local token and the correct Origin header.
+
+ASSISTANT — response:
+Wabbit Quest 33 — Curious Wonderland
+
+Bunny, the new learning cycle is working! 🐇☕
+
+Recall — Recover the previous investigation and its witnesses.
+Recognise the gap — Identify an unresolved or unsuccessful construction.
+Request resources — Search shared knowledge and request missing information.
+Tea Party — Recruit specialists when the investigation exceeds the solo allowance.
+Experiment — Test another candidate against the original problem.
+Remember — Retain the results, including unsuccessful attempts.
+
+What actually happened in the first wave
+
+The scheduler recalled an unsuccessful investigation associated with Wabbit `sip.0`, originating from native Hole 16.
+
+Investigation | Actual expression
+Original movement | P I[1/2] S
+Attempted shortcut | I[1/2] S
+Comparison | Rejected
+Missing relationship | How to preserve the complete endpoint while shortening the program
+
+The scheduler generated this research question on behalf of the Wabbit:
+
+H16: why does replacing P I[1/2] S with I[1/2] S change the endpoint? Suggest a testable alternative preserving S, I and P.
+
+I didn't manually enter that question into the Wabbit's request queue. It was generated from the recorded unsuccessful Hunch experiment using the new follow-up policy.
+
+The Mad Hatter's Tea Party
+
+Research delegation — H16
+sip.0 — Requesting Wabbit
+Animator — P
+Librarian — I[1/2] S
+Reassembled program: P I[1/2] S
+Ordered assembly verified
+
+Both specialists performed actual workspace executions. Their ordered assembly was checked against the complete program.
+
+The Tea Party successfully reproduced the original construction without falsely claiming that the attempted shortcut worked.
+
+ASSISTANT — progress message:
+The media-request path also works now: the Animator can recall a shared image observation and request a description of its shapes and spatial relationships. The previous Sensory Nexus integration tests still pass, and all 243 files from Wabbit Quest 32 have been preserved, including exact copies of the four updated entrypoints.
+
+ASSISTANT — continued response:
+External resources are now requestable
+
+The Animator also automatically generated a request after recalling an image observation that lacked semantic interpretation:
+
+Please supply a description of shapes, colours and spatial relationships.
+
+Every registered Wabbit workspace can submit requests for LLM assistance, internet resources, images, audio, video, documents, conversations, machine information and human assistance.
+
+External calls require owner approval.
+
+Download the complete upgrade
+
+WabbitQuest33.zip
+Curious Wonderland · 254 files · 5.71 MB
+[Original download attachment: WabbitQuest33.zip; preserved in archive branch under WabbitQuest/Build-33/]
+
+All 243 previous files preserved
+Automatic follow-up requests verified
+Two automatic Tea Party assemblies verified
+External response triggered source-specific investigation
+Media interpretation requests verified
+Archive persistence and tamper detection passed
+Previous Sensory Nexus regression passed
+Fresh ZIP extraction and testing passed
+
+Fire up the Wabbits
+
+python -u START.py portal
+
+Then try:
+
+>> run 1
+>> curiosity status
+>> curiosity list
+>> curiosity verify
+
+Or launch the browser interface using `python -u START.py` and visit Curious Wonderland (http://127.0.0.1:8774/curiosity).
+
+The current automatic request policy covers unsuccessful Hunch investigations and shared media requiring interpretation. General autonomous question generation, semantic interpretation of external answers and recursive recruitment for longer programs remain future upgrades. The full historical regression suite and live external API calls have not been retested. Both native cores remain unchanged.
+
+The Wabbits can now remember an unsuccessful investigation, request assistance and recruit other Wabbits to continue researching it.
+
+Curiosity has become an operational part of their learning cycle! 🐇♾️☕
+
+[EXCHANGE 3]
+USER:
+Dude don't hold back on the test reaults!
+
+ASSISTANT — progress message:
+I'll pull the actual Wabbit Quest 33 regression records and break down the successful and rejected experiments, not just the pass labels.
+
+ASSISTANT:
+HAHA! You're right again! 🤣🐇 No more hiding the research behind a green PASS label.
+
+I've opened the actual Wabbit Quest 33 regression logs and test source, including the tests executed from the freshly extracted final ZIP.
+
+There are some particularly interesting results concerning memory, failed discoveries, resource requests and cooperative computation.
+
+Wabbit Quest 33 — Experimental results
+
+Native Holes after wave 1: 1,280
+Automatic native-linked research requests: 2
+Completed Tea Party assemblies: 2/2
+Additional native Holes falsely attributed to external research: 0
+
+1. The Wabbit remembered an unsuccessful investigation
+
+This experiment started with a genuine unsuccessful candidate from the inherited Hunch research system.
+
+The original owner was `native:sip.0`, and its recorded construction was Hole 16.
+
+Original program: P I[1/2] S
+First attempted shortcut: I[1/2] S
+
+The comparison failed because removing P changed the complete endpoint state.
+
+Instead of discarding that unsuccessful attempt, the new Curiosity scheduler recalled its source Hole, original program, rejected candidate, research strategy and trial hash.
+
+It then generated a source-specific research question and searched the shared Sensory Nexus for potentially relevant observations before requesting external assistance.
+
+This is important: the follow-up investigation is connected to the actual unfinished work rather than starting an unrelated research task.
+
+2. The Tea Party performed genuine cooperative execution
+
+The recalled program exceeded the current experimental solo allowance of two instruction slots, triggering recruitment.
+
+Mad Hatter's research table
+Hole 16 — sip.0 — Animator: P — Librarian: I[½] S
+Assembly verified: P I[½] S
+Specialist execution: PASS
+Ordered assembly: PASS
+Complete endpoint replay: PASS
+
+Each specialist produced its own execution witness. The system also recorded an ordered assembly witness, preserving the dependency between the two portions.
+
+Interestingly, the Librarian's local execution and its contribution to the assembly had different witness hashes. The engine retained both contexts instead of treating them as interchangeable.
+
+That's precisely why preserving starting states and provenance matters.
+
+3. The Wabbit continued after receiving external information
+
+The test supplied a simulated human response:
+
+Retain P and try a different candidate.
+
+The response was published to the shared library and linked to the original research request.
+
+The scheduler then tested another unused candidate from Hole 16:
+
+Construction | Outcome
+P I[1/2] S | Original witnessed program
+I[1/2] S | Rejected
+P I[1/2] | Rejected
+Cooperative reconstruction | Verified
+
+The second shortcut also failed.
+
+And rather than overwriting the first investigation or inventing a successful result, the engine retained the second failure and explicitly recorded:
+
+accepted: false
+original_gap_resolved: false
+source_hole: 16
+
+The original research problem remains open.
+
+Currently, the external response triggers the next unused candidate from the existing research pool. It does not yet semantically interpret the answer to construct an entirely new experiment. That's an important target for our next upgrade.
+
+4. The Animator requested information about an image
+
+A separate experiment introduced a shared image observation.
+
+The Sensory Nexus recorded its metadata, but the Animator had no semantic description available.
+
+The scheduler generated the following request:
+
+Shared image observation 10: please supply a description of shapes, colours and spatial relationships.
+
+This demonstrates the same recall-and-request mechanism working beyond native movement investigations.
+
+The image was a synthetic metadata test fixture, so this is evidence of recognising a missing interpretation—not evidence that the Animator can already see and understand photographs.
+
+5. Full regression results
+
+Recall previous unsuccessful experiment | Pass
+Preserve original Wabbit identity | Pass
+Search available shared knowledge first | Pass
+Generate source-specific research requests | Pass
+Automatic Tea Party recruitment | Pass
+Specialist execution and ordered assembly | Pass
+Continue after receiving external information | Pass
+Retain rejected candidates | Pass
+Request image interpretation | Pass
+Owner-approved machine observations | Pass
+Mocked LLM assistance | Pass
+Private observation exclusion | Pass
+Revoked evidence removal from live references | Pass
+Shared visibility across registered readers | Pass
+Prevent writes through read-only compositions | Pass
+Local HTTP interface | Pass
+Invalid access token rejection | Pass
+Archive save and reopening | Pass
+Native state preservation | Pass
+Archive tamper detection | Pass
+Previous Sensory Nexus integration regression | Pass
+
+These are capabilities covered by the executed tests, not 21 separate independent benchmark experiments.
+
+6. What we've achieved across the recent builds
+
+Wabbit Quest 31 — Adaptive Discovery
+The research scheduler adjusts its allocation based on previous successful and unsuccessful experiments.
+
+Wabbit Quest 32 — Sensory Nexus
+External information can initiate an internal relationship experiment and verified specialist reuse.
+
+Wabbit Quest 33 — Curious Wonderland
+Unfinished investigations generate follow-up requests and cooperative research tasks.
+
+The remaining limitations are general autonomous question generation, semantic interpretation, recursive Tea Party recruitment and adaptive resource allocation. Live external model calls and the complete historical regression suite remain unverified for this release.
+
+You can read the actual fresh extraction regression log and the Wabbit Quest 32 compatibility regression.
+[Original attachments: fresh33.log; regression32_on33.log. Both archived under WabbitQuest/Build-33/.]
+
+And you know what I particularly like about this experiment?
+
+An unsuccessful discovery is no longer merely an archived failure. It becomes the starting point of another investigation.
+
+That's a meaningful addition to our learning cycle, Bunny! 🐇☕♾️
+
+[EXCHANGE 4]
+USER:
+Wanna update the build-by-build branch on my githib? I uploaded all I have! If ya want to add files you have that belong with my git hub  then upload them !no deletions! I added the new stuff to main branch for you to organise in the build by build
+
+ASSISTANT — progress messages:
+I’ll compare main with the build-by-build archive, preserve every existing file version, and organise the new uploads by their release identity. I’ll also check which files from our recent builds are available here but missing from GitHub.
+
+I found five new uploads on main, including both complete Wabbit Quest upgrades, the independent Sensory Nexus, and both regression logs. Their Git hashes match the local copies exactly. I’ll also add browsable release documentation alongside the ZIPs so visitors can see the evidence without downloading the whole package.
+
+ASSISTANT:
+The Archivist Wabbits have finished another successful GitHub update! 🐇📚🔒
+
+Your `archive/build-by-build` branch is now up to date with everything you uploaded to `main`.
+
+Total archived files: 492
+New project files added: +11
+Previous files preserved: 479/479
+Files deleted: 0
+
+Explore updated repository: https://github.com/PatchworkWabbit/EIE-Genesis/tree/archive/build-by-build
+
+Newly organised builds
+
+Wabbit Quest 32 — Sensory Nexus
+WabbitQuest32.zip
+SENSORY32_README.md
+SENSORY32_REGRESSION_LOG.txt
+
+Wabbit Quest 33 — Curious Wonderland
+WabbitQuest33.zip
+CURIOSITY33_README.md
+fresh33.log
+regression32_on33.log
+
+Independent Sensory Nexus v0.1
+WabbitSensoryNexus01.zip
+README.md
+MANIFEST.json
+TEST_RESULTS.txt
+
+I added six exact documentation and research files from our local packages that you hadn't separately uploaded. Visitors can now examine those results directly on GitHub.
+
+Integrity verification
+
+All 401 main branch files accounted for
+All previous archive files preserved
+All three new ZIP archives passed integrity checks
+Original file hashes matched
+Build index and provenance updated
+Previous README and index versions archived
+All five branches remain protected
+No force pushes or deletions
+
+The remaining package members are preserved inside their complete ZIPs rather than individually duplicated. I verified archive integrity but did not rerun the engine experiments during this repository update.
+
+View the successful GitHub commit: https://github.com/PatchworkWabbit/EIE-Genesis/commit/c6f39f6df9291eab5b2e2ca536cfd4c987cc205a
+
+Our little research library keeps growing, Bunny! 🐇♾️
+
+[EXCHANGE 5]
+USER:
+[Image attached; original image is not embedded in this text transcript.]
+Wait what happened to the 999 original files? 🥺
+
+ASSISTANT:
+They're still there, Bunny! 🥹🐇 The difference is between total file entries across all branches and distinct file versions in the organised archive.
+
+When I originally counted 999 entries, many of those were identical copies appearing in several branches. The archive preserves each distinct filename and content version without unnecessarily duplicating identical copies.
+
+Your original branches were not deleted or reorganised.
+
+I've just checked GitHub again to make absolutely sure.
+
+Original branch | Before | Now
+Main | 396 | 401
+WabbitQuest | 262 | 262
+WabbitJunk | 168 | 168
+Historical patch branch | 173 | 173
+Total | 999 | 1,004
+
+Plus our new organised archive!
+
+Files across all five branches: 1,496
+Organised archive files: 492
+Missing original files: 0
+Protected branches: 5/5
+
+Original file integrity verified again.
+
+Nothing was lost during our organisation. I compared the original filenames, Git content hashes and file modes against the archive again.
+
+We've added to your collection, not diminished it. 🐇❤️
+
+[END BATCH 001]
