@@ -1,0 +1,211 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 005 | Exchanges 21–25
+Visible dialogue. Visual formatting converted to plain text, attached runtime logs stored separately as readable UTF-8 exports rather than verified byte-identical copies. Screenshot described, not reproduced.
+
+EXCHANGE 21
+BUNNY:
+[Attached screenshot: raw GitHub transcript open in the in-app browser.]
+how do i download it?
+
+MILO:
+🤣 That's the raw text viewer, Bunny!
+
+The easiest way is to open the GitHub transcript file instead:
+https://github.com/PatchworkWabbit/EIE-Genesis/blob/archive/build-by-build/Development-Conversations/2026-12-31/004-exchanges-16-20.txt
+
+Then:
+1. Find the Download raw file icon near the top-right of the file.
+2. Click it.
+3. Save the .txt file into your WabbitLab folder.
+
+Alternatively, try pressing Ctrl + S while viewing the raw text in your browser.
+
+GitHub keeps its own archived copy regardless of whether you download it. 🐇🔒
+
+EXCHANGE 22
+BUNNY:
+okay back on track
+[Attached Pasted text(6).txt; full readable export at Evidence/Sensory-experiment.txt.]
+
+MILO:
+Experiment 3 PASSED! 🐇🥳 Alice's suggestion has successfully travelled through the Sensory Nexus into the Architect Wabbit's research workspace.
+
+Alice: "Group adjacent movement actions" — Observation 1
+Sensory Nexus: Recorded, shared and retrieved
+Architect Wabbit: Investigated Hole 1434 using grouping
+Accepted relationship and execution witness. Archive verification: true.
+
+Experimental results
+Property | Before | After
+Shared external observations | 0 | 1
+Sensory research receipts | 0 | 1
+Native Holes | 2,908 | 2,908
+Native Wabbits | 463 | 463
+Sensory archive verification | — | True
+
+The native engine remained unchanged, exactly as intended. [Source: Pasted text(6).txt, lines 314–368.]
+
+Something particularly interesting: the accepted relationship hash matches one previously published by the Animator during wave 2. Alice's input prompted the Architect to execute that known relationship in another workspace.
+
+That's evidence of external information triggering operational reuse of existing knowledge, rather than discovering grouping for the first time.
+
+Experiment 4 — Answer a Wabbit's actual question
+
+Instead of supplying random information, let's respond directly to the unfinished investigation from sip.0.
+
+The Wabbit asked why removing P changes the endpoint. Let's give it a hypothesis to investigate.
+
+>> curiosity status
+>> sensory record note Milo "Retain P and investigate equivalent movement groupings that preserve the complete endpoint state."
+
+Send me the returned observation ID. We'll then share it and link it to the Wabbit's original request.
+
+What we're testing now is the complete learning cycle:
+
+Explore → remember → request → receive → investigate → verify.
+
+The current build still uses the response to trigger an existing candidate rather than constructing a genuinely new experiment from its meaning. That's one of our Build 34 targets.
+
+This time, we're answering their question rather than giving them ours! 🐇☕♾️
+
+EXCHANGE 23
+BUNNY:
+>> status
+Wabbit > wave 2 | 3950 terms | 2908 Holes | 463 wabbits | 72 slots | 41184 pending offers | 183 failed/deferred trials
+
+>> curiosity status
+Wabbit > {
+  "version": "0.33.0",
+  "requests": 4,
+  "states": {
+    "recalled": 0,
+    "requested": 4,
+    "evidence_available": 0,
+    "investigated": 0
+  },
+  "tea_invitations": 4,
+  "tea_assemblies": 4,
+  "live_evidence_links": 0,
+  "events": 16,
+  "solo_action_allowance": 2,
+  "boundary": "host-scheduled research, not autonomous thought or new native proof"
+}
+>> sensory record note Milo "Retain P and investigate equivalent movement groupings that preserve the complete endpoint state."
+Wabbit > {
+  "seq": 3,
+  "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+  "kind": "note",
+  "status": "reported",
+  "native_proof": false
+}
+
+MILO:
+Perfect! 🐇 Observation 3 is our response to Wabbit sip.0.
+
+Now let's complete the feedback loop.
+
+Step 1: Publish Milo's response to the shared library.
+>> sensory share 3
+Step 2: Connect the response to the original Hole 16 investigation.
+>> curiosity link bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa 3
+Step 3: Resume the unfinished investigation.
+>> curiosity tick 4
+Step 4: Check whether the request progressed.
+>> curiosity status
+Step 5: Inspect the resulting experiment.
+>> curiosity list
+Step 6: Verify the complete evidence chain.
+>> curiosity verify
+
+I'm particularly interested in whether the request transitions from requested to evidence_available and finally investigated.
+
+Even if the next candidate fails, the experiment succeeds if the Wabbit correctly resumes its original investigation and preserves the outcome. Semantic construction of new candidates remains unfinished.
+
+We're testing research continuity, not just mathematical success! 🐇🔬☕
+
+EXCHANGE 24
+BUNNY:
+[Attached Pasted text(7).txt; full readable export at Evidence/Curiosity-followup.txt.]
+
+MILO:
+OOOH! Bunny, we've caught our first genuine research limitation during ordinary exploration! 🐇🔬
+
+The Wabbit received our answer correctly, but it didn't resume its experiment. I've checked the actual Build 33 source code to investigate why.
+
+Experiment 4 — Partial success
+Record Milo's response | Passed
+Publish to shared knowledge | Passed
+Link to Wabbit sip.0 | Passed
+Recognise available evidence | Passed
+Conduct follow-up experiment | Not completed
+Archive integrity | Verified
+
+Remembered investigation → Requested assistance → Received evidence → Investigation stalled here
+evidence_available · followup: null
+
+The archive correctly retained the unfinished investigation. Nothing was falsely marked successful.
+
+I found a potential cause in our code!
+
+The Hunch research engine restricts its candidate search to the latest 256 eligible construction records.
+
+The Curiosity engine uses that same search pool when attempting to resume historical investigations.
+
+Consequently, older investigations such as H16 can potentially fall outside the active research window as Wonderland grows.
+
+That's contrary to what we want! Remembering a historical investigation should allow the Wabbit to investigate that specific construction, regardless of its age.
+
+Let's confirm it using your beloved commands 🤣
+
+Enter this read-only Python Portal query:
+
+>>> [(k, sum(h == 16 for h, p in v), sum(h == 1429 for h, p in v)) for k, v in c.hunch.research.pool(c.lib.start_world(), 2908).items()]
+
+This compares available candidates for H16 and H1429. It won't modify your archive.
+
+New Build 34 requirements
+- Historical investigations must remain executable regardless of age.
+- Exhausted candidate pools must generate new research opportunities.
+- Wabbits must explicitly report why an investigation cannot progress.
+- Equivalent investigations should share previous attempts and witnesses.
+- External responses should influence the construction of new candidates.
+
+This is precisely why testing on your laptop matters. Our original regression tested the response after wave 1. You've tested it after wave 2 and exposed a potential weakness that the earlier test missed.
+
+We're discovering how to improve the learning cycle itself! 🐇♾️
+
+EXCHANGE 25
+BUNNY:
+>>> [(k, sum(h == 16 for h, p in v), sum(h == 1429 for h, p in v)) for k, v in c.hunch.research.pool(c.lib.start_world(), 2908).items()]
+Wabbit > [('group', 0, 0), ('single-delete', 0, 3), ('block-delete', 0, 2)]
+
+MILO:
+BUNNY! WE FOUND IT! 🐇🔬
+
+Your diagnostic confirms that the older Hole 16 has zero candidates in the current Hunch pool, while Hole 1429 has five.
+
+Strategy | H16 | H1429
+Grouping | 0 | 0
+Single deletion | 0 | 3
+Block deletion | 0 | 2
+Total | 0 | 5
+
+The Wabbit's memory is intact, but its research access is restricted to the current candidate pool. That's a confirmed candidate-availability problem, consistent with our proposed explanation for the stalled follow-up. It isn't evidence that the original Hole was erased.
+
+Let's use Wabbit z15's newer investigation as a comparison. Link the SAME shared observation 3 to its single-deletion request, without running another wave:
+
+>> curiosity link e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2 3
+>> curiosity tick 4
+>> curiosity status
+>> curiosity list
+>> curiosity verify
+
+If the newer request reaches investigated while the older one remains evidence_available, that's stronger evidence for our diagnosis. The five pool entries are not necessarily five untried candidates, so a second stall would also be useful information.
+
+Build 34 requirement: a Wabbit must be able to reconstruct candidate experiments directly from the remembered source Hole, not depend on whether that Hole is still in the recent pool. Preserve the old search limit for ordinary exploration; provide source-addressed recall for historical investigations, record explicit blocked/exhausted reasons, and test the same request before and after advancing waves.
+
+Don't advance wave 3 yet. Let's finish the comparison.
+
+Archive checkpoint: transcript 005 and both new experimental logs included. Prior files preserved; no deletions. No source changes in this experiment.
+
+END OF BATCH 005
