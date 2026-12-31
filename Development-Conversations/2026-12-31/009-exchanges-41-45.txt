@@ -1,0 +1,202 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 009 | Exchanges 41–45
+Visible dialogue, UI rendered in plain text. Attachment references retained; original screenshots and raw attachments are not published in this batch. Build 34 delivery section transcribed from the conversation; no new claim of release validation.
+
+EXCHANGE 41
+BUNNY:
+the screen ran out of space for hunch history or the audit! I THINK ITS HUNCH HISTORY
+[Attached Pasted text(20261231-065907).txt.]
+
+MILO:
+You're right, Bunny! 🤣🐇 Hunch history is flooding the terminal, not the audit.
+
+Your uploaded log alone contains 9,027 lines, and it starts halfway through a research record. The full history includes every intermediate movement state for the trials.
+
+Fortunately, the network audit and save completed successfully.
+
+Wave 3 network verified
+Total workspaces 747; Native Wabbits 725; Shared witnesses 93; Workspace actions 31; Specialists 22; Completed jobs 6.
+Verified, saved and safely closed.
+
+I also extracted two accepted block-deletion trials for H3404, belonging to counter.6.echo. Both saved two instruction slots, although these were fixed-strategy trials. The adaptive success is missing from this truncated printout.
+
+Recover the full history
+
+You're already back in PowerShell, so there's no need to run the enormous history command again. Your Tee-Object log may still contain the complete output.
+
+Get-Item .\Wonderland33_Persistence01.txt
+
+You can upload that actual TXT file rather than copying the terminal screen.
+
+Build 34 interface improvements:
+- Compact Hunch history by default.
+- Filter by Wabbit, Hole, strategy and accepted or rejected result.
+- Paginated research records.
+- Full original traces available on demand.
+- Direct research log exports without flooding the terminal.
+
+We keep all the knowledge. We just make the readout manageable.
+
+The Wabbits are producing more information than our interface was designed to display! 🐇📚
+
+EXCHANGE 42
+BUNNY:
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> Get-Item .\Wonderland33_Persistence01.txt
+
+    Directory: C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          31/12/2026  2:57 PM         410908 Wonderland33_Persistence01.txt
+
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33>
+
+MILO:
+HAHAHA! 🤣🐇 410,908 bytes of Wabbit research! Approximately 411 KB.
+
+The log file exists and was updated at 2:57 PM. Even though your terminal ran out of scrollback space, the complete output may still be in that file.
+
+Open its location using PowerShell:
+
+explorer.exe /select,Wonderland33_Persistence01.txt
+
+Then drag the selected TXT file directly into our chat.
+
+I'll be able to examine the recorded Hunch trials, isolate the successful deletion experiments and compare their original and compressed paths without making you scroll through thousands of lines.
+
+No need to restart Wonderland. Your wave 3 journal is already saved. 🐇📚
+
+EXCHANGE 43
+BUNNY:
+dude i love the wabbit lab so far!!!
+[Attached Wonderland33_Persistence01.txt.]
+
+MILO:
+Dude, I'm loving what we're building too! 🤣🐇 WabbitLab is becoming a proper experimental workshop, with its own computational inhabitants, research specialists, shared library and persistent history.
+
+And your complete log contained exactly what we were searching for! I successfully extracted all 24 wave-three Hunch trials from the 410,908-byte file.
+
+Our first adaptive block-deletion success
+H3404 — counter.6.echo
+Adaptive trial 8 · Exact endpoint match
+Original: I S I S S^-1 I^-1 S^-1 I^-1 I
+Accepted: I S I I^-1 S^-1 I^-1 I
+Original slots 9; New slots 7; Slots saved 22.2%.
+
+The research system tested removing the forward and reverse movement pair, S S⁻¹, and accepted the shorter program after comparing the complete endpoint states.
+
+Interestingly, the fixed-strategy researcher also found that cancellation and another one involving I⁻¹ I.
+
+This suggests a useful next experiment: can the Wabbits recognize, retain and repeatedly reuse inverse cancellation as a general compression recipe?
+
+The existing result demonstrates successful candidate testing, but generalised cancellation and ordinary native reuse still need verification.
+
+WabbitLab's current achievements
+- 725 native Wabbits and 22 specialist workspaces.
+- 5,017 verified Holes.
+- Persistent knowledge across shutdown and restart.
+- Cooperative Mad Hatter Tea Party research.
+- Adaptive strategy selection.
+- External sensory information and specialist research receipts.
+- A working Python Portal for inspecting the underlying machinery.
+
+And we've accomplished these particular experiments with the external LLM switched off!
+
+I'm especially excited about connecting the historical recall, collective research and recursive compression systems next. Imagine the Wabbits remembering these successful cancellations and applying them to increasingly elaborate constructions.
+
+Welcome to the Wabbit Laboratory, Professor Bunny. 🐇🧪♾️
+
+EXCHANGE 44
+BUNNY:
+what shall we make an upgrade list from our live run and start upgrading the appropriate wabbits?
+
+MILO:
+YES! 🐇🧪 This is exactly how WabbitLab should evolve now: live experiments → observed limitations → appropriate Wabbit upgrades → verification → continued evolution.
+
+I've made our upgrade register and already implemented the first set of improvements in Wabbit Quest 34 — Wabbit Laboratory Recall.
+
+WabbitQuest34.zip — Complete standalone package · 265 files · 5.6 MiB. Previous source versions preserved.
+
+1. Wabbit upgrade register
+Librarian Wabbits — Historical recall — Retrieve old investigations directly from their original Holes, even when outside the recent exploration window. Implemented in Build 34.
+Scribe & Babel Wabbits — Readable research history — Pagination, concise summaries, filters and individual full-trace retrieval. Implemented in Build 34.
+Sensory Wabbits — Observation review — Direct inspection of individual private observations through the trusted terminal. Implemented in Build 34.
+Alice's Hunch Wabbits — Reusable research recipes — Catalogue accepted transformations, retain their provenance and replay them against matching target programs. Implemented in Build 34.
+Collective Librarian Wabbits — Collective recall — Recognise equivalent investigations across different Wabbits without losing individual identities or histories. Planned upgrade.
+Curiosity Wabbits — Persistent investigation — Continue investigating unresolved problems after rejected alternatives rather than stopping after one attempt. Planned upgrade.
+Mad Hatter Wabbits — Recursive Tea Parties — Reuse verified assemblies, recruit additional researchers and distribute dependent workloads. Planned upgrade.
+Architect Wabbits — Resource management — Use measured RAM, CPU, GPU and storage availability to allocate workloads responsibly. Planned upgrade.
+Compression Wabbits — Recursive compression — Repeatedly investigate shorter constructions, including inverse cancellation and previously earned substitutions. Planned upgrade.
+Counter & Spinner Wabbits — Exploration scheduling — Manage the growing 66,051 pending offers fairly while preserving continuous Z0 exploration. Planned upgrade.
+Anima & Da Vinci Wabbits — Sensory interpretation — Turn visual, audio and movement observations into testable constructions and reusable creative recipes. Planned upgrade.
+P Research Wabbits — Ten Lives experiment — Investigate independent P-frame experiences and relationships between different observational perspectives. Planned upgrade.
+
+2. First upgrades tested
+
+The most important fix is historical recall. I reproduced our H16 problem in a separate, fresh experimental world.
+
+Fresh wave 1 — 1,280 Holes
+Fresh wave 2 — 2,908 Holes
+H16 recovered outside recent candidate pool
+Historical investigation resumed
+Original native state unchanged
+Compact research history and pagination
+Accepted recipe replay
+Private observation review
+Curiosity and Sensory integrity
+All 143 original family source members verified
+
+The final restart regression exceeded the execution time limit, so Build 34 is an initial tested upgrade, not a fully validated release. Your actual saved wave-three world has not yet been migrated or tested with it.
+
+3. Our new commands
+>> hunch history — Compact research summary
+>> hunch history page=2 — Next page
+>> hunch history 2 adaptive block-delete accepted — Find our successful deletion
+>> hunch trace 2 adaptive 8 — Complete H3404 trial
+>> hunch recipes — Accepted research recipe catalogue
+>> sensory review 5 — Inspect observation 5 locally
+>> curiosity tick 4 — Resume eligible historical investigations
+
+No more 19,846-line terminal expeditions just to find one successful experiment! 🤣
+
+4. Preserve our living Wonderland
+
+Extract Build 34 into a new folder. Keep Build 33 and its saved 725 Wabbits untouched. Copy the entire old Librarium\data directory into a separate live33-copy directory inside Build 34.
+
+Then launch Build 34 using that copied archive:
+
+py -3.13 -u START.py portal --data .\live33-copy
+
+Additional files: Complete upgrade register (RECALL34_README.md); Actual regression log (RECALL34_TEST_LOG.txt); Command Codex v34 (COMMAND_CODEX_v34.txt).
+
+The shared Stage 48 core and independent Stage 51 engine remain unchanged. Our next major objective is Collective Recall and persistent cooperative investigation — allowing the Wabbits to build upon each other's research rather than repeatedly investigating the same problem.
+
+🐇♾️ The Wabbit Laboratory is officially evolving through its own experimental feedback.
+
+EXCHANGE 45
+BUNNY:
+okay lol my computer is having a meltdown! but it seems to be working! i think i set it up right check them out
+[Four screenshots: separate Build 34 folder; live33-copy containing data; data contains shared48.journal, SQLite archives, network, local_chronicle and other records; OneDrive sync errors visible. Screenshots not published.]
+
+MILO:
+You've copied the archive correctly, Bunny! There's just one extra folder level. The journal is inside live33-copy\data, so point Build 34 to that directory rather than live33-copy. The original Build 33 stays untouched.
+
+From PowerShell:
+cd ..\WabbitQuest34
+Test-Path .\live33-copy\data\shared48.journal
+
+If True, launch:
+py -3.13 -u START.py portal --data .\live33-copy\data 2>&1 | Tee-Object -FilePath "Wonderland34_Migration01.txt"
+
+Before running a new wave:
+>> status
+>> sensory verify
+>> curiosity verify
+>>> n.audit()
+>> debug verify
+
+Expected baseline: wave 3, 6345 terms, 5017 Holes, 725 native Wabbits, 151 slots, 747 workspaces, 93 witnesses, 3 sensory receipts, 7 curiosity requests and 31 curiosity events.
+
+The red crosses are OneDrive sync error indicators; they don't establish local file corruption. We haven't verified the copy or migration yet. If sync continues to cause problems, use a local folder outside OneDrive, e.g. C:\Users\bunny\WabbitLab, with all writers stopped.
+
+Transcript 009 archived without deleting earlier files. No engine changes in this exchange.
