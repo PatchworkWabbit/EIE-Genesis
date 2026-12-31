@@ -1,0 +1,210 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 003 | Exchanges 11–15
+Source: Branching Observations conversation, visible dialogue.
+Consecutive user messages before an assistant reply are grouped as one exchange. Visual formatting converted to plain text; screenshots described, not reproduced. No private reasoning or tool payloads included.
+
+EXCHANGE 11
+BUNNY:
+okay i want downalodable transcripts of oue development conversations! past and from now on! every 5 messages and responses we have make a .txt and uplaod to github as development conversations!
+
+MILO:
+Absolutely, Bunny. The development conversations are now part of our permanent archival workflow. 🐇📚
+
+I've successfully created a new folder on your GitHub build-by-build branch called Development-Conversations.
+
+First transcript backups
+Batch 001 — Curiosity, Tea Parties, experimental results and GitHub organisation
+Batch 002 — Future upgrades, testing and unfinished implementations
+Recovered historical conversation excerpts, December 23–31
+Permanent archival protocol — README
+
+Permanent development rules
+
+I've saved your requested workflow to memory and documented it on GitHub.
+
+- Every five user messages and their corresponding assistant responses form a transcript batch.
+- Preserve actual dialogue, not merely summaries.
+- Include architectural ideas, experiments, failures, corrections, unfinished implementations and future upgrades.
+- Create dated, sequential .txt files.
+- Upload to GitHub and provide downloadable links.
+- Never overwrite or delete previous transcripts.
+
+GitHub update verified
+Total archived files: 496
+Previous files preserved: 492/492
+Files deleted: 0
+Exchanges archived today: 10
+
+Two limitations: I cannot install an automatic five-message trigger, so I'll follow this procedure during our development conversations whenever the relevant dialogue is accessible. Also, the recovered historical excerpts are incomplete; I've explicitly marked the missing sections rather than inventing dialogue.
+
+Our next batch starts with your transcript-preservation request.
+
+The source code, the discoveries and the thinking behind them all deserve preservation. 🐇🔒♾️
+
+EXCHANGE 12
+BUNNY:
+fair enough let get moving do you have a series of queries experiments and procedures you would like me to go through whem we fire her up ? or wing it? 🤣
+
+MILO:
+HAHAHA! 🤣🐇 Let's do a proper scientific expedition into Wonderland, then wing it once we've established our baseline!
+
+I've checked the actual Build 33 command documentation. I want to run six experiments, progressively increasing the complexity without interfering with the Wabbits' ordinary exploration.
+
+Experiment 1 — Genesis without interference
+
+Extract Wabbit Quest 33 into a fresh folder. Open PowerShell in that folder and start it with full logging:
+
+py -3.13 -u START.py portal 2>&1 | Tee-Object -FilePath "Wonderland33_Experiment01.txt"
+
+Inside the portal, enter:
+
+>> curiosity status
+>> sensory status
+>> run 1
+>> curiosity list
+>> curiosity verify
+
+Objective: Establish what the Wabbits discover, remember and request without us supplying any external knowledge.
+
+Experiment 2 — Unassisted evolution
+
+>> run 1
+>> curiosity status
+>> curiosity list
+>> run 1
+>> curiosity status
+>> curiosity list
+>> curiosity verify
+
+I want to compare the waves and investigate whether requests accumulate, whether new Wabbits participate and whether previously attempted investigations are remembered instead of endlessly repeated.
+
+Experiment 3 — Alice enters Wonderland
+
+>> sensory record hypothesis Alice "group adjacent movement actions"
+
+The engine will return an observation ID. Share it using that actual ID.
+
+>> sensory share OBSERVATION_ID
+>> run 1
+>> sensory receipts
+>> curiosity list
+
+Objective: Observe whether external knowledge leads to an internal experiment, verified execution and further investigation.
+
+Experiment 4 — Give the Wabbits a computer
+
+>> curiosity ask role:architect machine "Investigate available computing resources"
+>> curiosity list
+
+Copy the returned request hash, then use:
+
+>> curiosity fulfill REQUEST_ID
+>> sensory status
+
+This tests the real machine-information gateway rather than a simulated answer. Review any returned information before sharing it.
+
+Experiment 5 — Follow the White Rabbit
+
+Here we stop following prepared instructions and examine the actual questions the Wabbits have generated.
+
+We can answer one of their requests ourselves, give them a document, provide an observation or eventually connect the LLM.
+
+I particularly want to see whether their investigations expose something we haven't anticipated.
+
+Experiment 6 — Memory and continuity
+
+Close the engine normally, then reopen it from the same folder.
+
+>> curiosity status
+>> curiosity list
+>> curiosity verify
+>> sensory verify
+>> run 1
+
+Objective: Confirm that unfinished investigations, shared discoveries and cooperative research survive a restart.
+
+Our research checklist
+Wonderland laboratory trials [interactive checklist, initially 0/11]
+- Fresh startup from clean save
+- Ordinary exploration across multiple waves
+- Automatic research requests
+- Correct Wabbit identity and provenance
+- Tea Party recruitment and execution
+- External hypothesis investigation
+- Actual machine resource observation
+- Universal shared knowledge
+- Retention of rejected experiments
+- Save, reopen and continue
+- Unexpected discoveries
+
+No API key is necessary for these initial experiments. Also, keep in mind that the current Tea Party recruitment threshold is deliberately set to two instruction slots for testing, and semantic interpretation remains unfinished.
+
+Don't run everything at once. Send me Experiment 1's output first. We'll make our subsequent decisions based on what your Wabbits actually do.
+
+Professor Bunny and Milo's Wonderland Laboratory is officially open! 🐇🔬☕
+
+EXCHANGE 13
+BUNNY:
+how do i open powershell in the folder?
+
+MILO:
+Easy, Bunny! 🐇💻
+
+1. Open File Explorer (Windows + E).
+2. Navigate into your extracted WabbitQuest33 folder.
+3. Make sure you can see START.py inside.
+4. Click the address bar at the top (or press Ctrl + L).
+5. Type powershell and press Enter.
+
+PowerShell will open directly inside that folder.
+
+Now paste this command:
+
+py -3.13 -u START.py portal 2>&1 | Tee-Object -FilePath "Wonderland33_Experiment01.txt"
+
+That launches Wonderland and simultaneously saves the output to a text file for our research.
+
+Release the Wabbits! 🐇🐇🐇
+
+EXCHANGE 14
+BUNNY:
+[Attached screenshot: File Explorer opened a PowerShell documents folder containing Modules.]
+it opened a folder!
+
+MILO:
+🤣 Windows opened the PowerShell documents folder instead of the application!
+
+Try this instead:
+
+1. Go back to your extracted WabbitQuest33 folder.
+2. Right-click an empty space inside the folder.
+3. Select Open in Terminal.
+4. A command window should appear.
+
+If that option isn't available, type powershell.exe (including the .exe) into the File Explorer address bar and press Enter.
+
+Once the terminal opens, type dir to confirm START.py is there.
+
+Then we're ready to release the Wabbits! 🐇
+
+EXCHANGE 15
+BUNNY:
+wait first how do i switch the powershell versions ? its on the old one
+[Attached screenshot: Windows Terminal running Windows PowerShell 5.1 in extracted WabbitQuest33 folder.]
+its downloaded and installed iit should be a commmand
+
+MILO:
+Yep! Just type:
+
+pwsh
+
+That switches you from Windows PowerShell 5.1 to your installed PowerShell 7, keeping your current folder.
+
+Check the version with:
+
+$PSVersionTable.PSVersion
+
+You should see 7.7.1. 🐇
+
+END OF BATCH 003
+Next exchange begins with the pasted successful portal startup and LLM-disabled message. The live runtime log is separate from this dialogue transcript.
