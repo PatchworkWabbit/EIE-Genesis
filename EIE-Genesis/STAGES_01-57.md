@@ -1,0 +1,72 @@
+# EIE Genesis · Stages 01–57
+
+64 standalone Python sources across 57 numbered stages. The stage numbers come from the engine headers. Genesis Zero is Stage 07, Continuation is Stage 08 and Genesis Core is Stage 09. Quest build numbers follow a separate sequence.
+
+For the latest engine in this set, download [EIE57 Creator Gateway](Stage-57/EIE57_Creator_Gateway_Core.py) and run it in a fresh writable folder with Python 3.13. Keep journals separate between versions.
+
+| Stage | Source | SHA-256 |
+| --- | --- | --- |
+| 01 | [EIE_Genesis_Stage1.py](Stage-01/EIE_Genesis_Stage1.py) | `181c4ceb3f39b9bcd1d8984e1faaee9eb9677b0452f6c63f1cb655e02715ccdf` |
+| 02 | [EIE_Genesis_Stage2.py](Stage-02/EIE_Genesis_Stage2.py) | `8a8f1c5b916b642be577c9365805d83cef95eb24052d0db202377eb6fb0edd98` |
+| 03 | [EIE_Genesis_Stage3.py](Stage-03/EIE_Genesis_Stage3.py) | `b9f5d2b32ed699ae2ff35ab6375cb10ca4155fe5caa680a297a6eded5f19c214` |
+| 04 | [EIE_Genesis_Stage4.py](Stage-04/EIE_Genesis_Stage4.py) | `dfddb423d25445a19bd05c350682d0e180e8301f0022b700c464c6d7009c2589` |
+| 05 | [EIE_Genesis_Stage5.py](Stage-05/EIE_Genesis_Stage5.py) | `489e35455048c7d55176d6939cd25cc4d66d5549472a7fa7b379e578a1f85859` |
+| 06 | [EIE_Genesis_Stage6.py](Stage-06/EIE_Genesis_Stage6.py) | `91fe36dfc6564745f85ecabd2aec29ed129ed2af9b6ddf53ba245b3f21fa42d7` |
+| 07 | [EIE_Genesis_Zero.py](Stage-07/EIE_Genesis_Zero.py) | `19c6dcdb52cf593b93e8814749a28383ab922404b536c4d70def6c30f19852c7` |
+| 08 | [EIE_Genesis_Continuation.py](Stage-08/EIE_Genesis_Continuation.py) | `b9c0c73a53449fd7829977561876e635aeb8a3194b27d7910904f8b91f0429ad` |
+| 09 | [EIE_Genesis_Core.py](Stage-09/EIE_Genesis_Core.py) | `ada1f00b1023655c0079226572f8e6c417773383ada225cc953c3ac72af323b4` |
+| 10 | [EIE_Genesis_Core_v0_10.py](Stage-10/EIE_Genesis_Core_v0_10.py) | `8084e368421a79a7e4aded17d5628a7fa4708fd0981b301fec5f2fc045b69dc9` |
+| 11 | [EIE_Genesis_Core_v0_11.py](Stage-11/EIE_Genesis_Core_v0_11.py) | `a417f08618e85c814d5a1a1e2ec2999c1f5c45cc22be42b027cbd21e3465b2df` |
+| 12 | [EIE_Genesis_Core_v0_12.py](Stage-12/EIE_Genesis_Core_v0_12.py) | `c123a2b894ca9a0606bd16cfdb71fd88ebe0e09d8b549f89bd069ee33d91859a` |
+| 13 | [EIE_Genesis_Core_v0_13.py](Stage-13/EIE_Genesis_Core_v0_13.py) | `8a96ed5ad0e00783aaa83228746ba575bd1645c29d18b1e565555671f47f699b` |
+| 14 | [EIE_Genesis_Core_v0_14.py](Stage-14/EIE_Genesis_Core_v0_14.py) | `8c970241a6c10cbdda3586086cea542f3dd8a660fa8159682d8c501ea1f45f47` |
+| 15 | [EIE_Genesis_Core_v0_15.py](Stage-15/EIE_Genesis_Core_v0_15.py) | `f4896d9048994667b2928ca9d3468f6be342a83e0f875e723c49d8a0137e5e60` |
+| 16 | [Stage16_EIE.py](Stage-16/Stage16_EIE.py) | `357f8cd7b792ad1b90a6d924387bf858725b0db29eab39b64a22ac69bcdb7c4f` |
+| 17 | [Stage17_EIE.py](Stage-17/Stage17_EIE.py) | `59fd2dd8024a957a8da4b0e9e59c9aede2643d99fce2b5f496e1e1ffa27f41af` |
+| 18 | [Stage18_EIE.py](Stage-18/Stage18_EIE.py) | `4e79ba08b1b8ea6b7b4989cbebac825c57a769622b8f92a1d47d73b34d88b294` |
+| 19 | [Stage19_EIE.py](Stage-19/Stage19_EIE.py) | `3f1dfb8b5cb1659aa76011accc7a218d22a23dbe8d100b71ef7d95ef69a07194` |
+| 20 | [Stage20_original.py](Stage-20/Stage20_original.py) | `ac1dbd75b0fe388564b30e35ec76fd865059c6c21806c635219ea90d73a513ed` |
+| 21 | [Stage21_EIE.py](Stage-21/Stage21_EIE.py) | `d03a1411921b6ddc521c7c860b0350ea51d5b6e27f6345124c2893d93d93e119` |
+| 22 | [Stage22_EIE.py](Stage-22/Stage22_EIE.py) | `6724dd4a947d05ced17dc9e35a9445ea220afbbcfcaae19a9aba9b745681a7b4` |
+| 23 | [Stage23_EIE.py](Stage-23/Stage23_EIE.py) | `8690cc036019e393973d1ccf55585aed9014845a9b4d0b09c377d0b9a6db4ece` |
+| 24 | [Stage24_EIE.py](Stage-24/Stage24_EIE.py) | `d1705ca5e339c36346b2b69ba72275d66e392f112903246b288fd3aacaa478dc` |
+| 25 | [EIE25.py](Stage-25/EIE25.py) | `3702715ec25d17d17068f26953feca64630f27b3f06e78bd08363a30af3f58b7` |
+| 26 | [EIE26.py](Stage-26/EIE26.py) | `e67ff0768d93afef7e66458e940db99cab0db35e07168aafd33b2d92791f9309` |
+| 27 | [EIE27.py](Stage-27/EIE27.py) | `d09f4033e7a8a8693163dc5523fb46abb336f2d70112fd4937c52699228de366` |
+| 28 | [EIE28.py](Stage-28/EIE28.py) | `01e64cd365d3705534633e808c80dca92c964ff9ff71164d20697a73dcef02de` |
+| 29 | [EIE29.py](Stage-29/EIE29.py) | `2963ab1f546fe2fb1a5cd3d8e71a39207fec1b31946c01df8b83c481f4d2d421` |
+| 30 | [EIE30.py](Stage-30/EIE30.py) | `5043705cac7a52bf82331bc226a1dc6b5a70eed7c60561f765b353bae565c378` |
+| 31 | [EIE31.py](Stage-31/EIE31.py) | `1b3eb1ff44e7bba48194798e61606cc89690d0c4b845b092528c780d7da37653` |
+| 32 | [EIE32.py](Stage-32/EIE32.py) | `5bb6b709498f05177e6a31faf6933089dd275708cf4c9378aef28e056bf1906b` |
+| 33 | [EIE33.py](Stage-33/EIE33.py) | `29068e6826cf285a5ade4261f3c065ad9da2933445955c7cdc023a99e6352e30` |
+| 34 | [EIE34.py](Stage-34/EIE34.py) | `3be82c1eabf219628e9290794460a8ca7ff154f6763a7a2f08e3dc2ca25d307b` |
+| 35 | [EIE35.py](Stage-35/EIE35.py) | `f3c1112c7afd2f7c362b4c653035f0e27ccaed338491f468f2d51e0c84dd85d7` |
+| 36 | [EIE36.py](Stage-36/EIE36.py) | `37f1184867fdaddc9dbb4c77350e16ac5e32ca9489e61d39d538bdff6e672a4f` |
+| 36 | [EIE36_LLM_Unified31.py](Stage-36/EIE36_LLM_Unified31.py) | `7b7d8c8cb7cb239b5ddfbbed0df3d2e7f9cd8bfc9f15cb9d1f452b344dd6b1b3` |
+| 37 | [EIE37_Unified_Core.py](Stage-37/EIE37_Unified_Core.py) | `be5b7f67328b2a478eae29b1e6547f08ce218d75e51855d6d81eee0a603bff64` |
+| 38 | [EIE38_Continuity_Core.py](Stage-38/EIE38_Continuity_Core.py) | `1097df50af245661c7774b80b1c2087deeac1f808948e9e2faf09034f97e9049` |
+| 39 | [EIE39_Tangent_Core.py](Stage-39/EIE39_Tangent_Core.py) | `510c1d0a890f04d6dbbe41090d836ae1f6658e85df4eef46bc60746f8bd62a3f` |
+| 40 | [EIE40_Radar_Core.py](Stage-40/EIE40_Radar_Core.py) | `f4e198d4aa80e108d16f5ab6fb4754083bb3ed82831b696e22dfeae2cc31709f` |
+| 41 | [EIE41_Connected_Core.py](Stage-41/EIE41_Connected_Core.py) | `b6c95dfef68a10a19cfa8b67eb494bdcc31d8a46d757b3136560c44f680a577f` |
+| 42 | [EIE42_Universal_Core.py](Stage-42/EIE42_Universal_Core.py) | `a9804f525d0b4f81f137cd3c046ea7a9d0962a65263f80d1c0f54982e7359c19` |
+| 43 | [EIE43_Recall_Core.py](Stage-43/EIE43_Recall_Core.py) | `63546ed6b62291462b4667eb9f65a2dfbbb343b27f5eba3afdedad71cb0f75a9` |
+| 44 | [EIE44_Evolution_Core.py](Stage-44/EIE44_Evolution_Core.py) | `df2b9791f4d7a9e4a38738eed9a27165c1506ddae6874566ae4135053923a0ea` |
+| 45 | [EIE45_1_Holes_Core.py](Stage-45/EIE45_1_Holes_Core.py) | `a0a8598ae5a3c87a39e8749b36e27ac7677f55e2e0023caadc2c8f9b8b8feaba` |
+| 45 | [EIE45_SIP_Core.py](Stage-45/EIE45_SIP_Core.py) | `9892c006ee909f6c7154407cdc6fa8638dc46c6d246955b2837c22ff45d4f65f` |
+| 46 | [EIE46_Architect_Core.py](Stage-46/EIE46_Architect_Core.py) | `99bb4e8db569c0a2afe24bdb6f1927cf5525767bc7b22821e957f8c296681575` |
+| 47 | [EIE47_Cohort_Core.py](Stage-47/EIE47_Cohort_Core.py) | `9f93103c25d2a6ffbce4e704f594b10dbff59199d0448ec5bcd22c342baffa6b` |
+| 48 | [EIE48_1_Documentation_Core.py](Stage-48/EIE48_1_Documentation_Core.py) | `f4beb7553b43cb0809795fdf7ae3e89aaa6e8f35203b489c94e5bc137c6bea84` |
+| 48 | [EIE48_2_Operational_Core.py](Stage-48/EIE48_2_Operational_Core.py) | `9dad52e14b5e4609b12f8487e9e258245926de8a03e1564b3abc94c83f391635` |
+| 48 | [EIE48_3_Spellbook_Core.py](Stage-48/EIE48_3_Spellbook_Core.py) | `f093574d8d23db4385dd4b7a61b5a2a45c58a451bc2c802ab9f0b84f8154cb9a` |
+| 48 | [EIE48_4_Babel_Core.py](Stage-48/EIE48_4_Babel_Core.py) | `bc27b394b10e09e8bb7a90fa70dfa8078a3950a143c5a27bee388dcf97dfa830` |
+| 48 | [EIE48_5_Chronicler_Core.py](Stage-48/EIE48_5_Chronicler_Core.py) | `b79c244bbb42e4b2f65f095fb6f5631f1caa8fc6eacdd8264e19740d4d081bca` |
+| 48 | [EIE48_Workload_Core.py](Stage-48/EIE48_Workload_Core.py) | `9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17` |
+| 49 | [EIE49_Observation_Core.py](Stage-49/EIE49_Observation_Core.py) | `0bfc852b5e82bd26428c6c3cc7029650b2c032ffcc3d6cf235d37d477ff48c59` |
+| 50 | [EIE50_Relation_Core.py](Stage-50/EIE50_Relation_Core.py) | `b3e18e7f29479fb60b206ca2975e4515dd5c676fb45b77b3930bfd307e469401` |
+| 51 | [EIE51_Adaptive_Core.py](Stage-51/EIE51_Adaptive_Core.py) | `3ac5116ae3b0d76db7b8ceb8a5623be20e8a33da76aec85d2a6485e712674580` |
+| 52 | [EIE52_Universal_Lookup_Core.py](Stage-52/EIE52_Universal_Lookup_Core.py) | `9ade5daf59ff510425eb539b50e2243f7250bc599efdb3a861600c4f3396f095` |
+| 53 | [EIE53_Name_Foundry_Core.py](Stage-53/EIE53_Name_Foundry_Core.py) | `04ae6fb5589e360c882c215175a49e3e5f37e7da1e5de1237d174bfb8efc4591` |
+| 54 | [EIE54_Legacy_of_Names_Core.py](Stage-54/EIE54_Legacy_of_Names_Core.py) | `837c400a900c15e9a6786eaa6d970fc63cfd37e63751182c65b0349630756779` |
+| 55 | [EIE55_Birth_Signatures_Core.py](Stage-55/EIE55_Birth_Signatures_Core.py) | `baa34e59091b3337599f8eb9236822d91562b836a9e5001c4c33a242cc41ce54` |
+| 56 | [EIE56_Children_of_Limbo_Core.py](Stage-56/EIE56_Children_of_Limbo_Core.py) | `7a973f46cba117e68e6ea792f2f7fe722d816335c150c05facfb0e7cd9ba395a` |
+| 57 | [EIE57_Creator_Gateway_Core.py](Stage-57/EIE57_Creator_Gateway_Core.py) | `5325e65cfd00da157a3c7221513802543f1e9157bc63351fd14efe248a2f22e0` |
