@@ -1,0 +1,386 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 004 | Exchanges 16–20
+Visible dialogue, with visual formatting rendered as plain text. Large pasted logs are preserved separately as UTF-8 text exports (not asserted to be byte-identical to the original files). No internal reasoning or credentials included.
+
+EXCHANGE 16
+BUNNY:
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> pwsh
+PowerShell 7.7.1
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> py -3.13 -u START.py portal 2>&1 | Tee-Object -FilePath "Wonderland33_Experiment01.txt"
+[The complete startup banner, commands and output are preserved at Evidence/Wave-1.txt, lines 1–68. This includes the old banner encoding and unsuccessful llm key attempts.]
+
+MILO (progress):
+You're in PowerShell 7.7.1 and the Quest 33 portal has launched successfully. The LLM is deliberately disabled for this first run. Our five-exchange transcript checkpoint is also due, so I’ll preserve the setup and experiment discussion separately from the runtime log.
+
+MILO:
+SHE'S ALIVE! 🐇🥳
+
+Your PowerShell 7.7.1, Python 3.13, logging pipeline and Wabbit Quest 33 portal have all successfully launched.
+
+The LLM message isn't a fault. External model access is disabled by default, and llm key isn't a supported command in this build.
+
+Let's establish our unassisted baseline before enabling the LLM.
+
+Enter these commands individually at the Wabbit prompt:
+
+1. >> curiosity status — Check the curiosity engine.
+2. >> sensory status — Check external information resources.
+3. >> run 1 — Release the Wabbits for their first wave.
+4. >> curiosity list — Inspect their research requests.
+5. >> curiosity verify — Verify their research records.
+
+Your output is being recorded in Wonderland33_Experiment01.txt.
+
+We'll connect the LLM after our baseline experiment using the supported --enable-llm startup option and an environment API key.
+
+One minor issue: some banner characters appear incorrectly encoded, but the portal itself has started.
+
+Development transcript 003 archived successfully.
+497 GitHub archive files. Zero deletions.
+Download transcript 003 (.txt): https://github.com/PatchworkWabbit/EIE-Genesis/raw/archive/build-by-build/Development-Conversations/2026-12-31/003-exchanges-11-15.txt
+
+Release the Wabbits, Professor! 🐇☕
+
+EXCHANGE 17
+BUNNY:
+[Attached pasted text(3).txt; full text preserved separately at Evidence/Wave-1.txt.]
+
+MILO:
+DUDE! 🐇🐇🐇🥳
+
+Your first live laptop experiment has reproduced our controlled laboratory results without supplying any external information!
+
+I've examined all 479 lines of your output. There are several things worth celebrating and some important opportunities for our next upgrades.
+
+1. Native Genesis exploration
+Ordinary exploration · Wave 0 → Wave 1
+Terms: 18 → 1,886
+Holes: 0 → 1,280
+Wabbits: 3 → 214
+Slots: 3 → 20
+Pending offers: 297 → 19,758
+
+You also confirmed the three original Wabbit identities before exploration:
+- Wabbit 0: Origin spinner, splitter and shared range receiver.
+- Wabbit 1: Source observer, forward/reverse lighthouse and reconstruction.
+- Wabbit 2: Explorer.
+
+Wabbit 3 did not yet exist at wave zero.
+
+That is consistent with our intended bootstrap structure.
+
+2. Alice's adaptive research protocol
+This is another successful reproduction of our previous results.
+Accepted experiments: Adaptive strategy 8/12; Fixed strategy 4/12
+Accepted experiment rate 2×
+Instruction slots saved 12 vs 8
+
+Adaptive strategy | Attempts | Accepted
+Grouping | 8 | 8
+Single deletion | 2 | 0
+Block deletion | 2 | 0
+
+The scheduler is allocating more experiments to the successful grouping strategy.
+
+This demonstrates improvement under the same trial allowance, although it does not yet establish faster CPU execution or generalisation to unfamiliar problems.
+
+3. The Wabbits asked their own follow-up questions!
+
+Both requests came from native:sip.0, without you entering a hypothesis.
+
+Request 1 — Single deletion
+Source: Hole 16
+Why does replacing P I[1/2] S with I[1/2] S change the endpoint?
+Suggest a testable alternative preserving S, I and P.
+
+Request 2 — Block deletion
+Source: Hole 16
+Why does replacing P I[1/2] S with S change the endpoint?
+Suggest a testable alternative preserving S, I and P.
+
+They searched shared evidence first, found nothing relevant, and requested LLM assistance through the authored curiosity policy.
+
+You haven't even connected the LLM yet!
+
+4. TWO TEA PARTIES!
+Tea Party 1: sip.0, Animator, Librarian. Assembly completed.
+Tea Party 2: sip.0, Librarian, Technical Writer. Assembly completed.
+
+Interestingly, both groups reproduced the same complete program witness using different helper combinations.
+
+Their individual workspace witnesses remain distinct.
+
+That gives us an opportunity for future research into interchangeable specialists, distributed execution and avoiding redundant work.
+
+5. Cross-Wabbit knowledge adoption
+
+The P-frame relationship engine also investigated three separate Holes.
+
+Hole | Original Wabbit | Accepted / tested
+16 | sip.0 | 0/5
+138 | counter.1 | 1/1
+1080 | 1 | 1/1
+
+Babel and Architect subsequently executed accepted relationships in their own workspaces.
+
+This is evidence of operational knowledge reuse, not simply shared catalogue access. The candidate search and adoption policy are still supplied by our host architecture.
+
+6. Final verification
+Fresh Genesis startup; Native exploration; Adaptive research; Automatic follow-up requests; Two cooperative assemblies; Cross-workspace execution; Curiosity archive integrity.
+VERIFIED: TRUE — 8 recorded curiosity events.
+
+What I noticed we should improve
+
+Both Tea Parties independently reconstructed the same original program. Eventually, the second group should recall and reuse the first assembly when its context is equivalent, rather than unnecessarily reconstructing it.
+
+Also, both questions concern the same Hole. Our future Archivist could connect related investigations while preserving their distinct failed strategies.
+
+These are valuable additions to our development backlog.
+
+Experiment 2 — Keep them exploring!
+
+Don't connect the LLM just yet. Enter:
+>> run 1
+>> status
+>> hunch status
+>> curiosity status
+>> curiosity list
+>> curiosity verify
+
+Let's see whether the next wave produces new research questions from different Wabbits, remembers previous investigations and continues adapting its research strategy.
+
+Experiment 1 is a success on your actual laptop, Bunny! 🐇🔬♾️
+
+EXCHANGE 18
+BUNNY:
+[Attached pasted text(4).txt; full text preserved separately at Evidence/Wave-2.txt.]
+
+MILO:
+DUDE! Wave 2 has revealed something particularly interesting that we didn't see in Wave 1! 🐇🔬
+
+I've examined your complete 3,908-line log. The Wabbits have continued researching without any external LLM assistance, and we now have evidence of shared workspace knowledge being used to complete native construction jobs.
+
+1. Genesis growth
+Native exploration across two waves
+Terms: Genesis 18, Wave 1 1886, Wave 2 3950
+Holes: Genesis 0, Wave 1 1280, Wave 2 2908
+Native Wabbits 463 (+249 since wave 1)
+Connected workspaces 485
+Pending exploration offers 41,184
+Shared witnesses 57
+
+Property | Genesis | Wave 1 | Wave 2
+Terms | 18 | 1,886 | 3,950
+Holes | 0 | 1,280 | 2,908
+Wabbits | 3 | 214 | 463
+Slots | 3 | 20 | 72
+Failed/deferred trials | 0 | 51 | 183
+Tea Parties | 0 | 2 | 4
+Research requests | 0 | 2 | 4
+Curiosity events | 0 | 8 | 16
+
+2. Shared knowledge returning to the native engine
+
+This is one of the most interesting records in your entire run.
+
+Wave 2 reported two completed assisted construction jobs:
+Job 5: Shared witnessed program S[-1] → Native Wabbit −1, Construction using term T45 → Hole 2819 · Complete
+Job 6: Shared witnessed program S → Native Wabbit 4, Construction using term T16 → Hole 2820 · Complete
+
+These are recorded native construction results associated with shared witness references. I want to inspect their complete provenance to establish precisely what was reused.
+
+This is directly relevant to our goal of universal operational knowledge sharing.
+
+3. Alice's Hunch Protocol continues working
+Cumulative accepted experiments: Wave 1 adaptive 8 fixed 4; Wave 2 adaptive 16 fixed 8
+Adaptive acceptance 66.7%; Fixed acceptance 33.3%
+
+Cumulative results | Adaptive | Fixed
+Trials | 24 | 24
+Accepted | 16 | 8
+Rejected | 8 | 16
+Instruction slots saved | 24 | 14
+
+The adaptive scheduler has achieved twice as many accepted constructions and approximately 71% more instruction-slot savings under the same trial allowance.
+
+However, grouping still accounts for every successful adaptive experiment. We need to introduce more diverse research strategies and test unfamiliar problems before claiming generalised learning improvement.
+
+4. A different Wabbit is asking questions!
+
+Wave 1 — sip.0: Hole 16 · Two requests
+Wave 2 — z15: Hole 1429 · Two new requests
+
+But here's the fascinating part: both Wabbits encountered the same movement construction.
+
+P I[1/2] S
+
+Both investigated removing parts of it. Both encountered failures. All four Tea Parties produced the same complete assembly witness.
+
+This is a useful discovery about our architecture: the system remembers individual investigations, but it doesn't yet adequately recognise equivalent research problems across different Wabbits.
+
+New upgrade: The Collective Recall
+
+Instead of four independent investigations repeating equivalent work, the Wabbits should eventually be able to associate their problems, consult previous attempts, reuse verified assemblies and collaborate on the remaining unknowns.
+
+We must retain every Wabbit's individual provenance while allowing the knowledge to converge.
+
+5. Verification passed again
+Native integrity: True · 2,908 Holes
+Curiosity integrity: True
+Tea Party assemblies: 4/4
+External observations: 0
+
+6. What I want you to investigate next
+
+Before advancing another wave, let's inspect what they've already earned!
+
+>> full H2819 — Inspect the first assisted native construction.
+>> full H2820 — Inspect the second assisted native construction.
+>> full H1429 — Investigate the new curiosity source.
+>> wabbit 0 full — Examine the original spinner's development.
+>> shapes — Inspect discovered geometric structures.
+>> learned — Examine earned knowledge.
+>>> n.audit() — Audit the cooperative workspace network.
+
+I also noticed you experimenting with the different command prefixes! 🤣
+
+> 0 searches across the connected systems, whereas >>> 0 simply evaluates the literal Python number zero. For the actual Wabbit identity, use >> wabbit 0 full.
+
+So far, our laptop experiments have passed. We haven't yet tested live external assistance, restart persistence or general semantic understanding. The repeated research problems are now a concrete improvement target for Build 34.
+
+The Collective Recall and Understanding Wonderland could complement each other beautifully! 🐇♾️
+
+EXCHANGE 19
+BUNNY:
+lol yea 🤣 love my commands !!
+[Attached pasted text(5).txt; full text preserved separately at Evidence/Wave-2-inspection.txt.]
+
+MILO:
+HAHAHA! 🤣🐇 Your command system actually helped us get around a Windows encoding error!
+
+When >> full H2819 failed, you switched to > full H2819 through the Universal Investigator, and successfully retrieved the underlying proof.
+
+I've examined your latest 8,744-line log, and there is some seriously interesting evidence in here.
+
+1. Actual operational compression
+
+I extracted and counted the action-slot records from your >> shapes output.
+Movement records examined 309
+Records using compression 182
+Action slots saved 1,305
+Action-slot reduction 63.0%
+Expanded programs — 2,073 slots
+Executed programs — 768 slots
+
+These are recorded execution substitutions within the visible movement catalogue, not merely hypothetical compression offers.
+
+Hole | Wabbit | Original slots | Executed slots
+H78 | b2 | 13 | 1
+H862 | z67 | 16 | 0
+H1585 | g12 | 27 | 8
+H1701 | z67 | 16 | 0
+H1819 | g27 | 22 | 6
+H1830 | research.expansion | 72 | 39
+H1835 | b1182 | 9 | 1
+
+The shape output reached its display limit, meaning these statistics cover the displayed records, not the entire engine archive.
+
+2. Fractional movement compression
+
+Hole 1830 is particularly interesting.
+
+The engine recorded 72 fractional backward steps of S[-1/36] and substituted three previously witnessed groups using Hole 1566.
+
+12S[-1/36] ≡ S[-1/3]
+
+Original 72-action program → Executed 39-action program
+33 action slots saved
+Three substitutions referencing H1566
+
+This is exactly the kind of reusable fractional construction we've been pursuing.
+
+The remaining 36 fractional actions weren't compressed in this execution. That's another investigation opportunity: why did the substitution stop after three groups?
+
+3. Wabbit Zero is developing
+Wabbit 0 — Origin Spinner
+Current coordinate: 0
+Heading: 3/4 I
+Shared slots: 72
+Earned local slots: 121
+Usable slots: 1,424
+Recorded proof references: 189
+Pending: 29
+
+Zero is retaining its origin coordinate while accumulating witnessed structures and workspace capacity.
+
+4. The cooperative network passed its audit
+
+Network property | Result
+Native mini-workspaces | 463
+Specialist mini-workspaces | 22
+Total workspaces | 485
+Shared witnesses | 57
+Recorded actions | 16
+Cooperative jobs | 4
+Network audit | Verified: True
+
+I also confirmed that H2819 and H2820 contain actual movement traces and Research42 construction provenance. They aren't merely empty references to shared knowledge.
+
+5. New development backlog
+
+Your experiments have exposed five useful upgrade targets:
+
+- Collective Recall: Associate equivalent investigations across Wabbits without losing individual histories or overlooking different starting states.
+- Recursive compression: Investigate why partially compressed programs aren't consistently compressed further.
+- Readable geometry: Separate shape classifications, movement traces and compression records.
+- Windows UTF-8 compatibility: Fix direct proof readouts failing on special characters.
+- Investigator efficiency: Reduce the repetitive command catalogue when searching for specific evidence.
+
+The compression figures demonstrate action-slot reductions, not measured CPU speed improvements. We also still need to test live external assistance.
+
+Next experiment — teach the Wabbits something
+
+Let's introduce our first external hypothesis!
+
+>> sensory record hypothesis Alice "group adjacent movement actions"
+
+Send me the returned observation ID before we share it.
+
+We've established a useful offline baseline. Now we can start investigating what changes when Wonderland receives information from outside itself.
+
+🐇 + 🧠 + ☕ = Research time!
+
+EXCHANGE 20
+BUNNY:
+Wabbit > {'verified': True, 'protocol': 'eie48.workspace/1', 'core_sha': '9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17', 'workspaces': 485, 'native_mini': 463, 'specialist_mini': 22, 'shared_witnesses': 57, 'actions': 16, 'personal_journals': [], 'roles': ['librarian', 'tech-writer', 'dialogue', 'architect', 'animator', 'physicist'], 'jobs': 4}
+>> sensory record hypothesis Alice "group adjacent movement actions"
+Wabbit > {
+  "seq": 1,
+  "digest": "31d382e0c8e1882efdf8f9fde6a8c579d13e651f20d26c80e76af3cacc1bfa9a",
+  "kind": "hypothesis",
+  "status": "hypothesised",
+  "native_proof": false
+}
+
+MILO:
+Alice has entered Wonderland! 🐇🥳
+
+Observation 1 was successfully recorded. It's a hypothesis, not a native proof, and it is private until you share it.
+
+Enter these individually:
+>> sensory share 1
+>> sensory search movement
+>> sensory tick 4
+>> sensory receipts
+>> sensory verify
+>> status
+
+This time we're isolating the sensory research cycle before running wave 3. We want to see whether Alice's suggestion triggers a source-linked comparison, whether a specialist executes an accepted construction, and whether the native Hole count stays at 2,908 during the sensory-only tick.
+
+Send me the output. The grouping strategy was already successful before Alice's input, so this is a test of external evidence integration, not proof that the Wabbits learned grouping from her.
+
+END OF BATCH 004
+Archive checkpoint: transcript and three attached runtime logs included in this commit. The next batch starts with the subsequent user message.

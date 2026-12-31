@@ -1,0 +1,479 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> pwsh
+PowerShell 7.7.1
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> py -3.13 -u START.py portal 2>&1 | Tee-Object -FilePath "Wonderland33_Experiment01.txt"
+WABBIT > is the input box, not part of your command.
+help / normal text  = LLM chat
+> help             = universal command and evidence search
+> >> status        = consult native EIE (read only)
+> >>> n.status()   = consult registered Python interface (read only)
+>> help all        = direct native EIE
+>>> n.status()     = Python (trusted terminal; reviewed reads in browser)
+>>>> list          = shared query programs
+>>>> learn NAME QUESTION = construct and check a reusable local query program
+>>>> NAME          = replay against current evidence
+>>>> show NAME     = inspect complete recipe and original evidence
+>>>> verify        = check stored recipe integrity
+> >>>> NAME        = consult a reusable query program, without learning/writes
+/quit exits the terminal. Prefixes are typed literally. No automatic shell or arbitrary agent code.
+
+BABEL COMPOSITION v0.28 (all nested operations are read-only)
+> M[>> status; >>> n.status(); >> world status]
+> X[>> status; > Anima]       split into independently reported branches
+> E[>> status; >>> n.status()]    ordered expression with source tree
+> C[M[>> status; >>> n.status()]] count actual read outcomes
+> R[2; >> status]           repeat observations (1û4, no writes)
+> K[M[>> status; >> status]] exact structural compression and expansion
+>> > >>> n.status()         nested interface selection; final route reads
+>>> >> >>>> > Anima        nested route trace, no Python eval
+>>>> learn council-view M[>> status; >>> n.status()]
+>>>> council-view          replay live evidence
+>>>> learn next-view M[>>>> council-view; >> world status]
+>>>> show next-view        original source, packed tree, dependencies, evidence
+>>>> list / >>>> verify    shared catalogue and integrity audit
+Semicolons separate branches; quoted strings and brackets/parentheses are protected.
+Explicit direct >> run/save/world tick still work outside compositions.
+Standalone >>> Python remains trusted local programming, not inside nested expressions.
+
+
+WABBIT QUEST À Three-language workshop
+>>> Python statement/expression (full local terminal; reviewed browser reads)
+>> help all     native EIE help
+>> status       shared native world
+>> run 1        verified shared wave (existing allowance applies)
+>> save         verify and save shared journal
+>> wabbit 0 full / >> wabbit-index / >> holes 0 / >> hole H0
+>> math 4 / >> find 2+2 / >> sip status / >> debug verify
+>> full H0      complete native Hole and linked discoveries
+>> network      mini workspaces / >> invitations player:Bunny
+>> research     master research status
+>> hunch help / status / history / verify / tick [budget]
+>> curiosity help / status / list / verify / tick [budget]
+>> sensory help / status / search / receipts / verify / tick [budget]
+>> sensory record hypothesis Alice "group adjacent movement actions"
+>> sensory share ID / revoke ID / machine
+>>> sensory.refs()  reviewed shared references; local terminal sensory.context(reader, query)
+>> observe help / status / list / verify / root ACTOR / split ID / walk ID SIP
+>> world observe role:architect IS    paired P navigation objective
+>> world status / >> world tick / >> world learn / build / evolve / dismantle / rebuild
+>> chat TASK PLAYER MESSAGE   private local Council dialogue
+Normal text: optional external LLM, read-only archive tools; no auto execution.
+/help for this guide; /quit to close terminal. Browser has EIE, chat and reviewed Python reads.
+Python: n.status(), n.list(), n.search(), c.d.tick(), master.status(), eie('status').
+>> llm key
+Wabbit > ValueError: Unsupported shared-world command. >> help all for native help; /help for supported workshop controls. Use standalone core for advanced mutation commands.
+llm key
+Wabbit > Live LLM disabled. Use >> commands or >> chat TASK PLAYER MESSAGE for offline Council dialogue. Restart with --enable-llm to opt in.
+>> curiosity status
+Wabbit > {
+  "version": "0.33.0",
+  "requests": 0,
+  "states": {
+    "recalled": 0,
+    "requested": 0,
+    "evidence_available": 0,
+    "investigated": 0
+  },
+  "tea_invitations": 0,
+  "tea_assemblies": 0,
+  "live_evidence_links": 0,
+  "events": 0,
+  "solo_action_allowance": 2,
+  "boundary": "host-scheduled research, not autonomous thought or new native proof"
+}
+>> status
+Wabbit > wave 0 | 18 terms | 0 Holes | 3 wabbits | 3 slots | 297 pending offers | 0 failed/deferred trials
+
+>> status all
+Wabbit > wave 0 | 18 terms | 0 Holes | 3 wabbits | 3 slots | 297 pending offers | 0 failed/deferred trials
+
+>> all status
+Wabbit > ValueError: Unsupported shared-world command. >> help all for native help; /help for supported workshop controls. Use standalone core for advanced mutation commands.
+>> sensory status
+Wabbit > {
+  "version": "0.32.0",
+  "shared_observations": 0,
+  "historical_research_receipts": 0,
+  "native_proofs_added_by_sensory": 0,
+  "boundary": "external evidence; shared Stage48 and independent Stage51 unchanged"
+}
+>> wabbit 0
+Wabbit > Wabbit 0 | parent None | coordinate +0 | heading 0 I
+Roles: origin spinner, splitter and shared range receiver
+Executed paths: 0 | movement reports to Z0: 0
+Witnessed functions: none yet
+Use wabbit 0 math / wabbit 0 paths / wabbit 0 full
+
+>> wabbit 1
+Wabbit > Wabbit 1 | parent 0 | coordinate +0 | heading 0 I
+Roles: source observer, reverse/forward lighthouse and reconstruction
+Executed paths: 0 | movement reports to Z0: 0
+Witnessed functions: none yet
+Use wabbit 1 math / wabbit 1 paths / wabbit 1 full
+
+>> wabbit 2
+Wabbit > Wabbit 2 | parent 0 | coordinate +0 | heading 0 I
+Roles: explorer (no additional assigned role)
+Executed paths: 0 | movement reports to Z0: 0
+Witnessed functions: none yet
+Use wabbit 2 math / wabbit 2 paths / wabbit 2 full
+
+>> wabbit 3
+Wabbit > No exact Wabbit identity. Use wabbit-index.
+
+>> run 1
+Wabbit > [
+  {
+    "before": {
+      "wave": 0,
+      "terms": 18,
+      "holes": 0,
+      "wabbits": 3,
+      "slots": 3,
+      "pending": 297
+    },
+    "after": {
+      "wave": 1,
+      "terms": 1886,
+      "holes": 1280,
+      "wabbits": 214,
+      "slots": 20,
+      "pending": 19758
+    },
+    "snapshot": "v48-541dc4affede282e43c8c5e9",
+    "assisted_requests": [],
+    "native_publication": {
+      "published": 32,
+      "scanned": 59,
+      "next_hole": 59,
+      "snapshot": "v48-541dc4affede282e43c8c5e9"
+    },
+    "P_observations": {
+      "scheduled": [
+        {
+          "hole": 0,
+          "actor": "native:1",
+          "root": "6ea8f13519dd39045ffa6f78b4c8ea6ea53fac2e5033fb0549cee2647b3d5999",
+          "original": "11cee5eb8ce85f1000e055221f7f4b47a41eda30a39f7843de42508704866332",
+          "P_branch": "860533c80445e768064388b3e0660330a99798ba6956a4c791a5aaac87f93ebc",
+          "judgment": "aef4887e0dbc32009066050ed0fb1e3740598dc29c29aab985d0205f1652fb35"
+        },
+        {
+          "hole": 2,
+          "actor": "native:b2",
+          "root": "5a1dadeab98e033439b8a2afd91f618ad6f9aa06e6f72150ef82611e4df79da0",
+          "original": "3a7ec133616d8d7d3e5f8db92d2489d29c2dbcd91d51a9b6f12370615b62bd34",
+          "P_branch": "4ad89624c759089d465ab1cb821781e1fe1b056d62653dda95bf030c848a2841",
+          "judgment": "eb5fbbdde12c9b4e90064f21b1851e21fc99677f9e6af8b25be9de5a0d7f2a3a"
+        },
+        {
+          "hole": 4,
+          "actor": "native:b4",
+          "root": "e282f5f377b176a9b6da3cf7ef10827e8fe0b70337b25ae42f28ac51e92d47b6",
+          "original": "47ec7b482a84f7304e5ced6f55cf7e46459a662c0b213a41836bd7208a9c01b6",
+          "P_branch": "77536595ad7a3be636c8801af65fdefe7a13f0edd709a22e4ad61e1ed318a7c6",
+          "judgment": "bc7746180b1ca3503dc0b1074afe334fe6b390e63ef8b3b3a959da086bbc6bea"
+        }
+      ],
+      "evidence": "post-wave supplied observation policy; not ordinary native discovery"
+    },
+    "P_relations": {
+      "investigations": [
+        {
+          "hole": 16,
+          "actor": "sip.0",
+          "trials": [
+            "d7a0741c4dac3c074a3b2a7b29fc8692d945b650f7510f2f77504a3b3394137e",
+            "7268f8ddcfb725b458187492836f91e7163d77614cc635dab920edeb43fce1f6",
+            "9340f52b64245e4a909895d7df32c1a8cdfbba53f83acc7c800fa84e5a4e93ce",
+            "15af6a7bb461f06b150745686194a88806437dc82caa1587517f640b1558fabe",
+            "8f520d74406fcedc97331d03d8e34503be69761e4e8ed69b4eb717cb24c3cf9a"
+          ],
+          "accepted": []
+        },
+        {
+          "hole": 138,
+          "actor": "counter.1",
+          "trials": [
+            "ddd0e04a616c335ffaeb46b3b221ed51280017382ce0ac900b76d87b369f0299"
+          ],
+          "accepted": [
+            "ddd0e04a616c335ffaeb46b3b221ed51280017382ce0ac900b76d87b369f0299"
+          ]
+        },
+        {
+          "hole": 1080,
+          "actor": "1",
+          "trials": [
+            "aa04ddebdc50faf455e59e63f5d42696d2bac062abfec8996438d65340c9ab8f"
+          ],
+          "accepted": [
+            "aa04ddebdc50faf455e59e63f5d42696d2bac062abfec8996438d65340c9ab8f"
+          ]
+        }
+      ],
+      "evidence": "authored candidate search over native witnesses; no native Hole added"
+    },
+    "P_relation_adoptions": [
+      {
+        "id": "7463afa4cad58cf093bb5c001d4a6a69e987b911768faa1699e1ada70ec6991d",
+        "record": {
+          "kind": "execution",
+          "actor": "role:babel",
+          "application": "637d6d680f0a9122fcd24044c20cce3c6d2535e59152a613ecc02a7cbe4b9715",
+          "seq": 1,
+          "witness": "a74b4013f0a3eb4c31be2a16afe042f74964335db62e809b8c960118d74d7de9"
+        }
+      },
+      {
+        "id": "59712ae5a65b297ee9d5ac4e26d40b08345da1622b494ef3f4b02ec168ca105d",
+        "record": {
+          "kind": "execution",
+          "actor": "role:architect",
+          "application": "ed9ab30507dcfb67a1ed0efc9557aa561e51afba8fa8c09e7c433db673e098de",
+          "seq": 1,
+          "witness": "93cbc330f20cad366e913e5022b39d9c18d55f59d9c73b348f96d66ff9cd3d39"
+        }
+      }
+    ],
+    "Alice_hunch": {
+      "status": {
+        "rounds": 1,
+        "adaptive": {
+          "trials": 12,
+          "accepted": 8,
+          "rejected": 4,
+          "slots_saved": 12,
+          "strategies": {
+            "group": {
+              "attempts": 8,
+              "accepted": 8,
+              "priority": [
+                9,
+                10
+              ]
+            },
+            "single-delete": {
+              "attempts": 2,
+              "accepted": 0,
+              "priority": [
+                1,
+                4
+              ]
+            },
+            "block-delete": {
+              "attempts": 2,
+              "accepted": 0,
+              "priority": [
+                1,
+                4
+              ]
+            }
+          }
+        },
+        "fixed": {
+          "trials": 12,
+          "accepted": 4,
+          "rejected": 8,
+          "slots_saved": 8,
+          "strategies": {
+            "group": {
+              "attempts": 4,
+              "accepted": 4,
+              "priority": [
+                5,
+                6
+              ]
+            },
+            "single-delete": {
+              "attempts": 4,
+              "accepted": 0,
+              "priority": [
+                1,
+                6
+              ]
+            },
+            "block-delete": {
+              "attempts": 4,
+              "accepted": 0,
+              "priority": [
+                1,
+                6
+              ]
+            }
+          }
+        },
+        "boundary": "online matched trial allowance; not equal CPU time or held-out benchmark; authored heuristics and exact endpoint-state comparisons",
+        "publications": 2,
+        "workspace_executions": 2,
+        "shared_native_core": "48",
+        "standalone_native_core": "51"
+      },
+      "publications": [
+        {
+          "round": 0,
+          "trial": 0,
+          "relation": "ddd0e04a616c335ffaeb46b3b221ed51280017382ce0ac900b76d87b369f0299",
+          "actor": "role:babel",
+          "execution": "804370d3c1dc108c398f0a57edd525bebef9ae1f6c62c15ba653d5758fea9be3"
+        },
+        {
+          "round": 0,
+          "trial": 3,
+          "relation": "78d58a6b9164008df2b6d5b78c890e921db77e679ab00b1fef25fb94c5b885dc",
+          "actor": "role:architect",
+          "execution": "d492ecd313dccaf16a8d602dc570b9085004241873b0d4655cc6e4e6fb1a0005"
+        }
+      ]
+    },
+    "sensory_research": {
+      "processed": [],
+      "status": {
+        "version": "0.32.0",
+        "shared_observations": 0,
+        "historical_research_receipts": 0,
+        "native_proofs_added_by_sensory": 0,
+        "boundary": "external evidence; shared Stage48 and independent Stage51 unchanged"
+      },
+      "boundary": "host-side dispatch and controlled replay; no autonomous sensory understanding or new native Holes"
+    },
+    "curiosity": {
+      "new_recalls": [
+        "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+        "65160d635ccbd84d468e9b4b11255def4de4e51ecc837adac189509186aa779f"
+      ],
+      "processed": [
+        "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+        "65160d635ccbd84d468e9b4b11255def4de4e51ecc837adac189509186aa779f"
+      ],
+      "status": {
+        "version": "0.33.0",
+        "requests": 2,
+        "states": {
+          "recalled": 0,
+          "requested": 2,
+          "evidence_available": 0,
+          "investigated": 0
+        },
+        "tea_invitations": 2,
+        "tea_assemblies": 2,
+        "live_evidence_links": 0,
+        "events": 8,
+        "solo_action_allowance": 2,
+        "boundary": "host-scheduled research, not autonomous thought or new native proof"
+      }
+    }
+  }
+]
+>> curiosity list
+Wabbit > [
+  {
+    "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+    "anchor": {
+      "hole": 16,
+      "kind": "hunch",
+      "round": 0,
+      "strategy": "single-delete",
+      "trial": 1,
+      "trial_sha": "58fa46afdf886bc1ee83d9190ad822ab446740f318b28821935a3531fd387213"
+    },
+    "actor": "native:sip.0",
+    "state": "requested",
+    "request": {
+      "actor": "native:sip.0",
+      "approval_required": true,
+      "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+      "local_leads": [],
+      "query": "movement compression frame",
+      "question": "H16: why does replacing P I[1/2] S with I[1/2] S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+      "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+      "resource": "llm"
+    },
+    "evidence": [],
+    "tea": {
+      "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+      "helpers": [
+        "role:animator",
+        "role:librarian"
+      ],
+      "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+      "job": "2cc4e34cf05659212bff6dfe2c8ec4ab3c01ab5bce8835c43db63145376ff365",
+      "parts": [
+        {
+          "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+          "local": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+          "role": "animator"
+        },
+        {
+          "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+          "local": "39ee708e9b808f905337ea8b619f3b3f9429a8c79ff7fca633203c3f7dc1b8a5",
+          "role": "librarian"
+        }
+      ],
+      "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+    },
+    "followup": null,
+    "tea_pending": false,
+    "external_attempt": false,
+    "external_failed": false
+  },
+  {
+    "id": "65160d635ccbd84d468e9b4b11255def4de4e51ecc837adac189509186aa779f",
+    "anchor": {
+      "hole": 16,
+      "kind": "hunch",
+      "round": 0,
+      "strategy": "block-delete",
+      "trial": 2,
+      "trial_sha": "18b4b1163bd57932f81f3fac97025c28913098307713c72e20c1b9bcecc924dd"
+    },
+    "actor": "native:sip.0",
+    "state": "requested",
+    "request": {
+      "actor": "native:sip.0",
+      "approval_required": true,
+      "id": "65160d635ccbd84d468e9b4b11255def4de4e51ecc837adac189509186aa779f",
+      "local_leads": [],
+      "query": "movement compression frame",
+      "question": "H16: why does replacing P I[1/2] S with S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+      "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+      "resource": "llm"
+    },
+    "evidence": [],
+    "tea": {
+      "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+      "helpers": [
+        "role:librarian",
+        "role:tech-writer"
+      ],
+      "id": "65160d635ccbd84d468e9b4b11255def4de4e51ecc837adac189509186aa779f",
+      "job": "a27448b20e22fe04d6983c2a432a8b83ec9acab3b4cdd3a72822eb4eb311a506",
+      "parts": [
+        {
+          "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+          "local": "25f6aeb1687d446f7831ec14bdb64db3795d6d8ec77c4a6fe2d0cbd2d9cba8cc",
+          "role": "librarian"
+        },
+        {
+          "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+          "local": "39ee708e9b808f905337ea8b619f3b3f9429a8c79ff7fca633203c3f7dc1b8a5",
+          "role": "tech-writer"
+        }
+      ],
+      "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+    },
+    "followup": null,
+    "tea_pending": false,
+    "external_attempt": false,
+    "external_failed": false
+  }
+]
+>> curiosity verify
+Wabbit > {
+  "verified": true,
+  "events": 8,
+  "requests": 2,
+  "boundary": "local event integrity and referenced replay, not proof of external truth"
+}
