@@ -1,0 +1,20 @@
+test_01_standalone (__main__.Tests.test_01_standalone) ... ok
+test_02_pair_induction_and_holdout (__main__.Tests.test_02_pair_induction_and_holdout) ... ok
+test_03_incremental_resume (__main__.Tests.test_03_incremental_resume) ... ok
+test_04_compression (__main__.Tests.test_04_compression) ... ok
+test_05_recombination (__main__.Tests.test_05_recombination) ... ok
+test_06_individual_memory (__main__.Tests.test_06_individual_memory) ... ok
+test_07_reported_not_truth (__main__.Tests.test_07_reported_not_truth) ... ok
+test_08_native_order_unicode (__main__.Tests.test_08_native_order_unicode) ... ok
+test_09_tamper (__main__.Tests.test_09_tamper) ... ok
+test_10_second_writer (__main__.Tests.test_10_second_writer) ... ok
+test_11_llm_explicit_mock (__main__.Tests.test_11_llm_explicit_mock) ... ok
+test_12_nexus_real_native (__main__.Tests.test_12_nexus_real_native) ... ACTUAL NATIVE 1 1195 69
+ok
+test_13_atelier_integration (__main__.Tests.test_13_atelier_integration) ... ATELIER 4708e43625ce standard 12
+ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 8.491s
+
+OK

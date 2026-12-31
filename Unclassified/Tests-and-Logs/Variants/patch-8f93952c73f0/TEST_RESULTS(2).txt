@@ -1,0 +1,48 @@
+RESEARCH37 VALIDATION — LOCAL PYTHON / OFFLINE
+
+Source basis: user-uploaded EIE36_LLM_Game36.py and Game36 Viewer 36.3.
+Original Game36 engine SHA-256:
+e1ad43a0a459a9eaf18121b3ceaefaf501b29eb383353147514815487c9301e8
+The original was not modified. No user API credentials were used.
+
+PASS: Python compile of both release files.
+PASS: Standalone launch in a clean directory containing only the new core.
+      Native /game start, choose 5, wave, report save, debug verify, quit.
+      Verifier (True, 1138); own journal created; no viewer required.
+PASS: Local HTTP viewer, authenticated local game requests, background wave,
+      home navigation, all five report categories saved to local TXT files.
+      Wave 1: 1144 proofs; human navigation complete.
+PASS: Native companion mock transport (earlier same bridge implementation,
+      before adding compose tool): two annotated queue actions, authored teamwork
+      note, return request, mock completed reply; actual EIE witness execution,
+      matching report receipt, journal replay. Not a live API connection test.
+PASS: Controlled final-release persistence test: wave 1 (True, 1148), wave 2
+      (True, 2578), exact saved-state hash and verifier after reload. A 24-copy
+      expansion progressed from 16/24 at wave 2 to 24/24 in restored wave 3;
+      verifier (True, 4407). Human return to Z0 completed at wave 2.
+PASS: Controlled final-release nested composition of two witnessed package
+      calls (wave 2, P2562); full verifier (True, 2578). Both players returned
+      to origin. At wave 3 human navigated to P70 endpoint and exact heading;
+      verifier (True, 4414). This particular separate three-wave reload test
+      hit the execution timeout; the independent two-wave reload above passed.
+PASS: Ordinary final-release wave 3, no external LLM and no user-directed
+      research actions beyond starting player identities:
+      5951 published terms, 4400 proofs, 572 wabbits, 37 raw slots,
+      71449 pending offers, 248 failed/deferred trials.
+      Full verifier (True, 4400). 9/9 native cooperative program attempts
+      produced witnesses. All 572 wabbits had equal usable capacity: 1978.
+      Workspace objective raw slot increments: 14->15 P1140;
+      28->29 P2531; 35->36 P4393. These are actual earned increments.
+      Z0 coverage: 1144/1144, 2536/2536, 4400/4400 in waves 1–3.
+      Automatically selected repetition recovery ticket 17: 4/4 copies,
+      a 528-action structural program, last merge P2535. Ticket 8 retained
+      4/6 copies in deferred state; ticket 31 remained pending at 16/324.
+      These are alternative merge constructions, not original R/E closure.
+      Two automatic nested package witnesses completed (P2533, P4395).
+
+LIMITATIONS: Live LLM API, Android UI/TXT downloads, high-wave performance,
+full regression coverage of inherited features, general arbitrary-expression
+resumption and single-program execution above the existing 96-action guard
+remain unverified or unimplemented as described in README. The final release
+has a new journal identity. Tests use local generated evidence, not the user's
+existing Game36 journal.

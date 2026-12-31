@@ -1,0 +1,59 @@
+RESEARCH39 — TANGENT SIGNPOSTS, experimental verification
+
+Source: complete Research38 engine and viewer retained, extended in standalone
+Research39 files. New journal format GENESIS-CORE-39-TANGENTS. Original source
+not modified. Supplied orchestration only; no changes to mathematical primitives.
+
+PASS — standalone terminal launched in empty folder, /game start, /tangent
+help and status; new journal created. Python compile and JavaScript node --check.
+
+PASS — controlled checkpoint continuation (ordinary budget 32, chunk 1):
+Wave 1: 432 verified witnesses, player merge produces T104 (S S).
+Wave 2: 1,116 verified witnesses; first action P1113. Signpost 0 preserved
+checkpoint, prefix and suffix. Original player explicitly claimed the suffix;
+waiting journal reload reproduced exact state hash and verifier (True,1116).
+Wave 3: verifier (True,1995), signpost resolved through movement job 1.
+Native aftermath helper counter.2 attempted compression K(T16); deferred,
+not a successful compression.
+
+PASS — controlled signpost placement followed by autonomous native claim:
+At Z0 mark initial T16 route, reduce chunk from 12 to 1, ordinary budget 32.
+Wave 1: 428 verified witnesses; 33 actual trace encounters; native z100
+selected at exact checkpoint (matching route evidence and budget changed).
+Wave 2: 1,109 verified witnesses; 105 recorded trace encounters; signpost
+resolved by job 1. Save and reload matched exact state hash; verifier (True,1109).
+Encounters are recorded crossing events, not unique actors.
+
+PASS — recursive relief controlled experiment, ordinary budget 32, chunk 1:
+Earned T84 = I S I S I S I S selected after wave 1.
+Wave 2: 1,108 verified; original prefix pending. Explicit home handoff.
+Wave 3: 1,987 verified; first relief travelling.
+Wave 4: 2,998 verified; counter.9 arrived and executed first suffix chunk.
+Second handoff requested for counter.9 (home).
+Wave 5: 4,127 verified; second relief travelling.
+Wave 6: 5,370 verified; counter.17 received remaining suffix, still pending.
+Lineage: movement 0 player.human -> movement 1 counter.9 -> movement 2
+counter.17. Double succession verified; final suffix completion/reload of this
+specific experiment not tested. Single signpost replay separately passed above.
+
+PASS — actual native deferred movement, controlled direct work test:
+Native R(T84,T289) constructed a 120-action program, P428. Native P rejected
+with path execution allowance, ticket 9. Next ordinary wave auto-created
+open signpost 0 with original ticket and checkpoint. Verifier (True,1113).
+This test used direct native calls, not journaled commands, so no replay claim.
+The failed 120-action route was not subsequently resolved in this test.
+
+PASS — viewer session locally: start, move and mark commands; snapshot includes
+signpost count; research report contains tangent status and saves TXT.
+No real browser rendering/download or Android performance test; no live API test.
+Inherited Research38 features retained in source, not all regression-tested.
+No long-run half-million backlog test. No autonomous double-handoff conflict
+creation demonstrated: both requests were explicit. Automatic native signpost
+claim demonstrated after controlled marking and budget change, not proof of
+all failures eventually resolving. Aftermath limited to one compression trial.
+
+SHA256 of baseline and release Python files:
+1097df50af245661c7774b80b1c2087deeac1f808948e9e2faf09034f97e9049  EIE38_Continuity_Core.py
+70a3bea47b7d40e782b43bcd62d05e7da8261009cbe7d1027286a80d95b59534  EIE38_Game38_view.py
+510c1d0a890f04d6dbbe41090d836ae1f6658e85df4eef46bc60746f8bd62a3f  EIE39_Tangent_Core.py
+3e112431d7f46972195a5cf5fa4ee607d35532e02c1bb2c4595b3131780489a9  EIE39_Game39_view.py
