@@ -1,0 +1,16 @@
+BUILD40 TEST RECORD — disposable fixtures, staged runs
+Standalone ordinary wave 1: PASS 217 native identities, 1288 proofs, Named 160, Limbo 57.
+Example native:b2 Limbus [native:b2] Motus Textrix W0.
+PASS controlled standalone replay H16: repeat supported; delete-last rejected.
+PASS standalone journal save/reopen; identical character sheets, native state and stable art keys.
+LIMITATION: tamper test changing final auxiliary proof field was accepted by inherited verifier; corrected actor-tamper assertion in test script, not rerun. Do not claim universal proof metadata tamper refusal.
+Integrated ordinary fresh Z0: 12 master definitions, 37 specialist workspaces, Scientia registered; Praxis canonical Foundry ID absent on seed, Tech Writer proxy explicit.
+PASS ordinary integrated wave 1: 214 native identities, 1280 proofs, 37 role workspaces; combined Named 167, Limbo 84 at that observation.
+PASS experimental scientist from actual trial: delete-last rejected, repeat supported; Latens Nebula Signatus Revelatus Empiria Scientia; character key retained.
+PASS workshop v1: 44568632679666273558602b3285144ba77f6764c12732b0cfd0b83bfe3d3b7b; 12 local actor replays, 3 retained SVG candidates.
+PASS reopened v1 fixture: exact shared native/role/portal reads after JSON normalization; native state unchanged; verification returned verified=true, 214 native, 37 specialists, 12 masters, 255 history events, 2 experiments, 1 workshop, 3 visual candidates, 12 art refs, network_verified=true.
+PASS extended workshop v2: 99e29b11a1312649fdd3104f09385b253362497585f6e51ec35d7738f6b67630, 12 differentiated role contribution payloads, 3 retained SVGs; source/visual/pipeline replay checked before publication.
+PASS original Tea Party network with new science role: 0a6a6a96d4e9e012841c035369d8aa438053bdaab71429ef576269dcfea0a6d4 (physicist, experimental-scientist).
+PASS persisted hashes: 256 identity history events, 2 experiments, 2 workshops, final example SVG file bytes matched stored SHA256.
+PASS source audit: 143 original Python members, 10 original families, 15 physical originals, 9498290 source bytes, 7 duplicate paths.
+LIMITATION: longer integrated tests timed out before final complete all-routes/mock model/reopen/tamper regression on v2. Prior v1 reopen and shared-route verification completed. Final compatibility tweaks compiled; no full final rerun. No live migration, real model API or full multiwave regression tested. Test examples are from isolated test archive only.

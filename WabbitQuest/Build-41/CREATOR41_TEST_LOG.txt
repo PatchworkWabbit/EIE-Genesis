@@ -1,0 +1,16 @@
+PASS native wave 1 1288 217
+PASS native journal reload and all captured proof fields
+PASS tamper rejected independently for all 8 proof tuple fields including auxiliary stack
+
+FINAL INTEGRATED TEST
+PASS registered Praxis and new science pools, Z0 40
+PASS shared ordinary wave 214 1280
+PASS shared auxiliary tamper rejected
+PASS recruited native research {'actors': ['native:-1', 'native:-2', 'native:3', 'native:4', 'native:9', 'native:a149.0', 'native:architect.0', 'native:b1093'], 'new_trials': 18, 'verified': True, 'trials': 18, 'supported': 7, 'rejected': 11, 'compressed': 7, 'adoptions': 0, 'identity_checkpoint': {'checkpointed': 254, 'new_history_events': 8}}
+PASS actual cross-actor reduction adoption and EIE-linked replay
+PASS custom pack, retained source-linked stroke, common reader routes
+PASS shared restart and persisted research/art replay
+PASS original source audit {'verified': True, 'original_python_members': 143, 'families': 10, 'physical_originals': 15, 'source_bytes': 9498290, 'duplicate_paths': 7}
+PASS standalone Scientia lab: 18 trials, 7 supported shorter procedures, 11 rejected; actual distinct actor adoption; reopened exact archive.
+PASS creator pack: valid local pack install and reread; traversal asset and non-colour CSS rejected.
+Scope: isolated ordinary wave one; no live user archive, real model API, full legacy regression or endurance tests. Build40's timeout is addressed by separate focused suites, not a claim that every previous test now completes.

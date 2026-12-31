@@ -1,0 +1,17 @@
+WABBIT QUEST 41 — CREATOR GATEWAY ADDITIONS
+All v40 commands retained; see COMMAND_CODEX_v40.txt.
+> disciplines [offset=N limit=N] — declared twelve family interface primitives, not all executable
+> science-names — eighteen semantic scientific vocabulary pools
+> proof-integrity — eight-field proof integrity guard
+> workforce — eligible/protected/waiting native local-research candidates
+> research-lab — actual abstract graph trials and full traces
+> capability-ledger — supported shorter graph procedures and actual adopters
+> creator-packs — installed declarative packs (versions and references)
+> creator-art ID — retained source-linked strokes; omit ID to list all
+>> research explore H# N — local bounded explicit recruitment, 1–64 trials
+>> research adopt ACTOR TRIAL_ID — actual distinct-actor replay of verified reduction
+>> research verify — verify graph trial/adoption archive and EIE source references
+>> creator stroke ID H# PACK:STYLE — retained SVG stroke candidate from P witness
+Native standalone lookup: disciplines, science-names, proof-integrity.
+Standalone lab: py -3.13 Scientia41.py explore --archive PATH --budget N; verify; list.
+Creator tool: py -3.13 creator41.py validate PACK_DIR; install PACK_DIR --destination DATA/creator-packs; list DATA/creator-packs.

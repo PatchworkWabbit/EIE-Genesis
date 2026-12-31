@@ -1,0 +1,145 @@
+{
+  "schema": "wabbit-archive-release-index/1",
+  "previous_archive_commit": "c8418d3f472aaa861422941e882332da50d831b5",
+  "previous_index": "BUILD_INDEX_2026-12-31_RELEASES_37-39.json",
+  "published_exact_text": [
+    {
+      "path": "WabbitQuest/Build-40/LIMBO40_README.md",
+      "sha": "d089f83f2050094cdbf420e0012ebc3de6b362eb",
+      "size": 8617,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "WabbitQuest/Build-40/LIMBO40_TEST_LOG.txt",
+      "sha": "fc07af5f8e08f129646a4fcfa736c66fa6af2cda",
+      "size": 2490,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "WabbitQuest/Build-40/LIMBO40_MANIFEST.json",
+      "sha": "81a8d4d219a4e9176069cf27dad104ce7b407aae",
+      "size": 73971,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "WabbitQuest/Build-40/Documentation/COMMAND_CODEX_v40.txt",
+      "sha": "ba15c92454fd9ad514ba6ec0f7a2f865b73d9fd4",
+      "size": 178670,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "EIE-Genesis/Stage-56/EIE56_Children_of_Limbo_Core.py",
+      "sha": "9185210a5403b1523042591dd8d8659b91634139",
+      "size": 762374,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "WabbitQuest/Build-41/CREATOR41_README.md",
+      "sha": "d9bf997f34e3850acefdcbcda301f7caee5a106b",
+      "size": 8759,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "WabbitQuest/Build-41/CREATOR41_TEST_LOG.txt",
+      "sha": "a0090808b3b969e716fb00d66ec73e08c435df23",
+      "size": 1496,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "WabbitQuest/Build-41/CREATOR41_MANIFEST.json",
+      "sha": "f4bf846f8006cac5791dbcbccf6e9ca58f2e9881",
+      "size": 75205,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "WabbitQuest/Build-41/Documentation/COMMAND_CODEX_v41.txt",
+      "sha": "214511bf672fe3492b99159a0c4713b745d1da07",
+      "size": 1315,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "EIE-Genesis/Stage-57/EIE57_Creator_Gateway_Core.py",
+      "sha": "1c8f3666bb9cf581ddbc84ccd9a1f0afb32bdc76",
+      "size": 767208,
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "Scientia/Stage-41/Scientia41.py",
+      "sha": "124a777ed29b37e051ca3d1fc81ed65aef7613fd",
+      "size": 5587,
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "pending_binary": [
+    {
+      "filename": "WabbitQuest40.zip",
+      "archive_path": "WabbitQuest/Build-40/WabbitQuest40.zip",
+      "bytes": 54527433,
+      "members": 355,
+      "sha256": "799249f75aba0acacb02aa8c860401735db8e23f3e19b37a304107c18578af54",
+      "git_blob": "e6cd7a1d90064e9158dcaac394d8df71622572cd",
+      "status": "pending binary upload",
+      "local_zip_crc": "pass"
+    },
+    {
+      "filename": "WabbitQuest41_Creator.zip",
+      "archive_path": "WabbitQuest/Build-41/Creator/WabbitQuest41_Creator.zip",
+      "bytes": 7612398,
+      "members": 359,
+      "sha256": "2c937b3fd2cbdda965af64fa73a14c0ddb3879709bbba278de64ef42fdeb11b9",
+      "git_blob": "e8e72621b169890bdec452a34df9d5f22d95d057",
+      "status": "pending binary upload",
+      "local_zip_crc": "pass"
+    },
+    {
+      "filename": "WabbitQuest41_PatchworkWabbit.zip",
+      "archive_path": "WabbitQuest/Build-41/PatchworkWabbit/WabbitQuest41_PatchworkWabbit.zip",
+      "bytes": 54776290,
+      "members": 370,
+      "sha256": "7feeff86a08b6548c114f69f40d81066cb58d2b0e6159b778f9f609ebb4e8249",
+      "git_blob": "f635b4203c9e646a094c4c8fc1a15707bd729a37",
+      "status": "pending binary upload",
+      "local_zip_crc": "pass"
+    },
+    {
+      "filename": "PatchworkWabbit_InkAmber_ArtPack41.zip",
+      "archive_path": "WabbitQuest/Build-41/Art-Packs/PatchworkWabbit_InkAmber_ArtPack41.zip",
+      "bytes": 47165624,
+      "members": 14,
+      "sha256": "9808bdc4d7a494e37993152969d40df9cee30843dd825d1370a4b2d52d02fccd",
+      "git_blob": "5abe67e62e4859fcc7598d93232d7803f0eec953",
+      "status": "pending binary upload",
+      "local_zip_crc": "pass"
+    }
+  ],
+  "conversation_batches": [
+    "Development-Conversations/2026-12-31/017-turns-81-85.txt",
+    "Development-Conversations/2026-12-31/018-turns-86-90.txt",
+    "Development-Conversations/2026-12-31/019-turns-91-95.txt",
+    "Development-Conversations/2026-12-31/020-turns-96-100.txt",
+    "Development-Conversations/2026-12-31/021-turns-101-105.txt",
+    "Development-Conversations/2026-12-31/022-turns-106-110.txt",
+    "Development-Conversations/2026-12-31/023-turns-111-115.txt",
+    "Development-Conversations/2026-12-31/024-turns-116-117.txt"
+  ],
+  "art_inventory": "Art-References/2026-12-31/CONCEPT_ART_INVENTORY.md",
+  "source_heads": {
+    "PatchworkWabbit-patch-hacked-so-have-some-packed-repeats": "b736e49b98429848a45739d51397a04310270894",
+    "WabbitJunk": "6bf8c5d2008472bf1e5ab6d876252ab27c83e98c",
+    "WabbitQuest": "2a1d20ff412a82383cb694d2783fe23d37760249",
+    "main": "5e55886ae3b91b2406856f128d99ebef6fe5fb6f"
+  },
+  "previous_archive_files": 561,
+  "expected_archive_files": 583
+}

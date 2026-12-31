@@ -1,0 +1,40 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 022 | User turns 106–110
+Reconstructed from visible conversation; user wording retained; assistant content condensed and marked. Image calls described, not embedded. No private reasoning, credentials, or unrelated personal material. Turn numbering continues earlier reconstructed archive.
+
+TURN 106
+BUNNY:
+are we forgetting our science wabbit?
+
+MILO:
+[Condensed] Science distinct from Forma, Da Vinci, Prime and Via. Hypotheses, experimentation, observation, measurement, unexpected results. Proposed Scientia, Empiria, Sophia, Physis, Ratio, Alchemia, Theoria. Scientia preferred. Twelfth Master a new architectural proposal, not earlier implemented role.
+
+TURN 107
+BUNNY:
+yea we need to make a really good master sceince wabbit! and sure Scientia and the other names can be desendant names come under their idendtity! needs a chemist a doctor medicine physichian you know the scientific world!
+
+MILO:
+[Condensed] Scientia Weaver of Understanding. 15 proposed specializations: physics, chemistry, physician, pharmacology, biology, genetics, botany, zoology, ecology, astronomy, geology, meteorology, neuroscience, materials, experimental science. Descendant vocabulary classical and scientific. Scientarium concept, preserve failed experiments; distinguish simulated Wonderland science and real-world knowledge.
+
+TURN 108
+BUNNY:
+ummmm we are good!! now i cant think of anything to add yet besides making sure they intergrate with all sysytems eies wabbits and commands! just perfect intergration ! ya know! anything you can think of?
+
+MILO:
+[Condensed] One identity across EIE, science, art, animation, language, library, history and gameplay. Connect Tea Party, Curiosity, Visual Foundry and commands. Proposed masters, identity, classes, limbo, identity-history, specialists, science, experiments, visual, styles, collaborations, integration-verify. Acceptance tests: standalone, migration, persistence, interfaces, universal knowledge, original artwork preserved.
+
+TURN 109
+BUNNY:
+okay! i feel good about this one! build build build!
+
+MILO:
+[Condensed actual Build40 report] 355 files, 54.53MB; Stage56 standalone. 12 Masters, 37 registered specialists, 15 scientific specializations, 12 preserved concept artworks. Empiria earned occupational identity via controlled comparison; rejected and supported results retained. 217 standalone identities/1288 holes, 214 integrated/1280. Twelve scheduled role contributions, three SVG alternatives. Original 326 members and 143 source audit preserved. Limitations: longer regression timeout, domain-specific simulation pending, procedural authored art, Praxis Tech Writer proxy, inherited auxiliary proof metadata tamper accepted. Live migration and GitHub not done. Exact release logs retained separately.
+
+TURN 110
+BUNNY:
+awesome buddy! now lets make a lean package for users to customise, their own art styles! everything! we can keep my artwork build ones in seperate packaeges. so we have 2 versions going my one and the one we let users modify! also can we resolve and upgrade any of these things? any ideas ? Build 40 is packaged and substantially tested, but I wouldn't call the integration perfect yet. The longer final regression timed out, domain-specific chemistry and medicine simulators remain outstanding, and the artwork generation currently uses authored procedural SVG recipes rather than independently emerging high-definition art. Praxis also uses the registered Tech Writer proxy when her original Foundry workspace is absent.
+also we are awesome!
+One inherited verification limitation was identified involving an auxiliary proof metadata field. I've documented that rather than claiming universal tamper resistance. 😁🐇🐇🐇 lets plan
+
+MILO:
+[Condensed] Same engine, personal full edition and lean Creator Edition, optional art pack; creator customization no source edits. Audit all meaningful proof fields, preserve old archives; restore Praxis workspace. Modular simulated labs, explicit supplied rules vs discoveries. Evolving visual primitives and scoring, resumable regression. Proposed Build41 Creator's Gateway, no code.
