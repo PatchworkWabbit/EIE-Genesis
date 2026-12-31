@@ -1,0 +1,5 @@
+PASS fresh wave 1
+PASS fresh wave 2 2908
+PASS old H16 resumed after leaving recent pool; source proof unchanged; compact history, recipes and private review
+
+TEST RUN: tool timed out during final reopen phase; preceding checks passed.

@@ -1,0 +1,3527 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> pwsh
+PowerShell 7.7.1
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> cd ..\WabbitQuest34
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest34> Test-Path .\live33-copy\data\shared48.journal
+True
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest34> py -3.13 -u START.py portal --data .\live33-copy\data 2>&1 | Tee-Object -FilePath "Wonderland34_Migration01.txt"
+WABBIT > is the input box, not part of your command.
+help / normal text  = LLM chat
+> help             = universal command and evidence search
+> >> status        = consult native EIE (read only)
+> >>> n.status()   = consult registered Python interface (read only)
+>> help all        = direct native EIE
+>>> n.status()     = Python (trusted terminal; reviewed reads in browser)
+>>>> list          = shared query programs
+>>>> learn NAME QUESTION = construct and check a reusable local query program
+>>>> NAME          = replay against current evidence
+>>>> show NAME     = inspect complete recipe and original evidence
+>>>> verify        = check stored recipe integrity
+> >>>> NAME        = consult a reusable query program, without learning/writes
+/quit exits the terminal. Prefixes are typed literally. No automatic shell or arbitrary agent code.
+
+BABEL COMPOSITION v0.28 (all nested operations are read-only)
+> M[>> status; >>> n.status(); >> world status]
+> X[>> status; > Anima]       split into independently reported branches
+> E[>> status; >>> n.status()]    ordered expression with source tree
+> C[M[>> status; >>> n.status()]] count actual read outcomes
+> R[2; >> status]           repeat observations (1ÔÇô4, no writes)
+> K[M[>> status; >> status]] exact structural compression and expansion
+>> > >>> n.status()         nested interface selection; final route reads
+>>> >> >>>> > Anima        nested route trace, no Python eval
+>>>> learn council-view M[>> status; >>> n.status()]
+>>>> council-view          replay live evidence
+>>>> learn next-view M[>>>> council-view; >> world status]
+>>>> show next-view        original source, packed tree, dependencies, evidence
+>>>> list / >>>> verify    shared catalogue and integrity audit
+Semicolons separate branches; quoted strings and brackets/parentheses are protected.
+Explicit direct >> run/save/world tick still work outside compositions.
+Standalone >>> Python remains trusted local programming, not inside nested expressions.
+
+
+WABBIT QUEST ┬À Three-language workshop
+>>> Python statement/expression (full local terminal; reviewed browser reads)
+>> help all     native EIE help
+>> status       shared native world
+>> run 1        verified shared wave (existing allowance applies)
+>> save         verify and save shared journal
+>> wabbit 0 full / >> wabbit-index / >> holes 0 / >> hole H0
+>> math 4 / >> find 2+2 / >> sip status / >> debug verify
+>> full H0      complete native Hole and linked discoveries
+>> network      mini workspaces / >> invitations player:Bunny
+>> research     master research status
+>> hunch help / status / history / trace ROUND POLICY TRIAL / recipes / verify / tick [budget]
+>> curiosity help / status / list / verify / tick [budget]
+>> sensory help / status / search / receipts / verify / tick [budget]
+>> sensory record hypothesis Alice "group adjacent movement actions"
+>> sensory share ID / revoke ID / machine
+>> sensory review ID (trusted terminal only; private metadata, no publication)
+>>> sensory.refs()  reviewed shared references; local terminal sensory.context(reader, query)
+>> observe help / status / list / verify / root ACTOR / split ID / walk ID SIP
+>> world observe role:architect IS    paired P navigation objective
+>> world status / >> world tick / >> world learn / build / evolve / dismantle / rebuild
+>> chat TASK PLAYER MESSAGE   private local Council dialogue
+Normal text: optional external LLM, read-only archive tools; no auto execution.
+/help for this guide; /quit to close terminal. Browser has EIE, chat and reviewed Python reads.
+Python: n.status(), n.list(), n.search(), c.d.tick(), master.status(), eie('status').
+>> status
+Wabbit > wave 3 | 6345 terms | 5017 Holes | 725 wabbits | 151 slots | 66051 pending offers | 320 failed/deferred trials
+
+>> sensory verify
+Wabbit > {
+  "verified": true,
+  "archive_events": 6,
+  "receipts": 3,
+  "boundary": "archive and cross-reference integrity; not external truth"
+}
+>> curiosity Verify
+Wabbit > ValueError: curiosity help
+>> curiosity verify
+Wabbit > {
+  "verified": true,
+  "events": 31,
+  "requests": 7,
+  "boundary": "local event integrity and referenced replay, not proof of external truth"
+}
+>>> n.audit()
+Wabbit > {'verified': True, 'protocol': 'eie48.workspace/1', 'core_sha': '9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17', 'workspaces': 747, 'native_mini': 725, 'specialist_mini': 22, 'shared_witnesses': 93, 'actions': 31, 'personal_journals': [], 'roles': ['librarian', 'tech-writer', 'dialogue', 'architect', 'animator', 'physicist'], 'jobs': 6}
+>> debug verify
+Wabbit > (True, 5017)
+
+>> H16
+Wabbit > H16 wave 1 wabbit sip.0 | symbolic execute_movement (legacy opcode P) P I[1/2] S -> P I[1/2] S
+start: 0 (heading 0 I; frame 1 P; effective 1 I) end: ray[5/2 I]:1 (heading 1/2 I; frame 2 P; effective 5/2 I) slots: (2, 7) | references: (27,)
+Coordinate: 1@5/2I | heading 1/2 | expanded: P I[1/2] S | executed: P I[1/2] S | action slots 3 -> 3
+  0 0 (heading 0 I; frame 1 P; effective 1 I)
+  1 0 (heading 0 I; frame 2 P; effective 2 I)
+  2 0 (heading 1/2 I; frame 2 P; effective 5/2 I)
+  3 ray[5/2 I]:1 (heading 1/2 I; frame 2 P; effective 5/2 I)
+
+>> curiosity tick 4
+Wabbit > {
+  "new_recalls": [],
+  "processed": [
+    "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa"
+  ],
+  "status": {
+    "version": "0.34.0",
+    "requests": 7,
+    "states": {
+      "recalled": 0,
+      "requested": 4,
+      "evidence_available": 1,
+      "investigated": 2
+    },
+    "tea_invitations": 6,
+    "tea_assemblies": 6,
+    "live_evidence_links": 3,
+    "events": 32,
+    "solo_action_allowance": 2,
+    "boundary": "host-scheduled research, not autonomous thought or new native proof"
+  }
+}
+curiosity  verify
+Wabbit > Live LLM disabled. Use >> commands or >> chat TASK PLAYER MESSAGE for offline Council dialogue. Restart with --enable-llm to opt in.
+>> curiosity verify
+Wabbit > {
+  "verified": true,
+  "events": 32,
+  "requests": 7,
+  "boundary": "local event integrity and referenced replay, not proof of external truth"
+}
+>> curiosity status
+Wabbit > {
+  "version": "0.34.0",
+  "requests": 7,
+  "states": {
+    "recalled": 0,
+    "requested": 4,
+    "evidence_available": 1,
+    "investigated": 2
+  },
+  "tea_invitations": 6,
+  "tea_assemblies": 6,
+  "live_evidence_links": 3,
+  "events": 32,
+  "solo_action_allowance": 2,
+  "boundary": "host-scheduled research, not autonomous thought or new native proof"
+}
+>> curiosity list
+Wabbit > [
+  {
+    "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+    "anchor": {
+      "hole": 16,
+      "kind": "hunch",
+      "round": 0,
+      "strategy": "single-delete",
+      "trial": 1,
+      "trial_sha": "58fa46afdf886bc1ee83d9190ad822ab446740f318b28821935a3531fd387213"
+    },
+    "actor": "native:sip.0",
+    "state": "investigated",
+    "request": {
+      "actor": "native:sip.0",
+      "approval_required": true,
+      "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+      "local_leads": [],
+      "query": "movement compression frame",
+      "question": "H16: why does replacing P I[1/2] S with I[1/2] S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+      "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+      "resource": "llm"
+    },
+    "evidence": [
+      {
+        "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+        "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+        "kind": "note",
+        "seq": 3,
+        "source": "explicit link"
+      }
+    ],
+    "tea": {
+      "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+      "helpers": [
+        "role:animator",
+        "role:librarian"
+      ],
+      "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+      "job": "2cc4e34cf05659212bff6dfe2c8ec4ab3c01ab5bce8835c43db63145376ff365",
+      "parts": [
+        {
+          "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+          "local": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+          "role": "animator"
+        },
+        {
+          "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+          "local": "39ee708e9b808f905337ea8b619f3b3f9429a8c79ff7fca633203c3f7dc1b8a5",
+          "role": "librarian"
+        }
+      ],
+      "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+    },
+    "followup": {
+      "accepted": false,
+      "boundary": "shared response triggers next unused native candidate; no semantic interpretation of response",
+      "candidate": [
+        "program",
+        [
+          [
+            "P",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "11",
+              false
+            ]
+          ]
+        ]
+      ],
+      "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+      "execution": null,
+      "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+      "original_gap_resolved": false,
+      "relation": "8f520d74406fcedc97331d03d8e34503be69761e4e8ed69b4eb717cb24c3cf9a",
+      "seq": 3,
+      "source_hole": 16,
+      "strategy": "single-delete"
+    },
+    "tea_pending": false,
+    "external_attempt": false,
+    "external_failed": false
+  },
+  {
+    "id": "65160d635ccbd84d468e9b4b11255def4de4e51ecc837adac189509186aa779f",
+    "anchor": {
+      "hole": 16,
+      "kind": "hunch",
+      "round": 0,
+      "strategy": "block-delete",
+      "trial": 2,
+      "trial_sha": "18b4b1163bd57932f81f3fac97025c28913098307713c72e20c1b9bcecc924dd"
+    },
+    "actor": "native:sip.0",
+    "state": "requested",
+    "request": {
+      "actor": "native:sip.0",
+      "approval_required": true,
+      "id": "65160d635ccbd84d468e9b4b11255def4de4e51ecc837adac189509186aa779f",
+      "local_leads": [],
+      "query": "movement compression frame",
+      "question": "H16: why does replacing P I[1/2] S with S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+      "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+      "resource": "llm"
+    },
+    "evidence": [],
+    "tea": {
+      "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+      "helpers": [
+        "role:librarian",
+        "role:tech-writer"
+      ],
+      "id": "65160d635ccbd84d468e9b4b11255def4de4e51ecc837adac189509186aa779f",
+      "job": "a27448b20e22fe04d6983c2a432a8b83ec9acab3b4cdd3a72822eb4eb311a506",
+      "parts": [
+        {
+          "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+          "local": "25f6aeb1687d446f7831ec14bdb64db3795d6d8ec77c4a6fe2d0cbd2d9cba8cc",
+          "role": "librarian"
+        },
+        {
+          "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+          "local": "39ee708e9b808f905337ea8b619f3b3f9429a8c79ff7fca633203c3f7dc1b8a5",
+          "role": "tech-writer"
+        }
+      ],
+      "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+    },
+    "followup": null,
+    "tea_pending": false,
+    "external_attempt": false,
+    "external_failed": false
+  },
+  {
+    "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+    "anchor": {
+      "hole": 1429,
+      "kind": "hunch",
+      "round": 1,
+      "strategy": "single-delete",
+      "trial": 1,
+      "trial_sha": "7c110b328d8d2ff8b623fe6be187883ffbd1711caa95ca22308cf893d768a4f6"
+    },
+    "actor": "native:z15",
+    "state": "investigated",
+    "request": {
+      "actor": "native:z15",
+      "approval_required": true,
+      "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+      "local_leads": [],
+      "query": "movement compression frame",
+      "question": "H1429: why does replacing P I[1/2] S with I[1/2] S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+      "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+      "resource": "llm"
+    },
+    "evidence": [
+      {
+        "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+        "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+        "kind": "note",
+        "seq": 3,
+        "source": "explicit link"
+      }
+    ],
+    "tea": {
+      "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+      "helpers": [
+        "role:animator",
+        "role:librarian"
+      ],
+      "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+      "job": "bc137c444a133fed179a7dc3d7f58d01b449a550cb58039eb55f810d843616c6",
+      "parts": [
+        {
+          "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+          "local": "fee94ced26b4301cf86caae238f590fdfe05115dbd8964e595691fc7f60c5b60",
+          "role": "animator"
+        },
+        {
+          "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+          "local": "e003d0c758d8a09d637d9bd0bfc7748f4a6b9c364d3279f7d0cbd729daf5c773",
+          "role": "librarian"
+        }
+      ],
+      "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+    },
+    "followup": {
+      "accepted": false,
+      "boundary": "shared response triggers next unused native candidate; no semantic interpretation of response",
+      "candidate": [
+        "program",
+        [
+          [
+            "P",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "11",
+              false
+            ]
+          ]
+        ]
+      ],
+      "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+      "execution": null,
+      "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+      "original_gap_resolved": false,
+      "relation": "7fa3307930a844ad310ee1aa03f554c690f15ed0ccc32e4ec911b6bca2551d2b",
+      "seq": 3,
+      "source_hole": 1429,
+      "strategy": "single-delete"
+    },
+    "tea_pending": false,
+    "external_attempt": false,
+    "external_failed": false
+  },
+  {
+    "id": "f83af9e088a8b991d87a37abfe85865042defcd7403f0ccef3d88a64004916b1",
+    "anchor": {
+      "hole": 1429,
+      "kind": "hunch",
+      "round": 1,
+      "strategy": "block-delete",
+      "trial": 2,
+      "trial_sha": "ed5cb75263d0b88d42e08aa6015be770152b66d3d33e23dfdb15b32b2d8d312c"
+    },
+    "actor": "native:z15",
+    "state": "requested",
+    "request": {
+      "actor": "native:z15",
+      "approval_required": true,
+      "id": "f83af9e088a8b991d87a37abfe85865042defcd7403f0ccef3d88a64004916b1",
+      "local_leads": [],
+      "query": "movement compression frame",
+      "question": "H1429: why does replacing P I[1/2] S with S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+      "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+      "resource": "llm"
+    },
+    "evidence": [],
+    "tea": {
+      "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+      "helpers": [
+        "role:librarian",
+        "role:tech-writer"
+      ],
+      "id": "f83af9e088a8b991d87a37abfe85865042defcd7403f0ccef3d88a64004916b1",
+      "job": "0a8d30ee776acae125395336abe24cbc1897ea3f7e14af77eb42fff8891dc939",
+      "parts": [
+        {
+          "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+          "local": "d549b65c37bab9c0b99f4c77b91c9c16ef953012240567add4cec81ae843c117",
+          "role": "librarian"
+        },
+        {
+          "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+          "local": "b5b2988c2db0ee0c372aa59b1717c6dfb3aeb072cac0631e2d694897adce5fdb",
+          "role": "tech-writer"
+        }
+      ],
+      "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+    },
+    "followup": null,
+    "tea_pending": false,
+    "external_attempt": false,
+    "external_failed": false
+  },
+  {
+    "id": "49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15",
+    "anchor": {
+      "actor": "role:architect",
+      "kind": "player-directed",
+      "question_sha": "0fe2c2528afc9a96b14488405c995b5bfb27de57ea167500e1584e4af0445b42",
+      "resource": "machine"
+    },
+    "actor": "role:architect",
+    "state": "evidence_available",
+    "request": {
+      "actor": "role:architect",
+      "approval_required": true,
+      "id": "49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15",
+      "query": "Investigate available computing resources",
+      "question": "Investigate available computing resources",
+      "reason": "explicit player-directed follow-up",
+      "resource": "machine",
+      "local_leads": []
+    },
+    "evidence": [
+      {
+        "digest": "fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4",
+        "id": "49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15",
+        "kind": "machine",
+        "seq": 5,
+        "source": "explicit link"
+      }
+    ],
+    "tea": null,
+    "followup": null,
+    "tea_pending": false,
+    "external_attempt": true,
+    "external_failed": false
+  },
+  {
+    "id": "4931b902fee7b02dee82904577d794b840d335b23c6dd4c48a9555072e28493c",
+    "anchor": {
+      "hole": 3404,
+      "kind": "hunch",
+      "round": 2,
+      "strategy": "single-delete",
+      "trial": 1,
+      "trial_sha": "6ce454de34922e4bb4279a3d030eb6fb79053a41c8367c285413adcfa3d5e5ef"
+    },
+    "actor": "native:counter.6.echo",
+    "state": "requested",
+    "request": {
+      "actor": "native:counter.6.echo",
+      "approval_required": true,
+      "id": "4931b902fee7b02dee82904577d794b840d335b23c6dd4c48a9555072e28493c",
+      "local_leads": [
+        {
+          "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+          "kind": "note",
+          "native_proof": false,
+          "seq": 3,
+          "status": "reported"
+        },
+        {
+          "digest": "31d382e0c8e1882efdf8f9fde6a8c579d13e651f20d26c80e76af3cacc1bfa9a",
+          "kind": "hypothesis",
+          "native_proof": false,
+          "seq": 1,
+          "status": "hypothesised"
+        }
+      ],
+      "query": "movement compression frame",
+      "question": "H3404: why does replacing I S I S S[-1] I[-1] S[-1] I[-1] I with S I S S[-1] I[-1] S[-1] I[-1] I change the endpoint? Suggest a testable alternative preserving S, I and P.",
+      "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+      "resource": "llm"
+    },
+    "evidence": [],
+    "tea": {
+      "full": "fe80dabfe13abc83f951691b891deee2c10ecbeb9c974e11a54edaaf2077839f",
+      "helpers": [
+        "role:animator",
+        "role:librarian",
+        "role:tech-writer",
+        "role:dialogue",
+        "role:physicist"
+      ],
+      "id": "4931b902fee7b02dee82904577d794b840d335b23c6dd4c48a9555072e28493c",
+      "job": "da4bccd0518822244fc203b471dd97cceb3d928eb1b78328cab14a61d5e286f4",
+      "parts": [
+        {
+          "assembly": "f12de2d92cc91971a5ef505bb2973f7daba8c11bfa96e0d4a67d3170fd9ee5fd",
+          "local": "e6c7495ce6f76d690846606ae19519717514e74620f72503cab1d649823db456",
+          "role": "animator"
+        },
+        {
+          "assembly": "c458cc5a388d9473f37d8b53e40a7ef25000eae9ec594fd075e103d59e086087",
+          "local": "dc44eebcb72d05f983f6d5d619ae4a1cfa695a8b3724f7de1349eac83c296913",
+          "role": "librarian"
+        },
+        {
+          "assembly": "8fcccdba6573d8d83f0c94309d036dcedd897764c079c39b0e37b920efd594e8",
+          "local": "f15a6c07a8b32c880740add3717e95249a7583a0b7200b096ca6493843437de7",
+          "role": "tech-writer"
+        },
+        {
+          "assembly": "107971234152da95b0e8028f1353a3500eafa5828534606660856855b671914d",
+          "local": "ad3d7df00c0360f6e120bfb5c07622f0f94df4c56c79c3ef8891f4e4391ae312",
+          "role": "dialogue"
+        },
+        {
+          "assembly": "f90a0956180f65586ce35e96406cd020e72ff66d67c2f17c866526baf9a365dd",
+          "local": "53ddcae5651700b60a0f1466c13ec7d9a459d747ecb21234d7e4aba36a9018c7",
+          "role": "physicist"
+        }
+      ],
+      "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+    },
+    "followup": null,
+    "tea_pending": false,
+    "external_attempt": false,
+    "external_failed": false
+  },
+  {
+    "id": "2fc5949a9f1af3362d5a03912e8258fcda94a7ca4410474a3af9f7870a3212b2",
+    "anchor": {
+      "hole": 3404,
+      "kind": "hunch",
+      "round": 2,
+      "strategy": "block-delete",
+      "trial": 2,
+      "trial_sha": "6ef954902e306197d751313aec32f0863e1f6ee389fb4e3987adbce375acf4e0"
+    },
+    "actor": "native:counter.6.echo",
+    "state": "requested",
+    "request": {
+      "actor": "native:counter.6.echo",
+      "approval_required": true,
+      "id": "2fc5949a9f1af3362d5a03912e8258fcda94a7ca4410474a3af9f7870a3212b2",
+      "local_leads": [
+        {
+          "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+          "kind": "note",
+          "native_proof": false,
+          "seq": 3,
+          "status": "reported"
+        },
+        {
+          "digest": "31d382e0c8e1882efdf8f9fde6a8c579d13e651f20d26c80e76af3cacc1bfa9a",
+          "kind": "hypothesis",
+          "native_proof": false,
+          "seq": 1,
+          "status": "hypothesised"
+        }
+      ],
+      "query": "movement compression frame",
+      "question": "H3404: why does replacing I S I S S[-1] I[-1] S[-1] I[-1] I with I S S[-1] I[-1] S[-1] I[-1] I change the endpoint? Suggest a testable alternative preserving S, I and P.",
+      "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+      "resource": "llm"
+    },
+    "evidence": [],
+    "tea": {
+      "full": "fe80dabfe13abc83f951691b891deee2c10ecbeb9c974e11a54edaaf2077839f",
+      "helpers": [
+        "role:librarian",
+        "role:tech-writer",
+        "role:dialogue",
+        "role:physicist",
+        "role:architect"
+      ],
+      "id": "2fc5949a9f1af3362d5a03912e8258fcda94a7ca4410474a3af9f7870a3212b2",
+      "job": "1a8ea9eeb77e0a604faad1b9f82cf0909bc8a8822c53e029c6a2d4824ef05bcc",
+      "parts": [
+        {
+          "assembly": "f12de2d92cc91971a5ef505bb2973f7daba8c11bfa96e0d4a67d3170fd9ee5fd",
+          "local": "1cf7fa6d048618e6dd739da39f478f8944f1e53dd81119b21f55217d289da6e7",
+          "role": "librarian"
+        },
+        {
+          "assembly": "c458cc5a388d9473f37d8b53e40a7ef25000eae9ec594fd075e103d59e086087",
+          "local": "8b12fe24c30c18624d7ba8c501f74693ef9dd8db4d64106f744f98f1e72aa0f3",
+          "role": "tech-writer"
+        },
+        {
+          "assembly": "8fcccdba6573d8d83f0c94309d036dcedd897764c079c39b0e37b920efd594e8",
+          "local": "e8cdbc1746bd6f096720c9d5de0e3edc92f1e9f2fa3769c5085aca70f3e8d832",
+          "role": "dialogue"
+        },
+        {
+          "assembly": "107971234152da95b0e8028f1353a3500eafa5828534606660856855b671914d",
+          "local": "ad3d7df00c0360f6e120bfb5c07622f0f94df4c56c79c3ef8891f4e4391ae312",
+          "role": "physicist"
+        },
+        {
+          "assembly": "f90a0956180f65586ce35e96406cd020e72ff66d67c2f17c866526baf9a365dd",
+          "local": "f90a0956180f65586ce35e96406cd020e72ff66d67c2f17c866526baf9a365dd",
+          "role": "architect"
+        }
+      ],
+      "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+    },
+    "followup": null,
+    "tea_pending": false,
+    "external_attempt": false,
+    "external_failed": false
+  }
+]
+>> hunch history
+Wabbit > {
+  "wave": 3,
+  "round": 2,
+  "total": 24,
+  "page": 1,
+  "page_size": 12,
+  "records": [
+    {
+      "round": 2,
+      "trial": 0,
+      "policy": "adaptive",
+      "hole": 3404,
+      "actor": "counter.6.echo",
+      "strategy": "group",
+      "accepted": true,
+      "slots_saved": 2,
+      "original_slots": 9,
+      "candidate_slots": 7
+    },
+    {
+      "round": 2,
+      "trial": 1,
+      "policy": "adaptive",
+      "hole": 3404,
+      "actor": "counter.6.echo",
+      "strategy": "single-delete",
+      "accepted": false,
+      "slots_saved": 0,
+      "original_slots": 9,
+      "candidate_slots": 8
+    },
+    {
+      "round": 2,
+      "trial": 2,
+      "policy": "adaptive",
+      "hole": 3404,
+      "actor": "counter.6.echo",
+      "strategy": "block-delete",
+      "accepted": false,
+      "slots_saved": 0,
+      "original_slots": 9,
+      "candidate_slots": 7
+    },
+    {
+      "round": 2,
+      "trial": 3,
+      "policy": "adaptive",
+      "hole": 3406,
+      "actor": "counter.6.tangent",
+      "strategy": "group",
+      "accepted": true,
+      "slots_saved": 1,
+      "original_slots": 11,
+      "candidate_slots": 10
+    },
+    {
+      "round": 2,
+      "trial": 4,
+      "policy": "adaptive",
+      "hole": 3404,
+      "actor": "counter.6.echo",
+      "strategy": "single-delete",
+      "accepted": false,
+      "slots_saved": 0,
+      "original_slots": 9,
+      "candidate_slots": 8
+    },
+    {
+      "round": 2,
+      "trial": 5,
+      "policy": "adaptive",
+      "hole": 3408,
+      "actor": "counter.7",
+      "strategy": "group",
+      "accepted": true,
+      "slots_saved": 1,
+      "original_slots": 9,
+      "candidate_slots": 8
+    },
+    {
+      "round": 2,
+      "trial": 6,
+      "policy": "adaptive",
+      "hole": 3410,
+      "actor": "counter.8",
+      "strategy": "group",
+      "accepted": true,
+      "slots_saved": 1,
+      "original_slots": 9,
+      "candidate_slots": 8
+    },
+    {
+      "round": 2,
+      "trial": 7,
+      "policy": "adaptive",
+      "hole": 3412,
+      "actor": "r2",
+      "strategy": "group",
+      "accepted": true,
+      "slots_saved": 1,
+      "original_slots": 11,
+      "candidate_slots": 10
+    },
+    {
+      "round": 2,
+      "trial": 8,
+      "policy": "adaptive",
+      "hole": 3404,
+      "actor": "counter.6.echo",
+      "strategy": "block-delete",
+      "accepted": true,
+      "slots_saved": 2,
+      "original_slots": 9,
+      "candidate_slots": 7
+    },
+    {
+      "round": 2,
+      "trial": 9,
+      "policy": "adaptive",
+      "hole": 3414,
+      "actor": "r2.out",
+      "strategy": "group",
+      "accepted": true,
+      "slots_saved": 1,
+      "original_slots": 9,
+      "candidate_slots": 8
+    },
+    {
+      "round": 2,
+      "trial": 10,
+      "policy": "adaptive",
+      "hole": 3416,
+      "actor": "r2.back",
+      "strategy": "group",
+      "accepted": true,
+      "slots_saved": 1,
+      "original_slots": 9,
+      "candidate_slots": 8
+    },
+    {
+      "round": 2,
+      "trial": 11,
+      "policy": "adaptive",
+      "hole": 3418,
+      "actor": "r2.verify",
+      "strategy": "group",
+      "accepted": true,
+      "slots_saved": 1,
+      "original_slots": 9,
+      "candidate_slots": 8
+    }
+  ],
+  "boundary": "Exact full traces retained; hunch trace ROUND POLICY TRIAL"
+}
+>> hunch history 2 adaptive block-delete accepted
+Wabbit > {
+  "wave": 3,
+  "round": 2,
+  "total": 1,
+  "page": 1,
+  "page_size": 12,
+  "records": [
+    {
+      "round": 2,
+      "trial": 8,
+      "policy": "adaptive",
+      "hole": 3404,
+      "actor": "counter.6.echo",
+      "strategy": "block-delete",
+      "accepted": true,
+      "slots_saved": 2,
+      "original_slots": 9,
+      "candidate_slots": 7
+    }
+  ],
+  "boundary": "Exact full traces retained; hunch trace ROUND POLICY TRIAL"
+}
+>> hunch recipes
+Wabbit > {
+  "total": 18,
+  "page": 1,
+  "records": [
+    {
+      "id": "c2a7bf581fb994f60db320518fff05e45ebaa522c18fa8491dcd1932f48bc18b",
+      "original": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "candidate": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "1111",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "start": [
+        [],
+        [
+          "q",
+          "1",
+          "1",
+          false
+        ]
+      ],
+      "end": [
+        [],
+        [
+          "q",
+          "1",
+          "1",
+          false
+        ]
+      ],
+      "slots_saved": 3,
+      "sources": [
+        {
+          "round": 0,
+          "policy": "adaptive",
+          "trial": 0,
+          "hole": 138,
+          "actor": "counter.1",
+          "source_sha": "26980634bb9b615c4df114f6f951e0a787f0208ed871d175e4b21f309b07e352",
+          "strategy": "group"
+        },
+        {
+          "round": 0,
+          "policy": "fixed",
+          "trial": 0,
+          "hole": 138,
+          "actor": "counter.1",
+          "source_sha": "26980634bb9b615c4df114f6f951e0a787f0208ed871d175e4b21f309b07e352",
+          "strategy": "group"
+        }
+      ]
+    },
+    {
+      "id": "764e771f55145bf0677cf0557cb56a91ce8f3e5f170ecb5af855270524ae02ae",
+      "original": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "candidate": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "1111",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "start": [
+        [
+          [
+            [
+              "q",
+              "",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ],
+          [
+            [
+              "q",
+              "1",
+              "11",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "1",
+          "11",
+          false
+        ]
+      ],
+      "end": [
+        [
+          [
+            [
+              "q",
+              "",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ],
+          [
+            [
+              "q",
+              "1",
+              "11",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "1",
+          "11",
+          false
+        ]
+      ],
+      "slots_saved": 3,
+      "sources": [
+        {
+          "round": 0,
+          "policy": "adaptive",
+          "trial": 3,
+          "hole": 917,
+          "actor": "a149.0",
+          "source_sha": "e7a54f70d836c76c072e720b1950c7f1e36f421d73882ff91377fb189a5e1dfa",
+          "strategy": "group"
+        },
+        {
+          "round": 0,
+          "policy": "fixed",
+          "trial": 3,
+          "hole": 917,
+          "actor": "a149.0",
+          "source_sha": "e7a54f70d836c76c072e720b1950c7f1e36f421d73882ff91377fb189a5e1dfa",
+          "strategy": "group"
+        }
+      ]
+    },
+    {
+      "id": "c3a95e21056cfa6d5ef4a706ae451ad1cd303ba8706d77a40eaa5003e0b4deed",
+      "original": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "candidate": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "start": [
+        [
+          [
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "1111111",
+          "11",
+          false
+        ]
+      ],
+      "end": [
+        [
+          [
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "111",
+          "11",
+          false
+        ]
+      ],
+      "slots_saved": 1,
+      "sources": [
+        {
+          "round": 0,
+          "policy": "adaptive",
+          "trial": 5,
+          "hole": 1108,
+          "actor": "2",
+          "source_sha": "e18c6af2392127b0b08a75dcdf3c7a96c6539340134bae3dfa5bc6211c06ba5b",
+          "strategy": "group"
+        },
+        {
+          "round": 0,
+          "policy": "fixed",
+          "trial": 6,
+          "hole": 1108,
+          "actor": "2",
+          "source_sha": "e18c6af2392127b0b08a75dcdf3c7a96c6539340134bae3dfa5bc6211c06ba5b",
+          "strategy": "group"
+        }
+      ]
+    },
+    {
+      "id": "c52cf25fa98c97ab39c0540f8255bc7b8c66ae6a8b7cca66d47a9aa02db0104a",
+      "original": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "candidate": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "start": [
+        [
+          [
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "111",
+          "11",
+          false
+        ]
+      ],
+      "end": [
+        [
+          [
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "1111111",
+          "11",
+          false
+        ]
+      ],
+      "slots_saved": 1,
+      "sources": [
+        {
+          "round": 0,
+          "policy": "adaptive",
+          "trial": 6,
+          "hole": 1110,
+          "actor": "2",
+          "source_sha": "31d0caa512234980ccc43318c655e46fd805811982c6bee41595c934eed59a8d",
+          "strategy": "group"
+        },
+        {
+          "round": 0,
+          "policy": "fixed",
+          "trial": 9,
+          "hole": 1110,
+          "actor": "2",
+          "source_sha": "31d0caa512234980ccc43318c655e46fd805811982c6bee41595c934eed59a8d",
+          "strategy": "group"
+        }
+      ]
+    },
+    {
+      "id": "da2b7b83131d560eb577488a42fe567407497ac76ed893e052af0c734f04e686",
+      "original": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "candidate": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "start": [
+        [
+          [
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "1111111",
+          "11",
+          false
+        ]
+      ],
+      "end": [
+        [
+          [
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "111",
+          "11",
+          false
+        ]
+      ],
+      "slots_saved": 1,
+      "sources": [
+        {
+          "round": 0,
+          "policy": "adaptive",
+          "trial": 7,
+          "hole": 1114,
+          "actor": "b2",
+          "source_sha": "88858b50de158c98b357631ac563a60a369ac2b92ebb50e01dcc1a28580a9d3c",
+          "strategy": "group"
+        },
+        {
+          "round": 0,
+          "policy": "adaptive",
+          "trial": 10,
+          "hole": 1120,
+          "actor": "b4",
+          "source_sha": "a797ded4d8d4436adc3492c1a5b7457fa843a0dc2c8a89ef312ffe892c01d9f3",
+          "strategy": "group"
+        }
+      ]
+    },
+    {
+      "id": "06e1204f26c2e95acf307859fed8ea2e9c4489bf8880c8268b9b04bc41160e17",
+      "original": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "candidate": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "start": [
+        [
+          [
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "111",
+          "11",
+          false
+        ]
+      ],
+      "end": [
+        [
+          [
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "1111111",
+          "11",
+          false
+        ]
+      ],
+      "slots_saved": 1,
+      "sources": [
+        {
+          "round": 0,
+          "policy": "adaptive",
+          "trial": 9,
+          "hole": 1116,
+          "actor": "b2",
+          "source_sha": "1b6561ac0ce5bba366ce810aacb15cfdb005cb2ffda94ad0af7822db9b3c8dfb",
+          "strategy": "group"
+        },
+        {
+          "round": 0,
+          "policy": "adaptive",
+          "trial": 11,
+          "hole": 1122,
+          "actor": "b4",
+          "source_sha": "8a314b84090897948613dc09ee3996c9d59023a65dfca9a645b69c7745dfd6c2",
+          "strategy": "group"
+        }
+      ]
+    },
+    {
+      "id": "7ab7e44356d8fe818c1ad4eeff8c2fb5af09a30ccb1ebd1af9294a733944d7f5",
+      "original": [
+        "program",
+        [
+          [
+            "S",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "S",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "S",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "S",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "candidate": [
+        "program",
+        [
+          [
+            "S",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "S",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "S",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "S",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "start": [
+        [],
+        [
+          "q",
+          "1",
+          "1",
+          false
+        ]
+      ],
+      "end": [
+        [],
+        [
+          "q",
+          "11",
+          "1",
+          false
+        ]
+      ],
+      "slots_saved": 1,
+      "sources": [
+        {
+          "round": 1,
+          "policy": "adaptive",
+          "trial": 0,
+          "hole": 1434,
+          "actor": "z1",
+          "source_sha": "aed90f5d7bd82a75374fd2dd46ea733d19ae2ebfe4abb426395d63571e2b1f51",
+          "strategy": "group"
+        },
+        {
+          "round": 1,
+          "policy": "adaptive",
+          "trial": 3,
+          "hole": 1440,
+          "actor": "a140.0",
+          "source_sha": "272d6371244215a8383a4fa8e0a86ba44833a7731eae9e69c9ca1dd4932721ac",
+          "strategy": "group"
+        },
+        {
+          "round": 1,
+          "policy": "fixed",
+          "trial": 0,
+          "hole": 1434,
+          "actor": "z1",
+          "source_sha": "aed90f5d7bd82a75374fd2dd46ea733d19ae2ebfe4abb426395d63571e2b1f51",
+          "strategy": "group"
+        },
+        {
+          "round": 1,
+          "policy": "fixed",
+          "trial": 3,
+          "hole": 1440,
+          "actor": "a140.0",
+          "source_sha": "272d6371244215a8383a4fa8e0a86ba44833a7731eae9e69c9ca1dd4932721ac",
+          "strategy": "group"
+        },
+        {
+          "round": 2,
+          "policy": "adaptive",
+          "trial": 5,
+          "hole": 3408,
+          "actor": "counter.7",
+          "source_sha": "275e9362c917ebf1e95f3be95a7c9e14f6e8b1987cd9eb96786e3bfdc28dd5b5",
+          "strategy": "group"
+        },
+        {
+          "round": 2,
+          "policy": "adaptive",
+          "trial": 6,
+          "hole": 3410,
+          "actor": "counter.8",
+          "source_sha": "5eb1cb0c727b73ebe3308c7fff2a7d231ddb5546d8bafd6e2e7ebd96fe9ba419",
+          "strategy": "group"
+        },
+        {
+          "round": 2,
+          "policy": "adaptive",
+          "trial": 9,
+          "hole": 3414,
+          "actor": "r2.out",
+          "source_sha": "1f965bb17a3190286b33b4cc15f0d9cb50314c22cdd9fa79a8910d93eb7c156a",
+          "strategy": "group"
+        },
+        {
+          "round": 2,
+          "policy": "adaptive",
+          "trial": 10,
+          "hole": 3416,
+          "actor": "r2.back",
+          "source_sha": "ed7807101b56b0660c8506eb368e31b02f0279c777a1fddd15b341fd2f1bd8cf",
+          "strategy": "group"
+        },
+        {
+          "round": 2,
+          "policy": "adaptive",
+          "trial": 11,
+          "hole": 3418,
+          "actor": "r2.verify",
+          "source_sha": "156f45c54ac8dff499b4f815c6c1b3fbe64494e833b3d4fafe8b284a213bbdd1",
+          "strategy": "group"
+        },
+        {
+          "round": 2,
+          "policy": "fixed",
+          "trial": 6,
+          "hole": 3408,
+          "actor": "counter.7",
+          "source_sha": "275e9362c917ebf1e95f3be95a7c9e14f6e8b1987cd9eb96786e3bfdc28dd5b5",
+          "strategy": "group"
+        },
+        {
+          "round": 2,
+          "policy": "fixed",
+          "trial": 9,
+          "hole": 3410,
+          "actor": "counter.8",
+          "source_sha": "5eb1cb0c727b73ebe3308c7fff2a7d231ddb5546d8bafd6e2e7ebd96fe9ba419",
+          "strategy": "group"
+        }
+      ]
+    },
+    {
+      "id": "8b21961f084722d33cd750769a4302f03a1162183c5bf7cfe4e4871d49a212e1",
+      "original": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ],
+          [
+            "I",
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "candidate": [
+        "program",
+        [
+          [
+            "I",
+            [
+              "q",
+              "111",
+              "1",
+              false
+            ]
+          ]
+        ]
+      ],
+      "start": [
+        [
+          [
+            [
+              "q",
+              "",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ],
+          [
+            [
+              "q",
+              "1",
+              "11",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "1",
+          "11",
+          false
+        ]
+      ],
+      "end": [
+        [
+          [
+            [
+              "q",
+              "",
+              "1",
+              false
+            ],
+            [
+              "q",
+              "11",
+              "1",
+              false
+            ]
+          ],
+          [
+            [
+              "q",
+              "1",
+              "11",
+              false
+            ],
+            [
+              "q",
+              "1",
+              "1",
+              false
+            ]
+          ]
+        ],
+        [
+          "q",
+          "1111111",
+          "11",
+          false
+        ]
+      ],
+      "slots_saved": 2,
+      "sources": [
+        {
+          "round": 1,
+          "policy": "adaptive",
+          "trial": 5,
+          "hole": 1442,
+          "actor": "a149.0",
+          "source_sha": "8c143878675289e5adc2e1e95e16d6dd678d749e74d62b60437e659b199866fe",
+          "strategy": "group"
+        },
+        {
+          "round": 1,
+          "policy": "fixed",
+          "trial": 6,
+          "hole": 1442,
+          "actor": "a149.0",
+          "source_sha": "8c143878675289e5adc2e1e95e16d6dd678d749e74d62b60437e659b199866fe",
+          "strategy": "group"
+        }
+      ]
+    }
+  ],
+  "boundary": "Derived accepted trial catalogue; target replay required before reuse"
+}
+1
+Wabbit > Live LLM disabled. Use >> commands or >> chat TASK PLAYER MESSAGE for offline Council dialogue. Restart with --enable-llm to opt in.
+> 1
+Wabbit > {
+  "route": "> universal investigator",
+  "evidence": [
+    {
+      "kind": "commands",
+      "query": "1",
+      "state": "observed",
+      "result": {
+        "routes": [
+          {
+            "prefix": "plain",
+            "examples": [
+              "help",
+              "What is Anima doing?"
+            ],
+            "route": "ordinary LLM chat"
+          },
+          {
+            "prefix": ">",
+            "examples": [
+              "> help",
+              "> merge",
+              "> >> status",
+              "> >>> n.status()",
+              "> >>>> list"
+            ],
+            "route": "universal local investigation, optional LLM synthesis"
+          },
+          {
+            "prefix": ">>",
+            "examples": [
+              ">> help all",
+              ">> status",
+              ">> run 1",
+              ">> full H0",
+              ">> wabbit 0 full",
+              ">> save"
+            ],
+            "route": "direct EIE"
+          },
+          {
+            "prefix": ">>>",
+            "examples": [
+              ">>> n.status()",
+              ">>> n.search()",
+              ">>> master.status()",
+              ">>> lab.catalog"
+            ],
+            "route": "Python; trusted terminal unrestricted, browser approved reads only"
+          },
+          {
+            "prefix": ">>>>",
+            "examples": [
+              ">>>> learn spinner Wabbit 0",
+              ">>>> spinner",
+              ">>>> show spinner",
+              ">>>> list",
+              ">>>> verify"
+            ],
+            "route": "shared reusable local query programs"
+          }
+        ],
+        "python_interfaces": {
+          "n.status": "()",
+          "n.list": "(offset=0)",
+          "n.search": "(offset=0)",
+          "n.audit": "()",
+          "master.status": "()",
+          "terminals.status": "()",
+          "c.name": "(reader)",
+          "families.catalogue": "()",
+          "lib.status": "()",
+          "world.status": "()",
+          "observations.status": "()",
+          "hunch.status": "()",
+          "curiosity.status": "()",
+          "curiosity.refs": "(reader='native:0')",
+          "sensory.status": "()",
+          "sensory.refs": "(query='', limit=20)",
+          "lab.catalog": "reviewed function catalogue (attribute)"
+        },
+        "native_commands": [
+          "-i",
+          "associations",
+          "binary",
+          "bootstrap",
+          "calculus-index",
+          "chain",
+          "complex-index",
+          "coordinate",
+          "coordinates",
+          "counter-chain",
+          "coverage",
+          "curiosity",
+          "discovered",
+          "entropy",
+          "expressions",
+          "feedback",
+          "find",
+          "groups",
+          "help",
+          "hole",
+          "holes",
+          "i",
+          "index",
+          "learned",
+          "lookup",
+          "math",
+          "next",
+          "nexus-index",
+          "operands",
+          "operations",
+          "path",
+          "peers",
+          "pending",
+          "previous",
+          "rabbitholes",
+          "rates",
+          "recent",
+          "recipe-index",
+          "recovery",
+          "relationships",
+          "requests",
+          "return-check",
+          "returns",
+          "role",
+          "role-report",
+          "roles-index",
+          "sectors",
+          "shapes",
+          "shortcuts",
+          "slices",
+          "slots",
+          "spinner",
+          "status",
+          "symbolic",
+          "symbolic-index",
+          "symbols",
+          "term",
+          "value",
+          "version",
+          "vision",
+          "wabbit",
+          "wabbit-index",
+          "workload",
+          "z0"
+        ],
+        "matching_python": []
+      }
+    },
+    {
+      "kind": "eie",
+      "query": "status",
+      "state": "observed",
+      "result": "wave 3 | 6345 terms | 5017 Holes | 725 wabbits | 151 slots | 66051 pending offers | 320 failed/deferred trials\n"
+    },
+    {
+      "kind": "python",
+      "query": "n.status()",
+      "state": "observed",
+      "result": {
+        "protocol": "eie48.workspace/1",
+        "core_sha": "9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17",
+        "workspaces": 747,
+        "native_mini": 725,
+        "specialist_mini": 22,
+        "shared_witnesses": 93,
+        "actions": 31,
+        "personal_journals": [],
+        "roles": [
+          "librarian",
+          "tech-writer",
+          "dialogue",
+          "architect",
+          "animator",
+          "physicist"
+        ],
+        "jobs": 6
+      }
+    },
+    {
+      "kind": "libraries",
+      "query": "1",
+      "state": "observed",
+      "result": {
+        "functions": [],
+        "witnesses": [
+          {
+            "id": "0dbeee614e45b1cb5fad5498af53fcae747f8c2a431025edc936dd9393a294ca",
+            "program": "S[-1]",
+            "evidence": "kernel replay"
+          },
+          {
+            "id": "107971234152da95b0e8028f1353a3500eafa5828534606660856855b671914d",
+            "program": "I[-1] S[-1]",
+            "evidence": "kernel replay"
+          },
+          {
+            "id": "11f7c57a9ba8c807f5bba3a1514edcbbbf39301d2664f6f6deb470e3a2ee3dd1",
+            "program": "I",
+            "evidence": "kernel replay"
+          },
+          {
+            "id": "126156af2f5a61e9678d225389ae87b98302775c213fc3558b8e77b45b5394f5",
+            "program": "P[1/2]",
+            "evidence": "kernel replay"
+          },
+          {
+            "id": "1870631ac39db0ca1a15cb7460de3482a008633052d3c58615d0e0b0880f8f1b",
+            "program": "S I S I S I S I[2]",
+            "evidence": "kernel replay"
+          }
+        ],
+        "recipes": [],
+        "native": [
+          {
+            "snapshot": "v48-a5d1867fa7a16bd40c7213dc",
+            "hid": 0,
+            "wave": 1,
+            "actor": "1",
+            "op": "P",
+            "equation": null,
+            "signature": null,
+            "version": "48"
+          },
+          {
+            "snapshot": "v48-a5d1867fa7a16bd40c7213dc",
+            "hid": 18,
+            "wave": 1,
+            "actor": "counter.1",
+            "op": "M",
+            "equation": "[\"0\",\"+\",\"1\",\"1\",\"\"]",
+            "signature": "883b29d75676e889cbd79af74ad4a9900110f0765f4ccaa00961f32134a1c575",
+            "version": "48"
+          },
+          {
+            "snapshot": "v48-a5d1867fa7a16bd40c7213dc",
+            "hid": 19,
+            "wave": 1,
+            "actor": "counter.1",
+            "op": "M",
+            "equation": null,
+            "signature": null,
+            "version": "48"
+          },
+          {
+            "snapshot": "v48-a5d1867fa7a16bd40c7213dc",
+            "hid": 20,
+            "wave": 1,
+            "actor": "counter.1",
+            "op": "X",
+            "equation": null,
+            "signature": null,
+            "version": "48"
+          },
+          {
+            "snapshot": "v48-a5d1867fa7a16bd40c7213dc",
+            "hid": 21,
+            "wave": 1,
+            "actor": "counter.1",
+            "op": "M",
+            "equation": null,
+            "signature": null,
+            "version": "48"
+          }
+        ],
+        "workspaces": [
+          {
+            "id": "native:-1",
+            "kind": "native-mini",
+            "seq": 0,
+            "head": null
+          },
+          {
+            "id": "native:-1/2",
+            "kind": "native-mini",
+            "seq": 0,
+            "head": null
+          },
+          {
+            "id": "native:-1/3",
+            "kind": "native-mini",
+            "seq": 0,
+            "head": null
+          },
+          {
+            "id": "native:1",
+            "kind": "native-mini",
+            "seq": 0,
+            "head": null
+          },
+          {
+            "id": "native:1/2",
+            "kind": "native-mini",
+            "seq": 0,
+            "head": null
+          }
+        ],
+        "master": {
+          "total": 0,
+          "records": []
+        },
+        "sensory": {
+          "schema": "wabbit.sensory.refs/1",
+          "records": [
+            {
+              "seq": 5,
+              "digest": "fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4",
+              "kind": "machine",
+              "status": "observed",
+              "native_proof": false
+            },
+            {
+              "seq": 3,
+              "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+              "kind": "note",
+              "status": "reported",
+              "native_proof": false
+            },
+            {
+              "seq": 1,
+              "digest": "31d382e0c8e1882efdf8f9fde6a8c579d13e651f20d26c80e76af3cacc1bfa9a",
+              "kind": "hypothesis",
+              "status": "hypothesised",
+              "native_proof": false
+            }
+          ],
+          "boundary": "live shared references only; no text or raw media in saved recipes or external model tool results"
+        },
+        "curiosity": [
+          {
+            "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+            "anchor": {
+              "hole": 16,
+              "kind": "hunch",
+              "round": 0,
+              "strategy": "single-delete",
+              "trial": 1,
+              "trial_sha": "58fa46afdf886bc1ee83d9190ad822ab446740f318b28821935a3531fd387213"
+            },
+            "actor": "native:sip.0",
+            "state": "investigated",
+            "request": {
+              "actor": "native:sip.0",
+              "approval_required": true,
+              "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+              "local_leads": [],
+              "query": "movement compression frame",
+              "question": "H16: why does replacing P I[1/2] S with I[1/2] S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+              "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+              "resource": "llm"
+            },
+            "evidence": [
+              {
+                "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+                "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+                "kind": "note",
+                "seq": 3,
+                "source": "explicit link"
+              }
+            ],
+            "tea": {
+              "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+              "helpers": [
+                "role:animator",
+                "role:librarian"
+              ],
+              "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+              "job": "2cc4e34cf05659212bff6dfe2c8ec4ab3c01ab5bce8835c43db63145376ff365",
+              "parts": [
+                {
+                  "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+                  "local": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+                  "role": "animator"
+                },
+                {
+                  "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+                  "local": "39ee708e9b808f905337ea8b619f3b3f9429a8c79ff7fca633203c3f7dc1b8a5",
+                  "role": "librarian"
+                }
+              ],
+              "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+            },
+            "followup": {
+              "accepted": false,
+              "boundary": "shared response triggers next unused native candidate; no semantic interpretation of response",
+              "candidate": [
+                "program",
+                [
+                  [
+                    "P",
+                    [
+                      "q",
+                      "1",
+                      "1",
+                      false
+                    ]
+                  ],
+                  [
+                    "I",
+                    [
+                      "q",
+                      "1",
+                      "11",
+                      false
+                    ]
+                  ]
+                ]
+              ],
+              "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+              "execution": null,
+              "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+              "original_gap_resolved": false,
+              "relation": "8f520d74406fcedc97331d03d8e34503be69761e4e8ed69b4eb717cb24c3cf9a",
+              "seq": 3,
+              "source_hole": 16,
+              "strategy": "single-delete"
+            },
+            "tea_pending": false,
+            "external_attempt": false,
+            "external_failed": false
+          },
+          {
+            "id": "65160d635ccbd84d468e9b4b11255def4de4e51ecc837adac189509186aa779f",
+            "anchor": {
+              "hole": 16,
+              "kind": "hunch",
+              "round": 0,
+              "strategy": "block-delete",
+              "trial": 2,
+              "trial_sha": "18b4b1163bd57932f81f3fac97025c28913098307713c72e20c1b9bcecc924dd"
+            },
+            "actor": "native:sip.0",
+            "state": "requested",
+            "request": {
+              "actor": "native:sip.0",
+              "approval_required": true,
+              "id": "65160d635ccbd84d468e9b4b11255def4de4e51ecc837adac189509186aa779f",
+              "local_leads": [],
+              "query": "movement compression frame",
+              "question": "H16: why does replacing P I[1/2] S with S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+              "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+              "resource": "llm"
+            },
+            "evidence": [],
+            "tea": {
+              "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+              "helpers": [
+                "role:librarian",
+                "role:tech-writer"
+              ],
+              "id": "65160d635ccbd84d468e9b4b11255def4de4e51ecc837adac189509186aa779f",
+              "job": "a27448b20e22fe04d6983c2a432a8b83ec9acab3b4cdd3a72822eb4eb311a506",
+              "parts": [
+                {
+                  "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+                  "local": "25f6aeb1687d446f7831ec14bdb64db3795d6d8ec77c4a6fe2d0cbd2d9cba8cc",
+                  "role": "librarian"
+                },
+                {
+                  "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+                  "local": "39ee708e9b808f905337ea8b619f3b3f9429a8c79ff7fca633203c3f7dc1b8a5",
+                  "role": "tech-writer"
+                }
+              ],
+              "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+            },
+            "followup": null,
+            "tea_pending": false,
+            "external_attempt": false,
+            "external_failed": false
+          },
+          {
+            "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+            "anchor": {
+              "hole": 1429,
+              "kind": "hunch",
+              "round": 1,
+              "strategy": "single-delete",
+              "trial": 1,
+              "trial_sha": "7c110b328d8d2ff8b623fe6be187883ffbd1711caa95ca22308cf893d768a4f6"
+            },
+            "actor": "native:z15",
+            "state": "investigated",
+            "request": {
+              "actor": "native:z15",
+              "approval_required": true,
+              "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+              "local_leads": [],
+              "query": "movement compression frame",
+              "question": "H1429: why does replacing P I[1/2] S with I[1/2] S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+              "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+              "resource": "llm"
+            },
+            "evidence": [
+              {
+                "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+                "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+                "kind": "note",
+                "seq": 3,
+                "source": "explicit link"
+              }
+            ],
+            "tea": {
+              "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+              "helpers": [
+                "role:animator",
+                "role:librarian"
+              ],
+              "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+              "job": "bc137c444a133fed179a7dc3d7f58d01b449a550cb58039eb55f810d843616c6",
+              "parts": [
+                {
+                  "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+                  "local": "fee94ced26b4301cf86caae238f590fdfe05115dbd8964e595691fc7f60c5b60",
+                  "role": "animator"
+                },
+                {
+                  "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+                  "local": "e003d0c758d8a09d637d9bd0bfc7748f4a6b9c364d3279f7d0cbd729daf5c773",
+                  "role": "librarian"
+                }
+              ],
+              "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+            },
+            "followup": {
+              "accepted": false,
+              "boundary": "shared response triggers next unused native candidate; no semantic interpretation of response",
+              "candidate": [
+                "program",
+                [
+                  [
+                    "P",
+                    [
+                      "q",
+                      "1",
+                      "1",
+                      false
+                    ]
+                  ],
+                  [
+                    "I",
+                    [
+                      "q",
+                      "1",
+                      "11",
+                      false
+                    ]
+                  ]
+                ]
+              ],
+              "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+              "execution": null,
+              "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+              "original_gap_resolved": false,
+              "relation": "7fa3307930a844ad310ee1aa03f554c690f15ed0ccc32e4ec911b6bca2551d2b",
+              "seq": 3,
+              "source_hole": 1429,
+              "strategy": "single-delete"
+            },
+            "tea_pending": false,
+            "external_attempt": false,
+            "external_failed": false
+          },
+          {
+            "id": "f83af9e088a8b991d87a37abfe85865042defcd7403f0ccef3d88a64004916b1",
+            "anchor": {
+              "hole": 1429,
+              "kind": "hunch",
+              "round": 1,
+              "strategy": "block-delete",
+              "trial": 2,
+              "trial_sha": "ed5cb75263d0b88d42e08aa6015be770152b66d3d33e23dfdb15b32b2d8d312c"
+            },
+            "actor": "native:z15",
+            "state": "requested",
+            "request": {
+              "actor": "native:z15",
+              "approval_required": true,
+              "id": "f83af9e088a8b991d87a37abfe85865042defcd7403f0ccef3d88a64004916b1",
+              "local_leads": [],
+              "query": "movement compression frame",
+              "question": "H1429: why does replacing P I[1/2] S with S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+              "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+              "resource": "llm"
+            },
+            "evidence": [],
+            "tea": {
+              "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+              "helpers": [
+                "role:librarian",
+                "role:tech-writer"
+              ],
+              "id": "f83af9e088a8b991d87a37abfe85865042defcd7403f0ccef3d88a64004916b1",
+              "job": "0a8d30ee776acae125395336abe24cbc1897ea3f7e14af77eb42fff8891dc939",
+              "parts": [
+                {
+                  "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+                  "local": "d549b65c37bab9c0b99f4c77b91c9c16ef953012240567add4cec81ae843c117",
+                  "role": "librarian"
+                },
+                {
+                  "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+                  "local": "b5b2988c2db0ee0c372aa59b1717c6dfb3aeb072cac0631e2d694897adce5fdb",
+                  "role": "tech-writer"
+                }
+              ],
+              "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+            },
+            "followup": null,
+            "tea_pending": false,
+            "external_attempt": false,
+            "external_failed": false
+          },
+          {
+            "id": "49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15",
+            "anchor": {
+              "actor": "role:architect",
+              "kind": "player-directed",
+              "question_sha": "0fe2c2528afc9a96b14488405c995b5bfb27de57ea167500e1584e4af0445b42",
+              "resource": "machine"
+            },
+            "actor": "role:architect",
+            "state": "evidence_available",
+            "request": {
+              "actor": "role:architect",
+              "approval_required": true,
+              "id": "49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15",
+              "query": "Investigate available computing resources",
+              "question": "Investigate available computing resources",
+              "reason": "explicit player-directed follow-up",
+              "resource": "machine",
+              "local_leads": []
+            },
+            "evidence": [
+              {
+                "digest": "fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4",
+                "id": "49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15",
+                "kind": "machine",
+                "seq": 5,
+                "source": "explicit link"
+              }
+            ],
+            "tea": null,
+            "followup": null,
+            "tea_pending": false,
+            "external_attempt": true,
+            "external_failed": false
+          }
+        ]
+      }
+    }
+  ],
+  "note": "Local observations; library hits are references, not automatically new native proofs."
+}
+
+Local shared sensory evidence (not sent to LLM tools):
+{
+  "schema": "wabbit.sensory/1",
+  "engine_version": "0.1.0",
+  "records": [
+    {
+      "seq": 5,
+      "kind": "machine",
+      "status": "observed",
+      "source": "local machine snapshot",
+      "text": "",
+      "metadata": {
+        "architecture": "AMD64",
+        "disk_free": 79684288512,
+        "disk_total": 254431719424,
+        "logical_cpu_count": 8,
+        "os": "Windows",
+        "python": "3.13.17"
+      },
+      "features": {},
+      "tags": [],
+      "digest": "fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4",
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "native_proof": false
+    },
+    {
+      "seq": 3,
+      "kind": "note",
+      "status": "reported",
+      "source": "Milo",
+      "text": "Retain P and investigate equivalent movement groupings that preserve the complete endpoint state.",
+      "metadata": {},
+      "features": {},
+      "tags": [],
+      "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "native_proof": false
+    },
+    {
+      "seq": 1,
+      "kind": "hypothesis",
+      "status": "hypothesised",
+      "source": "Alice",
+      "text": "group adjacent movement actions",
+      "metadata": {},
+      "features": {},
+      "tags": [],
+      "digest": "31d382e0c8e1882efdf8f9fde6a8c579d13e651f20d26c80e76af3cacc1bfa9a",
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "native_proof": false
+    }
+  ],
+  "boundary": "external evidence only; never native proof; raw payloads are not exported"
+}
+
+LLM offline; local investigation completed.
+>> 1
+Wabbit > ValueError: Unsupported shared-world command. >> help all for native help; /help for supported workshop controls. Use standalone core for advanced mutation commands.
+>> help all
+Wabbit > Native earned workload: workload | workload verify
+Native Architect: architect status | verify | bind A# COUNT WABBIT SIP | auto on/off
+Hole namespace: hole H16 | holes [PAGE] | sip hole H16 | path H16 (legacy path P16 accepted).
+vision report | vision feedback | vision ranges | vision wabbit ID | vision reuse | dragon report | dragon source | dragon watch | dragon candidate | dragon snapshot | role-report | role VALUE | i | -i | index | index all | complex-index | symbolic-index | roles-index | calculus-index | recipe-index | wabbit-index | nexus-index | recipe TEXT | coordinate VALUE | value NUMBER | term T# | coverage | next | previous | symbolic [WABBIT] | counter-chain [N] | spinner | returns | return-check ID | entropy | binary H# | slices [H#] | chain [H#] | associations [H#] | recovery [ID] | feedback | learned | coordinates | z0 | version | ask A + B | ask NUMBER | ask value FRACTION | requests | symbols | curiosity | peers | groups | help | status | bootstrap | run N | wabbit [ID] | NUMBER | expressions NUMBER | path HNUMBER | slots [ID] | operands | operations | discovered | recent N | sectors | shapes | shortcuts | rabbitholes [COORDINATE] | pending | save | clear | exit
+run N executes N new waves. NUMBER looks up operand expressions, wabbit ID shows its persistent identity. All paths use original proof references. debug help lists diagnostics.
+
+
+WABBIT > is the input box, not part of your command.
+help / normal text  = LLM chat
+> help             = universal command and evidence search
+> >> status        = consult native EIE (read only)
+> >>> n.status()   = consult registered Python interface (read only)
+>> help all        = direct native EIE
+>>> n.status()     = Python (trusted terminal; reviewed reads in browser)
+>>>> list          = shared query programs
+>>>> learn NAME QUESTION = construct and check a reusable local query program
+>>>> NAME          = replay against current evidence
+>>>> show NAME     = inspect complete recipe and original evidence
+>>>> verify        = check stored recipe integrity
+> >>>> NAME        = consult a reusable query program, without learning/writes
+/quit exits the terminal. Prefixes are typed literally. No automatic shell or arbitrary agent code.
+
+BABEL COMPOSITION v0.28 (all nested operations are read-only)
+> M[>> status; >>> n.status(); >> world status]
+> X[>> status; > Anima]       split into independently reported branches
+> E[>> status; >>> n.status()]    ordered expression with source tree
+> C[M[>> status; >>> n.status()]] count actual read outcomes
+> R[2; >> status]           repeat observations (1ÔÇô4, no writes)
+> K[M[>> status; >> status]] exact structural compression and expansion
+>> > >>> n.status()         nested interface selection; final route reads
+>>> >> >>>> > Anima        nested route trace, no Python eval
+>>>> learn council-view M[>> status; >>> n.status()]
+>>>> council-view          replay live evidence
+>>>> learn next-view M[>>>> council-view; >> world status]
+>>>> show next-view        original source, packed tree, dependencies, evidence
+>>>> list / >>>> verify    shared catalogue and integrity audit
+Semicolons separate branches; quoted strings and brackets/parentheses are protected.
+Explicit direct >> run/save/world tick still work outside compositions.
+Standalone >>> Python remains trusted local programming, not inside nested expressions.
+
+
+WABBIT QUEST ┬À Three-language workshop
+>>> Python statement/expression (full local terminal; reviewed browser reads)
+>> help all     native EIE help
+>> status       shared native world
+>> run 1        verified shared wave (existing allowance applies)
+>> save         verify and save shared journal
+>> wabbit 0 full / >> wabbit-index / >> holes 0 / >> hole H0
+>> math 4 / >> find 2+2 / >> sip status / >> debug verify
+>> full H0      complete native Hole and linked discoveries
+>> network      mini workspaces / >> invitations player:Bunny
+>> research     master research status
+>> hunch help / status / history / trace ROUND POLICY TRIAL / recipes / verify / tick [budget]
+>> curiosity help / status / list / verify / tick [budget]
+>> sensory help / status / search / receipts / verify / tick [budget]
+>> sensory record hypothesis Alice "group adjacent movement actions"
+>> sensory share ID / revoke ID / machine
+>> sensory review ID (trusted terminal only; private metadata, no publication)
+>>> sensory.refs()  reviewed shared references; local terminal sensory.context(reader, query)
+>> observe help / status / list / verify / root ACTOR / split ID / walk ID SIP
+>> world observe role:architect IS    paired P navigation objective
+>> world status / >> world tick / >> world learn / build / evolve / dismantle / rebuild
+>> chat TASK PLAYER MESSAGE   private local Council dialogue
+Normal text: optional external LLM, read-only archive tools; no auto execution.
+/help for this guide; /quit to close terminal. Browser has EIE, chat and reviewed Python reads.
+Python: n.status(), n.list(), n.search(), c.d.tick(), master.status(), eie('status').
+>> math 1
+Wabbit > Mathematical expressions: 11 | executed witnesses: 13 | archive only; no new calculation
+0 + 1 = 1 | Wabbit counter.1 | H18 | 2 witness(es)
+1 / 1 = 1 | Wabbit z10 | H255 | 1 witness(es) | equal partition; value per part
+1 * 1 = 1 | Wabbit z29 | H258 | 1 witness(es)
+1 + 0 = 1 | Wabbit 4 | H283 | 1 witness(es)
+2 / 2 = 1 | Wabbit b158 | H402 | 2 witness(es) | equal partition; value per part
+-1 + 2 = 1 | Wabbit b4 | H971 | 1 witness(es)
+2 + (-1) = 1 | Wabbit b2 | H2532 | 1 witness(es)
+5 / 5 = 1 | Wabbit counter.2 | H2540 | 1 witness(es) | equal partition; value per part
+3 + (-2) = 1 | Wabbit counter.2 | H4563 | 1 witness(es)
+-2 + 3 = 1 | Wabbit 2 | H4566 | 1 witness(es)
+3 / 3 = 1 | Wabbit 2 | H4569 | 1 witness(es) | equal partition; value per part
+Showing 1 - 11 of 11 | next / previous
+
+>> index
+Wabbit > T1 1 | q
+T3 2 | q
+T6 0 | q
+T18 -1 | q
+T19 4 | q
+T59 3 | q
+T87 5 | q
+T211 -2 | q
+T272 6 | q
+T275 9 | q
+T306 18 | q
+T361 1/2 | q
+T605 1/4 | q
+T626 36 | q
+T640 72 | q
+T756 4/3 | q
+T759 7 | q
+T762 12 | q
+T766 3/4 | q
+T787 24 | q
+Showing 1 - 20 of 51 | next / previous
+
+>> next
+Wabbit > T892 5/3 | q
+T895 8 | q
+T898 15 | q
+T902 3/5 | q
+T917 30 | q
+T1042 900 | q
+T1050 1800 | q
+T1298 -3 | q
+T1302 -1/3 | q
+T1712 54 | q
+T2380 1/5 | q
+T2672 2916 | q
+T3125 5832 | q
+T3304 11664 | q
+T3316 23328 | q
+T3335 108 | q
+T3674 10 | q
+T3718 14 | q
+T3742 16 | q
+T3980 11 | q
+Showing 21 - 40 of 51 | next / previous
+
+>> next
+Wabbit > T4009 13 | q
+T4333 26 | q
+T4480 144 | q
+T4620 52 | q
+T4737 1/3 | q
+T4767 2704 | q
+T5128 5408 | q
+T5338 -1/2 | q
+T5971 20 | q
+T5986 22 | q
+T6042 60 | q
+Showing 41 - 51 of 51 | next / previous
+
+>> math 60
+Wabbit > Mathematical expressions: 0 | executed witnesses: 0 | archive only; no new calculation
+No matching witnessed arithmetic. Use value/role for structural data; ask for an engine trial where supported.
+Showing 0 - 0 of 0 | next / previous
+
+>> math index
+Wabbit > Mathematical expressions: 0 | executed witnesses: 0 | archive only; no new calculation
+No matching witnessed arithmetic. Use value/role for structural data; ask for an engine trial where supported.
+Showing 0 - 0 of 0 | next / previous
+
+>> math 2
+Wabbit > Mathematical expressions: 7 | executed witnesses: 9 | archive only; no new calculation
+1 + 1 = 2 | Wabbit counter.2 | H29 | 2 witness(es)
+2 / 1 = 2 | Wabbit b260 | H265 | 1 witness(es) | equal partition; value per part
+2 * 1 = 2 | Wabbit 2 | H272 | 1 witness(es)
+1 * 2 = 2 | Wabbit b2 | H274 | 2 witness(es)
+0 + 2 = 2 | Wabbit g2 | H414 | 1 witness(es)
+2 + 0 = 2 | Wabbit g3 | H416 | 1 witness(es)
+-1 + 3 = 2 | Wabbit 2 | H4565 | 1 witness(es)
+Showing 1 - 7 of 7 | next / previous
+
+>> complex-index
+Wabbit > T144 2 | heading 0 I | 2 (heading 0 I)
+T147 3 | heading 0 I | 3 (heading 0 I)
+T156 4 | heading 0 I | 4 (heading 0 I)
+T309 i | heading 1 I | 1i (heading 1 I)
+T312 2i | heading 1 I | 2i (heading 1 I)
+T319 3i | heading 1 I | 3i (heading 1 I)
+T643 -1 | heading 2 I | -1 (heading 2 I)
+T646 -2 | heading 2 I | -2 (heading 2 I)
+T653 -3 | heading 2 I | -3 (heading 2 I)
+T922 -i | heading 3 I | -1i (heading 3 I)
+T925 -2i | heading 3 I | -2i (heading 3 I)
+T932 -3i | heading 3 I | -3i (heading 3 I)
+T1182 1 | heading 0 I | 1 (heading 0 I)
+T1394 3 | heading 1 I | 3 (heading 1 I)
+T1399 5 | heading 0 I | 5 (heading 0 I)
+T1404 i | heading 2 I | 1i (heading 2 I)
+T1415 3+i | heading 1 I | 3+1i (heading 1 I)
+T1424 6 | heading 0 I | 6 (heading 0 I)
+T1429 -1+i | heading 2 I | 1i-1 (heading 2 I)
+T1466 1@5/2I | heading 1/2 I | ray[5/2 I]:1 (heading 1/2 I; frame 2 P; effective 5/2 I)
+Showing 1 - 20 of 128 | next / previous
+
+>> next
+Wabbit > T1469 0i | heading 1 I | 0i (heading 1 I)
+T1472 1+1@1/2I | heading 1/2 I | 1+1@1/2I (heading 1/2 I)
+T1479 -0 | heading 2 I | -0 (heading 2 I)
+T1482 2+1@1/2I | heading 1/2 I | 2+1@1/2I (heading 1/2 I)
+T1489 -0i | heading 3 I | -0i (heading 3 I)
+T1492 3+1@1/2I | heading 1/2 I | 3+1@1/2I (heading 1/2 I)
+T1499 +0 | heading 0 I | +0 (heading 0 I)
+T1502 4+1@1/2I | heading 1/2 I | 4+1@1/2I (heading 1/2 I)
+T1509 i | heading 1 I | +i:1 (heading 1 I; frame 1 P; effective 2 I)
+T1588 0@1/2I | heading 1/2 I | 0@1/2I (heading 1/2 I)
+T1591 0@5/2I | heading 5/2 I | 0@5/2I (heading 5/2 I)
+T1596 1 | heading 3 I | 1 (heading 3 I)
+T1599 1 | heading 1 I | 1 (heading 1 I)
+T1604 -1+i | heading 7/2 I | 1i-1 (heading 7/2 I)
+T1607 -1+i | heading 3/2 I | 1i-1 (heading 3/2 I)
+T1612 -2 | heading 7/2 I | -2 (heading 7/2 I)
+T1615 -2 | heading 3/2 I | -2 (heading 3/2 I)
+T1626 -2 | heading 5/2 I | -2 (heading 5/2 I)
+T1629 -2 | heading 1/2 I | -2 (heading 1/2 I)
+T1634 -2i | heading 7/2 I | -2i (heading 7/2 I)
+Showing 21 - 40 of 128 | next / previous
+
+> next
+Wabbit > {
+  "route": "> universal investigator",
+  "evidence": [
+    {
+      "kind": "commands",
+      "query": "next",
+      "state": "observed",
+      "result": {
+        "routes": [
+          {
+            "prefix": "plain",
+            "examples": [
+              "help",
+              "What is Anima doing?"
+            ],
+            "route": "ordinary LLM chat"
+          },
+          {
+            "prefix": ">",
+            "examples": [
+              "> help",
+              "> merge",
+              "> >> status",
+              "> >>> n.status()",
+              "> >>>> list"
+            ],
+            "route": "universal local investigation, optional LLM synthesis"
+          },
+          {
+            "prefix": ">>",
+            "examples": [
+              ">> help all",
+              ">> status",
+              ">> run 1",
+              ">> full H0",
+              ">> wabbit 0 full",
+              ">> save"
+            ],
+            "route": "direct EIE"
+          },
+          {
+            "prefix": ">>>",
+            "examples": [
+              ">>> n.status()",
+              ">>> n.search()",
+              ">>> master.status()",
+              ">>> lab.catalog"
+            ],
+            "route": "Python; trusted terminal unrestricted, browser approved reads only"
+          },
+          {
+            "prefix": ">>>>",
+            "examples": [
+              ">>>> learn spinner Wabbit 0",
+              ">>>> spinner",
+              ">>>> show spinner",
+              ">>>> list",
+              ">>>> verify"
+            ],
+            "route": "shared reusable local query programs"
+          }
+        ],
+        "python_interfaces": {
+          "n.status": "()",
+          "n.list": "(offset=0)",
+          "n.search": "(offset=0)",
+          "n.audit": "()",
+          "master.status": "()",
+          "terminals.status": "()",
+          "c.name": "(reader)",
+          "families.catalogue": "()",
+          "lib.status": "()",
+          "world.status": "()",
+          "observations.status": "()",
+          "hunch.status": "()",
+          "curiosity.status": "()",
+          "curiosity.refs": "(reader='native:0')",
+          "sensory.status": "()",
+          "sensory.refs": "(query='', limit=20)",
+          "lab.catalog": "reviewed function catalogue (attribute)"
+        },
+        "native_commands": [
+          "-i",
+          "associations",
+          "binary",
+          "bootstrap",
+          "calculus-index",
+          "chain",
+          "complex-index",
+          "coordinate",
+          "coordinates",
+          "counter-chain",
+          "coverage",
+          "curiosity",
+          "discovered",
+          "entropy",
+          "expressions",
+          "feedback",
+          "find",
+          "groups",
+          "help",
+          "hole",
+          "holes",
+          "i",
+          "index",
+          "learned",
+          "lookup",
+          "math",
+          "next",
+          "nexus-index",
+          "operands",
+          "operations",
+          "path",
+          "peers",
+          "pending",
+          "previous",
+          "rabbitholes",
+          "rates",
+          "recent",
+          "recipe-index",
+          "recovery",
+          "relationships",
+          "requests",
+          "return-check",
+          "returns",
+          "role",
+          "role-report",
+          "roles-index",
+          "sectors",
+          "shapes",
+          "shortcuts",
+          "slices",
+          "slots",
+          "spinner",
+          "status",
+          "symbolic",
+          "symbolic-index",
+          "symbols",
+          "term",
+          "value",
+          "version",
+          "vision",
+          "wabbit",
+          "wabbit-index",
+          "workload",
+          "z0"
+        ],
+        "matching_python": []
+      }
+    },
+    {
+      "kind": "eie",
+      "query": "status",
+      "state": "observed",
+      "result": "wave 3 | 6345 terms | 5017 Holes | 725 wabbits | 151 slots | 66051 pending offers | 320 failed/deferred trials\n"
+    },
+    {
+      "kind": "python",
+      "query": "n.status()",
+      "state": "observed",
+      "result": {
+        "protocol": "eie48.workspace/1",
+        "core_sha": "9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17",
+        "workspaces": 747,
+        "native_mini": 725,
+        "specialist_mini": 22,
+        "shared_witnesses": 93,
+        "actions": 31,
+        "personal_journals": [],
+        "roles": [
+          "librarian",
+          "tech-writer",
+          "dialogue",
+          "architect",
+          "animator",
+          "physicist"
+        ],
+        "jobs": 6
+      }
+    },
+    {
+      "kind": "libraries",
+      "query": "next",
+      "state": "observed",
+      "result": {
+        "functions": [],
+        "witnesses": [],
+        "recipes": [],
+        "native": [],
+        "workspaces": [],
+        "master": {
+          "total": 0,
+          "records": []
+        },
+        "sensory": {
+          "schema": "wabbit.sensory.refs/1",
+          "records": [],
+          "boundary": "live shared references only; no text or raw media in saved recipes or external model tool results"
+        },
+        "curiosity": [
+          {
+            "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+            "anchor": {
+              "hole": 16,
+              "kind": "hunch",
+              "round": 0,
+              "strategy": "single-delete",
+              "trial": 1,
+              "trial_sha": "58fa46afdf886bc1ee83d9190ad822ab446740f318b28821935a3531fd387213"
+            },
+            "actor": "native:sip.0",
+            "state": "investigated",
+            "request": {
+              "actor": "native:sip.0",
+              "approval_required": true,
+              "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+              "local_leads": [],
+              "query": "movement compression frame",
+              "question": "H16: why does replacing P I[1/2] S with I[1/2] S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+              "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+              "resource": "llm"
+            },
+            "evidence": [
+              {
+                "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+                "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+                "kind": "note",
+                "seq": 3,
+                "source": "explicit link"
+              }
+            ],
+            "tea": {
+              "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+              "helpers": [
+                "role:animator",
+                "role:librarian"
+              ],
+              "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+              "job": "2cc4e34cf05659212bff6dfe2c8ec4ab3c01ab5bce8835c43db63145376ff365",
+              "parts": [
+                {
+                  "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+                  "local": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+                  "role": "animator"
+                },
+                {
+                  "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+                  "local": "39ee708e9b808f905337ea8b619f3b3f9429a8c79ff7fca633203c3f7dc1b8a5",
+                  "role": "librarian"
+                }
+              ],
+              "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+            },
+            "followup": {
+              "accepted": false,
+              "boundary": "shared response triggers next unused native candidate; no semantic interpretation of response",
+              "candidate": [
+                "program",
+                [
+                  [
+                    "P",
+                    [
+                      "q",
+                      "1",
+                      "1",
+                      false
+                    ]
+                  ],
+                  [
+                    "I",
+                    [
+                      "q",
+                      "1",
+                      "11",
+                      false
+                    ]
+                  ]
+                ]
+              ],
+              "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+              "execution": null,
+              "id": "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa",
+              "original_gap_resolved": false,
+              "relation": "8f520d74406fcedc97331d03d8e34503be69761e4e8ed69b4eb717cb24c3cf9a",
+              "seq": 3,
+              "source_hole": 16,
+              "strategy": "single-delete"
+            },
+            "tea_pending": false,
+            "external_attempt": false,
+            "external_failed": false
+          },
+          {
+            "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+            "anchor": {
+              "hole": 1429,
+              "kind": "hunch",
+              "round": 1,
+              "strategy": "single-delete",
+              "trial": 1,
+              "trial_sha": "7c110b328d8d2ff8b623fe6be187883ffbd1711caa95ca22308cf893d768a4f6"
+            },
+            "actor": "native:z15",
+            "state": "investigated",
+            "request": {
+              "actor": "native:z15",
+              "approval_required": true,
+              "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+              "local_leads": [],
+              "query": "movement compression frame",
+              "question": "H1429: why does replacing P I[1/2] S with I[1/2] S change the endpoint? Suggest a testable alternative preserving S, I and P.",
+              "reason": "remembered failed candidate; seek alternative after local shared evidence search",
+              "resource": "llm"
+            },
+            "evidence": [
+              {
+                "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+                "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+                "kind": "note",
+                "seq": 3,
+                "source": "explicit link"
+              }
+            ],
+            "tea": {
+              "full": "f5d6f94bf705176f0d3149cf8210e6c3000965e761bd30051751b5de6ce1a107",
+              "helpers": [
+                "role:animator",
+                "role:librarian"
+              ],
+              "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+              "job": "bc137c444a133fed179a7dc3d7f58d01b449a550cb58039eb55f810d843616c6",
+              "parts": [
+                {
+                  "assembly": "b14c7741842b48f935eaa05dbf041e8958d979965f20588b362eef62d70665c8",
+                  "local": "fee94ced26b4301cf86caae238f590fdfe05115dbd8964e595691fc7f60c5b60",
+                  "role": "animator"
+                },
+                {
+                  "assembly": "2af8d40f382e4355d3f634d1fb4c2cf1eb337f536f900761d3f7014bc6fa2c4f",
+                  "local": "e003d0c758d8a09d637d9bd0bfc7748f4a6b9c364d3279f7d0cbd729daf5c773",
+                  "role": "librarian"
+                }
+              ],
+              "scope": "ordered origin-based assembly and local specialist replay; rejected candidate remains rejected"
+            },
+            "followup": {
+              "accepted": false,
+              "boundary": "shared response triggers next unused native candidate; no semantic interpretation of response",
+              "candidate": [
+                "program",
+                [
+                  [
+                    "P",
+                    [
+                      "q",
+                      "1",
+                      "1",
+                      false
+                    ]
+                  ],
+                  [
+                    "I",
+                    [
+                      "q",
+                      "1",
+                      "11",
+                      false
+                    ]
+                  ]
+                ]
+              ],
+              "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+              "execution": null,
+              "id": "e89c4c6c9723448bd8c596c12a4c9a370bdfaed2e41d888da8731641302faca2",
+              "original_gap_resolved": false,
+              "relation": "7fa3307930a844ad310ee1aa03f554c690f15ed0ccc32e4ec911b6bca2551d2b",
+              "seq": 3,
+              "source_hole": 1429,
+              "strategy": "single-delete"
+            },
+            "tea_pending": false,
+            "external_attempt": false,
+            "external_failed": false
+          }
+        ]
+      }
+    }
+  ],
+  "note": "Local observations; library hits are references, not automatically new native proofs."
+}
+
+Local shared sensory evidence (not sent to LLM tools):
+{
+  "schema": "wabbit.sensory/1",
+  "engine_version": "0.1.0",
+  "records": [],
+  "boundary": "external evidence only; never native proof; raw payloads are not exported"
+}
+
+LLM offline; local investigation completed.
+>> next
+Wabbit > T1637 -2i | heading 3/2 I | -2i (heading 3/2 I)
+T2287 i | heading 0 I | +i:1 (heading 0 I; frame 1 P; effective 1 I)
+T2290 2i | heading 0 I | +i:2 (heading 0 I; frame 1 P; effective 1 I)
+T2297 3i | heading 0 I | +i:3 (heading 0 I; frame 1 P; effective 1 I)
+T2407 4i | heading 0 I | +i:4 (heading 0 I; frame 1 P; effective 1 I)
+T2414 -1 | heading 0 I | -:1 (heading 0 I; frame 2 P; effective 2 I)
+T2417 -2 | heading 0 I | -:2 (heading 0 I; frame 2 P; effective 2 I)
+T2424 -3 | heading 0 I | -:3 (heading 0 I; frame 2 P; effective 2 I)
+T2547 -i | heading 0 I | -i:1 (heading 0 I; frame 3 P; effective 3 I)
+T2550 -2i | heading 0 I | -i:2 (heading 0 I; frame 3 P; effective 3 I)
+T2557 -3i | heading 0 I | -i:3 (heading 0 I; frame 3 P; effective 3 I)
+T3016 2@5/2I | heading 1/2 I | ray[5/2 I]:2 (heading 1/2 I; frame 2 P; effective 5/2 I)
+T3019 3@5/2I | heading 1/2 I | ray[5/2 I]:3 (heading 1/2 I; frame 2 P; effective 5/2 I)
+T3026 4@5/2I | heading 1/2 I | ray[5/2 I]:4 (heading 1/2 I; frame 2 P; effective 5/2 I)
+T3119 5@5/2I | heading 1/2 I | ray[5/2 I]:5 (heading 1/2 I; frame 2 P; effective 5/2 I)
+T3338 3i | heading 2 I | 3i (heading 2 I)
+T3347 -2 | heading 3 I | -2 (heading 3 I)
+T3366 3 | heading 2 I | 3 (heading 2 I)
+T3369 3+2i | heading 1 I | 3+2i (heading 1 I)
+T3399 0@1/2I | heading 1/2 I | 0 (heading 1/2 I; frame 1 P; effective 3/2 I)
+Showing 41 - 60 of 128 | next / previous
+
+>> next
+Wabbit > T3404 0@3/2I | heading 3/2 I | 0@3/2I (heading 3/2 I)
+T3411 -2+1@7/2I | heading 5/2 I | -:2 ray[7/2 I]:1 (heading 5/2 I; frame 1 P; effective 7/2 I)
+T3414 0@7/2I | heading 7/2 I | 0@7/2I (heading 7/2 I)
+T3419 +0 | heading 0 I | 0 (heading 0 I; frame 1 P; effective 1 I)
+T3422 1+i | heading 1 I | 1+1i (heading 1 I)
+T3425 +0 | heading 0 I | 0 (heading 0 I; frame 2 P; effective 2 I)
+T3428 1@3/2I | heading 1/2 I | ray[3/2 I]:1 (heading 1/2 I; frame 1 P; effective 3/2 I)
+T3431 +0 | heading 0 I | 0 (heading 0 I; frame 3 P; effective 3 I)
+T3438 1@1/2I | heading 1/2 I | 1@1/2I (heading 1/2 I)
+T3441 -i | heading 0 I | -1i (heading 0 I)
+T3444 -i | heading 3 I | -i:1 (heading 3 I; frame 1 P; effective 0 I)
+T3595 0@3/4I | heading 3/4 I | 0@3/4I (heading 3/4 I)
+T3598 0@11/4I | heading 11/4 I | 0@11/4I (heading 11/4 I)
+T3603 1 | heading 5/2 I | 1 (heading 5/2 I)
+T3606 1 | heading 1/2 I | 1 (heading 1/2 I)
+T3611 -1+i | heading 15/4 I | 1i-1 (heading 15/4 I)
+T3614 2 | heading 1/4 I | 2 (heading 1/4 I)
+T3617 2 | heading 9/4 I | 2 (heading 9/4 I)
+T3622 0@9/4I | heading 9/4 I | 0@9/4I (heading 9/4 I)
+T3625 0@1/4I | heading 1/4 I | 0@1/4I (heading 1/4 I)
+Showing 61 - 80 of 128 | next / previous
+
+>> next
+Wabbit > T3630 1@5/2I | heading 7/4 I | ray[5/2 I]:1 (heading 7/4 I; frame 2 P; effective 15/4 I)
+T3633 1@5/2I | heading 15/4 I | ray[5/2 I]:1 (heading 15/4 I; frame 2 P; effective 7/4 I)
+T3650 1+2@1/2I | heading 3/4 I | 1+2@1/2I (heading 3/4 I)
+T3653 1+2@1/2I | heading 11/4 I | 1+2@1/2I (heading 11/4 I)
+T3658 -1 | heading 9/4 I | -1 (heading 9/4 I)
+T3661 -1 | heading 1/4 I | -1 (heading 1/4 I)
+T3666 -2 | heading 1/4 I | -2 (heading 1/4 I)
+T3669 -2 | heading 9/4 I | -2 (heading 9/4 I)
+T5132 1+2@1/2I | heading 1/2 I | 1+2@1/2I (heading 1/2 I)
+T5135 1+3@1/2I | heading 1/2 I | 1+3@1/2I (heading 1/2 I)
+T5142 1+4@1/2I | heading 1/2 I | 1+4@1/2I (heading 1/2 I)
+T5491 1@1/2I-2 | heading 3/2 I | 1@1/2I-2 (heading 3/2 I)
+T5496 1@1/2I-2+1@3/2I | heading 3/2 I | 1@1/2I-2+1@3/2I (heading 3/2 I)
+T5501 -3 | heading 2 I | -:3 (heading 2 I; frame 1 P; effective 3 I)
+T5504 -1+i | heading 2 I | +i:1 -:1 (heading 2 I; frame 1 P; effective 3 I)
+T5510 -2i | heading 3 I | -i:2 (heading 3 I; frame 1 P; effective 0 I)
+T5514 1@1/2I-3i | heading 7/2 I | ray[1/2 I]:1 -i:3 (heading 7/2 I; frame 1 P; effective 1/2 I)
+T5522 5 | heading 1 I | 5 (heading 1 I)
+T5525 7 | heading 0 I | 7 (heading 0 I)
+T5530 -4 | heading 2 I | -4 (heading 2 I)
+Showing 81 - 100 of 128 | next / previous
+
+>> next
+Wabbit > T5533 i | heading 3 I | 1i (heading 3 I)
+T5536 -2+i | heading 2 I | 1i-2 (heading 2 I)
+T5596 -2 | heading 0 I | -2 (heading 0 I)
+T5603 0@7/4I | heading 7/4 I | 0@7/4I (heading 7/4 I)
+T5606 -2+i | heading 3 I | 1i-2 (heading 3 I)
+T5609 0@5/4I | heading 5/4 I | 0@5/4I (heading 5/4 I)
+T5612 3@5/2I | heading 1/2 I | 3@5/2I (heading 1/2 I)
+T5615 0@15/4I | heading 15/4 I | 0@15/4I (heading 15/4 I)
+T5618 1@1/2I | heading 3/2 I | 1@1/2I (heading 3/2 I)
+T5621 -1 | heading 3 I | -1 (heading 3 I)
+T5624 -1+i | heading 3 I | 1i-1 (heading 3 I)
+T5627 1 | heading 0 I | +:1 (heading 0 I; frame 1 P; effective 1 I)
+T5632 1@5/2I | heading 3/2 I | ray[5/2 I]:1 (heading 3/2 I; frame 2 P; effective 7/2 I)
+T5635 1@5/2I | heading 1/2 I | ray[5/2 I]:1 (heading 1/2 I; frame 3 P; effective 7/2 I)
+T5858 1 | heading 2 I | 1 (heading 2 I)
+T5869 0@13/4I | heading 13/4 I | 0@13/4I (heading 13/4 I)
+T5874 2+2@1/2I | heading 3/4 I | 2+2@1/2I (heading 3/4 I)
+T5877 2+2@1/2I | heading 11/4 I | 2+2@1/2I (heading 11/4 I)
+T5888 3 | heading 5/4 I | 3 (heading 5/4 I)
+T5891 3 | heading 13/4 I | 3 (heading 13/4 I)
+Showing 101 - 120 of 128 | next / previous
+
+>> next
+Wabbit > T5896 3+1@1/2I | heading 15/4 I | 3+1@1/2I (heading 15/4 I)
+T5899 3+1@1/2I | heading 7/4 I | 3+1@1/2I (heading 7/4 I)
+T5904 0@11/4I | heading 11/4 I | 0 (heading 11/4 I; frame 2 P; effective 3/4 I)
+T5907 0@3/4I | heading 3/4 I | 0 (heading 3/4 I; frame 2 P; effective 11/4 I)
+T5924 4+1@1/2I | heading 7/4 I | 4+1@1/2I (heading 7/4 I)
+T5927 4+1@1/2I | heading 15/4 I | 4+1@1/2I (heading 15/4 I)
+T5932 -2 | heading 7/4 I | -2 (heading 7/4 I)
+T5935 -2 | heading 15/4 I | -2 (heading 15/4 I)
+Showing 121 - 128 of 128 | next / previous
+
+>> math 0@11/4I
+Wabbit > Mathematical expressions: 0 | executed witnesses: 0 | archive only; no new calculation
+No matching witnessed arithmetic. Use value/role for structural data; ask for an engine trial where supported.
+Showing 0 - 0 of 0 | next / previous
+
+>> 0@3/4I | heading 3/4 I | 0 (heading 3/4 I; frame 2 P; effective 11/4 I)
+Wabbit > ValueError: Unsupported shared-world command. >> help all for native help; /help for supported workshop controls. Use standalone core for advanced mutation commands.
+>> math 0@3/4I | heading 3/4 I | 0 (heading 3/4 I; frame 2 P; effective 11/4 I)
+Wabbit > Mathematical expressions: 0 | executed witnesses: 0 | archive only; no new calculation
+No matching witnessed arithmetic. Use value/role for structural data; ask for an engine trial where supported.
+Showing 0 - 0 of 0 | next / previous
+
+>> shape 0@3/4I | heading 3/4 I | 0 (heading 3/4 I; frame 2 P; effective 11/4 I)
+Wabbit > ValueError: Unsupported shared-world command. >> help all for native help; /help for supported workshop controls. Use standalone core for advanced mutation commands.
+>> paths 0@3/4I | heading 3/4 I | 0 (heading 3/4 I; frame 2 P; effective 11/4 I)
+Wabbit > ValueError: Unsupported shared-world command. >> help all for native help; /help for supported workshop controls. Use standalone core for advanced mutation commands.
+>> help
+Wabbit > Native earned workload: workload | workload verify
+Native Architect: architect status | verify | bind A# COUNT WABBIT SIP | auto on/off
+Hole namespace: hole H16 | holes [PAGE] | sip hole H16 | path H16 (legacy path P16 accepted).
+EXPLORE: run N | status | save | exit
+MATH: math | math 4 | math operands 4 | find 2+2 | find 2i*-4 | ask A + B
+WABBITS: wabbit ID | wabbit ID math | wabbit ID paths | wabbit ID full | wabbit-index
+OBSERVATION: vision report | vision ranges | vision feedback | vision reuse | wabbit 1 source | wabbit 1 watch | wabbit 1 report
+ARCHIVE: index all | value 4 | role i | coordinate 2i | path H# | recipe TEXT | term T# | next | previous
+ADVANCED: help all | debug help | dragon snapshot | dragon candidate (legacy names)
+
+
+WABBIT > is the input box, not part of your command.
+help / normal text  = LLM chat
+> help             = universal command and evidence search
+> >> status        = consult native EIE (read only)
+> >>> n.status()   = consult registered Python interface (read only)
+>> help all        = direct native EIE
+>>> n.status()     = Python (trusted terminal; reviewed reads in browser)
+>>>> list          = shared query programs
+>>>> learn NAME QUESTION = construct and check a reusable local query program
+>>>> NAME          = replay against current evidence
+>>>> show NAME     = inspect complete recipe and original evidence
+>>>> verify        = check stored recipe integrity
+> >>>> NAME        = consult a reusable query program, without learning/writes
+/quit exits the terminal. Prefixes are typed literally. No automatic shell or arbitrary agent code.
+
+BABEL COMPOSITION v0.28 (all nested operations are read-only)
+> M[>> status; >>> n.status(); >> world status]
+> X[>> status; > Anima]       split into independently reported branches
+> E[>> status; >>> n.status()]    ordered expression with source tree
+> C[M[>> status; >>> n.status()]] count actual read outcomes
+> R[2; >> status]           repeat observations (1ÔÇô4, no writes)
+> K[M[>> status; >> status]] exact structural compression and expansion
+>> > >>> n.status()         nested interface selection; final route reads
+>>> >> >>>> > Anima        nested route trace, no Python eval
+>>>> learn council-view M[>> status; >>> n.status()]
+>>>> council-view          replay live evidence
+>>>> learn next-view M[>>>> council-view; >> world status]
+>>>> show next-view        original source, packed tree, dependencies, evidence
+>>>> list / >>>> verify    shared catalogue and integrity audit
+Semicolons separate branches; quoted strings and brackets/parentheses are protected.
+Explicit direct >> run/save/world tick still work outside compositions.
+Standalone >>> Python remains trusted local programming, not inside nested expressions.
+
+
+WABBIT QUEST ┬À Three-language workshop
+>>> Python statement/expression (full local terminal; reviewed browser reads)
+>> help all     native EIE help
+>> status       shared native world
+>> run 1        verified shared wave (existing allowance applies)
+>> save         verify and save shared journal
+>> wabbit 0 full / >> wabbit-index / >> holes 0 / >> hole H0
+>> math 4 / >> find 2+2 / >> sip status / >> debug verify
+>> full H0      complete native Hole and linked discoveries
+>> network      mini workspaces / >> invitations player:Bunny
+>> research     master research status
+>> hunch help / status / history / trace ROUND POLICY TRIAL / recipes / verify / tick [budget]
+>> curiosity help / status / list / verify / tick [budget]
+>> sensory help / status / search / receipts / verify / tick [budget]
+>> sensory record hypothesis Alice "group adjacent movement actions"
+>> sensory share ID / revoke ID / machine
+>> sensory review ID (trusted terminal only; private metadata, no publication)
+>>> sensory.refs()  reviewed shared references; local terminal sensory.context(reader, query)
+>> observe help / status / list / verify / root ACTOR / split ID / walk ID SIP
+>> world observe role:architect IS    paired P navigation objective
+>> world status / >> world tick / >> world learn / build / evolve / dismantle / rebuild
+>> chat TASK PLAYER MESSAGE   private local Council dialogue
+Normal text: optional external LLM, read-only archive tools; no auto execution.
+/help for this guide; /quit to close terminal. Browser has EIE, chat and reviewed Python reads.
+Python: n.status(), n.list(), n.search(), c.d.tick(), master.status(), eie('status').
+>> find 0@3/4I | heading 3/4 I | 0 (heading 3/4 I; frame 2 P; effective 11/4 I)
+Wabbit > Mathematical expressions: 0 | executed witnesses: 0 | archive only; no new calculation
+No matching witnessed arithmetic. Use value/role for structural data; ask for an engine trial where supported.
+Showing 0 - 0 of 0 | next / previous
+
+>> find 0@3/4I
+Wabbit > Mathematical expressions: 0 | executed witnesses: 0 | archive only; no new calculation
+No matching witnessed arithmetic. Use value/role for structural data; ask for an engine trial where supported.
+Showing 0 - 0 of 0 | next / previous
+
