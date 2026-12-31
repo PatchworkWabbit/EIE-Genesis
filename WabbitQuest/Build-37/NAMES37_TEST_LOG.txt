@@ -1,0 +1,33 @@
+PASS canonical Praxis, Textrix descendant pool, historical Willow alias
+Registered specialists: 22
+PASS shared human, model reader, specialist and native name lookup; unchanged state
+PASS simulated model universal_read name route
+PASS actual wave 1 native names 214 SIP-linked births 9 sample native:cohort.2.1 Orbis Vera W0 H34
+PASS ordinary wave archive restart, all name sheets identical
+INTEGRATED_EXIT=0
+
+PASS standalone Stage53 in isolated folder: wave 1 native names 217 proofs 1288 journal verified and reopened; deterministic names identical
+Families: {'W0': 208, 'Prime': 7, 'Explorer': 1, 'Forma': 1}
+0 W0
+1 Prime
+2 Explorer
+b2 Nox Clavis W0
+b4 Null Uno W0
+-1 Genesis Zeno W0
+b6 Vesper Oculus W0
+b8 Null Oraculum W0
+4 Astra Vesper W0
+sip.0 Null Lingua W0
+counter.1 Axiom Maestro W0
+counter.1.echo Nox Echo W0
+STANDALONE_EXIT=0
+
+Original source family audit:
+{
+  "verified": true,
+  "original_python_members": 143,
+  "families": 10,
+  "physical_originals": 15,
+  "source_bytes": 9498290,
+  "duplicate_paths": 7
+}

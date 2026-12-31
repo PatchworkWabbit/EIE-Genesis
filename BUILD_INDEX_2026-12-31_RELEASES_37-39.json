@@ -1,0 +1,6464 @@
+{
+  "source_heads": {
+    "patch": "b736e49b98429848a45739d51397a04310270894",
+    "WabbitJunk": "6bf8c5d2008472bf1e5ab6d876252ab27c83e98c",
+    "WabbitQuest": "2a1d20ff412a82383cb694d2783fe23d37760249",
+    "main": "5e55886ae3b91b2406856f128d99ebef6fe5fb6f"
+  },
+  "source_entries": 1028,
+  "distinct_versions": 505,
+  "files": [
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-12/ADAPTIVE_MANIFEST.json",
+      "original_path": "ADAPTIVE_MANIFEST.json",
+      "blob_sha": "92bc3b7c8015d8e047a6d7669d997fb4057d98e7",
+      "mode": "100644",
+      "size": 20624,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Release header v0.12 Adaptive Exchange",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-12/ADAPTIVE_README.md",
+      "original_path": "ADAPTIVE_README.md",
+      "blob_sha": "60f447c6aacfd2e3988929b067c059ff96363865",
+      "mode": "100644",
+      "size": 6083,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Release header v0.12 Adaptive Exchange",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-12/ADAPTIVE_TEST_RESULTS.json",
+      "original_path": "ADAPTIVE_TEST_RESULTS.json",
+      "blob_sha": "c3d4de856491314ad943be808919c37a210ce1f7",
+      "mode": "100644",
+      "size": 1115,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Corresponding component manifest/readme and test identity",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-07/BLUEPRINT_WVF07.md",
+      "original_path": "BLUEPRINT_WVF07.md",
+      "blob_sha": "c8f6b73f7a881e20a19eec3e4aaf0ab9dff3a20d",
+      "mode": "100644",
+      "size": 3107,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-10/BLUEPRINT_WVF10.md",
+      "original_path": "BLUEPRINT_WVF10.md",
+      "blob_sha": "25318e5389b85480aa86a161600c21b101e4c0d9",
+      "mode": "100644",
+      "size": 1831,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-06/BUILD_LIST (1).md",
+      "original_path": "BUILD_LIST (1).md",
+      "blob_sha": "d79be805c3c7c0b2367a456dcda093e0a4326b11",
+      "mode": "100644",
+      "size": 1543,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-07/BUILD_LIST (2).md",
+      "original_path": "BUILD_LIST (2).md",
+      "blob_sha": "4a03f37914805d8117f012a6155411947308a08c",
+      "mode": "100644",
+      "size": 3369,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-08/BUILD_LIST (3).md",
+      "original_path": "BUILD_LIST (3).md",
+      "blob_sha": "7eb6ef68316368b911552302a48b0a4f18b3cea0",
+      "mode": "100644",
+      "size": 4467,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-09/BUILD_LIST (4).md",
+      "original_path": "BUILD_LIST (4).md",
+      "blob_sha": "4fdca0f128d04cd172ae41217bee462cab4a5b76",
+      "mode": "100644",
+      "size": 1971,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-10/BUILD_LIST (5).md",
+      "original_path": "BUILD_LIST (5).md",
+      "blob_sha": "d5c19f2509edf2d3c228404bc6f0ca38555d07fe",
+      "mode": "100644",
+      "size": 2627,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-05/BUILD_LIST.md",
+      "original_path": "BUILD_LIST.md",
+      "blob_sha": "d3609c43f9c866368d48073f7f0bd8ff10e658cc",
+      "mode": "100644",
+      "size": 3457,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-17/CHRONICLE_INTELLIGENCE_MANIFEST.json",
+      "original_path": "CHRONICLE_INTELLIGENCE_MANIFEST.json",
+      "blob_sha": "62085675521439469897272b0d26f9922efd0e4e",
+      "mode": "100644",
+      "size": 23530,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.17 Chronicle Intelligence",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-17/CHRONICLE_INTELLIGENCE_README.md",
+      "original_path": "CHRONICLE_INTELLIGENCE_README.md",
+      "blob_sha": "3d43c054f9d4005487a061c967c8b531d0c8796c",
+      "mode": "100644",
+      "size": 5528,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.17 Chronicle Intelligence",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-17/CHRONICLE_INTELLIGENCE_TEST_RESULTS.json",
+      "original_path": "CHRONICLE_INTELLIGENCE_TEST_RESULTS.json",
+      "blob_sha": "0ccfca302fc6b1d51b4260d8d23cca8ed0d4d34d",
+      "mode": "100644",
+      "size": 652,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Corresponding component manifest/readme and test identity",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-16/CHRONICLE_MANIFEST.json",
+      "original_path": "CHRONICLE_MANIFEST.json",
+      "blob_sha": "ff4939f3cc61c51182e3ec0f2020098b29139689",
+      "mode": "100644",
+      "size": 22993,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.16 Living Chronicle",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-16/CHRONICLE_README.md",
+      "original_path": "CHRONICLE_README.md",
+      "blob_sha": "447f7ffc02d4b27f1a82bc850ba72407c74d8046",
+      "mode": "100644",
+      "size": 5745,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.16 Living Chronicle",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-16/CHRONICLE_TEST_RESULTS.json",
+      "original_path": "CHRONICLE_TEST_RESULTS.json",
+      "blob_sha": "e23acc4aa5b67259f63a8cb4526ee042f8bc5342",
+      "mode": "100644",
+      "size": 729,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Corresponding component manifest/readme and test identity",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-29/Documentation/COMMAND_CODEX_v29.txt",
+      "original_path": "COMMAND_CODEX_v29.txt",
+      "blob_sha": "af98bb477eedbbdfe8b877cf5517821e50d2249f",
+      "mode": "100644",
+      "size": 112468,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-30/Documentation/COMMAND_CODEX_v30.txt",
+      "original_path": "COMMAND_CODEX_v30.txt",
+      "blob_sha": "36c717d9ffe499ffccd95ec897bba408b7ad1e50",
+      "mode": "100644",
+      "size": 118657,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-31/Documentation/COMMAND_CODEX_v31.txt",
+      "original_path": "COMMAND_CODEX_v31.txt",
+      "blob_sha": "aa4e9901249580637db1b201274cbea94df9e468",
+      "mode": "100644",
+      "size": 123517,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-18/COUNCIL_MANIFEST.json",
+      "original_path": "COUNCIL_MANIFEST.json",
+      "blob_sha": "f47ffadf8e211fc1fe734108c385766e1559a7e8",
+      "mode": "100644",
+      "size": 24698,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.18 Council",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-18/COUNCIL_README.md",
+      "original_path": "COUNCIL_README.md",
+      "blob_sha": "fdb54bc4a0bf707155221d08571ee99a0906447e",
+      "mode": "100644",
+      "size": 5912,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.18 Council",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-18/COUNCIL_TEST_RESULTS.json",
+      "original_path": "COUNCIL_TEST_RESULTS.json",
+      "blob_sha": "e70ca370372e0743da62936faf162d62b38c2bd1",
+      "mode": "100644",
+      "size": 1535,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Corresponding component manifest/readme and test identity",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-15/CURIOSITY_MANIFEST.json",
+      "original_path": "CURIOSITY_MANIFEST.json",
+      "blob_sha": "a907eb6e238037d615135011b76559dede2dfa1e",
+      "mode": "100644",
+      "size": 22450,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.15 Curiosity",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-15/CURIOSITY_README.md",
+      "original_path": "CURIOSITY_README.md",
+      "blob_sha": "eef01412bcf900386b45194b3e88f1adb93e203d",
+      "mode": "100644",
+      "size": 5000,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.15 Curiosity",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-15/CURIOSITY_TEST_RESULTS.json",
+      "original_path": "CURIOSITY_TEST_RESULTS.json",
+      "blob_sha": "92cfe2ae233fb6866525e9a9712e823d9960f55b",
+      "mode": "100644",
+      "size": 1384,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Corresponding component manifest/readme and test identity",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R07/Command_Centre_R07_Test_Log.txt",
+      "original_path": "Command_Centre_R07_Test_Log.txt",
+      "blob_sha": "f7e2fc7e70c2556f8e064685f712102cce769abe",
+      "mode": "100644",
+      "size": 888,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R07/Command_Directory_R07.txt",
+      "original_path": "Command_Directory_R07.txt",
+      "blob_sha": "36bcd6dd00c19eabf4ffed5e7eb582972ead881c",
+      "mode": "100644",
+      "size": 7446,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R02/Connect_R02_Proof_Log (1).txt",
+      "original_path": "Connect_R02_Proof_Log (1).txt",
+      "blob_sha": "9cf4e515194f0ac9e2e01cb313ee555bec078d63",
+      "mode": "100644",
+      "size": 7077,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R02/Connect_R02_Proof_Log.txt",
+      "original_path": "Connect_R02_Proof_Log.txt",
+      "blob_sha": "9cf4e515194f0ac9e2e01cb313ee555bec078d63",
+      "mode": "100644",
+      "size": 7077,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R02/Connect_R02_Test_Log (1).txt",
+      "original_path": "Connect_R02_Test_Log (1).txt",
+      "blob_sha": "dc8ccfcb43e3a5a4efc58d4dd5cfea4ce19b7365",
+      "mode": "100644",
+      "size": 2339,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R02/Connect_R02_Test_Log.txt",
+      "original_path": "Connect_R02_Test_Log.txt",
+      "blob_sha": "dc8ccfcb43e3a5a4efc58d4dd5cfea4ce19b7365",
+      "mode": "100644",
+      "size": 2339,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R04/Curiosity_R04_Test_Log.txt",
+      "original_path": "Curiosity_R04_Test_Log.txt",
+      "blob_sha": "b583faf0fdf0abf1095447ff8916db1168a0db47",
+      "mode": "100644",
+      "size": 7609,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R04/Curiosity_R04_User_Guide.txt",
+      "original_path": "Curiosity_R04_User_Guide.txt",
+      "blob_sha": "0ecd97f2856b1fe3186a618f0089c9ecd5bcaff6",
+      "mode": "100644",
+      "size": 5235,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-11/DESIGN_CONCERNS.md",
+      "original_path": "DESIGN_CONCERNS.md",
+      "blob_sha": "85542637deaf27424ac5ec7e8ad67d2e1da298fa",
+      "mode": "100644",
+      "size": 3172,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-22/DISCOVERY_TEST_RESULTS (1).json",
+      "original_path": "DISCOVERY_TEST_RESULTS (1).json",
+      "blob_sha": "ba263e2454a4a74dc00aed724a178fdcca3720a5",
+      "mode": "100644",
+      "size": 674,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Discovery readout and HTTP playground guide checks match v0.22 guide; identical contents",
+        "confidence": "inferred"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-22/DISCOVERY_TEST_RESULTS.json",
+      "original_path": "DISCOVERY_TEST_RESULTS.json",
+      "blob_sha": "ba263e2454a4a74dc00aed724a178fdcca3720a5",
+      "mode": "100644",
+      "size": 674,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Discovery readout and HTTP playground guide checks match v0.22 guide; identical contents",
+        "confidence": "inferred"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Shared-Engines/Da_Vinci_Consortium_v0_1.py",
+      "original_path": "Da_Vinci_Consortium_v0_1.py",
+      "blob_sha": "6cde1b3fd047c405c6cc30ad209b6e194324601f",
+      "mode": "100644",
+      "size": 14802,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R03/Dream_R03_Test_Log.txt",
+      "original_path": "Dream_R03_Test_Log.txt",
+      "blob_sha": "95fe1e72b019bdb8f232a9446a0b9c85c6e8c529",
+      "mode": "100644",
+      "size": 4214,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R03/Dream_R03_User_Guide.txt",
+      "original_path": "Dream_R03_User_Guide.txt",
+      "blob_sha": "d73beb886b322074f60238cf151d73d0f8cf3d0e",
+      "mode": "100644",
+      "size": 5133,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-13/EIE13.zip",
+      "original_path": "EIE13.zip",
+      "blob_sha": "36824f34f276b6b9810b43affe37f9d06e4cbb31",
+      "mode": "100644",
+      "size": 28888,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-14/EIE14.zip",
+      "original_path": "EIE14.zip",
+      "blob_sha": "64ac4ccaf46efb508c688440278ebd044c04fb55",
+      "mode": "100644",
+      "size": 51328,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-25/EIE25.py",
+      "original_path": "EIE25.py",
+      "blob_sha": "1ecaa7c0b03f6d0ee0795b225b47b40a31c3f905",
+      "mode": "100644",
+      "size": 117636,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-26/EIE26.py",
+      "original_path": "EIE26.py",
+      "blob_sha": "6665eba9b9b6af7038568ac446549ea3f6dbdef9",
+      "mode": "100644",
+      "size": 118419,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-27/EIE27.py",
+      "original_path": "EIE27.py",
+      "blob_sha": "22177bbff415f8c0a762ffd2adadeaae9f6b3cfd",
+      "mode": "100644",
+      "size": 120077,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-28/EIE28.py",
+      "original_path": "EIE28.py",
+      "blob_sha": "cb838997350842844203914762dafb5b59160509",
+      "mode": "100644",
+      "size": 122953,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-29/EIE29.py",
+      "original_path": "EIE29.py",
+      "blob_sha": "90d54bc6f16e0d29163fb9d64acfb71fd3772e3f",
+      "mode": "100644",
+      "size": 129121,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-30/EIE30.py",
+      "original_path": "EIE30.py",
+      "blob_sha": "1e4a57e9ae930750a8f4f10770a017a4e9ec7e27",
+      "mode": "100644",
+      "size": 134107,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-31/EIE31.py",
+      "original_path": "EIE31.py",
+      "blob_sha": "6249b827b49fc19ff0c429673ee03ba2bcca6a10",
+      "mode": "100644",
+      "size": 154885,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-31/EIE31_limitations.md",
+      "original_path": "EIE31_limitations.md",
+      "blob_sha": "3fe293cefa5d958c5f1670c89ef705b8569e67ad",
+      "mode": "100644",
+      "size": 55995,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-31/EIE31_results.txt",
+      "original_path": "EIE31_results.txt",
+      "blob_sha": "19b23805755f9da0045e421b547dfaef5ab3b7b6",
+      "mode": "100644",
+      "size": 1516,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-31/EIE31_source.txt",
+      "original_path": "EIE31_source.txt",
+      "blob_sha": "6249b827b49fc19ff0c429673ee03ba2bcca6a10",
+      "mode": "100644",
+      "size": 154885,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-32/EIE32.py",
+      "original_path": "EIE32.py",
+      "blob_sha": "abbb81c5234e6c2eaa59567156d91d9fd6b9eb96",
+      "mode": "100644",
+      "size": 165901,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-32/EIE32_README.txt",
+      "original_path": "EIE32_README.txt",
+      "blob_sha": "90d0ecf323e996a57163014802097761a72326ed",
+      "mode": "100644",
+      "size": 2489,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-32/EIE32_complete.zip",
+      "original_path": "EIE32_complete.zip",
+      "blob_sha": "dfc7af00d18680ced66ae0cb468c3a6baaad622d",
+      "mode": "100644",
+      "size": 110816,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-32/EIE32_limitations.md",
+      "original_path": "EIE32_limitations.md",
+      "blob_sha": "2fc5db6cfbb58c9d26b9a9ff609dd9b56c4f733b",
+      "mode": "100644",
+      "size": 58222,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-32/EIE32_results.txt",
+      "original_path": "EIE32_results.txt",
+      "blob_sha": "c16e4d50f6f7612f7efaf587a10d88182e3524f7",
+      "mode": "100644",
+      "size": 1913,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-32/EIE32_view.py",
+      "original_path": "EIE32_view.py",
+      "blob_sha": "09a4910a8f05ab9b95eb9bdd8b50f0b9123714fb",
+      "mode": "100644",
+      "size": 10603,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-33/EIE33.py",
+      "original_path": "EIE33.py",
+      "blob_sha": "fc97789d3d75ea3a1317584855b2fcf9eb6b78ce",
+      "mode": "100644",
+      "size": 178042,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Multi-stage/EIE33_EIE34_standalone.zip",
+      "original_path": "EIE33_EIE34_standalone.zip",
+      "blob_sha": "39221ba1092ba2b967e2ca2cdad844997242edc1",
+      "mode": "100644",
+      "size": 115891,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-33/EIE33_integration_limitations (1).txt",
+      "original_path": "EIE33_integration_limitations (1).txt",
+      "blob_sha": "7f1746c654fead38693940efc980eda74ab0661a",
+      "mode": "100644",
+      "size": 6219,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-33/EIE33_integration_limitations.txt",
+      "original_path": "EIE33_integration_limitations.txt",
+      "blob_sha": "7f1746c654fead38693940efc980eda74ab0661a",
+      "mode": "100644",
+      "size": 6219,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-33/EIE33_integration_pack.zip",
+      "original_path": "EIE33_integration_pack.zip",
+      "blob_sha": "2edcb08c97f09160b974c791f2ef1f97cb9c5402",
+      "mode": "100644",
+      "size": 16553,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-33/EIE33_limitations.txt",
+      "original_path": "EIE33_limitations.txt",
+      "blob_sha": "348b2f1afdd045b7b8582a4b46adacfa613d4c17",
+      "mode": "100644",
+      "size": 3543,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-33/EIE33_view.py",
+      "original_path": "EIE33_view.py",
+      "blob_sha": "9bd7b7d723bbc91f85746af7349b75f2c990b5ea",
+      "mode": "100644",
+      "size": 18313,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-34/EIE34.py",
+      "original_path": "EIE34.py",
+      "blob_sha": "f7d14bd25c23c5b5e666ce71d6c6353521dd8eb9",
+      "mode": "100644",
+      "size": 189604,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-40/EIE40_Game40_view.py",
+      "original_path": "EIE40_Game40_view.py",
+      "blob_sha": "a2cdd4616fef2f13067675caf3e709cf349134cc",
+      "mode": "100644",
+      "size": 38516,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-40/EIE40_Radar_Core.py",
+      "original_path": "EIE40_Radar_Core.py",
+      "blob_sha": "94a43dedb159aea40b3cfc491c47482882e8b577",
+      "mode": "100644",
+      "size": 448834,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-41/EIE41_Connected_Core.py",
+      "original_path": "EIE41_Connected_Core.py",
+      "blob_sha": "e4d6a52f4465118751e8be9079610bd720598d26",
+      "mode": "100644",
+      "size": 469878,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-41/EIE41_Game41_view.py",
+      "original_path": "EIE41_Game41_view.py",
+      "blob_sha": "97fc25cbcd80ca77ee3242c7cf4e179c36b65c2a",
+      "mode": "100644",
+      "size": 38524,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/EIE42_Game42_view.py",
+      "original_path": "EIE42_Game42_view.py",
+      "blob_sha": "74259a7e57219f99c994446fe419e5b236eb331c",
+      "mode": "100644",
+      "size": 39121,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/EIE42_Universal_Core.py",
+      "original_path": "EIE42_Universal_Core.py",
+      "blob_sha": "c0d743d9f7f034e169aaa15c16acfb9b0cc573dc",
+      "mode": "100644",
+      "size": 503187,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/EIE43_Game43_view.py",
+      "original_path": "EIE43_Game43_view.py",
+      "blob_sha": "e9469ccf50d7e5aaa7fae157e172b57965d8d0d6",
+      "mode": "100644",
+      "size": 39526,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/EIE43_Recall_Core.py",
+      "original_path": "EIE43_Recall_Core.py",
+      "blob_sha": "82847c5d6b190048593ce61bf14e2d6cabb072ab",
+      "mode": "100644",
+      "size": 523284,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-45/Revision-1/EIE45_1_Holes_Core.py",
+      "original_path": "EIE45_1_Holes_Core.py",
+      "blob_sha": "07907213e2fe9f80302e0a3c5192e395fafee2c9",
+      "mode": "100644",
+      "size": 561551,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-45/EIE45_SIP_Core.py",
+      "original_path": "EIE45_SIP_Core.py",
+      "blob_sha": "233dabd2276133749f6cc386b21a2c2630db2a4d",
+      "mode": "100644",
+      "size": 556724,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-45/EIE45_SIP_Test_Log.txt",
+      "original_path": "EIE45_SIP_Test_Log.txt",
+      "blob_sha": "89037ad959b692106edfcc7267a44ea190895fef",
+      "mode": "100644",
+      "size": 2253,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-45/EIE45_SIP_User_Guide.txt",
+      "original_path": "EIE45_SIP_User_Guide.txt",
+      "blob_sha": "2922a5483e7f864cfd6cee8b4cf7dbaeeff86e7e",
+      "mode": "100644",
+      "size": 3590,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-48/Revision-1/EIE48_1_Documentation_Core.py",
+      "original_path": "EIE48_1_Documentation_Core.py",
+      "blob_sha": "ab00de5286a28f07aefdfd060dad50fb5dc8df87",
+      "mode": "100644",
+      "size": 612807,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Multi-stage/EIE48_1_Documentation_Wabbit.zip",
+      "original_path": "EIE48_1_Documentation_Wabbit.zip",
+      "blob_sha": "5103341fedb7367c6d7df7b1bfd0033b1a2b8ee5",
+      "mode": "100644",
+      "size": 173762,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Multi-stage/EIE48_2_Operational_Magic.zip",
+      "original_path": "EIE48_2_Operational_Magic.zip",
+      "blob_sha": "ac2792b4d462d14220a5b3ae629d1548d53e4743",
+      "mode": "100644",
+      "size": 179357,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Multi-stage/EIE48_3_Shared_Spellbook.zip",
+      "original_path": "EIE48_3_Shared_Spellbook.zip",
+      "blob_sha": "4a82653b0493c66979100dee19d25a174ed9da5c",
+      "mode": "100644",
+      "size": 181811,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Multi-stage/EIE48_4_Babel_Operational.zip",
+      "original_path": "EIE48_4_Babel_Operational.zip",
+      "blob_sha": "6ba694ff36703fd5136785169b3e7214b9f4e74f",
+      "mode": "100644",
+      "size": 186456,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Multi-stage/EIE48_5_Chronicler.zip",
+      "original_path": "EIE48_5_Chronicler.zip",
+      "blob_sha": "3d43fe30c5604d4f1fef5123b9e83fda9249e967",
+      "mode": "100644",
+      "size": 198143,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-49/EIE49_Observation_Core.py",
+      "original_path": "EIE49_Observation_Core.py",
+      "blob_sha": "85a21e1d93c95328e1ec333a94c4565413bf0bcb",
+      "mode": "100644",
+      "size": 686870,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-50/EIE50_Relation_Core.py",
+      "original_path": "EIE50_Relation_Core.py",
+      "blob_sha": "58c7ffa6f6403ed1e703bf8aa85c45c461cac894",
+      "mode": "100644",
+      "size": 695745,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-51/EIE51_Adaptive_Core.py",
+      "original_path": "EIE51_Adaptive_Core.py",
+      "blob_sha": "fa598f9bd1bd3f0aecab904899326b75bca53168",
+      "mode": "100644",
+      "size": 703594,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Continuation/EIE_Genesis_Continuation (1).py",
+      "original_path": "EIE_Genesis_Continuation (1).py",
+      "blob_sha": "a3e56ca4934169a3b41f3ac713299325f7a42cd3",
+      "mode": "100644",
+      "size": 37287,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Continuation/EIE_Genesis_Continuation.py",
+      "original_path": "EIE_Genesis_Continuation.py",
+      "blob_sha": "a3e56ca4934169a3b41f3ac713299325f7a42cd3",
+      "mode": "100644",
+      "size": 37287,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Continuation/EIE_Genesis_Continuation_complete.zip",
+      "original_path": "EIE_Genesis_Continuation_complete.zip",
+      "blob_sha": "431c4cd47401ad2e2d99d8b55321f7d82bb18d73",
+      "mode": "100644",
+      "size": 105031,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Continuation/EIE_Genesis_Continuation_source (1).txt",
+      "original_path": "EIE_Genesis_Continuation_source (1).txt",
+      "blob_sha": "a3e56ca4934169a3b41f3ac713299325f7a42cd3",
+      "mode": "100644",
+      "size": 37287,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Continuation/EIE_Genesis_Continuation_source.txt",
+      "original_path": "EIE_Genesis_Continuation_source.txt",
+      "blob_sha": "a3e56ca4934169a3b41f3ac713299325f7a42cd3",
+      "mode": "100644",
+      "size": 37287,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Initial-Core/EIE_Genesis_Core.py",
+      "original_path": "EIE_Genesis_Core.py",
+      "blob_sha": "4f077a9002b836434303f9146d5d811d79fadb2b",
+      "mode": "100644",
+      "size": 34943,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Initial-Core/EIE_Genesis_Core_source.txt",
+      "original_path": "EIE_Genesis_Core_source.txt",
+      "blob_sha": "4f077a9002b836434303f9146d5d811d79fadb2b",
+      "mode": "100644",
+      "size": 34943,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-10/EIE_Genesis_Core_v0_10.py",
+      "original_path": "EIE_Genesis_Core_v0_10.py",
+      "blob_sha": "3d0b74c5f63fa2bf2ce4baf7578420bd179c682b",
+      "mode": "100644",
+      "size": 49592,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-10/EIE_Genesis_Core_v0_10_complete.zip",
+      "original_path": "EIE_Genesis_Core_v0_10_complete.zip",
+      "blob_sha": "7320e37d3c8806b5aa48d29261b68440f6dbad85",
+      "mode": "100644",
+      "size": 74512,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-10/EIE_Genesis_Core_v0_10_source.txt",
+      "original_path": "EIE_Genesis_Core_v0_10_source.txt",
+      "blob_sha": "3d0b74c5f63fa2bf2ce4baf7578420bd179c682b",
+      "mode": "100644",
+      "size": 49592,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-11/EIE_Genesis_Core_v0_11.py",
+      "original_path": "EIE_Genesis_Core_v0_11.py",
+      "blob_sha": "0b47519e612fb8476d1cc4822a1be1fb84c0214f",
+      "mode": "100644",
+      "size": 57689,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-11/EIE_Genesis_Core_v0_11_complete.zip",
+      "original_path": "EIE_Genesis_Core_v0_11_complete.zip",
+      "blob_sha": "4a4799afa62893380f177347bd9f7add7ec1aaf2",
+      "mode": "100644",
+      "size": 55278,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-11/EIE_Genesis_Core_v0_11_source.txt",
+      "original_path": "EIE_Genesis_Core_v0_11_source.txt",
+      "blob_sha": "0b47519e612fb8476d1cc4822a1be1fb84c0214f",
+      "mode": "100644",
+      "size": 57689,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-12/EIE_Genesis_Core_v0_12 (1).py",
+      "original_path": "EIE_Genesis_Core_v0_12 (1).py",
+      "blob_sha": "2d74819f29fdfdd86c39084bb830828db384168b",
+      "mode": "100644",
+      "size": 67103,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-12/EIE_Genesis_Core_v0_12.py",
+      "original_path": "EIE_Genesis_Core_v0_12.py",
+      "blob_sha": "2d74819f29fdfdd86c39084bb830828db384168b",
+      "mode": "100644",
+      "size": 67103,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-12/EIE_Genesis_Core_v0_12.py.txt",
+      "original_path": "EIE_Genesis_Core_v0_12.py.txt",
+      "blob_sha": "2d74819f29fdfdd86c39084bb830828db384168b",
+      "mode": "100644",
+      "size": 67103,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-13/EIE_Genesis_Core_v0_13.py",
+      "original_path": "EIE_Genesis_Core_v0_13.py",
+      "blob_sha": "41fdcfa7167f5270380712de67226627eb12a226",
+      "mode": "100644",
+      "size": 73937,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-14/EIE_Genesis_Core_v0_14 (1).py",
+      "original_path": "EIE_Genesis_Core_v0_14 (1).py",
+      "blob_sha": "3b6b5d56a14bbcf65f2af6f1b1db3c682e617232",
+      "mode": "100644",
+      "size": 78039,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-14/EIE_Genesis_Core_v0_14.py",
+      "original_path": "EIE_Genesis_Core_v0_14.py",
+      "blob_sha": "3b6b5d56a14bbcf65f2af6f1b1db3c682e617232",
+      "mode": "100644",
+      "size": 78039,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-15/EIE_Genesis_Core_v0_15.py",
+      "original_path": "EIE_Genesis_Core_v0_15.py",
+      "blob_sha": "6940acd00f798a1331b53ff1363b75d8ffe96a98",
+      "mode": "100644",
+      "size": 88480,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-01/EIE_Genesis_Stage1 (1).py",
+      "original_path": "EIE_Genesis_Stage1 (1).py",
+      "blob_sha": "22fd85d384e9e3511363ca01e7378cf6081edfb6",
+      "mode": "100644",
+      "size": 29813,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-01/EIE_Genesis_Stage1 (1).txt",
+      "original_path": "EIE_Genesis_Stage1 (1).txt",
+      "blob_sha": "22fd85d384e9e3511363ca01e7378cf6081edfb6",
+      "mode": "100644",
+      "size": 29813,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-01/EIE_Genesis_Stage1.py",
+      "original_path": "EIE_Genesis_Stage1.py",
+      "blob_sha": "22fd85d384e9e3511363ca01e7378cf6081edfb6",
+      "mode": "100644",
+      "size": 29813,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-01/EIE_Genesis_Stage1.txt",
+      "original_path": "EIE_Genesis_Stage1.txt",
+      "blob_sha": "22fd85d384e9e3511363ca01e7378cf6081edfb6",
+      "mode": "100644",
+      "size": 29813,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-02/EIE_Genesis_Stage2 (1).py",
+      "original_path": "EIE_Genesis_Stage2 (1).py",
+      "blob_sha": "424d7af6177955c884c1d32ecc0aa6694e82b0e6",
+      "mode": "100644",
+      "size": 29688,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-02/EIE_Genesis_Stage2.py",
+      "original_path": "EIE_Genesis_Stage2.py",
+      "blob_sha": "424d7af6177955c884c1d32ecc0aa6694e82b0e6",
+      "mode": "100644",
+      "size": 29688,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-02/EIE_Genesis_Stage2_complete.zip",
+      "original_path": "EIE_Genesis_Stage2_complete.zip",
+      "blob_sha": "a23309a2e6e91ab23d92afac17ed5a2511b2921b",
+      "mode": "100644",
+      "size": 18071,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-02/EIE_Genesis_Stage2_source (1).txt",
+      "original_path": "EIE_Genesis_Stage2_source (1).txt",
+      "blob_sha": "424d7af6177955c884c1d32ecc0aa6694e82b0e6",
+      "mode": "100644",
+      "size": 29688,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-02/EIE_Genesis_Stage2_source.txt",
+      "original_path": "EIE_Genesis_Stage2_source.txt",
+      "blob_sha": "424d7af6177955c884c1d32ecc0aa6694e82b0e6",
+      "mode": "100644",
+      "size": 29688,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-03/EIE_Genesis_Stage3 (1).py",
+      "original_path": "EIE_Genesis_Stage3 (1).py",
+      "blob_sha": "01ccc7e1795888d8a0e2cc3d805c3913abe459c0",
+      "mode": "100644",
+      "size": 35095,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-03/EIE_Genesis_Stage3.py",
+      "original_path": "EIE_Genesis_Stage3.py",
+      "blob_sha": "01ccc7e1795888d8a0e2cc3d805c3913abe459c0",
+      "mode": "100644",
+      "size": 35095,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-03/EIE_Genesis_Stage3_complete.zip",
+      "original_path": "EIE_Genesis_Stage3_complete.zip",
+      "blob_sha": "4b6e0f93a3d541265fbd0202d6ae6a220c301f05",
+      "mode": "100644",
+      "size": 21686,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-03/EIE_Genesis_Stage3_source (1).txt",
+      "original_path": "EIE_Genesis_Stage3_source (1).txt",
+      "blob_sha": "01ccc7e1795888d8a0e2cc3d805c3913abe459c0",
+      "mode": "100644",
+      "size": 35095,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-03/EIE_Genesis_Stage3_source (2).txt",
+      "original_path": "EIE_Genesis_Stage3_source (2).txt",
+      "blob_sha": "01ccc7e1795888d8a0e2cc3d805c3913abe459c0",
+      "mode": "100644",
+      "size": 35095,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-03/EIE_Genesis_Stage3_source.txt",
+      "original_path": "EIE_Genesis_Stage3_source.txt",
+      "blob_sha": "01ccc7e1795888d8a0e2cc3d805c3913abe459c0",
+      "mode": "100644",
+      "size": 35095,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-04/EIE_Genesis_Stage4 (1).py",
+      "original_path": "EIE_Genesis_Stage4 (1).py",
+      "blob_sha": "79e3da9369cc9c96dee8e713628f7174b6747ab0",
+      "mode": "100644",
+      "size": 27590,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-04/EIE_Genesis_Stage4.py",
+      "original_path": "EIE_Genesis_Stage4.py",
+      "blob_sha": "79e3da9369cc9c96dee8e713628f7174b6747ab0",
+      "mode": "100644",
+      "size": 27590,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-04/EIE_Genesis_Stage4_complete.zip",
+      "original_path": "EIE_Genesis_Stage4_complete.zip",
+      "blob_sha": "16159719e8d255361e358c1af5ca0e93eb5cf046",
+      "mode": "100644",
+      "size": 18688,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-04/EIE_Genesis_Stage4_source (1).txt",
+      "original_path": "EIE_Genesis_Stage4_source (1).txt",
+      "blob_sha": "79e3da9369cc9c96dee8e713628f7174b6747ab0",
+      "mode": "100644",
+      "size": 27590,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-04/EIE_Genesis_Stage4_source (2).txt",
+      "original_path": "EIE_Genesis_Stage4_source (2).txt",
+      "blob_sha": "79e3da9369cc9c96dee8e713628f7174b6747ab0",
+      "mode": "100644",
+      "size": 27590,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-04/EIE_Genesis_Stage4_source.txt",
+      "original_path": "EIE_Genesis_Stage4_source.txt",
+      "blob_sha": "79e3da9369cc9c96dee8e713628f7174b6747ab0",
+      "mode": "100644",
+      "size": 27590,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-05/EIE_Genesis_Stage5 (1).py",
+      "original_path": "EIE_Genesis_Stage5 (1).py",
+      "blob_sha": "82911f4f5a370d32012fb23dc36a358e9c126c8d",
+      "mode": "100644",
+      "size": 23942,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-05/EIE_Genesis_Stage5.py",
+      "original_path": "EIE_Genesis_Stage5.py",
+      "blob_sha": "82911f4f5a370d32012fb23dc36a358e9c126c8d",
+      "mode": "100644",
+      "size": 23942,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-05/EIE_Genesis_Stage5_complete.zip",
+      "original_path": "EIE_Genesis_Stage5_complete.zip",
+      "blob_sha": "d966a9981863e10d8a58d071bd94e8a9e53ea21d",
+      "mode": "100644",
+      "size": 21533,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-05/EIE_Genesis_Stage5_source (1).txt",
+      "original_path": "EIE_Genesis_Stage5_source (1).txt",
+      "blob_sha": "82911f4f5a370d32012fb23dc36a358e9c126c8d",
+      "mode": "100644",
+      "size": 23942,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-05/EIE_Genesis_Stage5_source.txt",
+      "original_path": "EIE_Genesis_Stage5_source.txt",
+      "blob_sha": "82911f4f5a370d32012fb23dc36a358e9c126c8d",
+      "mode": "100644",
+      "size": 23942,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-06/EIE_Genesis_Stage6 (1).py",
+      "original_path": "EIE_Genesis_Stage6 (1).py",
+      "blob_sha": "cbf5e9f24d2be71af65398d8456262133118bbff",
+      "mode": "100644",
+      "size": 35525,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-06/EIE_Genesis_Stage6.py",
+      "original_path": "EIE_Genesis_Stage6.py",
+      "blob_sha": "cbf5e9f24d2be71af65398d8456262133118bbff",
+      "mode": "100644",
+      "size": 35525,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-06/EIE_Genesis_Stage6_complete.zip",
+      "original_path": "EIE_Genesis_Stage6_complete.zip",
+      "blob_sha": "7c12081403edcd1cba9e618c4aa486a8a81b0484",
+      "mode": "100644",
+      "size": 25020,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-06/EIE_Genesis_Stage6_source (1).txt",
+      "original_path": "EIE_Genesis_Stage6_source (1).txt",
+      "blob_sha": "cbf5e9f24d2be71af65398d8456262133118bbff",
+      "mode": "100644",
+      "size": 35525,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-06/EIE_Genesis_Stage6_source.txt",
+      "original_path": "EIE_Genesis_Stage6_source.txt",
+      "blob_sha": "cbf5e9f24d2be71af65398d8456262133118bbff",
+      "mode": "100644",
+      "size": 35525,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Multi-stage/EIE_Genesis_Stages_01-30_Thread_Source-1.zip",
+      "original_path": "EIE_Genesis_Stages_01-30_Thread_Source-1.zip",
+      "blob_sha": "4729d7098cb3b1c626c8f82aa6d0d641eee14c04",
+      "mode": "100644",
+      "size": 639578,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Multi-stage/EIE_Genesis_Stages_01-30_Thread_Source.zip",
+      "original_path": "EIE_Genesis_Stages_01-30_Thread_Source.zip",
+      "blob_sha": "4729d7098cb3b1c626c8f82aa6d0d641eee14c04",
+      "mode": "100644",
+      "size": 639578,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Multi-stage/EIE_Genesis_Stages_12_and_13.zip",
+      "original_path": "EIE_Genesis_Stages_12_and_13.zip",
+      "blob_sha": "5d6ac18db6457aa8d72897cae9d3ccfaff260d97",
+      "mode": "100644",
+      "size": 55401,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-26/EIE_Genesis_Wabbit_Quest_v26_Complete_Technical_Dossier.txt",
+      "original_path": "EIE_Genesis_Wabbit_Quest_v26_Complete_Technical_Dossier.txt",
+      "blob_sha": "6bcffff32dd987d001b90895f782316c722b41a1",
+      "mode": "100644",
+      "size": 319353,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-00/EIE_Genesis_Zero (1).py",
+      "original_path": "EIE_Genesis_Zero (1).py",
+      "blob_sha": "b9226eeda20489a96080abdb24bfb10a5fed4314",
+      "mode": "100644",
+      "size": 28689,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-00/EIE_Genesis_Zero.py",
+      "original_path": "EIE_Genesis_Zero.py",
+      "blob_sha": "b9226eeda20489a96080abdb24bfb10a5fed4314",
+      "mode": "100644",
+      "size": 28689,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-00/EIE_Genesis_Zero_complete.zip",
+      "original_path": "EIE_Genesis_Zero_complete.zip",
+      "blob_sha": "09e7414b875a8f340c5677b92fa077729fd292c5",
+      "mode": "100644",
+      "size": 25208,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-00/EIE_Genesis_Zero_source (1).txt",
+      "original_path": "EIE_Genesis_Zero_source (1).txt",
+      "blob_sha": "b9226eeda20489a96080abdb24bfb10a5fed4314",
+      "mode": "100644",
+      "size": 28689,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-00/EIE_Genesis_Zero_source.txt",
+      "original_path": "EIE_Genesis_Zero_source.txt",
+      "blob_sha": "b9226eeda20489a96080abdb24bfb10a5fed4314",
+      "mode": "100644",
+      "size": 28689,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_log (1).md",
+      "original_path": "EIE_Genesis_cumulative_limitations_log (1).md",
+      "blob_sha": "b87a6c477dd43749c524fa80fe9a450d55a701b7",
+      "mode": "100644",
+      "size": 7429,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_log (2).md",
+      "original_path": "EIE_Genesis_cumulative_limitations_log (2).md",
+      "blob_sha": "394cfe67229fc3ada55984abc2c431f9d723f288",
+      "mode": "100644",
+      "size": 12504,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_log (3).md",
+      "original_path": "EIE_Genesis_cumulative_limitations_log (3).md",
+      "blob_sha": "26f7a044e228a7ae351672ab9936200e04b2aab5",
+      "mode": "100644",
+      "size": 14496,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_log (4).md",
+      "original_path": "EIE_Genesis_cumulative_limitations_log (4).md",
+      "blob_sha": "6e86ff2dc54a3b0a89895da23074ac16ebc56b15",
+      "mode": "100644",
+      "size": 19488,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_log (5).md",
+      "original_path": "EIE_Genesis_cumulative_limitations_log (5).md",
+      "blob_sha": "7e75cdf57f5146ec6bdcf48a25534f58caba3572",
+      "mode": "100644",
+      "size": 23721,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_log (6).md",
+      "original_path": "EIE_Genesis_cumulative_limitations_log (6).md",
+      "blob_sha": "160632d2e377d351ba9b45f61ee6b7bdba9b4d39",
+      "mode": "100644",
+      "size": 26678,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_log (7).md",
+      "original_path": "EIE_Genesis_cumulative_limitations_log (7).md",
+      "blob_sha": "b84b971b348ebdcb0f9cf50d038657c6d53c6dbd",
+      "mode": "100644",
+      "size": 29748,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_log (8).md",
+      "original_path": "EIE_Genesis_cumulative_limitations_log (8).md",
+      "blob_sha": "9968cbcf7b8adbc7883f758544d8d3e16fadadc1",
+      "mode": "100644",
+      "size": 2463,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_log (9).md",
+      "original_path": "EIE_Genesis_cumulative_limitations_log (9).md",
+      "blob_sha": "5ad0293759565d1feb2de950b81692badf3607a0",
+      "mode": "100644",
+      "size": 6196,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_log.md",
+      "original_path": "EIE_Genesis_cumulative_limitations_log.md",
+      "blob_sha": "44ce222e3f789e61e047d6ab21b0884389b26446",
+      "mode": "100644",
+      "size": 4256,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_stage12 (1).md",
+      "original_path": "EIE_Genesis_cumulative_limitations_stage12 (1).md",
+      "blob_sha": "e3fda5a0e78f4623e3e9f59a213e2ec7a1cb7454",
+      "mode": "100644",
+      "size": 11924,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_Genesis_cumulative_limitations_stage12.md",
+      "original_path": "EIE_Genesis_cumulative_limitations_stage12.md",
+      "blob_sha": "e3fda5a0e78f4623e3e9f59a213e2ec7a1cb7454",
+      "mode": "100644",
+      "size": 11924,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-40/EIE_Research40_Wabbit_Radar.zip",
+      "original_path": "EIE_Research40_Wabbit_Radar.zip",
+      "blob_sha": "3f6bb912964512189b180c3da7c6efbc036e7e5e",
+      "mode": "100644",
+      "size": 138827,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-41/EIE_Research41_Connected_Radar.zip",
+      "original_path": "EIE_Research41_Connected_Radar.zip",
+      "blob_sha": "6e82b94f7ff083b10ef671f04684011b02af49fc",
+      "mode": "100644",
+      "size": 145624,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/EIE_Research42_Universal_Operational_Composition.zip",
+      "original_path": "EIE_Research42_Universal_Operational_Composition.zip",
+      "blob_sha": "a70feaa7f1e11520b16c91f78101727b06b52990",
+      "mode": "100644",
+      "size": 155933,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/EIE_Research43_Universal_Reference_Recall.zip",
+      "original_path": "EIE_Research43_Universal_Reference_Recall.zip",
+      "blob_sha": "58b97e0dc6119ffd2e87dcda966d1d883af1ca99",
+      "mode": "100644",
+      "size": 159877,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-16/EIE_Stage16_package.zip",
+      "original_path": "EIE_Stage16_package.zip",
+      "blob_sha": "e560667d985212f787d13be0d4ec9cf6514f3ddd",
+      "mode": "100644",
+      "size": 57746,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/Stage-81/EIE_Stage81_Shape_Upgrade-1.zip",
+      "original_path": "EIE_Stage81_Shape_Upgrade-1.zip",
+      "blob_sha": "81bd493896d5c2ee40ed115569754bb175d49dab",
+      "mode": "100644",
+      "size": 235972,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/Stage-81/EIE_Stage81_Shape_Upgrade.zip",
+      "original_path": "EIE_Stage81_Shape_Upgrade.zip",
+      "blob_sha": "81bd493896d5c2ee40ed115569754bb175d49dab",
+      "mode": "100644",
+      "size": 235972,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/Stage-82/EIE_Stage82_Fix20-1.zip",
+      "original_path": "EIE_Stage82_Fix20-1.zip",
+      "blob_sha": "d55419fa61819e9ee7d396ddf2c51337764ecfd7",
+      "mode": "100644",
+      "size": 237778,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/Stage-82/EIE_Stage82_Fix20.zip",
+      "original_path": "EIE_Stage82_Fix20.zip",
+      "blob_sha": "d55419fa61819e9ee7d396ddf2c51337764ecfd7",
+      "mode": "100644",
+      "size": 237778,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/Stage-82/EIE_Stage82_Fix20_RAW.py",
+      "original_path": "EIE_Stage82_Fix20_RAW.py",
+      "blob_sha": "01007bec0fb4e4af320bea8ae83fa4f894ce71b7",
+      "mode": "100644",
+      "size": 705162,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/Stage-89/EIE_Stage89_UNIFIED_ARCHIVE.py",
+      "original_path": "EIE_Stage89_UNIFIED_ARCHIVE.py",
+      "blob_sha": "3b1cc8a7ed2059cd765d1ffb76d52cf72c05aa11",
+      "mode": "100644",
+      "size": 789549,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/Stage-89/EIE_Stage89_command_guide.txt",
+      "original_path": "EIE_Stage89_command_guide.txt",
+      "blob_sha": "45e624bb317578dedaa91540b84ed97f13f87d10",
+      "mode": "100644",
+      "size": 7528,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/Stage-89/EIE_Stage89_upgrade_notes.md",
+      "original_path": "EIE_Stage89_upgrade_notes.md",
+      "blob_sha": "fbb443d53a0599a113dfc4695794dc9101433cdf",
+      "mode": "100644",
+      "size": 4883,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_fresh_start_fix.zip",
+      "original_path": "EIE_fresh_start_fix.zip",
+      "blob_sha": "888403b77594ddccafa7e85c410f6c8e43556b0b",
+      "mode": "100644",
+      "size": 32791,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/Stage-70/EIE_next_fix_list_stage70.md",
+      "original_path": "EIE_next_fix_list_stage70.md",
+      "blob_sha": "82171625f5b68e8ae28b238e8c9d2a11949ebc62",
+      "mode": "100644",
+      "size": 29576,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ],
+      "classification": {
+        "evidence": "Explicit Stage 70 fixes heading",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/EIE_project_handoff.zip",
+      "original_path": "EIE_project_handoff.zip",
+      "blob_sha": "6113c15483f75a67dacb71988d1cf38a47e77d82",
+      "mode": "100644",
+      "size": 1723363,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-12/EIE_stage12_test (1).py",
+      "original_path": "EIE_stage12_test (1).py",
+      "blob_sha": "e9cc431e0fa37bef6e7634b0da71d15f5846c1da",
+      "mode": "100644",
+      "size": 1344,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-12/EIE_stage12_test.py",
+      "original_path": "EIE_stage12_test.py",
+      "blob_sha": "e9cc431e0fa37bef6e7634b0da71d15f5846c1da",
+      "mode": "100644",
+      "size": 1344,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-12/EIE_stage12_test_results (1).txt",
+      "original_path": "EIE_stage12_test_results (1).txt",
+      "blob_sha": "1702d53b8c162e4977a55366db55b817cc0b03e3",
+      "mode": "100644",
+      "size": 10120,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-12/EIE_stage12_test_results.txt",
+      "original_path": "EIE_stage12_test_results.txt",
+      "blob_sha": "1702d53b8c162e4977a55366db55b817cc0b03e3",
+      "mode": "100644",
+      "size": 10120,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/Stage-70/EIE_stage70_complete_function_inventory.md",
+      "original_path": "EIE_stage70_complete_function_inventory.md",
+      "blob_sha": "4ce1c3af26c581836ccc395ec53ee6a3f7a32ad6",
+      "mode": "100644",
+      "size": 106576,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-13/EVOLUTION_MANIFEST.json",
+      "original_path": "EVOLUTION_MANIFEST.json",
+      "blob_sha": "2b25d32365081b600bd9e135e2208a2fafa1a99d",
+      "mode": "100644",
+      "size": 21143,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.13 Evolution",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-13/EVOLUTION_README.md",
+      "original_path": "EVOLUTION_README.md",
+      "blob_sha": "f9cd99ccac95caa0eeb86bc2f95b544ecccf3b92",
+      "mode": "100644",
+      "size": 7906,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.13 Evolution",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-13/EVOLUTION_TEST_RESULTS.json",
+      "original_path": "EVOLUTION_TEST_RESULTS.json",
+      "blob_sha": "82f50e04a5ed5658632422dddc230dfbb8377c35",
+      "mode": "100644",
+      "size": 2410,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Corresponding component manifest/readme and test identity",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-11/EXCHANGE_MANIFEST.json",
+      "original_path": "EXCHANGE_MANIFEST.json",
+      "blob_sha": "f166ec0f67d2de5cc1565a7ddc50a4d39fa78294",
+      "mode": "100644",
+      "size": 19735,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.11 Exchange",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-11/EXCHANGE_README.md",
+      "original_path": "EXCHANGE_README.md",
+      "blob_sha": "83153a8ba0a39dc3161c4a55b2ee9ee1c122ba3b",
+      "mode": "100644",
+      "size": 8328,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.11 Exchange",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-11/EXCHANGE_TEST_RESULTS.json",
+      "original_path": "EXCHANGE_TEST_RESULTS.json",
+      "blob_sha": "0779e81d0269a353df81f531d52c7c9e74593a03",
+      "mode": "100644",
+      "size": 3356,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Corresponding component manifest/readme and test identity",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-14/FOUNDRY_MANIFEST.json",
+      "original_path": "FOUNDRY_MANIFEST.json",
+      "blob_sha": "e497f0af059d9c1abaa99d739c02aeb5ffa68206",
+      "mode": "100644",
+      "size": 21647,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.14 Foundry",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-14/FOUNDRY_README.md",
+      "original_path": "FOUNDRY_README.md",
+      "blob_sha": "8217b196beff4d26cc1982a6a6bfb3fcda0cab99",
+      "mode": "100644",
+      "size": 3577,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Version 0.14 Foundry",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-14/FOUNDRY_TEST_RESULTS.json",
+      "original_path": "FOUNDRY_TEST_RESULTS.json",
+      "blob_sha": "f77654799e6c4e1717efff3ee0509bbe02289f5f",
+      "mode": "100644",
+      "size": 544,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Corresponding component manifest/readme and test identity",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R05/Forge_R05_Test_Log.txt",
+      "original_path": "Forge_R05_Test_Log.txt",
+      "blob_sha": "48da5c23a3e8c1c5e44a366628b28e5f8da2eb9d",
+      "mode": "100644",
+      "size": 1757,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R05/Forge_R05_User_Guide.txt",
+      "original_path": "Forge_R05_User_Guide.txt",
+      "blob_sha": "c4073beba3d1f9e475923c1927da595cb4884543",
+      "mode": "100644",
+      "size": 4150,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Legacy-Version-011/Genesis_v011.py",
+      "original_path": "Genesis_v011.py",
+      "blob_sha": "0b47519e612fb8476d1cc4822a1be1fb84c0214f",
+      "mode": "100644",
+      "size": 57689,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Legacy-Version-011/Genesis_v011.txt",
+      "original_path": "Genesis_v011.txt",
+      "blob_sha": "0b47519e612fb8476d1cc4822a1be1fb84c0214f",
+      "mode": "100644",
+      "size": 57689,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Legacy-Version-011/Genesis_v011_full.zip",
+      "original_path": "Genesis_v011_full.zip",
+      "blob_sha": "4a4799afa62893380f177347bd9f7add7ec1aaf2",
+      "mode": "100644",
+      "size": 55278,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-51/HUNCH51_MANIFEST.json",
+      "original_path": "HUNCH51_MANIFEST.json",
+      "blob_sha": "40c00f603303988aba6b713023100b97505f7a05",
+      "mode": "100644",
+      "size": 1777,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-51/HUNCH51_README.md",
+      "original_path": "HUNCH51_README.md",
+      "blob_sha": "56455df553fe8c4edd9203cf9ffa83be5dcafeb0",
+      "mode": "100644",
+      "size": 4819,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-51/HUNCH51_REGRESSION_LOG.txt",
+      "original_path": "HUNCH51_REGRESSION_LOG.txt",
+      "blob_sha": "97a3961e5abf639a38ddbd937d8dc5360bcec610",
+      "mode": "100644",
+      "size": 2051,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R06/Holes_R06_Test_Log.txt",
+      "original_path": "Holes_R06_Test_Log.txt",
+      "blob_sha": "2e9f443d6269b0f6d0440267a09f216758d8e5d3",
+      "mode": "100644",
+      "size": 369,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Research-R06/Holes_R06_User_Guide.txt",
+      "original_path": "Holes_R06_User_Guide.txt",
+      "blob_sha": "122eeb23e1cfddea4dbb3de34c3de92df1c498f4",
+      "mode": "100644",
+      "size": 3075,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-44/NATIVE44_TEST_RESULTS.txt",
+      "original_path": "NATIVE44_TEST_RESULTS.txt",
+      "blob_sha": "0a1300dfa7222b4b76f2637591e97b3d36dc9f4f",
+      "mode": "100644",
+      "size": 515,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-03/NETWORK_README.md",
+      "original_path": "NETWORK_README.md",
+      "blob_sha": "1d3e81d511f8403970f87fc426baa59add11cda0",
+      "mode": "100644",
+      "size": 6189,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Network readme v0.3",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-03/NETWORK_TEST_RESULTS.json",
+      "original_path": "NETWORK_TEST_RESULTS.json",
+      "blob_sha": "a49dd0f0bec45f4c37dbb997b57dc00a365e7e3b",
+      "mode": "100644",
+      "size": 1663,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Corresponding component manifest/readme and test identity",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-49/OBSERVATION49_README.md",
+      "original_path": "OBSERVATION49_README.md",
+      "blob_sha": "3c465e74bf5ab9df16ce5a48904db72f39bd140f",
+      "mode": "100644",
+      "size": 8626,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-49/OBSERVATION49_REGRESSION_LOG.txt",
+      "original_path": "OBSERVATION49_REGRESSION_LOG.txt",
+      "blob_sha": "48b72c4d1c21d47f2fe22afe1f9ca788b28d7696",
+      "mode": "100644",
+      "size": 3532,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Recovery/Original_Sources.zip",
+      "original_path": "Original_Sources.zip",
+      "blob_sha": "6e5391b08bb6a1dfe56b13574db5aff663686f2f",
+      "mode": "100644",
+      "size": 50699,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "PRIME-ANIME/PRIME_ANIME_2026-09-17_original.py",
+      "original_path": "PRIME_ANIME_2026-09-17_original.py",
+      "blob_sha": "49b576eda82b7c27b473f793b35e75fadcb48720",
+      "mode": "100644",
+      "size": 82750,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "PRIME-ANIME/PRIME_Battle_01.py",
+      "original_path": "PRIME_Battle_01.py",
+      "blob_sha": "68cdd814707fa1fbf59fcf38bce0077460584033",
+      "mode": "100644",
+      "size": 100198,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "PRIME-ANIME/PRIME_Battle_02.py",
+      "original_path": "PRIME_Battle_02.py",
+      "blob_sha": "f2c1e52391177e29c684b477691b7beb2349071e",
+      "mode": "100644",
+      "size": 104076,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "PRIME-ANIME/PRIME_WORLD_README.md",
+      "original_path": "PRIME_WORLD_README.md",
+      "blob_sha": "2e570e89b09ce5c93f6167af15f1cd77e1396a69",
+      "mode": "100644",
+      "size": 3997,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "PRIME-ANIME/PRIME_WORLD_TEST_RESULTS.json",
+      "original_path": "PRIME_WORLD_TEST_RESULTS.json",
+      "blob_sha": "ed56b88bfd15afd75df17bf13b74410a67ae421f",
+      "mode": "100644",
+      "size": 606,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-05/README (1).md",
+      "original_path": "README (1).md",
+      "blob_sha": "5f03e15090aff1b569bcbef999523480e0d7e29c",
+      "mode": "100644",
+      "size": 1769,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-41/README (1).txt",
+      "original_path": "README (1).txt",
+      "blob_sha": "b6b5cfe3bcb91b93ebe2c8913f99cf6fbce4a983",
+      "mode": "100644",
+      "size": 5166,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-05/README (2).md",
+      "original_path": "README (2).md",
+      "blob_sha": "5f03e15090aff1b569bcbef999523480e0d7e29c",
+      "mode": "100644",
+      "size": 1769,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/README (2).txt",
+      "original_path": "README (2).txt",
+      "blob_sha": "55d04d929c86ed8dd469c5678615c1d9d2729cd5",
+      "mode": "100644",
+      "size": 4612,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/README (3).txt",
+      "original_path": "README (3).txt",
+      "blob_sha": "d80d4d710364b2abe1561ed21d77be0ccdb00f4a",
+      "mode": "100644",
+      "size": 4349,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-48/README(1).md",
+      "original_path": "README(1).md",
+      "blob_sha": "65653c9c3179e0f3894648b45911d9dab84229db",
+      "mode": "100644",
+      "size": 11639,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Seed/Quest-Seed-Edition/README(1).txt",
+      "original_path": "README(1).txt",
+      "blob_sha": "598a878c0f9e5aba16f805aa0601996442b76cf6",
+      "mode": "100644",
+      "size": 8569,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Seed Edition v0.1 / EIE44 header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Shared-Engines/Master-Library-v0.1/README(2).md",
+      "original_path": "README(2).md",
+      "blob_sha": "73e09b14554c203c4df85baf622ad01891777492",
+      "mode": "100644",
+      "size": 5829,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Master Library v0.1 header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-48/Revision-3/README(3).md",
+      "original_path": "README(3).md",
+      "blob_sha": "059aa4eb7dad88db3e43ebaade4dca12f70a05d1",
+      "mode": "100644",
+      "size": 3631,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "EIE48.3 Shared Spellbook header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Shared-Engines/Provenance-v0.1/README(4).md",
+      "original_path": "README(4).md",
+      "blob_sha": "14ec14cc2d2be025edbfc5c164552657ad29d8d2",
+      "mode": "100644",
+      "size": 6518,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Wabbit Scribe v0.1 header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-48/Revision-5/README(5).md",
+      "original_path": "README(5).md",
+      "blob_sha": "de6e0031dd25559821786c133b01441ba2c59b39",
+      "mode": "100644",
+      "size": 4121,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "EIE48.5 Chronicler header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/README.md",
+      "original_path": "README.md",
+      "blob_sha": "a51e8a7aa4ef040b9c23b7d9ab07d5f47efeb4d8",
+      "mode": "100644",
+      "size": 11026,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-40/README.txt",
+      "original_path": "README.txt",
+      "blob_sha": "25b7abc8da7f236882fe89ca3067b8f8f74a19f3",
+      "mode": "100644",
+      "size": 5296,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-01/README_Genesis_stage_1.md",
+      "original_path": "README_Genesis_stage_1.md",
+      "blob_sha": "0cc660b4ab208a0b3b721d762fb10cbd84bfd3f9",
+      "mode": "100644",
+      "size": 3570,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-50/RELATION50_MANIFEST.json",
+      "original_path": "RELATION50_MANIFEST.json",
+      "blob_sha": "42a9ef2d58c1504c5968ed6ecf3f6d386dc6a8c5",
+      "mode": "100644",
+      "size": 1725,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-50/RELATION50_README.md",
+      "original_path": "RELATION50_README.md",
+      "blob_sha": "a43176318fc47b6e5d2e2c1627d732d6eb644d68",
+      "mode": "100644",
+      "size": 6156,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-50/RELATION50_REGRESSION_LOG.txt",
+      "original_path": "RELATION50_REGRESSION_LOG.txt",
+      "blob_sha": "f3e2e602a79665ab4d96587acb250dbf60ad402d",
+      "mode": "100644",
+      "size": 1367,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-10/REUNION_MANIFEST.json",
+      "original_path": "REUNION_MANIFEST.json",
+      "blob_sha": "95fc504ce02aa4ed9a1f89c6adde6976919bbb73",
+      "mode": "100644",
+      "size": 31923,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Reunion readme v0.10 and manifest predecessor v09",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-10/REUNION_README.md",
+      "original_path": "REUNION_README.md",
+      "blob_sha": "e8fb85c44543f5747342b2e5ad39b73f8d599fe0",
+      "mode": "100644",
+      "size": 4581,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Reunion readme v0.10 and manifest predecessor v09",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-10/REUNION_TEST_RESULTS.json",
+      "original_path": "REUNION_TEST_RESULTS.json",
+      "blob_sha": "030602174588bee6dc6f5126d66b5cbc495dabce",
+      "mode": "100644",
+      "size": 522,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Corresponding component manifest/readme and test identity",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Research-Ray-Vision/Ray_Vision_Original_Chat_Restored.txt",
+      "original_path": "Ray_Vision_Original_Chat_Restored.txt",
+      "blob_sha": "e51ed2728f753a1a01c3e6dd6abcdf529839bd4a",
+      "mode": "100644",
+      "size": 3626,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Research-Ray-Vision/Ray_Vision_Original_Chat_and_Engine.zip",
+      "original_path": "Ray_Vision_Original_Chat_and_Engine.zip",
+      "blob_sha": "1951003fcc6af1d20b7df5c164a1c2c5aff901f2",
+      "mode": "100644",
+      "size": 2087368,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Research-Ray-Vision/Ray_Vision_Reconstruction_Test.txt",
+      "original_path": "Ray_Vision_Reconstruction_Test.txt",
+      "blob_sha": "432b83ce0b8d700f8fc36c850435bfaea0510c60",
+      "mode": "100644",
+      "size": 485,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-40/Research40_fresh_run(1).txt",
+      "original_path": "Research40_fresh_run(1).txt",
+      "blob_sha": "86ef3058e73c3b4dfa4dea1a9bbfdbbf5b0ff218",
+      "mode": "100644",
+      "size": 10584,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Build-02/Research_Log.txt",
+      "original_path": "Research_Log.txt",
+      "blob_sha": "1f53b09fc61b9deb493944a759e231e1e992c490",
+      "mode": "100644",
+      "size": 920390,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Wellspring R01 Seed v0.2 audit header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-48/Revision-5/SCRIBE_TEST_RESULTS.txt",
+      "original_path": "SCRIBE_TEST_RESULTS.txt",
+      "blob_sha": "6c375a1587d4403ce72c5666bbebb833fab6338e",
+      "mode": "100644",
+      "size": 410,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Chronicler/Scribe bridge capture, Babel/spellbook and exact native wave; matching 48.5 readme",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/SHA256SUMS (1).txt",
+      "original_path": "SHA256SUMS (1).txt",
+      "blob_sha": "536da28cac7c58ee8ad5cd5d9b624b9da619e24e",
+      "mode": "100644",
+      "size": 174,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Checksum target filenames EIE43",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/SHA256SUMS.txt",
+      "original_path": "SHA256SUMS.txt",
+      "blob_sha": "7f0887c39ebb8c55dc7015726f64366e86c29bfa",
+      "mode": "100644",
+      "size": 177,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Checksum target filenames EIE42",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-07/START_HERE_WVF07.md",
+      "original_path": "START_HERE_WVF07.md",
+      "blob_sha": "ec75e49bc6662fb041490606a7406ca383fbfea0",
+      "mode": "100644",
+      "size": 4445,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-10/START_HERE_WVF10.md",
+      "original_path": "START_HERE_WVF10.md",
+      "blob_sha": "98da423538812f9a3ff7d0b36f7c51590962de88",
+      "mode": "100644",
+      "size": 2820,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Modular/Versioned-Records/START_HERE_v0_4_1.md",
+      "original_path": "START_HERE_v0_4_1.md",
+      "blob_sha": "3a29e14dc769d4e36f90a36747ccbc022343a940",
+      "mode": "100644",
+      "size": 3131,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Modular/Versioned-Records/START_HERE_v0_5.md",
+      "original_path": "START_HERE_v0_5.md",
+      "blob_sha": "d765e067ebfe1d167478f4ce2898f13e90cc7d2d",
+      "mode": "100644",
+      "size": 6717,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Modular/Versioned-Records/START_HERE_v0_6.md",
+      "original_path": "START_HERE_v0_6.md",
+      "blob_sha": "faa3a82744c79f6b64af28efc5f510533f087854",
+      "mode": "100644",
+      "size": 4255,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Build-02/Seed_v02.zip",
+      "original_path": "Seed_v02.zip",
+      "blob_sha": "97e44fcb3deca3d2e1915ccd71ff4648336ebb1b",
+      "mode": "100644",
+      "size": 332750,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Build-02/Seed_v02_Complete.zip",
+      "original_path": "Seed_v02_Complete.zip",
+      "blob_sha": "926200d7d8226b33621bf9919a825f6b9acdac8a",
+      "mode": "100644",
+      "size": 700871,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Build-03/Seed_v03_Connect.zip",
+      "original_path": "Seed_v03_Connect.zip",
+      "blob_sha": "8f0c88fc7eb092c3767c6854c020cee99c77181c",
+      "mode": "100644",
+      "size": 345865,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Build-04/Seed_v04_Dreaming.zip",
+      "original_path": "Seed_v04_Dreaming.zip",
+      "blob_sha": "7f50d3034e68798406fb2c149b1ac7dcd9085afa",
+      "mode": "100644",
+      "size": 359718,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Build-05/Seed_v05_Curiosity.zip",
+      "original_path": "Seed_v05_Curiosity.zip",
+      "blob_sha": "af0f8deeac5a656a2a7a374de643df9145ffddf2",
+      "mode": "100644",
+      "size": 377417,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Build-06/Seed_v06_Forge.zip",
+      "original_path": "Seed_v06_Forge.zip",
+      "blob_sha": "255667102e1dca565dbae398edb1813ba209a23b",
+      "mode": "100644",
+      "size": 392905,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Build-07/Seed_v07_Holes.zip",
+      "original_path": "Seed_v07_Holes.zip",
+      "blob_sha": "cd425e383ad868a597514dce2cbd0e900f19e130",
+      "mode": "100644",
+      "size": 690564,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Build-08/Seed_v08_Command_Centre.zip",
+      "original_path": "Seed_v08_Command_Centre.zip",
+      "blob_sha": "66eeb7825bbc68416bd0ad7bae289d66e3ce4ecc",
+      "mode": "100644",
+      "size": 703472,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-02/TECH_WRITER_README.md",
+      "original_path": "TECH_WRITER_README.md",
+      "blob_sha": "99276d382f33e6574a549a724873f88cee15d44f",
+      "mode": "100644",
+      "size": 6396,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Tech Writer readme v0.2",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-20/TERMINALS_README.md",
+      "original_path": "TERMINALS_README.md",
+      "blob_sha": "8136a2054e5316c87479187fb293724cae63caa8",
+      "mode": "100644",
+      "size": 3484,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Terminals readme v0.20",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-20/TERMINALS_TEST_RESULTS.json",
+      "original_path": "TERMINALS_TEST_RESULTS.json",
+      "blob_sha": "dfa916b1791e9a3703568e04543a22904fef5fd7",
+      "mode": "100644",
+      "size": 1779,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified version 0.20.0",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-41/TEST_RESULTS(1).txt",
+      "original_path": "TEST_RESULTS(1).txt",
+      "blob_sha": "08089da13e38b5fecb849f30b5a2d2f6cff72d20",
+      "mode": "100644",
+      "size": 4216,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Explicit research test report heading",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/TEST_RESULTS(2).txt",
+      "original_path": "TEST_RESULTS(2).txt",
+      "blob_sha": "fd20e9febb74d903b8bd4bbd19f736ae8f5e064a",
+      "mode": "100644",
+      "size": 2721,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Explicit research test report heading",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/TEST_RESULTS(3).txt",
+      "original_path": "TEST_RESULTS(3).txt",
+      "blob_sha": "faae5a64fc2daee5f2ea6db09fd146901cf0c8f8",
+      "mode": "100644",
+      "size": 2672,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Explicit research test report heading",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-40/TEST_RESULTS(5).txt",
+      "original_path": "TEST_RESULTS(5).txt",
+      "blob_sha": "5ce40249ee30a355f632b8515c5f9f466b234751",
+      "mode": "100644",
+      "size": 4776,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit research test report heading",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-48/Revision-1/TEST_RESULTS(7).txt",
+      "original_path": "TEST_RESULTS(7).txt",
+      "blob_sha": "0000ba825b64781e698cbd43d8d18764ef03fea0",
+      "mode": "100644",
+      "size": 816,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Native read-only menu, cursor and documentation features match 48.1 Documentation Wabbit",
+        "confidence": "inferred"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Modular/v0.5/TEST_RESULTS_v05.txt",
+      "original_path": "TEST_RESULTS_v05.txt",
+      "blob_sha": "c5bb949d944c597ce1c7c38d1e9a61b3020347f7",
+      "mode": "100644",
+      "size": 802,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Test filename v05 and matching v0.5 workshop verification",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Modular/v0.6/TEST_RESULTS_v06.txt",
+      "original_path": "TEST_RESULTS_v06.txt",
+      "blob_sha": "3d423908669031a2c6696fe8af93e3d0ae0c52b1",
+      "mode": "100644",
+      "size": 1164,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Wabbit Industries v0.6 header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-26/UNIVERSAL_README.md",
+      "original_path": "UNIVERSAL_README.md",
+      "blob_sha": "ab13407e6449b752f1ba867aede26212e7f41032",
+      "mode": "100644",
+      "size": 4130,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Universal Investigator readme v0.26",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Emergent-Dialogue/Build-10/WEDE10_Babel_Wabbit.zip",
+      "original_path": "WEDE10_Babel_Wabbit.zip",
+      "blob_sha": "e76010a76c12757bc0d5d61ae2a55b02a168b88f",
+      "mode": "100644",
+      "size": 171627,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Emergent-Dialogue/Build-11/WEDE11_Babel_Wabbit.zip",
+      "original_path": "WEDE11_Babel_Wabbit.zip",
+      "blob_sha": "4e30cf1edafc343571ec63e0d50222ac865fd9cf",
+      "mode": "100644",
+      "size": 348985,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-19/WILLOW_README (1).md",
+      "original_path": "WILLOW_README (1).md",
+      "blob_sha": "a5e0b4f4399e5a46ea1e64d977a1f83fa76bc649",
+      "mode": "100644",
+      "size": 4502,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Willow readme v0.19 and identical hash",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-19/WILLOW_README.md",
+      "original_path": "WILLOW_README.md",
+      "blob_sha": "a5e0b4f4399e5a46ea1e64d977a1f83fa76bc649",
+      "mode": "100644",
+      "size": 4502,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Willow readme v0.19 and identical hash",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-19/WILLOW_TEST_RESULTS (1).json",
+      "original_path": "WILLOW_TEST_RESULTS (1).json",
+      "blob_sha": "e4055cc53c1a6c1e6337fa55cc88ddb8b28cc564",
+      "mode": "100644",
+      "size": 1783,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Willow programmer trials correspond to v0.19 Willow readme; identical hashes",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-19/WILLOW_TEST_RESULTS.json",
+      "original_path": "WILLOW_TEST_RESULTS.json",
+      "blob_sha": "e4055cc53c1a6c1e6337fa55cc88ddb8b28cc564",
+      "mode": "100644",
+      "size": 1783,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Willow programmer trials correspond to v0.19 Willow readme; identical hashes",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-01/WVF_01_Style_Memory.py",
+      "original_path": "WVF_01_Style_Memory.py",
+      "blob_sha": "e50bae76578aaf1d55a2e222d319f3fd266e300f",
+      "mode": "100644",
+      "size": 18516,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-01/WVF_01_Style_Report.html",
+      "original_path": "WVF_01_Style_Report.html",
+      "blob_sha": "024ff02778ec2883bfb84f2801948a60d59e4761",
+      "mode": "100644",
+      "size": 16431,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-03/WVF_03_Shape_Grammar.py",
+      "original_path": "WVF_03_Shape_Grammar.py",
+      "blob_sha": "e084a3353c63bb920f0e0cd1f1988d322eed722c",
+      "mode": "100644",
+      "size": 41296,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-04/WVF_04_Sprite_Constructor.py",
+      "original_path": "WVF_04_Sprite_Constructor.py",
+      "blob_sha": "2ca350c4acbaf65174aa3c024bc82ce920efa655",
+      "mode": "100644",
+      "size": 61616,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-06/WVF_06_Animation_Recipe_Core.py",
+      "original_path": "WVF_06_Animation_Recipe_Core.py",
+      "blob_sha": "e50afea68d9924114f236db9719fc359b9f5c870",
+      "mode": "100644",
+      "size": 81444,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-06/WVF_06_Motion_Preview.gif",
+      "original_path": "WVF_06_Motion_Preview.gif",
+      "blob_sha": "f5278e08108c78435137c619e8da0ebaa8e904e0",
+      "mode": "100644",
+      "size": 611341,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-07/WVF_07_Scene_Composer.py",
+      "original_path": "WVF_07_Scene_Composer.py",
+      "blob_sha": "b3767527c037838b0230bc991b37ec180052949a",
+      "mode": "100644",
+      "size": 117005,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-10/WVF_10_Quality_Profiles(1).py",
+      "original_path": "WVF_10_Quality_Profiles(1).py",
+      "blob_sha": "7b316f6cfd6a50cbaa9ab0a7827f17c09308f165",
+      "mode": "100644",
+      "size": 7459,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-10/WVF_10_Visual_Verification.py",
+      "original_path": "WVF_10_Visual_Verification.py",
+      "blob_sha": "dd613c290a164ca04fa462adf19d079947cf2a2e",
+      "mode": "100644",
+      "size": 132212,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-11/WVF_11_BLUEPRINT.md",
+      "original_path": "WVF_11_BLUEPRINT.md",
+      "blob_sha": "964f7e7930f6575b8662f9b1736a12d55eae3a05",
+      "mode": "100644",
+      "size": 2023,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-11/WVF_11_Nexus_Integration.py",
+      "original_path": "WVF_11_Nexus_Integration.py",
+      "blob_sha": "ee39eec2ea4b510d45361f4637d4f688d514470f",
+      "mode": "100644",
+      "size": 145357,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Visual-Foundry/Build-11/WVF_11_START_HERE.md",
+      "original_path": "WVF_11_START_HERE.md",
+      "blob_sha": "56ad056eacc10abd68963b8a67269258984bb822",
+      "mode": "100644",
+      "size": 4743,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-18/WabbitQuest18.zip",
+      "original_path": "WabbitQuest18.zip",
+      "blob_sha": "9a75f829832347151c1baeca8e6bfe74dba87393",
+      "mode": "100644",
+      "size": 3782572,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-19/WabbitQuest19.zip",
+      "original_path": "WabbitQuest19.zip",
+      "blob_sha": "1a94005bc2b5d9831e081895358df4ebfb0f319c",
+      "mode": "100644",
+      "size": 3760402,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-19/WabbitQuest19_Addon.zip",
+      "original_path": "WabbitQuest19_Addon.zip",
+      "blob_sha": "6c1045c08f75c6a9b773b7d43a0cbfef2192d0a8",
+      "mode": "100644",
+      "size": 19851,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-20/WabbitQuest20-1.zip",
+      "original_path": "WabbitQuest20-1.zip",
+      "blob_sha": "c9cc43d5a7f6b6d1bc87599056c923e196b18974",
+      "mode": "100644",
+      "size": 3789673,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-20/WabbitQuest20.zip",
+      "original_path": "WabbitQuest20.zip",
+      "blob_sha": "c9cc43d5a7f6b6d1bc87599056c923e196b18974",
+      "mode": "100644",
+      "size": 3789673,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-20/WabbitQuest20_Addon.zip",
+      "original_path": "WabbitQuest20_Addon.zip",
+      "blob_sha": "30f3bfc37e2c3bc141256bed931cbef35283248b",
+      "mode": "100644",
+      "size": 29093,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-21/WabbitQuest21.zip",
+      "original_path": "WabbitQuest21.zip",
+      "blob_sha": "ceb1757a086e9eb10e21c4238518e595ca534271",
+      "mode": "100644",
+      "size": 3855343,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-22/WabbitQuest22.zip",
+      "original_path": "WabbitQuest22.zip",
+      "blob_sha": "22baeef860c8e1298214556760df81ec3caf7a62",
+      "mode": "100644",
+      "size": 3842313,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-23/WabbitQuest23.zip",
+      "original_path": "WabbitQuest23.zip",
+      "blob_sha": "9e1a33e224b0412e4c93398ccc6a382139277760",
+      "mode": "100644",
+      "size": 4566010,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-24/WabbitQuest24.zip",
+      "original_path": "WabbitQuest24.zip",
+      "blob_sha": "f69ac3c4670709425da09ea308f4ced0a178c66a",
+      "mode": "100644",
+      "size": 4586075,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-25/WabbitQuest25.zip",
+      "original_path": "WabbitQuest25.zip",
+      "blob_sha": "ac380a5a91f1cbf411f37915e53d96857af4d2fd",
+      "mode": "100644",
+      "size": 4609508,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-26/WabbitQuest26.zip",
+      "original_path": "WabbitQuest26.zip",
+      "blob_sha": "220d41cebe4f34c56f2ff0efdd8ff69a8c244bd0",
+      "mode": "100644",
+      "size": 4640421,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-27/WabbitQuest27.zip",
+      "original_path": "WabbitQuest27.zip",
+      "blob_sha": "65e60074dd24825aea6d373256484fc36ba061a7",
+      "mode": "100644",
+      "size": 4692009,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-27/WabbitQuest27_Command_Codex.txt",
+      "original_path": "WabbitQuest27_Command_Codex.txt",
+      "blob_sha": "fc15b9f43ab950e6e0244a4d72bf22388bc7c7ca",
+      "mode": "100644",
+      "size": 96775,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-28/WabbitQuest28.zip",
+      "original_path": "WabbitQuest28.zip",
+      "blob_sha": "78c9f3811524b87288abbecc6e5e5507176e81f6",
+      "mode": "100644",
+      "size": 4725506,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-29/WabbitQuest29.zip",
+      "original_path": "WabbitQuest29.zip",
+      "blob_sha": "49379249b0fae4336e583f25bae32c12ea30837e",
+      "mode": "100644",
+      "size": 5024346,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-30/WabbitQuest30.zip",
+      "original_path": "WabbitQuest30.zip",
+      "blob_sha": "d511f117ee23f7e75e7b103b39f8ddd088c8ebd3",
+      "mode": "100644",
+      "size": 5263745,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-30/WabbitQuest30_README_For_Developers.md",
+      "original_path": "WabbitQuest30_README_For_Developers.md",
+      "blob_sha": "a85d0aeeb32b8c47f271ddc37eaced1561780d84",
+      "mode": "100644",
+      "size": 19543,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-31/WabbitQuest31.zip",
+      "original_path": "WabbitQuest31.zip",
+      "blob_sha": "1a56e6377da319c8bf10d163e1abcedfa87c69a8",
+      "mode": "100644",
+      "size": 5512834,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Research-and-Design/Wabbit_Conversation_Design_Notebook_2026-12-29.md",
+      "original_path": "Wabbit_Conversation_Design_Notebook_2026-12-29.md",
+      "blob_sha": "bc7409c65af80230b28cb2e2f88ab7d9172869cc",
+      "mode": "100644",
+      "size": 16350,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Modular/Versioned-Records/Wabbit_Industries_v0_4_README.md",
+      "original_path": "Wabbit_Industries_v0_4_README.md",
+      "blob_sha": "bfd236aceddfc1d6fc7158fc5008a9edc9a9f3a6",
+      "mode": "100644",
+      "size": 4156,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Modular/Versioned-Records/Wabbit_Industries_v0_4_TESTS.txt",
+      "original_path": "Wabbit_Industries_v0_4_TESTS.txt",
+      "blob_sha": "9a93ddd7e64f1e3572ca7c9cdade69d17f464133",
+      "mode": "100644",
+      "size": 306,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Shared-Engines/Wabbit_Master_Library_v01.zip",
+      "original_path": "Wabbit_Master_Library_v01.zip",
+      "blob_sha": "a63c24bbbc9c33934f884db8b56aac97a36368fc",
+      "mode": "100644",
+      "size": 1508516,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Modular/Versioned-Records/Wabbit_Modular_v0_3_README.md",
+      "original_path": "Wabbit_Modular_v0_3_README.md",
+      "blob_sha": "9168974b227db1c7e882fcb403cb186f2f34cc9d",
+      "mode": "100644",
+      "size": 10188,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Modular/Versioned-Records/Wabbit_Modular_v0_3_TESTS.txt",
+      "original_path": "Wabbit_Modular_v0_3_TESTS.txt",
+      "blob_sha": "613ddfef1bc313cc9da431f01b0fc7bd9e8d67db",
+      "mode": "100644",
+      "size": 1632,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-02/Wabbit_Multiworld_Librarium_v02.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v02.zip",
+      "blob_sha": "e9ff2677d0b46df4da5857dbad3d9eacc29401b6",
+      "mode": "100644",
+      "size": 1536019,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-03/Wabbit_Multiworld_Librarium_v03_Network.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v03_Network.zip",
+      "blob_sha": "884b0fa9c1dfa15fe8d8e662facbd9e99dd0af71",
+      "mode": "100644",
+      "size": 1563502,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-04/Wabbit_Multiworld_Librarium_v04_Operational.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v04_Operational.zip",
+      "blob_sha": "b4b64af9c831832bc967e7357c9479ad96d1d50b",
+      "mode": "100644",
+      "size": 1730763,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-05/Wabbit_Multiworld_Librarium_v05_Spellbook.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v05_Spellbook.zip",
+      "blob_sha": "bb49edf2632c29aeb9b544b1de3945465033c1b9",
+      "mode": "100644",
+      "size": 1873814,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-06/Wabbit_Multiworld_Librarium_v06_Babel-1.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v06_Babel-1.zip",
+      "blob_sha": "8a74866630c6688001902d49ed3246bb54d0f4e1",
+      "mode": "100644",
+      "size": 1912867,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-06/Wabbit_Multiworld_Librarium_v06_Babel.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v06_Babel.zip",
+      "blob_sha": "8a74866630c6688001902d49ed3246bb54d0f4e1",
+      "mode": "100644",
+      "size": 1912867,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-07/Wabbit_Multiworld_Librarium_v07_Babel_Operational.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v07_Babel_Operational.zip",
+      "blob_sha": "fc32b675886b41f71f5e9854819b1897a5581acb",
+      "mode": "100644",
+      "size": 2101632,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-08/Wabbit_Multiworld_Librarium_v08_Ray_Vision-1.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v08_Ray_Vision-1.zip",
+      "blob_sha": "2246e7c3f1f975fca6ccc832d61efaad21305d70",
+      "mode": "100644",
+      "size": 2110377,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-08/Wabbit_Multiworld_Librarium_v08_Ray_Vision-2.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v08_Ray_Vision-2.zip",
+      "blob_sha": "2246e7c3f1f975fca6ccc832d61efaad21305d70",
+      "mode": "100644",
+      "size": 2110377,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-08/Wabbit_Multiworld_Librarium_v08_Ray_Vision.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v08_Ray_Vision.zip",
+      "blob_sha": "2246e7c3f1f975fca6ccc832d61efaad21305d70",
+      "mode": "100644",
+      "size": 2110377,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-09/Wabbit_Multiworld_Librarium_v09_Chronicler.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v09_Chronicler.zip",
+      "blob_sha": "1eaf6611290eb5597855e1383be4bd53c639e579",
+      "mode": "100644",
+      "size": 2309758,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-10/Wabbit_Multiworld_Librarium_v10_Reunion.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v10_Reunion.zip",
+      "blob_sha": "de30438422c7a1dc3c0afa0f3dc4a551d9c76585",
+      "mode": "100644",
+      "size": 3354677,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-11/Wabbit_Multiworld_Librarium_v11_Universal_Exchange.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v11_Universal_Exchange.zip",
+      "blob_sha": "32a90f5d756f2c786db4267057a250e5f28d750a",
+      "mode": "100644",
+      "size": 3377582,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-12/Wabbit_Multiworld_Librarium_v12_Adaptive_Exchange.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v12_Adaptive_Exchange.zip",
+      "blob_sha": "b2b14ee649412ea7bca7a293ae30ffaffb33b7bc",
+      "mode": "100644",
+      "size": 3397590,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-13/Wabbit_Multiworld_Librarium_v13_Evolution_Exchange.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v13_Evolution_Exchange.zip",
+      "blob_sha": "f1853a64152431385f2af4c43540d7e2a5f7d69e",
+      "mode": "100644",
+      "size": 3404431,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-14/Wabbit_Multiworld_Librarium_v14_Genesis_Foundry.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v14_Genesis_Foundry.zip",
+      "blob_sha": "bed8b8bb74e7694de0a1ff425fe05cd572f0cd5f",
+      "mode": "100644",
+      "size": 3440083,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-15/Wabbit_Multiworld_Librarium_v15_Curiosity_Purpose.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v15_Curiosity_Purpose.zip",
+      "blob_sha": "449d69fcdf5e676e8b4870e8b72c76beb7c42182",
+      "mode": "100644",
+      "size": 3419526,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-16/Wabbit_Multiworld_Librarium_v16_Living_Chronicle.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v16_Living_Chronicle.zip",
+      "blob_sha": "574881a00402006af76e1ba8ea4240108ae2cf7f",
+      "mode": "100644",
+      "size": 3479397,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-17/Wabbit_Multiworld_Librarium_v17_Chronicle_Intelligence.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v17_Chronicle_Intelligence.zip",
+      "blob_sha": "f13f88762e05c556aefd87cedf70a8e22aa4529e",
+      "mode": "100644",
+      "size": 3499580,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Multiworld-Librarium/Build-18/Wabbit_Multiworld_Librarium_v18_Mad_Hatters_Council.zip",
+      "original_path": "Wabbit_Multiworld_Librarium_v18_Mad_Hatters_Council.zip",
+      "blob_sha": "9a75f829832347151c1baeca8e6bfe74dba87393",
+      "mode": "100644",
+      "size": 3782572,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Shared-Engines/Wabbit_Provenance_v01.zip",
+      "original_path": "Wabbit_Provenance_v01.zip",
+      "blob_sha": "aa73b717ebc3a422b60151ed5691fccd8220776e",
+      "mode": "100644",
+      "size": 25773,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Recovery/Wabbit_Reconstructed_Development_Record(1).txt",
+      "original_path": "Wabbit_Reconstructed_Development_Record(1).txt",
+      "blob_sha": "806aab635e39b54fc5b96b423911132dffa44c24",
+      "mode": "100644",
+      "size": 12210,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Recovery/Wabbit_Recovery_All_Software.zip",
+      "original_path": "Wabbit_Recovery_All_Software.zip",
+      "blob_sha": "465043c16b42b66ddf39ba75611a0df2ad17f0c9",
+      "mode": "100644",
+      "size": 20989159,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Build-08/Wabbit_Seed_08.zip",
+      "original_path": "Wabbit_Seed_08.zip",
+      "blob_sha": "66eeb7825bbc68416bd0ad7bae289d66e3ce4ecc",
+      "mode": "100644",
+      "size": 703472,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Recovery/Wabbit_Thread_Recovery_Checkpoint.txt",
+      "original_path": "Wabbit_Thread_Recovery_Checkpoint.txt",
+      "blob_sha": "0b24db83b92bbfefead437e7821fa7d0fdbb0f15",
+      "mode": "100644",
+      "size": 7109,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-33/build_EIE33.py",
+      "original_path": "build_EIE33.py",
+      "blob_sha": "260eb11a843c43c1848271e96e9d31685f11e3e8",
+      "mode": "100644",
+      "size": 15609,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/controlled_run (1).txt",
+      "original_path": "controlled_run (1).txt",
+      "blob_sha": "98a30256968d65f35ad5fc97fa98ca1ca5b64b05",
+      "mode": "100644",
+      "size": 2092,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Replay 56f9e9fb and 6884 witnesses match Research42 report",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/controlled_run (2).txt",
+      "original_path": "controlled_run (2).txt",
+      "blob_sha": "19313cd4b9d387892a5b9d788ee592a5dbf7fde2",
+      "mode": "100644",
+      "size": 4493,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Reference use and operand/stage rotations match Research43 controlled test",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-41/controlled_run.txt",
+      "original_path": "controlled_run.txt",
+      "blob_sha": "4dbe06fe3d88ed9d83860455c46b8f9afcd51641",
+      "mode": "100644",
+      "size": 1261,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Connected radars and distinct centres match Research41 test scripts",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-41/distinct_centres_run.txt",
+      "original_path": "distinct_centres_run.txt",
+      "blob_sha": "284c1ac1e1361d245536f80d9e0d1f546d99e8c4",
+      "mode": "100644",
+      "size": 353,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Connected radars and distinct centres match Research41 test scripts",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.1/eie_foundation_v0_1.py",
+      "original_path": "eie_foundation_v0_1.py",
+      "blob_sha": "62b1b085cd4324cb3fe39e7f14773efb07e1c18d",
+      "mode": "100644",
+      "size": 24073,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.2/eie_foundation_v0_2.py",
+      "original_path": "eie_foundation_v0_2.py",
+      "blob_sha": "705ee5060056b03da73f4e923a29910bfd6e24fc",
+      "mode": "100644",
+      "size": 31676,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.3/eie_foundation_v0_3.py",
+      "original_path": "eie_foundation_v0_3.py",
+      "blob_sha": "1d1b28f46a1c5f0d9ba9e53cd073c53d08edcd8b",
+      "mode": "100644",
+      "size": 35674,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.3.1/eie_foundation_v0_3_1.py",
+      "original_path": "eie_foundation_v0_3_1.py",
+      "blob_sha": "5a646a2e9d42f79d5df01742dfab6d9a510e9a5e",
+      "mode": "100644",
+      "size": 51723,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.4/eie_foundation_v0_4.py",
+      "original_path": "eie_foundation_v0_4.py",
+      "blob_sha": "552843b758fa41b8e60cd6705892219c0293fd58",
+      "mode": "100644",
+      "size": 67353,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.5/eie_foundation_v0_5.py",
+      "original_path": "eie_foundation_v0_5.py",
+      "blob_sha": "4a5b8fcb494c29b601167dbc0d10654e0ec93297",
+      "mode": "100644",
+      "size": 95421,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-01/eie_foundation_v0_6_stage1.py",
+      "original_path": "eie_foundation_v0_6_stage1.py",
+      "blob_sha": "abc6de053bb12c9a8a80623a73280e611e796e1f",
+      "mode": "100644",
+      "size": 99530,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-02/eie_foundation_v0_6_stage2.py",
+      "original_path": "eie_foundation_v0_6_stage2.py",
+      "blob_sha": "8cfdc2cf684599f03c6599c4a36d539db7551aee",
+      "mode": "100644",
+      "size": 113660,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-03/eie_foundation_v0_6_stage3.py",
+      "original_path": "eie_foundation_v0_6_stage3.py",
+      "blob_sha": "b168e0c3ab9dd67cb4fb3c08bd34cc8238d577a0",
+      "mode": "100644",
+      "size": 123160,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-03/eie_foundation_v0_6_stage3_test.py",
+      "original_path": "eie_foundation_v0_6_stage3_test.py",
+      "blob_sha": "174d8ce45c66da84467718e504f70e416c4f7749",
+      "mode": "100644",
+      "size": 7310,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-04/eie_foundation_v0_6_stage4.py",
+      "original_path": "eie_foundation_v0_6_stage4.py",
+      "blob_sha": "ca9c1cee8d78755d4add6c9fcd09e30c1d9fc1f7",
+      "mode": "100644",
+      "size": 139160,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-49/eie_foundation_v0_6_stage49_directional_spring(1).py",
+      "original_path": "eie_foundation_v0_6_stage49_directional_spring(1).py",
+      "blob_sha": "8e648b3319204f7b8ea84ef3e8a128c3e6ecce47",
+      "mode": "100644",
+      "size": 435347,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-04/eie_foundation_v0_6_stage4_test.py",
+      "original_path": "eie_foundation_v0_6_stage4_test.py",
+      "blob_sha": "c1cb0b40ca8f434f63f169e82d9ed852f1945a7a",
+      "mode": "100644",
+      "size": 5091,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-04/eie_foundation_v0_6_stage4_test_results.txt",
+      "original_path": "eie_foundation_v0_6_stage4_test_results.txt",
+      "blob_sha": "6beaf5980e727fbe32a349771b024496b339d050",
+      "mode": "100644",
+      "size": 909,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-05/eie_foundation_v0_6_stage5.py",
+      "original_path": "eie_foundation_v0_6_stage5.py",
+      "blob_sha": "af5e98051e728ad73c9fe72ab5d37f4cf6cf1a0c",
+      "mode": "100644",
+      "size": 156678,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-05/eie_foundation_v0_6_stage5_test.py",
+      "original_path": "eie_foundation_v0_6_stage5_test.py",
+      "blob_sha": "6283276977e942468d2b23d57f7e163712c75ff9",
+      "mode": "100644",
+      "size": 7257,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-05/eie_foundation_v0_6_stage5_test_results.txt",
+      "original_path": "eie_foundation_v0_6_stage5_test_results.txt",
+      "blob_sha": "d7f63e36c62556d67d7fbf7c06e9bae31a3f1458",
+      "mode": "100644",
+      "size": 1455,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-06/eie_foundation_v0_6_stage6.py",
+      "original_path": "eie_foundation_v0_6_stage6.py",
+      "blob_sha": "96641e2dfefbd2d5438b209032e83d6c43ba19ad",
+      "mode": "100644",
+      "size": 169277,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-70/eie_foundation_v0_6_stage70_four_plane_workspace.py",
+      "original_path": "eie_foundation_v0_6_stage70_four_plane_workspace.py",
+      "blob_sha": "25b68b5ce86452c7b0061c4f9977461d24482188",
+      "mode": "100644",
+      "size": 603108,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-81/eie_foundation_v0_6_stage81_path_shapes.py",
+      "original_path": "eie_foundation_v0_6_stage81_path_shapes.py",
+      "blob_sha": "2481ec90073e6b66f3266ab73d9545e93157c79b",
+      "mode": "100644",
+      "size": 698498,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-82/eie_foundation_v0_6_stage82_verified_continuation (1).py",
+      "original_path": "eie_foundation_v0_6_stage82_verified_continuation (1).py",
+      "blob_sha": "01007bec0fb4e4af320bea8ae83fa4f894ce71b7",
+      "mode": "100644",
+      "size": 705162,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/v0.6/Stage-82/eie_foundation_v0_6_stage82_verified_continuation.py",
+      "original_path": "eie_foundation_v0_6_stage82_verified_continuation.py",
+      "blob_sha": "01007bec0fb4e4af320bea8ae83fa4f894ce71b7",
+      "mode": "100644",
+      "size": 705162,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/eie_genesis (1).py",
+      "original_path": "eie_genesis (1).py",
+      "blob_sha": "22fd85d384e9e3511363ca01e7378cf6081edfb6",
+      "mode": "100644",
+      "size": 29813,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Historical-Records/eie_genesis.py",
+      "original_path": "eie_genesis.py",
+      "blob_sha": "22fd85d384e9e3511363ca01e7378cf6081edfb6",
+      "mode": "100644",
+      "size": 29813,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Foundation/Stage-70/eie_stage70_fix18_test_results.txt",
+      "original_path": "eie_stage70_fix18_test_results.txt",
+      "blob_sha": "10507421afecf87574bdb488cb8f28805984771a",
+      "mode": "100644",
+      "size": 5770,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/family_run.txt",
+      "original_path": "family_run.txt",
+      "blob_sha": "12bc489b244d881202094571168e1fa8f437b039",
+      "mode": "100644",
+      "size": 544,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Family execution matches Research42 test_families script",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/interface_run (1).txt",
+      "original_path": "interface_run (1).txt",
+      "blob_sha": "a534ba55500ebba8a6c40010958f2589e961af71",
+      "mode": "100644",
+      "size": 239,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "1198 witnesses and six composition jobs match Recall interface test",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/interface_run.txt",
+      "original_path": "interface_run.txt",
+      "blob_sha": "16999cb46e5a24c9ef9b3d60b877def7d6409b6a",
+      "mode": "100644",
+      "size": 239,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "1196 witnesses and five composition jobs match Universal interface test",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/movement_run.txt",
+      "original_path": "movement_run.txt",
+      "blob_sha": "fcfa021432456036cabab998d58419b7c209d43a",
+      "mode": "100644",
+      "size": 288,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Movement substitution and 1198 witnesses match Recall report",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/ordinary_run (1).txt",
+      "original_path": "ordinary_run (1).txt",
+      "blob_sha": "05fc51e39af8f1e993975805fe088e274b38e560",
+      "mode": "100644",
+      "size": 1166,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "4584 witnesses and 6115 terms match Research42 report",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/ordinary_run (2).txt",
+      "original_path": "ordinary_run (2).txt",
+      "blob_sha": "77938d8365c2a0d99c91fe61a3f8f182c70c4e82",
+      "mode": "100644",
+      "size": 1070,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "4588 witnesses, 531a17be replay match Research43 report",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-41/ordinary_run.txt",
+      "original_path": "ordinary_run.txt",
+      "blob_sha": "3bf5055523b47af0ca04e2dd3492f4f87cb2a41c",
+      "mode": "100644",
+      "size": 3440,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "1196/2651/4582 witness progression matches Research41 report",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-22/playground_guide (1).html",
+      "original_path": "playground_guide (1).html",
+      "blob_sha": "297c88033c7e899e76d97edd2e8d7843fd0b382a",
+      "mode": "100644",
+      "size": 4577,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Playground guide footer Wabbit Quest 0.22",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-22/playground_guide.html",
+      "original_path": "playground_guide.html",
+      "blob_sha": "297c88033c7e899e76d97edd2e8d7843fd0b382a",
+      "mode": "100644",
+      "size": 4577,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Playground guide footer Wabbit Quest 0.22",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Wabbit-Shared-Engines/Python-Portal/python_portal.py",
+      "original_path": "python_portal.py",
+      "blob_sha": "7079d90c3633a6f9a03aeb4e910a35b8aff94911",
+      "mode": "100644",
+      "size": 1521,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-04/sample_run (1).txt",
+      "original_path": "sample_run (1).txt",
+      "blob_sha": "c1358c5bd8dbf74f2220d66dadab200df79c05ad",
+      "mode": "100644",
+      "size": 947,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Sample banner v0.4.0",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-04/sample_run (2).txt",
+      "original_path": "sample_run (2).txt",
+      "blob_sha": "c1358c5bd8dbf74f2220d66dadab200df79c05ad",
+      "mode": "100644",
+      "size": 947,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Sample banner v0.4.0",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-10/sample_run (3).txt",
+      "original_path": "sample_run (3).txt",
+      "blob_sha": "8fb24a01e27a55f7d78cdc87470d08af6eecc78e",
+      "mode": "100644",
+      "size": 1260,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Sample banner v0.10.0",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-01/sample_run.txt",
+      "original_path": "sample_run.txt",
+      "blob_sha": "099fcbcea7e963402ee4347a2e8b7dc4aa0fc330",
+      "mode": "100644",
+      "size": 3305,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Sample banner v0.1.0",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/structural_run.txt",
+      "original_path": "structural_run.txt",
+      "blob_sha": "b791cd6796049913075abdb5b8f914a42a57a354",
+      "mode": "100644",
+      "size": 1153,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Structural/frame recall and 5280 witness outcome match Research43 test",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/test_composition.py",
+      "original_path": "test_composition.py",
+      "blob_sha": "badf86cd4ddf021957f3885a228d9319eec68b06",
+      "mode": "100644",
+      "size": 4044,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Test imports exact named engine",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-41/test_connected.py",
+      "original_path": "test_connected.py",
+      "blob_sha": "52eb51a2464da76b445b5453da2eb2d5f2c12085",
+      "mode": "100644",
+      "size": 1683,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Test imports exact named engine",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-41/test_distinct_centres.py",
+      "original_path": "test_distinct_centres.py",
+      "blob_sha": "f265f7b907e52a1f7c33e865e066762c1de39c30",
+      "mode": "100644",
+      "size": 1697,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Test imports exact named engine",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/test_families.py",
+      "original_path": "test_families.py",
+      "blob_sha": "38e2202738f041ff58bf9123bff9c8504b9a5cde",
+      "mode": "100644",
+      "size": 1198,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Test imports exact named engine",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/test_interfaces (1).py",
+      "original_path": "test_interfaces (1).py",
+      "blob_sha": "2ea8587155742cf5e9cf1d206ff503c766a1b392",
+      "mode": "100644",
+      "size": 3183,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Test imports exact named engine",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/test_interfaces.py",
+      "original_path": "test_interfaces.py",
+      "blob_sha": "729507180ca47b5252feb91e77f9bf88cd66aa64",
+      "mode": "100644",
+      "size": 3027,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Test imports exact named engine",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-42/test_ordinary (1).py",
+      "original_path": "test_ordinary (1).py",
+      "blob_sha": "541f678a3938728ea0fd79023b0146ec37f5f4c6",
+      "mode": "100644",
+      "size": 1440,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Test imports exact named engine",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-41/test_ordinary.py",
+      "original_path": "test_ordinary.py",
+      "blob_sha": "d009cec44a7e9481472b65b8deff83c05c33881b",
+      "mode": "100644",
+      "size": 1458,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Test imports exact named engine",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/test_recall.py",
+      "original_path": "test_recall.py",
+      "blob_sha": "745eaa26366eafc9d431b867d0257eeaed591668",
+      "mode": "100644",
+      "size": 3053,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Test imports exact named engine",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-02/test_results (1).txt",
+      "original_path": "test_results (1).txt",
+      "blob_sha": "2ccc7fc221ad98d0dbd16def9d4d67ad8ee27c1f",
+      "mode": "100644",
+      "size": 763,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Three probes and inherited turning/slots match Stage 2 source header",
+        "confidence": "inferred"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-03/test_results (2).txt",
+      "original_path": "test_results (2).txt",
+      "blob_sha": "bd948cfa2b3097bcfdc5b3cc72a294dc04c59f33",
+      "mode": "100644",
+      "size": 1199,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Exact fractional split/regroup/reuse match Stage 3 source header",
+        "confidence": "inferred"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-04/test_results (3).txt",
+      "original_path": "test_results (3).txt",
+      "blob_sha": "fabc107e335429edb12fc55b707557460c9d3c5a",
+      "mode": "100644",
+      "size": 1074,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "No arithmetic imports, cell repeat/split and cancellation match Stage 4 source header",
+        "confidence": "inferred"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-05/test_results (4).txt",
+      "original_path": "test_results (4).txt",
+      "blob_sha": "a7e2da6c426fad3d9367fcbb571a311c7309e79e",
+      "mode": "100644",
+      "size": 1407,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Zero-import structural bootstrap and order trials match Stage 5 acceptance list",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-06/test_results (5).txt",
+      "original_path": "test_results (5).txt",
+      "blob_sha": "aeb817dcd3f65c45000f3e2e883f95af6326bf3a",
+      "mode": "100644",
+      "size": 1669,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "P28 and P57 same-wave witnesses match Stage 6 acceptance list",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-07/test_results (6).txt",
+      "original_path": "test_results (6).txt",
+      "blob_sha": "0487b1e200533440e3dd6e0e1dc50db4850ab4f7",
+      "mode": "100644",
+      "size": 1582,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit Stage 7 ZERO v0.7.0 totals",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-08/test_results (7).txt",
+      "original_path": "test_results (7).txt",
+      "blob_sha": "72615c164b59845c818a0d588062e07ac17540cc",
+      "mode": "100644",
+      "size": 2142,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit Stage 8 continuation v0.8.0 totals",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-09/test_results (8).txt",
+      "original_path": "test_results (8).txt",
+      "blob_sha": "a33e02882ddcc8468f3d38864e5c03998cd95877",
+      "mode": "100644",
+      "size": 2922,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Exact 1388 reuses, 704 expressions and frontier totals match Stage 9 acceptance list",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-10/test_results (9).txt",
+      "original_path": "test_results (9).txt",
+      "blob_sha": "a5d3b103bd3092f9cbe0901ac866afb8951f21ab",
+      "mode": "100644",
+      "size": 4314,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "7101 terms/6961 paths and 109 shorter executions match Stage 10 sample and acceptance list",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-01/test_results.txt",
+      "original_path": "test_results.txt",
+      "blob_sha": "8bc7f333dbb7026417c0426d177cb72511bd1c3f",
+      "mode": "100644",
+      "size": 1177,
+      "source_branches": [
+        "main",
+        "WabbitQuest",
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "First counter and radial split frontier unittest suite matches Stage 1 source and sample",
+        "confidence": "cross-reference"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-43/test_structural.py",
+      "original_path": "test_structural.py",
+      "blob_sha": "5ddb3671d5bc470a6d8537378daefb06fe8cc2b9",
+      "mode": "100644",
+      "size": 1289,
+      "source_branches": [
+        "main",
+        "WabbitQuest"
+      ],
+      "classification": {
+        "evidence": "Test imports exact named engine",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "Artwork/willow_amberleaf_foundry_specialist_wabbit.png",
+      "original_path": "willow_amberleaf_foundry_specialist_wabbit.png",
+      "blob_sha": "42d70ddb5cb0e99d07b21bc70e7d662adbf68952",
+      "mode": "100644",
+      "size": 4125748,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Character-Creator/Build-08/WCC_08_BLUEPRINT.md",
+      "original_path": "WCC_08_BLUEPRINT.md",
+      "blob_sha": "8e1cd3a315ab2c838e7d07f37a6171d37ada90c3",
+      "mode": "100644",
+      "size": 3681,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Character-Creator/Build-08/WCC_08_Character_Creator.py",
+      "original_path": "WCC_08_Character_Creator.py",
+      "blob_sha": "90fd4b946f63b1489b263a3926a24306802913f9",
+      "mode": "100644",
+      "size": 189850,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Character-Creator/Build-08/WCC_08_START_HERE.md",
+      "original_path": "WCC_08_START_HERE.md",
+      "blob_sha": "8410f13f68dbd79419803f65a8b5b6816bba0640",
+      "mode": "100644",
+      "size": 7217,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Character-Creator/Build-08/WCC_08_TEST_RESULTS.txt",
+      "original_path": "WCC_08_TEST_RESULTS.txt",
+      "blob_sha": "45f88a01878da6ea34e57fb41337167b18da1697",
+      "mode": "100644",
+      "size": 1334,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Emergent-Dialogue/Build-09/WEDE_09_BLUEPRINT.md",
+      "original_path": "WEDE_09_BLUEPRINT.md",
+      "blob_sha": "882326b2a558f00988a01a3101b21ec1f7258a5e",
+      "mode": "100644",
+      "size": 4019,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Emergent-Dialogue/Build-09/WEDE_09_DEMO_RUN.txt",
+      "original_path": "WEDE_09_DEMO_RUN.txt",
+      "blob_sha": "cb4143fcf7e99a149dd68936c97d69d3485ad742",
+      "mode": "100644",
+      "size": 1114,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Emergent-Dialogue/Build-09/WEDE_09_Emergent_Dialogue.py",
+      "original_path": "WEDE_09_Emergent_Dialogue.py",
+      "blob_sha": "bdbf6817a595a700dfc3dfa8b393ea85d4a91744",
+      "mode": "100644",
+      "size": 32221,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Emergent-Dialogue/Build-09/WEDE_09_HTTP_RESULTS.txt",
+      "original_path": "WEDE_09_HTTP_RESULTS.txt",
+      "blob_sha": "d2736db82c61cc4799f36ced5eb3fc0a4ccf2049",
+      "mode": "100644",
+      "size": 210,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Emergent-Dialogue/Build-09/WEDE_09_START_HERE.md",
+      "original_path": "WEDE_09_START_HERE.md",
+      "blob_sha": "f939aecd5ce70a1a4bbd0605bb9c381b835275df",
+      "mode": "100644",
+      "size": 9537,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Emergent-Dialogue/Build-09/WEDE_09_TEST_RESULTS.txt",
+      "original_path": "WEDE_09_TEST_RESULTS.txt",
+      "blob_sha": "3480f4422780d6dfd2604d46316a7efdc1cd818c",
+      "mode": "100644",
+      "size": 1112,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Emergent-Dialogue/Build-09/Wabbit_Priority_09_Emergent_Dialogue.zip",
+      "original_path": "Wabbit_Priority_09_Emergent_Dialogue.zip",
+      "blob_sha": "c3812bc82a5e1abb0e9aa88cb80830bc636ad717",
+      "mode": "100644",
+      "size": 234420,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Research-and-Design/Wabbit_Quest_Complete_Engine_Specification_Audit.txt",
+      "original_path": "Wabbit_Quest_Complete_Engine_Specification_Audit.txt",
+      "blob_sha": "193b1789c47f0cf8f609bba011d17e6d18613f56",
+      "mode": "100644",
+      "size": 1075148,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Research-and-Design/Wabbit_Quest_Complete_Engine_Specification_Audit_v2.txt",
+      "original_path": "Wabbit_Quest_Complete_Engine_Specification_Audit_v2.txt",
+      "blob_sha": "99ab0ba81d117d798c06ecf6f83040296f6b47f1",
+      "mode": "100644",
+      "size": 1252290,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Research-and-Design/Wabbit_Quest_Extended_Concept_Art_References.zip",
+      "original_path": "Wabbit_Quest_Extended_Concept_Art_References.zip",
+      "blob_sha": "ebd25f463ccafee7124de31a06ee3f14187fde6a",
+      "mode": "100644",
+      "size": 12747460,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Quest-Seed-Edition/Wabbit_Quest_Seed_Edition_Retro_Game_Book.pdf",
+      "original_path": "Wabbit_Quest_Seed_Edition_Retro_Game_Book.pdf",
+      "blob_sha": "2a7a397b48ac24d2e3945d098478db0b0ae687aa",
+      "mode": "100644",
+      "size": 8261949,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/Quest-Seed-Edition/Wabbit_Quest_Seed_Edition_v0_1.zip",
+      "original_path": "Wabbit_Quest_Seed_Edition_v0_1.zip",
+      "blob_sha": "d208b8b6d1eebc1f77bf127ff864911d061363bf",
+      "mode": "100644",
+      "size": 359233,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/General/Wabbit_Seed.py",
+      "original_path": "Wabbit_Seed.py",
+      "blob_sha": "7693d114d8e3bad34b8c3fd29e942005b4963795",
+      "mode": "100644",
+      "size": 11108,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Seed/General/Wabbit_Seed_Emergence_Audit.txt",
+      "original_path": "Wabbit_Seed_Emergence_Audit.txt",
+      "blob_sha": "8112cf3bd380aa881233dae60d6b295a12236207",
+      "mode": "100644",
+      "size": 37873,
+      "source_branches": [
+        "WabbitQuest"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-01/README.md",
+      "original_path": "README.md",
+      "blob_sha": "0cc660b4ab208a0b3b721d762fb10cbd84bfd3f9",
+      "mode": "100644",
+      "size": 3570,
+      "source_branches": [
+        "WabbitJunk",
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-23/EIE23_source.txt",
+      "original_path": "EIE23_source.txt",
+      "blob_sha": "a5032982bc12d6713c9d5b165b9bc387e9c2e023",
+      "mode": "100644",
+      "size": 116103,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-24/EIE24.py",
+      "original_path": "EIE24.py",
+      "blob_sha": "c2c96320a144f12840d2b475a782723a9ffd1aae",
+      "mode": "100644",
+      "size": 116855,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-24/EIE24.zip",
+      "original_path": "EIE24.zip",
+      "blob_sha": "ad441dfb8bdd8897f486b6ad8c79238bbad3f3e9",
+      "mode": "100644",
+      "size": 75330,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-25/EIE25.txt",
+      "original_path": "EIE25.txt",
+      "blob_sha": "1ecaa7c0b03f6d0ee0795b225b47b40a31c3f905",
+      "mode": "100644",
+      "size": 117636,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-25/EIE25.zip",
+      "original_path": "EIE25.zip",
+      "blob_sha": "132f0fcab4c7d49e1fd727a765e8663ff8eecd42",
+      "mode": "100644",
+      "size": 76411,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "Historical-Archives/Multi-stage/EIE27-30_source_only.zip",
+      "original_path": "EIE27-30_source_only.zip",
+      "blob_sha": "d2ab5a4be981629e5aa6767327da19ef01b46bfa",
+      "mode": "100644",
+      "size": 127614,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-27/EIE27.txt",
+      "original_path": "EIE27.txt",
+      "blob_sha": "22177bbff415f8c0a762ffd2adadeaae9f6b3cfd",
+      "mode": "100644",
+      "size": 120077,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-27/EIE27.zip",
+      "original_path": "EIE27.zip",
+      "blob_sha": "35dea1d0e0b05c26471f82b59c3d92275ce4d0bc",
+      "mode": "100644",
+      "size": 78405,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-29/EIE29.zip",
+      "original_path": "EIE29.zip",
+      "blob_sha": "7c055637ed9267c4396bf8f44b88d2fe48587408",
+      "mode": "100644",
+      "size": 51060,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-30/EIE30 (1).py",
+      "original_path": "EIE30 (1).py",
+      "blob_sha": "1e4a57e9ae930750a8f4f10770a017a4e9ec7e27",
+      "mode": "100644",
+      "size": 134107,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-30/EIE30.txt",
+      "original_path": "EIE30.txt",
+      "blob_sha": "1e4a57e9ae930750a8f4f10770a017a4e9ec7e27",
+      "mode": "100644",
+      "size": 134107,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-30/EIE30.zip",
+      "original_path": "EIE30.zip",
+      "blob_sha": "8aaf2ab40e429fb2c88e28971c9a16293e20b075",
+      "mode": "100644",
+      "size": 53050,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-30/EIE30_recovered.zip",
+      "original_path": "EIE30_recovered.zip",
+      "blob_sha": "7167196aedbaa45fdf8693e0e55ce032c0ee8cef",
+      "mode": "100644",
+      "size": 33562,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-35/EIE35.py",
+      "original_path": "EIE35.py",
+      "blob_sha": "541226735298a69f791b7892aba813caad4fdae5",
+      "mode": "100644",
+      "size": 206116,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36.py",
+      "original_path": "EIE36.py",
+      "blob_sha": "4dd5883f529be311607df3850ba19c4c459a63ce",
+      "mode": "100644",
+      "size": 219874,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_Game35_view.py",
+      "original_path": "EIE36_Game35_view.py",
+      "blob_sha": "f24de566e6ef861aa7c2fd52f5823368d3c61fe9",
+      "mode": "100644",
+      "size": 18113,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_Game36_view(UpgradedChatBox).py",
+      "original_path": "EIE36_Game36_view(UpgradedChatBox).py",
+      "blob_sha": "6f39115df3b7e65a37f7f56d20b072ea39962298",
+      "mode": "100644",
+      "size": 27216,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_Game36_view.py",
+      "original_path": "EIE36_Game36_view.py",
+      "blob_sha": "bda8fd5fbe5e771d8f997869c403a96b44bd2133",
+      "mode": "100644",
+      "size": 23571,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_LiveLink30.py",
+      "original_path": "EIE36_LLM_LiveLink30.py",
+      "blob_sha": "3580debded31773016f3e6ac589b57eda39108e5",
+      "mode": "100644",
+      "size": 269821,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_LiveReply29(1) (1).py",
+      "original_path": "EIE36_LLM_LiveReply29(1) (1).py",
+      "blob_sha": "a4f3370909844b50d043f7ba86631d03fa9b6ce0",
+      "mode": "100644",
+      "size": 265153,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_LiveReply29(1).py",
+      "original_path": "EIE36_LLM_LiveReply29(1).py",
+      "blob_sha": "a4f3370909844b50d043f7ba86631d03fa9b6ce0",
+      "mode": "100644",
+      "size": 265153,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_LiveReply29.py",
+      "original_path": "EIE36_LLM_LiveReply29.py",
+      "blob_sha": "a4f3370909844b50d043f7ba86631d03fa9b6ce0",
+      "mode": "100644",
+      "size": 265153,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid.py",
+      "original_path": "EIE36_LLM_Pydroid.py",
+      "blob_sha": "c9db5422cbad033156a7c3e675b500689e819fb1",
+      "mode": "100644",
+      "size": 245942,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid_BottomKey.py",
+      "original_path": "EIE36_LLM_Pydroid_BottomKey.py",
+      "blob_sha": "cada88f64b3c025d8666d34d3d8037c132f9f594",
+      "mode": "100644",
+      "size": 247544,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid_Collab26(2).py",
+      "original_path": "EIE36_LLM_Pydroid_Collab26(2).py",
+      "blob_sha": "aca4dfe0a202bba6cca1202623cd4574fc14b91c",
+      "mode": "100644",
+      "size": 255552,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid_Collab26(3).py",
+      "original_path": "EIE36_LLM_Pydroid_Collab26(3).py",
+      "blob_sha": "aca4dfe0a202bba6cca1202623cd4574fc14b91c",
+      "mode": "100644",
+      "size": 255552,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid_Collab26.py",
+      "original_path": "EIE36_LLM_Pydroid_Collab26.py",
+      "blob_sha": "aca4dfe0a202bba6cca1202623cd4574fc14b91c",
+      "mode": "100644",
+      "size": 255552,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid_Fix23.py",
+      "original_path": "EIE36_LLM_Pydroid_Fix23.py",
+      "blob_sha": "e4417c44c58d1d2c26324be6e507da598b946b45",
+      "mode": "100644",
+      "size": 248503,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid_Ground28 (1).py",
+      "original_path": "EIE36_LLM_Pydroid_Ground28 (1).py",
+      "blob_sha": "6837e6bbee85489c6933fd34041d54f7f90fbdad",
+      "mode": "100644",
+      "size": 262529,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid_Ground28 (2).py",
+      "original_path": "EIE36_LLM_Pydroid_Ground28 (2).py",
+      "blob_sha": "6837e6bbee85489c6933fd34041d54f7f90fbdad",
+      "mode": "100644",
+      "size": 262529,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid_Ground28(1).py",
+      "original_path": "EIE36_LLM_Pydroid_Ground28(1).py",
+      "blob_sha": "6837e6bbee85489c6933fd34041d54f7f90fbdad",
+      "mode": "100644",
+      "size": 262529,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid_Ground28.py",
+      "original_path": "EIE36_LLM_Pydroid_Ground28.py",
+      "blob_sha": "6837e6bbee85489c6933fd34041d54f7f90fbdad",
+      "mode": "100644",
+      "size": 262529,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid_Keyfile (1).py",
+      "original_path": "EIE36_LLM_Pydroid_Keyfile (1).py",
+      "blob_sha": "66d01de706ff474a47d27a2469fa00d341f995b8",
+      "mode": "100644",
+      "size": 247146,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Pydroid_Keyfile.py",
+      "original_path": "EIE36_LLM_Pydroid_Keyfile.py",
+      "blob_sha": "66d01de706ff474a47d27a2469fa00d341f995b8",
+      "mode": "100644",
+      "size": 247146,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Research32.py",
+      "original_path": "EIE36_LLM_Research32.py",
+      "blob_sha": "c1521b2cc11e72612b09aa0a63054b726aa39ff9",
+      "mode": "100644",
+      "size": 285152,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Unified31(2).py",
+      "original_path": "EIE36_LLM_Unified31(2).py",
+      "blob_sha": "abdc69739997d19aa45d9ca769e89df82a12700e",
+      "mode": "100644",
+      "size": 275201,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Unified31.py",
+      "original_path": "EIE36_LLM_Unified31.py",
+      "blob_sha": "abdc69739997d19aa45d9ca769e89df82a12700e",
+      "mode": "100644",
+      "size": 275201,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_LLM_Workspace.py",
+      "original_path": "EIE36_LLM_Workspace.py",
+      "blob_sha": "ee65be32e6b43db12153e0627c9d4061e693451d",
+      "mode": "100644",
+      "size": 243717,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_log_261224_180124.txt",
+      "original_path": "EIE36_log_261224_180124.txt",
+      "blob_sha": "7472ebb2be4718d21b376eab4ac2ef4269525996",
+      "mode": "100644",
+      "size": 13464636,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/EIE36_test_report.txt",
+      "original_path": "EIE36_test_report.txt",
+      "blob_sha": "b4b5fc2792b6f184b4400a31d27f2f3c79670ee1",
+      "mode": "100644",
+      "size": 2641,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-37/EIE37_Game37_view.py",
+      "original_path": "EIE37_Game37_view.py",
+      "blob_sha": "f84650cc03a3ad5a48fbb4a39e3e9cb3c64864b1",
+      "mode": "100644",
+      "size": 35359,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-39/EIE39_Game39_view.py",
+      "original_path": "EIE39_Game39_view.py",
+      "blob_sha": "6a3cc0dd35576fe45e952adc8590b718e13b617f",
+      "mode": "100644",
+      "size": 38053,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-39/EIE39_Tangent_Core.py",
+      "original_path": "EIE39_Tangent_Core.py",
+      "blob_sha": "125cfe3b846d379e0ea94b24ab06df7ddd7ca16b",
+      "mode": "100644",
+      "size": 422096,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-37/EIE_Research37_Unified_Core.zip",
+      "original_path": "EIE_Research37_Unified_Core.zip",
+      "blob_sha": "f6201ac796805d53d2e60d0ceefec7c8980fb0ea",
+      "mode": "100644",
+      "size": 117158,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-38/EIE_Research38_Cooperative_Continuity.zip",
+      "original_path": "EIE_Research38_Cooperative_Continuity.zip",
+      "blob_sha": "ef93f6f522fef6961fbfa24259c46eb21867c858",
+      "mode": "100644",
+      "size": 125095,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-39/EIE_Research39_Tangent_Signposts.zip",
+      "original_path": "EIE_Research39_Tangent_Signposts.zip",
+      "blob_sha": "18c85e9bdc1152ee5803731bac37f68416031f65",
+      "mode": "100644",
+      "size": 130202,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "PRIME-ANIME/PRIME_ANIME_conversation_recovery.zip",
+      "original_path": "PRIME_ANIME_conversation_recovery.zip",
+      "blob_sha": "48e120fe16152d7ff49e3fbb856c4a303957f6fa",
+      "mode": "100644",
+      "size": 101908,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-38/README (1).txt",
+      "original_path": "README (1).txt",
+      "blob_sha": "69766292b620c1e19908b1cad04992b2eff9fa61",
+      "mode": "100644",
+      "size": 3626,
+      "source_branches": [
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit stage/research identity in document header",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-37/READMEeie37.txt",
+      "original_path": "READMEeie37.txt",
+      "blob_sha": "7f0e6c00e2466583a225878f0bf044d832fc56f3",
+      "mode": "100644",
+      "size": 5384,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-39/READMEeie39.txt",
+      "original_path": "READMEeie39.txt",
+      "blob_sha": "f9938ad6b8f7dd5c67b83f743945fad160d4f513",
+      "mode": "100644",
+      "size": 6409,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-23/Stage23_EIE_restored.py",
+      "original_path": "Stage23_EIE_restored.py",
+      "blob_sha": "a5032982bc12d6713c9d5b165b9bc387e9c2e023",
+      "mode": "100644",
+      "size": 116103,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-37/TEST_RESULTS(2).txt",
+      "original_path": "TEST_RESULTS(2).txt",
+      "blob_sha": "8f93952c73f09c04e430fde4b1bd53fab9274d1a",
+      "mode": "100644",
+      "size": 3144,
+      "source_branches": [
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit research test report heading",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-38/TEST_RESULTS(3).txt",
+      "original_path": "TEST_RESULTS(3).txt",
+      "blob_sha": "3786c04119b588f33de1e805da67118482a8db6a",
+      "mode": "100644",
+      "size": 3596,
+      "source_branches": [
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit research test report heading",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-39/TEST_RESULTS.txt",
+      "original_path": "TEST_RESULTS.txt",
+      "blob_sha": "234b4f5d9e61a73ef9f9d36366df27663996ca5a",
+      "mode": "100644",
+      "size": 3729,
+      "source_branches": [
+        "patch"
+      ],
+      "classification": {
+        "evidence": "Explicit research test report heading",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-39/TEST_RESULTSeie39.txt",
+      "original_path": "TEST_RESULTSeie39.txt",
+      "blob_sha": "234b4f5d9e61a73ef9f9d36366df27663996ca5a",
+      "mode": "100644",
+      "size": 3729,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-35/Game/Wabbit_Quest_Game35.zip",
+      "original_path": "Wabbit_Quest_Game35.zip",
+      "blob_sha": "7edaf2e7ed898f215469e5b564653a110735af6c",
+      "mode": "100644",
+      "size": 94185,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/Game/Wabbit_Quest_Game36_Reports.zip",
+      "original_path": "Wabbit_Quest_Game36_Reports.zip",
+      "blob_sha": "98e77828ae4720a1dc6a46a15f9d630889f715a4",
+      "mode": "100644",
+      "size": 105760,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/eie36_log_261224_192447.txt",
+      "original_path": "eie36_log_261224_192447.txt",
+      "blob_sha": "5292ab1bd2f821567f1adcf0c2439a1ce46cdce1",
+      "mode": "100644",
+      "size": 2933261,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-36/eie36_uni_261225_041628(1).txt",
+      "original_path": "eie36_uni_261225_041628(1).txt",
+      "blob_sha": "c92f4093db764800e390ebbb6f5ce36b43c449c1",
+      "mode": "100644",
+      "size": 38834,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-35/Game/game35_261226_160223_readable.txt",
+      "original_path": "game35_261226_160223_readable.txt",
+      "blob_sha": "d2415f54d1e1fd3f6a3d433c9dee46db40853e97",
+      "mode": "100644",
+      "size": 10138,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-30/test_eie30.py",
+      "original_path": "test_eie30.py",
+      "blob_sha": "9e20b73ce18487cbc454b162ea026049ca08484e",
+      "mode": "100644",
+      "size": 1859,
+      "source_branches": [
+        "patch"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-32/WabbitQuest32.zip",
+      "original_path": "WabbitQuest32.zip",
+      "blob_sha": "fe933105ac0441e517e01aa635ef2985f94b2dd1",
+      "mode": "100644",
+      "size": 5610985,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-33/WabbitQuest33.zip",
+      "original_path": "WabbitQuest33.zip",
+      "blob_sha": "b9a2d0190bd21e7cd1606f84796304a8e77b72cc",
+      "mode": "100644",
+      "size": 5705360,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Sensory-Nexus/Build-01/WabbitSensoryNexus01.zip",
+      "original_path": "WabbitSensoryNexus01.zip",
+      "blob_sha": "486d0bf263f1fa5a1a2a7c03a7510d7518f8c9c9",
+      "mode": "100644",
+      "size": 17460,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-33/fresh33.log",
+      "original_path": "fresh33.log",
+      "blob_sha": "3736b7d75d0d3a54a5cc383a946faeab3f509ed2",
+      "mode": "100644",
+      "size": 3261,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-33/regression32_on33.log",
+      "original_path": "regression32_on33.log",
+      "blob_sha": "b51181e5b90554cd99e2916386b5d5508fc47e81",
+      "mode": "100644",
+      "size": 1496,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-33/CURIOSITY33_README.md",
+      "original_path": "CURIOSITY33_README.md",
+      "blob_sha": "3f9b7195f40f70707e76ed0ea8ca0e47165075d2",
+      "mode": "100644",
+      "size": 5420,
+      "source_branches": [],
+      "source_package": {
+        "archive": "WabbitQuest/Build-33/WabbitQuest33.zip",
+        "member": "CURIOSITY33_README.md",
+        "blob_sha": "b9a2d0190bd21e7cd1606f84796304a8e77b72cc",
+        "verified_exact_member": true
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-32/SENSORY32_README.md",
+      "original_path": "SENSORY32_README.md",
+      "blob_sha": "070e5832cd3f856ca2f91ca6627d58b49af6a1a5",
+      "mode": "100644",
+      "size": 6161,
+      "source_branches": [],
+      "source_package": {
+        "archive": "WabbitQuest/Build-32/WabbitQuest32.zip",
+        "member": "SENSORY32_README.md",
+        "blob_sha": "fe933105ac0441e517e01aa635ef2985f94b2dd1",
+        "verified_exact_member": true
+      }
+    },
+    {
+      "archive_path": "Wabbit-Sensory-Nexus/Build-01/README.md",
+      "original_path": "WabbitSensoryNexus01/README.md",
+      "blob_sha": "b31c0cdaf68a6b663e05f99efdb8a2f610d5fe84",
+      "mode": "100644",
+      "size": 6046,
+      "source_branches": [],
+      "source_package": {
+        "archive": "Wabbit-Sensory-Nexus/Build-01/WabbitSensoryNexus01.zip",
+        "member": "WabbitSensoryNexus01/README.md",
+        "blob_sha": "486d0bf263f1fa5a1a2a7c03a7510d7518f8c9c9",
+        "verified_exact_member": true
+      }
+    },
+    {
+      "archive_path": "Wabbit-Sensory-Nexus/Build-01/TEST_RESULTS.txt",
+      "original_path": "WabbitSensoryNexus01/TEST_RESULTS.txt",
+      "blob_sha": "2cecf722608efb669bfeb7c1178ca4fd33379294",
+      "mode": "100644",
+      "size": 765,
+      "source_branches": [],
+      "source_package": {
+        "archive": "Wabbit-Sensory-Nexus/Build-01/WabbitSensoryNexus01.zip",
+        "member": "WabbitSensoryNexus01/TEST_RESULTS.txt",
+        "blob_sha": "486d0bf263f1fa5a1a2a7c03a7510d7518f8c9c9",
+        "verified_exact_member": true
+      }
+    },
+    {
+      "archive_path": "Wabbit-Sensory-Nexus/Build-01/MANIFEST.json",
+      "original_path": "WabbitSensoryNexus01/MANIFEST.json",
+      "blob_sha": "c26ea943a610dab1799cc29ccc2fde265833c894",
+      "mode": "100644",
+      "size": 648,
+      "source_branches": [],
+      "source_package": {
+        "archive": "Wabbit-Sensory-Nexus/Build-01/WabbitSensoryNexus01.zip",
+        "member": "WabbitSensoryNexus01/MANIFEST.json",
+        "blob_sha": "486d0bf263f1fa5a1a2a7c03a7510d7518f8c9c9",
+        "verified_exact_member": true
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-32/SENSORY32_REGRESSION_LOG.txt",
+      "original_path": "SENSORY32_REGRESSION_LOG.txt",
+      "blob_sha": "9268a4877b7e7e3bf8ff6df963c804469be3082f",
+      "mode": "100644",
+      "size": 2264,
+      "source_branches": [],
+      "source_package": {
+        "archive": "WabbitQuest/Build-32/WabbitQuest32.zip",
+        "member": "SENSORY32_REGRESSION_LOG.txt",
+        "blob_sha": "fe933105ac0441e517e01aa635ef2985f94b2dd1",
+        "verified_exact_member": true
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-34/WabbitQuest34.zip",
+      "original_path": "WabbitQuest34.zip",
+      "blob_sha": "b0964c577c88820c69200fd6a929dfec41e61d35",
+      "mode": "100644",
+      "size": 5793975,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Exact uploaded release filename and Git blob match to prior release provenance manifest",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-35/WabbitQuest35.zip",
+      "original_path": "WabbitQuest35.zip",
+      "blob_sha": "05150170ecbf71507fc6aeda46faf5e031d56029",
+      "mode": "100644",
+      "size": 5879335,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Exact uploaded release filename and Git blob match to prior release provenance manifest",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-36/WabbitQuest36.zip",
+      "original_path": "WabbitQuest36.zip",
+      "blob_sha": "cdc5cbb4e9ba760c33231cb177b042fca9ac55e8",
+      "mode": "100644",
+      "size": 6160228,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Exact uploaded release filename and Git blob match to prior release provenance manifest",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-37/WabbitQuest37.zip",
+      "original_path": "WabbitQuest37.zip",
+      "blob_sha": "170cebe8a846f9a0742f52a6970dd686fd44e5f1",
+      "mode": "100644",
+      "size": 6442318,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-38/WabbitQuest38.zip",
+      "original_path": "WabbitQuest38.zip",
+      "blob_sha": "94633956e7899efc8cc123bbf2dc8d5f50f93a81",
+      "mode": "100644",
+      "size": 6681578,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-39/WabbitQuest39.zip",
+      "original_path": "WabbitQuest39.zip",
+      "blob_sha": "262cfd6b22cdd4fcb533cd2d5ff2b7e9d0020342",
+      "mode": "100644",
+      "size": 7034666,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-37/NAMES37_README.md",
+      "original_path": "NAMES37_README.md",
+      "blob_sha": "2c181deb5723399ff55e2bb2bc923ea80ab0ee32",
+      "mode": "100644",
+      "size": 4566,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-37/NAMES37_TEST_LOG.txt",
+      "original_path": "NAMES37_TEST_LOG.txt",
+      "blob_sha": "529b739dbf55536a8274a81380d6c69d0b9c4137",
+      "mode": "100644",
+      "size": 1023,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-37/Documentation/COMMAND_CODEX_v37.txt",
+      "original_path": "COMMAND_CODEX_v37.txt",
+      "blob_sha": "8c5eeb9eed51563cc0f880f1168b4bc016e78af3",
+      "mode": "100644",
+      "size": 155270,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-53/EIE53_Name_Foundry_Core.py",
+      "original_path": "EIE53_Name_Foundry_Core.py",
+      "blob_sha": "051b8ee16b077a1393e7d294286e86e11bd0dde0",
+      "mode": "100644",
+      "size": 721785,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-38/LEGACY38_README.md",
+      "original_path": "LEGACY38_README.md",
+      "blob_sha": "94146d44e8738f8db12cee6f4526f0e3df87ab81",
+      "mode": "100644",
+      "size": 7913,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-38/LEGACY38_TEST_LOG.txt",
+      "original_path": "LEGACY38_TEST_LOG.txt",
+      "blob_sha": "6971f9e2fd3e7a294653a24e7deb1854fadbd35e",
+      "mode": "100644",
+      "size": 2706,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-38/LEGACY38_MANIFEST.json",
+      "original_path": "LEGACY38_MANIFEST.json",
+      "blob_sha": "a165f07f6d9f4e04f17d555a973856e246fe80cc",
+      "mode": "100644",
+      "size": 59285,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-38/Documentation/COMMAND_CODEX_v38.txt",
+      "original_path": "COMMAND_CODEX_v38.txt",
+      "blob_sha": "a6f8736d94aa719e78bb191ba4c1cbf017fe0ff7",
+      "mode": "100644",
+      "size": 163395,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-54/EIE54_Legacy_of_Names_Core.py",
+      "original_path": "EIE54_Legacy_of_Names_Core.py",
+      "blob_sha": "301ab4bd45df13f586a5c973a67c657e343fd5b1",
+      "mode": "100644",
+      "size": 737128,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-39/BIRTH39_README.md",
+      "original_path": "BIRTH39_README.md",
+      "blob_sha": "47586a48e8a1d7211576196812074ac3fddc8f07",
+      "mode": "100644",
+      "size": 6355,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-39/BIRTH39_TEST_LOG.txt",
+      "original_path": "BIRTH39_TEST_LOG.txt",
+      "blob_sha": "2ff5a10c4551074d1594f842e51367729fae9dfb",
+      "mode": "100644",
+      "size": 1426,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-39/BIRTH39_MANIFEST.json",
+      "original_path": "BIRTH39_MANIFEST.json",
+      "blob_sha": "0d63e18f620114b5bc0646f4a67636a3ff2e5f40",
+      "mode": "100644",
+      "size": 61575,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-39/Documentation/COMMAND_CODEX_v39.txt",
+      "original_path": "COMMAND_CODEX_v39.txt",
+      "blob_sha": "262ae7aa31fa9478618710e8b6b65812c5b6dfd3",
+      "mode": "100644",
+      "size": 169933,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    },
+    {
+      "archive_path": "EIE-Genesis/Stage-55/EIE55_Birth_Signatures_Core.py",
+      "original_path": "EIE55_Birth_Signatures_Core.py",
+      "blob_sha": "452758530a175010e15ef49603bfa079ce8da23e",
+      "mode": "100644",
+      "size": 747005,
+      "source_branches": [
+        "main"
+      ],
+      "classification": {
+        "evidence": "Verified release identity and exact local Git blob SHA",
+        "confidence": "explicit"
+      }
+    }
+  ],
+  "extracted_package_members": 6,
+  "total_indexed_files": 507,
+  "previous_archive_commit": "072e24f01c6a18515912dd070eb560a60be02b65",
+  "previous_index": "BUILD_INDEX_2026-12-31_RELEASES_34-36.json",
+  "scope_note": "All source-branch entries matched by filename/blob/mode. Additional archive-only files listed separately. Four new conversation batches, receipt and current index excluded from self-referential inventory; their names are listed in the receipt. Prior indices preserved.",
+  "archive_only_inventory": [
+    {
+      "path": "BUILD_INDEX.json",
+      "blob_sha": "b134c6c7be4c5ca17c346f440d21e8dd0baab52e",
+      "mode": "100644",
+      "size": 174770
+    },
+    {
+      "path": "BUILD_INDEX_2026-12-31_RELEASES_34-36.json",
+      "blob_sha": "fa77123cd21cc19341ddaf541cb256232c605b22",
+      "mode": "100644",
+      "size": 185429
+    },
+    {
+      "path": "CLASSIFICATION_REVIEW.json",
+      "blob_sha": "7d64792847bc5fa1e0d2403fc726d9e3ed6f313b",
+      "mode": "100644",
+      "size": 35153
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/001-exchanges-01-05.txt",
+      "blob_sha": "68aec53cda8a34d51239228074e773a5d3e933ce",
+      "mode": "100644",
+      "size": 17552
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/002-exchanges-06-10.txt",
+      "blob_sha": "197d911d0f1ac544eb89f4875574a2bfd94d9cda",
+      "mode": "100644",
+      "size": 9351
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/003-exchanges-11-15.txt",
+      "blob_sha": "82fb73bac057cc7c68f01ec17c63deafa7dc854b",
+      "mode": "100644",
+      "size": 7792
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/004-exchanges-16-20.txt",
+      "blob_sha": "28f774ef20021382e2d89b33217fe3b9ffc16009",
+      "mode": "100644",
+      "size": 16410
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/005-exchanges-21-25.txt",
+      "blob_sha": "4e074c8359aa07e13cd80998e654fd1c261707f7",
+      "mode": "100644",
+      "size": 9270
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/006-exchanges-26-30.txt",
+      "blob_sha": "b4b67c9a642a62ef76260f1ea65091da69e8eac3",
+      "mode": "100644",
+      "size": 7637
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/007-exchanges-31-35.txt",
+      "blob_sha": "f972ec271f8eebac1bf12d4c2cb154c6b3abb81c",
+      "mode": "100644",
+      "size": 11045
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/008-exchanges-36-40.txt",
+      "blob_sha": "3ba221d199982b994c8cafb6efd7134f3cb88a81",
+      "mode": "100644",
+      "size": 18532
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/009-exchanges-41-45.txt",
+      "blob_sha": "bd9a435a93b9329fd960b28dfe33b2a68e8daa3d",
+      "mode": "100644",
+      "size": 11256
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/010-exchanges-46-50.txt",
+      "blob_sha": "cc7023b2d33148fe8d82fca4b8180fd428ef6361",
+      "mode": "100644",
+      "size": 13789
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/011-turns-51-55.txt",
+      "blob_sha": "28bce499e4f80cd7561f253885e4735aad6b8319",
+      "mode": "100644",
+      "size": 8860
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/012-turns-56-60.txt",
+      "blob_sha": "419592da60982203705f932733de28d098ef0f71",
+      "mode": "100644",
+      "size": 9443
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Build34-hunch-recipes.txt",
+      "blob_sha": "3810d29a957f662e327433b7bfeb7c2d3568c861",
+      "mode": "100644",
+      "size": 50679
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Build34-lookup-experiments.txt",
+      "blob_sha": "43a331d41cdd7dd0096ca4f2af6634513c80c6de",
+      "mode": "100644",
+      "size": 110526
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Build34-migration-and-recall.txt",
+      "blob_sha": "b37536ddca4069eb4e1fb16ad0a742fccf728ab7",
+      "mode": "100644",
+      "size": 24634
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Curiosity-followup.txt",
+      "blob_sha": "ecdbc0a9d7965e44cf1219afde01e8bb29c092d0",
+      "mode": "100644",
+      "size": 24186
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Historical-recall-comparison.txt",
+      "blob_sha": "a15a53b8120899bd1fd3969b421dfc7bd6ba5863",
+      "mode": "100644",
+      "size": 28138
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Hunch-history-tail.txt",
+      "blob_sha": "68301753ece59e8a580bfb19f80ad6efc168eb5c",
+      "mode": "100644",
+      "size": 172513
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Machine-receipts.txt",
+      "blob_sha": "e6df307902cac24f0b981f3650e0d24d737b272d",
+      "mode": "100644",
+      "size": 20855
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Machine-request-private.txt",
+      "blob_sha": "c98e37616feb23d6ea116aed28a030e171b42c3a",
+      "mode": "100644",
+      "size": 39122
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Machine-sharing.txt",
+      "blob_sha": "20f97d3aeab74800aa6f06dbb9c31622a3763bcd",
+      "mode": "100644",
+      "size": 135997
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Persistence-and-Wave-3.txt",
+      "blob_sha": "d0f3a6975b2f1a13f21a39f1b82b50b2ac81dcd5",
+      "mode": "100644",
+      "size": 25493
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Private-review-diagnostics.txt",
+      "blob_sha": "0407e8e69eab9f95ccd0e8ee88a2142cd1f39843",
+      "mode": "100644",
+      "size": 31244
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Sensory-experiment.txt",
+      "blob_sha": "0b7e68e0da8c4e45677a1e9af4f85e5e3069a7b2",
+      "mode": "100644",
+      "size": 13191
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Wave-1.txt",
+      "blob_sha": "4d876e0c9a96e46449eb66b793d3ef95022c3a1f",
+      "mode": "100644",
+      "size": 17904
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Wave-2-inspection.txt",
+      "blob_sha": "84805d3bcb23eef85ca7f44b0ecd9a3b4289cd1a",
+      "mode": "100644",
+      "size": 353500
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Wave-2.txt",
+      "blob_sha": "33a1ab908f55cdbd2178186765078ab16f86343e",
+      "mode": "100644",
+      "size": 129647
+    },
+    {
+      "path": "Development-Conversations/2026-12-31/Evidence/Wonderland33_Persistence01.txt",
+      "blob_sha": "a4fc4e84f08d14cdc5ac356ddf3d1b492f7593d4",
+      "mode": "100644",
+      "size": 391062
+    },
+    {
+      "path": "Development-Conversations/Historical/2026-12-23-to-31-recovered-excerpts.txt",
+      "blob_sha": "7c7968f19b262da4220e06975b8883629be5a1f1",
+      "mode": "100644",
+      "size": 6141
+    },
+    {
+      "path": "Development-Conversations/README.md",
+      "blob_sha": "07bac6f99601efca507f34dcbd2b0d90ca8e7e22",
+      "mode": "100644",
+      "size": 2248
+    },
+    {
+      "path": "Development-Updates/2026-12-31-Master-Update-34-36.md",
+      "blob_sha": "27b6adeab1f52c87f283dde6c07a37e3293031ce",
+      "mode": "100644",
+      "size": 4426
+    },
+    {
+      "path": "Development-Updates/2026-12-31-Publication-Confirmed-34-36.md",
+      "blob_sha": "1d96262009865a79c290a8d0e0956675285e5dc5",
+      "mode": "100644",
+      "size": 2086
+    },
+    {
+      "path": "EIE-Genesis/Stage-52/EIE52_Universal_Lookup_Core.py",
+      "blob_sha": "1e27b3c47a0287faa635942584b1332f853622c2",
+      "mode": "100644",
+      "size": 711981
+    },
+    {
+      "path": "Historical-Archives/Archive-Index-History/5b966c3bd340/BUILD_INDEX.json",
+      "blob_sha": "c8199925bca6babf4387cee7d1ea7b9af3b25180",
+      "mode": "100644",
+      "size": 170058
+    },
+    {
+      "path": "Historical-Archives/Archive-Index-History/5b966c3bd340/README.md",
+      "blob_sha": "8ba6db4752c1f0bd1c996a07b8dea860ac487071",
+      "mode": "100644",
+      "size": 1260
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "85ab3012b5729251871bd8122106f18468a5ee06",
+      "mode": "100644",
+      "size": 1832
+    },
+    {
+      "path": "WabbitQuest/Build-34/Documentation/COMMAND_CODEX_v34.txt",
+      "blob_sha": "6b1ab43ea8bd3cf18ae15326b93c8493e8b952fc",
+      "mode": "100644",
+      "size": 137058
+    },
+    {
+      "path": "WabbitQuest/Build-34/RECALL34_README.md",
+      "blob_sha": "8262f2a465221bdeee1f25673ebee6cdf242844f",
+      "mode": "100644",
+      "size": 6161
+    },
+    {
+      "path": "WabbitQuest/Build-34/RECALL34_TEST_LOG.txt",
+      "blob_sha": "13200ff6df9be773d373c2eca9e173f5bc18d86b",
+      "mode": "100644",
+      "size": 235
+    },
+    {
+      "path": "WabbitQuest/Build-35/Documentation/COMMAND_CODEX_v35.txt",
+      "blob_sha": "3754e63a29777c2daf192dbf9fc26f29dddb2631",
+      "mode": "100644",
+      "size": 144362
+    },
+    {
+      "path": "WabbitQuest/Build-35/HISTORY35_README.md",
+      "blob_sha": "76addb29d7cc9b3f6f5f129fb803061fb59a514a",
+      "mode": "100644",
+      "size": 7265
+    },
+    {
+      "path": "WabbitQuest/Build-35/HISTORY35_TEST_LOG.txt",
+      "blob_sha": "7d3d39565d7e7a3c0291596a2955ffbccfd1da04",
+      "mode": "100644",
+      "size": 2957
+    },
+    {
+      "path": "WabbitQuest/Build-36/Documentation/COMMAND_CODEX_v36.txt",
+      "blob_sha": "499dc0505e0b359e2f3b542fd22825a6eee5cd2b",
+      "mode": "100644",
+      "size": 150531
+    },
+    {
+      "path": "WabbitQuest/Build-36/LOOKUP36_README.md",
+      "blob_sha": "936a00c03563848edb14af9bf481ce852d008704",
+      "mode": "100644",
+      "size": 6137
+    },
+    {
+      "path": "WabbitQuest/Build-36/LOOKUP36_TEST_LOG.txt",
+      "blob_sha": "8e1ecaf67b47909b08dff11afb28f485621cf928",
+      "mode": "100644",
+      "size": 822
+    }
+  ]
+}

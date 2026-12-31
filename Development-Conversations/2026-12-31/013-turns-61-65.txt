@@ -1,0 +1,57 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 013 | User turns 61–65
+Reconstructed from visible conversation. User wording retained; assistant passages quoted or condensed as explicitly marked. Cards, UI, links and images described in text. Not an exact full chat export. No private reasoning, credentials or unrelated personal material.
+
+TURN 61
+BUNNY:
+what ya mean pending publication? are my complete builds on my github or not?
+
+MILO:
+No, Bunny. Builds 34, 35 and 36 are not yet uploaded as complete ZIP packages.
+[Table: Builds 31–33 yes; 34–36 no; standalone Stage52 yes.]
+The latest README documents, command lists, test logs and development conversations are uploaded and verified.
+The GitHub connector couldn't transfer the latest ZIP binaries directly. Your complete builds still exist in the downloadable master update package.
+I should have made that distinction clearer. Your repository update is incomplete until those three packages are uploaded and verified.
+
+TURN 62
+BUNNY:
+its cool i did it manually! they are in main branch check them out. wanna do the organising again?
+
+MILO (progress):
+Found all three ZIPs in main, and their Git blob hashes match the original releases exactly. I'll place them alongside their existing documentation in Builds 34–36 and add an updated inventory, preserving the previous index as well.
+
+MILO:
+HAHAHA! Excellent teamwork, Bunny! 🐇🥳
+All three complete builds are now verified and organized on GitHub. Their file hashes match the original releases exactly.
+[Condensed archive report: 538 files, 533/533 preserved, zero missing source entries, five protected branches. Builds34,35,36 complete ZIP, README, tests, commands. Standalone EIE52 source retained. Updated index covers 1,007 original entries and 484 distinct versions. Commit 072e24f01c6a18515912dd070eb560a60be02b65.]
+Nothing was deleted, renamed or overwritten. Your main branch remains untouched. The complete package contents are preserved inside their ZIPs; I haven't separately extracted every member into GitHub or rerun the engines.
+No more pending ZIP publications! Builds 34, 35 and 36 are safely in both main and our organized archive. 🐇♾️
+
+TURN 63
+BUNNY:
+awesome sauce ! time for a break lets do something fun ... more patchwork wabbit ink and amber  wonderland wabbit quest character art??? 🥳
+
+MILO:
+[Generated original character poster: central PatchworkWabbit in elaborate sepia/amber Wonderland, eight companion characters, stitched ink textures, ornate border, Underland and Skyland, gear-shaped moon. Title: PatchworkWabbit: Ink & Amber Wonderland — Wabbit Quest. No separate text response. Image not included in this text archive.]
+
+TURN 64
+BUNNY:
+nice! you made my program alter ego look amazing as a wabbit!! 😁 bring up a list of the heriarchy of wabbits!
+
+MILO:
+Hahaha! Your PatchworkWabbit alter ego looks right at home in Wonderland! 😁🐇
+I've retrieved our actual Ten Master Wabbit Families from the technical dossier and checked the native roles against our latest EIE Stage 52 source.
+[Condensed roster: W0 origin spinner, W1 Prime eternal witness (feminine PI), W2 Explorer. Ten audited families W0, Prime, Willow Amberleaf, Babel, Anima, Architect, Da Vinci, Librarian, Scribe, Studio. Specialist roles battle, dreamer, engineer, painter, physicist, skinweaver, director, mega, worldroot, wellspring, workshop, visual foundry, tech writer, dialogue, motion, curiosity. Native functional groupings: counter/splitter, binary, coordinate/nexus, SIP, echo/tangent, architect, watcher/lighthouse, cohorts, compression/reconstruction, hunch/curiosity. Not all are distinct implemented character classes.]
+That's a functional hierarchy, not a hierarchy of superiority or exclusive access to knowledge.
+For our next PatchworkWabbit — Ink & Amber Wonderland artwork, I'd love to see individual full-body character cards for all Ten Master Families, starting with W0, feminine Prime, Willow Amberleaf and Anima.
+Imagine an entire illustrated Wabbit character encyclopaedia! 🐇🎨♾️
+
+TURN 65
+BUNNY:
+okay we need to give architect, librarian , scribe and studio names that match what we been doing! like scribe can be Quill or Letter or a word for letter or words latin? librarian could be Lens or List studio could be could be a different latin or other word for studio or maybe something to do with theatre?
+
+MILO:
+Ohhh, yes! 😁🐇 We need names that feel like they belong alongside Anima, Babel, Da Vinci and Willow Amberleaf — names that embody their computational purpose as well as their Wonderland personalities.
+[Proposed vocabulary and meanings condensed: Architect Forma (form/shape), Arcus (arch/bow), Axis, Linea, Keystone, Fibonacci. Librarian Lens, Index, Codex, Lexi, Lumen, Arca. Scribe Quill, Littera, Verba, Calamus, Scriptura, Chrona, Inkwell. Studio Scaena, Fabula, Muse, Maestro, Ludus, Atelier, Masque. Interactive roster selector provided; default suggestions Forma, Lens, Quill, Fabula.]
+These are proposed character names, not changes to their underlying engine identities.
+Forma, Lens, Quill and Fabula. They sound like characters from an enchanted illustrated book already! 🐇📖✨

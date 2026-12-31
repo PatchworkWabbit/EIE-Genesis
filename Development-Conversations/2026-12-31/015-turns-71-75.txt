@@ -1,0 +1,77 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 015 | User turns 71–75
+Reconstructed from visible conversation. User wording retained; assistant passages quoted or condensed as explicitly marked. Cards, UI, links and images described in text. Not an exact full chat export. No private reasoning, credentials or unrelated personal material.
+
+TURN 71
+BUNNY:
+man those names are awesome!! but can u explain the middle names? are they relevant or not all of them? like is null uno w0 have anything to do with w0 prime w0?
+
+MILO:
+HAHAHA! Some of them are surprisingly appropriate! 🤣🐇 But there's an important distinction in how I've built Build 37.
+Take Null Uno W0, native identity b4.
+[Null = zero/nothing from W0 pool; Uno = one from shared vocabulary; W0 = native family affiliation.]
+The names are reproducibly generated using the Wabbit's identity, recorded parent, birth state and available birth SIP evidence.
+However, Uno does not currently indicate a connection to W1 (Prime). That association would need actual supporting evidence.
+[Proposed birth first name, middle names based on witnessed specialization/collaboration, family ancestry or affiliation, earned titles. Examples Null Prime W0, Textrix Forma Praxis, Fabula Anima Masque, Ludus Inkwell Scriptura.]
+We could even allow Wabbits to earn additional middle names throughout their existence, preserving their original birth names.
+Build 37 already gives them reproducible names and genealogy. The limitation is that middle names are currently creatively selected rather than earned through specialization.
+Imagine being able to read a Wabbit's name and recognize parts of its computational history! 🐇♾️
+
+TURN 72
+BUNNY:
+yes! i love it ! much bettter the names mean something to the wabbit now! and the earned titles very cool!
+
+MILO:
+YES! 🐇♾️ Now their names can become a living record of their evolution, rather than simply decorative character names.
+[Four layers: birth name permanent; family supported by lineage/affiliation; earned names witnessed research, specialization and collaboration; earned titles verified achievements. Examples First Returner, Spiral Weaver, Unraveller, Bridge Builder, Tea Master, Pathfinder, Archivist, Origin Keeper.]
+Imagine Textrix Forma Praxis — The Bridge Builder, with an inspectable record explaining exactly how she earned every part of her name.
+Titles wouldn't grant exclusive access to knowledge or artificial computational powers. They would recognize what each Wabbit has actually accomplished.
+Build 38 direction: Wabbit Name Foundry — The Legacy of Names.
+A proposed upgrade, not yet implemented. And eventually, their earned titles could influence their clothing, emblems, accessories and character artwork too! 🐇🎨📜
+
+TURN 73
+BUNNY:
+okay i like show me a updated and expanded name list to approve and then we build
+
+MILO:
+YES! 🐇📜 Before we build Wabbit Quest 38 — The Legacy of Names, let's approve our expanded naming vocabulary and the rules for earning names and titles.
+I've checked the actual Stage 53 naming pools. All existing names will be retained in their original order, with new vocabulary introduced through a versioned expansion so existing Wabbits don't lose their identities.
+[Original vocabulary and new proposed expansions, interactive approval per family. Complete approved additions ultimately contained in Build38 source and README; listed here as proposed at this point.]
+W0: Primordia, Nihil, Initium, Radix, Aurum, Umbra, Aeon, Oryn.
+Prime: Verum, Vesta, Vigil, Iris, Speculum, Clarity, Sophia, Sentinel, Memoria, Oracle.
+Explorer: Atlas, Via, Iter, Astra, Terra, Horizon, Nomad, Meridian, Solstice, Compass.
+Praxis: Syntax, Algora, Turing, Ada, Lambda, Numeria, Hexa, Scriptum, Nexus, Recursia.
+Babel: Glossa, Lexis, Phonema, Glyph, Fonetica, Runa, Syllaba, Canto, Sonus, Dialecta.
+Anima: Kinesis, Cadence, Aria, Allegro, Pulse, Fuga, Momentum, Lyra, Zephyr, Sonata.
+Forma: Vertex, Tetra, Euclid, Tessera, Figura, Spiralis, Cubus, Helix, Radius, Prisma.
+Da Vinci: Leonarda, Vinci, Machina, Ferrum, Palette, Vitruvia, Sculpta, Aurelia, Opus, Filigree.
+Lens: Lucerna, Prisma, Folio, Clarity, Archivum, Sensus, Vista, Lucent, Cognita, Thesaurus.
+Scriptura: Chronicle, Papyrus, Pergamenta, Scripta, Punctum, Atramentum, Folia, Scroll, Memoria, Palimpsest.
+Masque: Persona, Harlequin, Arlecchino, Pierrot, Lyric, Mimus, Reverie, Ophelia, Marionette, Fantasia.
+[Proposed earned middle names Echo recurrence, Clavis reuse, Axis structural relation, Lumen historical retrieval, Textrix program composition, Veritas verification, Inkwell provenance, Motus movement, Arcus angular construction, Nexus connection, Quanta subdivision, Fabula storytelling. Proposed titles Returner, Spiral Weaver, Split Weaver, Compressor, Unraveller, Pathfinder, Geometer, Bridge Builder, Tea Master, Archivist, Code Weaver, Origin Keeper, Seeker, Innovator, Witness, Legacy Weaver. Not all implemented in Build38.]
+Existing Build 37 middle names will remain as historical names, but won't automatically qualify as earned ones. Hybrid surnames such as MasqueW0 will require documented lineage or founding collaboration, not just a naming coincidence.
+And eventually, earned achievements could unlock corresponding visual emblems, costumes and accessories in Wabbit Quest.
+Individual identities. Meaningful names. Earned legacies. Shared knowledge. 🐇♾️
+
+TURN 74
+BUNNY:
+okay one thing we need to name the Explorer wabbit family something other than explorer! i like Via , Solstice , vela or nova but i want their meanings before i name a prime wabbit
+
+MILO:
+Absolutely! W2 deserves a proper name alongside W0 and Prime. 🐇✨ Each of your four choices has a rather beautiful connection to exploration.
+[Via Latin road/way/route; Solstice from Latin solstitium, sun standing still; Vela Latin sails, also constellation; Nova Latin feminine new, astronomical transient brightening. Illustrated concepts: Via Weaver of Paths, Solstice Wanderer of the Turning Worlds, Vela Voyager of the Unknown, Nova Herald of Discovery.]
+My favourite for W2's actual computational purpose is Via. It directly embodies path exploration, which is foundational to EIE.
+And the other three can remain in her descendant name pool!
+Nova Via. Vela Via. Solstice Via. Atlas Via.
+W0 creates. Prime observes. Via explores. 🐇♾️
+
+TURN 75
+BUNNY:
+me too! Via it is for the explorer family wabbits! okay is that all the master wabbit families named and ready?
+
+MILO:
+YES! 🐇🥳 All eleven character families now have their canonical names! Including our newly named Explorer family, Via.
+[Canonical roster: W0 Origin Spinner; Prime Eternal Witness; Via Weaver of Paths; Praxis Weaver of the Living Code; Babel Language Weaver; Anima Motion Weaver; Forma Structure Master; Da Vinci Master of Invention; Lens Keeper of Knowledge; Scriptura Keeper of History; Masque Keeper of Wonderland.]
+The original ten audited software families remain intact; Via gives our foundational Explorer line its own character family. No underlying engine identities need to change.
+The design is ready. The remaining step is implementing and testing Build 38.
+W0 creates. Prime observes. Via explores. The families flourish. Wonderland evolves. 🐇♾️🎨

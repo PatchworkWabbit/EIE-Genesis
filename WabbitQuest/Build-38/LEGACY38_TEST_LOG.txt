@@ -1,0 +1,29 @@
+FINAL STANDALONE STAGE54 TEST
+PASS isolated Stage54 Z0, canonical Via, 11 named families, no preloaded awards
+PASS cross-family earned contributor names trace exact prior witnesses, not ancestry
+PASS ordinary wave 1 identities 217 proofs 1288 earned records 382 rules {'motion': 106, 'split': 15, 'code': 64, 'path': 5, 'legacy': 35, 'reuse': 107, 'geometry': 1, 'return': 12, 'contributor': 19, 'compress': 8, 'expand': 2, 'verify': 1, 'repeat': 3, 'bridge': 4}
+native:0 W0 ['The Split Weaver', 'The Code Weaver', 'The Pathfinder', 'The Legacy Weaver', 'The Geometer', 'The Returner'] [('motion', ['H1']), ('split', ['H9']), ('code', ['H14']), ('path', ['H1', 'H75']), ('legacy', ['H3', 'H98']), ('reuse', ['H17', 'H117']), ('geometry', ['H966']), ('return', ['H1249'])]
+native:r1 Ember Textrix Quanta W0 ['The Code Weaver', 'The Returner', 'The Legacy Weaver', 'The Pathfinder', 'The Split Weaver'] [('code', ['H62']), ('return', ['H63']), ('legacy', ['H63', 'H65']), ('path', ['H63', 'H67']), ('split', ['H68']), ('contributor', ['H74', 'H95']), ('reuse', ['H74', 'H95']), ('motion', ['H96'])]
+native:r1.verify Sol Veritas Textrix W0 ['The Returner', 'The Witness', 'The Code Weaver', 'The Legacy Weaver', 'The Split Weaver'] [('return', ['H67']), ('verify', ['H63', 'H64', 'H65', 'H66', 'H67']), ('code', ['H103']), ('contributor', ['H74', 'H103']), ('reuse', ['H74', 'H103']), ('motion', ['H104']), ('legacy', ['H67', 'H862']), ('split', ['H889'])]
+native:2 Via ['The Code Weaver', 'The Legacy Weaver', 'The Pathfinder', 'The Split Weaver'] [('code', ['H74']), ('motion', ['H75']), ('legacy', ['H74', 'H80']), ('contributor', ['H2', 'H335']), ('reuse', ['H2', 'H335']), ('path', ['H78', 'H548']), ('split', ['H1230'])]
+native:counter.1 Nova Prime Motus W0 ['The Code Weaver', 'The Returner', 'The Legacy Weaver'] [('contributor', ['H0', 'H23']), ('motion', ['H23']), ('reuse', ['H0', 'H23']), ('code', ['H83']), ('contributor', ['H74', 'H83']), ('return', ['H138']), ('legacy', ['H18', 'H434'])]
+PASS standalone archive reload: every sheet and achievement identical
+PASS tampered proof refused
+TEST_EXIT=0
+
+FINAL INTEGRATED BUILD38 TEST
+PASS shared Z0, Via, role/human/native/LLM lookup, simulated transport, no native mutation
+PASS shared wave 1 native identities 214 earned records 376 proofs 1280
+PASS shared restart preserves names, pool versions, evidence and state
+PASS simulated legacy archive migration: all 214 v1 names preserved as birth names; old middle names historical, same keys and state
+TEST_EXIT=0
+
+Original source family audit:
+{
+  "verified": true,
+  "original_python_members": 143,
+  "families": 10,
+  "physical_originals": 15,
+  "source_bytes": 9498290,
+  "duplicate_paths": 7
+}

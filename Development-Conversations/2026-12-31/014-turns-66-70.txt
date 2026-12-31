@@ -1,0 +1,74 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 014 | User turns 66–70
+Reconstructed from visible conversation. User wording retained; assistant passages quoted or condensed as explicitly marked. Cards, UI, links and images described in text. Not an exact full chat export. No private reasoning, credentials or unrelated personal material.
+
+TURN 66
+BUNNY:
+Let's use these character names: Architect = Forma, Librarian = Lens, Scribe = Scriptura, Studio = Masque. Make these our canonical Wabbit character names.
+
+MILO:
+It's official! The Ten Master Wabbits of Ink & Amber Wonderland have their canonical names! 🐇📜✨
+[Canonical roster: W0 Origin Spinner, Prime Eternal Witness, Willow Amberleaf Programmer, Babel Language Weaver, Anima Motion Weaver, Forma Structure Master, Da Vinci Master of Invention, Lens Keeper of Knowledge, Scriptura Keeper of History, Masque Keeper of Wonderland.]
+I've saved these as our canonical character names. Their underlying engine identities remain unchanged; no code or repository modifications have been made.
+Scriptura and Masque especially suit our gothic ink-and-amber fantasy aesthetic. Imagine Masque wearing an elaborate theatrical half-mask, surrounded by enchanted stage curtains and miniature floating worlds! 🎭🐇
+
+TURN 67
+BUNNY:
+lol i feel sorry for the programmers they got willow ambeleaf beacause of a primitive naming idea
+
+MILO:
+HAHAHA! 🤣🐇 Everyone else gets an ancient, mystical title, and the programmer sounds like she runs a little herbalist shop!
+Poor Willow Amberleaf, quietly debugging the fabric of reality while Scriptura and Forma get all the dramatic introductions.
+We could give her an earned title instead of replacing her original identity.
+[Suggested Code Weaver, Architect of Logic, Syntax Sorceress, Mistress of the Living Code, Weaver of the Infinite.]
+I rather like The Code Weaver. Her original name becomes part of her historical provenance, while her title reflects how far she's evolved.
+Even character names can have an evolutionary history in Wonderland! 🐇♾️
+
+TURN 68
+BUNNY:
+lets give her a real prime name! willow amberleaf can be a nickname souvenier from the previous versions! whats a anceit sounding name for a programmer? crypt? code?
+
+MILO:
+HAHAHA! 🤣🐇 Willow Amberleaf becomes her childhood nickname, preserved in the ancient archives!
+For her true Master Wabbit name, I'd lean into ancient language, logic, symbols and executable knowledge.
+[Suggested Codex, Crypta, Logos, Cipher, Clavis, Oraculum, Praxis, Gramma, Textrix, Logica, Cryptoria, Codexia. Praxis means action or putting knowledge into practice; Textrix is a female weaver.]
+[Assistant recommended Codex, Clavis and Textrix. User chose Praxis next.]
+Imagine her introducing herself: "I am Codex, though the ancient archives remember me as Willow Amberleaf." 🐇🗝️♾️
+
+CORRECTION TO TURN NUMBERING:
+The next user message (choice of Praxis and descendants) precedes the two build/correction messages. It is preserved here as TURN 69a; the final two messages are treated as one interrupted build request and response, TURN 70a/b. This avoids silently omitting a user message.
+
+TURN 69a
+BUNNY:
+they are good but lets use Praxis ! and i was thinking so many wabbits get spawned can we use all these names for name and family name generation imagine Textra Praxis a child wabbit programmer from praxis! or Fabula MasqueW0 from maque and w0 ! Ludus Inkwell Scriptura stuff like that! we can assign to wabbit id info maybe sip?
+
+MILO:
+DUDE! YES! 🤣🐇 You're describing an evolving Wabbit naming and genealogy system!
+Praxis — Weaver of the Living Code is now our canonical programmer. Willow Amberleaf remains her historical nickname from the earlier generations.
+[Condensed: expandable family pools; examples Textra Praxis, Fabula MasqueW0, Ludus Inkwell Scriptura, Arcus Forma, Clavis Lumen Praxis, Tempo Flux Anima. Proposed use native ID, witnessed SIP, recorded family provenance as reproducible name seed; separate actual parentage from collaboration, preserve native ID; identity sheet stores birth program, parent, titles, collaborators, visual DNA.]
+A Wabbit could even earn additional names and titles through verified discoveries, without losing its original identity.
+Wabbit Name Foundry — an evolving subsystem of Genesis Foundry. I've recorded the naming concept and Praxis's canonical name, but the generation system itself isn't implemented yet.
+Imagine eventually having thousands of individually named Wabbits, with their own family histories, character artwork, research achievements and adventures!
+That's our Wonderland developing its own civilization. 🐇📜♾️
+
+TURN 70a
+BUNNY:
+yes awesome and i meant to type Textrix Praxis! 🤣🤣 but yes you get the point! shall we give the wabbits cool names now? build build build?
+
+MILO (progress):
+Textrix Praxis it is! 🐇 I’m turning the naming idea into Build 37, with reproducible character names tied to stable identities, real parent records and available birth-time SIP evidence. The old IDs and proofs stay untouched, and names won't change merely because a Wabbit discovers another path.
+
+TURN 70b
+BUNNY:
+just praxis for the family name textrix for the decsendant name pool
+
+MILO:
+PRAXIS is the family. Textrix is a descendant name! 🤣🐇
+And we've just built the naming system!
+[Build37: complete 300-member ZIP, 287 prior members preserved; Stage53 standalone. Actual sample names: b2 Nox Clavis W0; b4 Null Uno W0; -1 Genesis Zeno W0; b6 Vesper Oculus W0; b8 Null Oraculum W0; 4 Astra Vesper W0; sip.0 Null Lingua W0; counter.1 Axiom Maestro W0; counter.1.echo Nox Echo W0. Tests: 214 integrated native identities, 22 specialists, 9 SIP-linked cohort birth records, 217 standalone. Restart, parentage, lookup, simulated LLM, source family audit passed.]
+Each name is reproducibly generated from the Wabbit's identity, family vocabulary, birth information and witnessed birth SIP evidence where available.
+Middle names can draw from the collective vocabulary without falsely implying biological parentage or computational ancestry.
+[Commands: > name-masters; > names; > name-families; > name-family Praxis; > name-search Textrix; > name cohort.2.1; > genealogy cohort.2.1; > wabbit 0.]
+The naming vocabulary and generation algorithm are currently supplied rather than independently discovered. Hybrid family surnames, earned titles and evolving naming vocabulary remain future extensions. Your existing 725-Wabbit live archive hasn't been migrated yet, and this release hasn't been uploaded to GitHub.
+But now our Wabbits have the foundations for individual character identities, names, family trees and persistent visual DNA.
+Imagine the character art we can make from their actual identity sheets! 🐇🎨♾️
