@@ -1,0 +1,625 @@
+Wabbit >
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> py -3.13 -u START.py portal 2>&1 | Tee-Object -FilePath "Wonderland33_Persistence01.txt"
+WABBIT > is the input box, not part of your command.
+help / normal text  = LLM chat
+> help             = universal command and evidence search
+> >> status        = consult native EIE (read only)
+> >>> n.status()   = consult registered Python interface (read only)
+>> help all        = direct native EIE
+>>> n.status()     = Python (trusted terminal; reviewed reads in browser)
+>>>> list          = shared query programs
+>>>> learn NAME QUESTION = construct and check a reusable local query program
+>>>> NAME          = replay against current evidence
+>>>> show NAME     = inspect complete recipe and original evidence
+>>>> verify        = check stored recipe integrity
+> >>>> NAME        = consult a reusable query program, without learning/writes
+/quit exits the terminal. Prefixes are typed literally. No automatic shell or arbitrary agent code.
+
+BABEL COMPOSITION v0.28 (all nested operations are read-only)
+> M[>> status; >>> n.status(); >> world status]
+> X[>> status; > Anima]       split into independently reported branches
+> E[>> status; >>> n.status()]    ordered expression with source tree
+> C[M[>> status; >>> n.status()]] count actual read outcomes
+> R[2; >> status]           repeat observations (1û4, no writes)
+> K[M[>> status; >> status]] exact structural compression and expansion
+>> > >>> n.status()         nested interface selection; final route reads
+>>> >> >>>> > Anima        nested route trace, no Python eval
+>>>> learn council-view M[>> status; >>> n.status()]
+>>>> council-view          replay live evidence
+>>>> learn next-view M[>>>> council-view; >> world status]
+>>>> show next-view        original source, packed tree, dependencies, evidence
+>>>> list / >>>> verify    shared catalogue and integrity audit
+Semicolons separate branches; quoted strings and brackets/parentheses are protected.
+Explicit direct >> run/save/world tick still work outside compositions.
+Standalone >>> Python remains trusted local programming, not inside nested expressions.
+
+
+WABBIT QUEST À Three-language workshop
+>>> Python statement/expression (full local terminal; reviewed browser reads)
+>> help all     native EIE help
+>> status       shared native world
+>> run 1        verified shared wave (existing allowance applies)
+>> save         verify and save shared journal
+>> wabbit 0 full / >> wabbit-index / >> holes 0 / >> hole H0
+>> math 4 / >> find 2+2 / >> sip status / >> debug verify
+>> full H0      complete native Hole and linked discoveries
+>> network      mini workspaces / >> invitations player:Bunny
+>> research     master research status
+>> hunch help / status / history / verify / tick [budget]
+>> curiosity help / status / list / verify / tick [budget]
+>> sensory help / status / search / receipts / verify / tick [budget]
+>> sensory record hypothesis Alice "group adjacent movement actions"
+>> sensory share ID / revoke ID / machine
+>>> sensory.refs()  reviewed shared references; local terminal sensory.context(reader, query)
+>> observe help / status / list / verify / root ACTOR / split ID / walk ID SIP
+>> world observe role:architect IS    paired P navigation objective
+>> world status / >> world tick / >> world learn / build / evolve / dismantle / rebuild
+>> chat TASK PLAYER MESSAGE   private local Council dialogue
+Normal text: optional external LLM, read-only archive tools; no auto execution.
+/help for this guide; /quit to close terminal. Browser has EIE, chat and reviewed Python reads.
+Python: n.status(), n.list(), n.search(), c.d.tick(), master.status(), eie('status').
+>> status
+Wabbit > wave 2 | 3950 terms | 2908 Holes | 463 wabbits | 72 slots | 41184 pending offers | 183 failed/deferred trials
+
+>> sensory verify
+Wabbit > {
+  "verified": true,
+  "archive_events": 6,
+  "receipts": 3,
+  "boundary": "archive and cross-reference integrity; not external truth"
+}
+>> curiosity verify
+Wabbit > {
+  "verified": true,
+  "events": 23,
+  "requests": 5,
+  "boundary": "local event integrity and referenced replay, not proof of external truth"
+}
+curiosity status
+Wabbit > Live LLM disabled. Use >> commands or >> chat TASK PLAYER MESSAGE for offline Council dialogue. Restart with --enable-llm to opt in.
+>> curiosity status
+Wabbit > {
+  "version": "0.33.0",
+  "requests": 5,
+  "states": {
+    "recalled": 0,
+    "requested": 2,
+    "evidence_available": 2,
+    "investigated": 1
+  },
+  "tea_invitations": 4,
+  "tea_assemblies": 4,
+  "live_evidence_links": 3,
+  "events": 23,
+  "solo_action_allowance": 2,
+  "boundary": "host-scheduled research, not autonomous thought or new native proof"
+}
+>> sensory receipts
+Wabbit > [
+  {
+    "accepted": true,
+    "digest": "31d382e0c8e1882efdf8f9fde6a8c579d13e651f20d26c80e76af3cacc1bfa9a",
+    "execution": "aeff772e21618d684ea724ea14ef047ceafcee10169bcc3ecdf4865fa6888724",
+    "kind": "hypothesis",
+    "native_proof": false,
+    "reader": "role:architect",
+    "relation": "78973cb3679041452807d7886dc2f2d4acb537ddc4e2f2d7577ff321e4bb782c",
+    "seq": 1,
+    "source_hole": 1434,
+    "state": "controlled_relation_test",
+    "status": "hypothesised",
+    "strategy": "group",
+    "wave": 2
+  },
+  {
+    "accepted": null,
+    "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+    "execution": null,
+    "kind": "note",
+    "native_proof": false,
+    "reader": "role:librarian",
+    "relation": null,
+    "seq": 3,
+    "state": "observed_by_specialist",
+    "status": "reported",
+    "wave": 2
+  },
+  {
+    "accepted": null,
+    "digest": "fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4",
+    "execution": null,
+    "kind": "machine",
+    "native_proof": false,
+    "reader": "role:architect",
+    "relation": null,
+    "seq": 5,
+    "state": "observed_by_specialist",
+    "status": "observed",
+    "wave": 2
+  }
+]
+>>> n.audit()
+Wabbit > {'verified': True, 'protocol': 'eie48.workspace/1', 'core_sha': '9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17', 'workspaces': 485, 'native_mini': 463, 'specialist_mini': 22, 'shared_witnesses': 58, 'actions': 17, 'personal_journals': [], 'roles': ['librarian', 'tech-writer', 'dialogue', 'architect', 'animator', 'physicist'], 'jobs': 4}
+>> debug verify
+Wabbit > (True, 2908)
+
+>> run 1
+Wabbit > [
+  {
+    "before": {
+      "wave": 2,
+      "terms": 3950,
+      "holes": 2908,
+      "wabbits": 463,
+      "slots": 72,
+      "pending": 41184
+    },
+    "after": {
+      "wave": 3,
+      "terms": 6345,
+      "holes": 5017,
+      "wabbits": 725,
+      "slots": 151,
+      "pending": 66051
+    },
+    "snapshot": "v48-a5d1867fa7a16bd40c7213dc",
+    "assisted_requests": [
+      {
+        "source": "18d03af2c87013c4615e05028a97474f0bcef7cc5e79a50de5aff433a5c35a42",
+        "term": 91,
+        "owner": "-1",
+        "job": 13,
+        "command": "@r42 build -1 T91 P:$",
+        "state": "complete",
+        "holes": [
+          4889
+        ]
+      },
+      {
+        "source": "1e707ba41c697c1ce1a91671962c15a94dd4c70eb1e48c3c14dbf0c812e2c3d6",
+        "term": 15,
+        "owner": "4",
+        "job": 14,
+        "command": "@r42 build 4 T15 P:$",
+        "state": "complete",
+        "holes": [
+          4890
+        ]
+      }
+    ],
+    "native_publication": {
+      "published": 32,
+      "scanned": 592,
+      "next_hole": 761,
+      "snapshot": "v48-a5d1867fa7a16bd40c7213dc"
+    },
+    "P_observations": {
+      "scheduled": [
+        {
+          "hole": 23,
+          "actor": "native:counter.1",
+          "root": "ab5b43fe979e5b5deea3f35e11e619c579b98bdb0716c7c5c5e61760e34cc7f3",
+          "original": "29afe131fd96d7dfe714e3eac65dd572eccf16f65440f37bf7c0160afbcdca91",
+          "P_branch": "7cbf40cf5aa544c7243cfa6fdfe86fef0aed6b93092f55235d9f55ea54e5f543",
+          "judgment": "761d9daec3033dc267cb934e4ef88529b35ad8231312eea6a88ce6f12e6ae89a"
+        },
+        {
+          "hole": 24,
+          "actor": "native:counter.1.echo",
+          "root": "04227605e7f3e12369549bd386aabea96b96d2b512febc99538581430864d7ad",
+          "original": "f70981d1c27fcafccfce0e876c4f9c62a01c1c69762c1e080e7ec3003b795694",
+          "P_branch": "155aafb930b82904288bc293ce59c7e5ea7dfde105420132970370542ef92ac6",
+          "judgment": "b67073817bf56797bcae1f7f707421abdde484378f3226255c1ced55bc73cd42"
+        },
+        {
+          "hole": 27,
+          "actor": "native:counter.1.tangent",
+          "root": "8c541c5eec3504d14ced5cba009e2a8e2ac8b82daff82f6cb3c4083b34a5712e",
+          "original": "662c8d5249e0d40ab9a76f159cd0c2f5531f3bece2b8c1ba2c81b67096bdce1f",
+          "P_branch": "e3bc7d30dce17aa244f89e9cfbbebe3248b4206ea86a29246c13e10aa717a26b",
+          "judgment": "e1dd561a5fbf4c9fe30ae04bcc6c8ee4764f2a45af011369c66cc9bbbd95534f"
+        }
+      ],
+      "evidence": "post-wave supplied observation policy; not ordinary native discovery"
+    },
+    "P_relations": {
+      "investigations": [
+        {
+          "hole": 28,
+          "actor": "counter.1.tangent",
+          "trials": [
+            "931abc3da025c49c71cc60e81f69957578ce9274bc7134c85bbf0577af50984b",
+            "51f7cfc9936a661d50c39283b84dddb2fc358a20eb8b0d43bc559a7ec019d595"
+          ],
+          "accepted": []
+        },
+        {
+          "hole": 1102,
+          "actor": "1",
+          "trials": [
+            "192eb3fdffc72698886af486d02355178b0e4aba7166cfa5f6778ec2b3ba9279"
+          ],
+          "accepted": [
+            "192eb3fdffc72698886af486d02355178b0e4aba7166cfa5f6778ec2b3ba9279"
+          ]
+        },
+        {
+          "hole": 1360,
+          "actor": "b2",
+          "trials": [
+            "fcefcdeac93c57da514b518b493aa54f9b583f143329920ef6c5bf4baf64e6fc"
+          ],
+          "accepted": [
+            "fcefcdeac93c57da514b518b493aa54f9b583f143329920ef6c5bf4baf64e6fc"
+          ]
+        }
+      ],
+      "evidence": "authored candidate search over native witnesses; no native Hole added"
+    },
+    "P_relation_adoptions": [
+      {
+        "id": "2e1d26c8176d1a618cd29756d9a0d02a364add5b5d3e707e70cb668d5b66270e",
+        "record": {
+          "kind": "execution",
+          "actor": "role:babel",
+          "application": "dba7d142c911fed285332aced537123923154e33efcf5988d828503cf5cb9605",
+          "seq": 4,
+          "witness": "7f5b9e7385b9817dafcd78b6fa7d9e20e16d134adf952a53d4f4b61a115d722d"
+        }
+      },
+      {
+        "id": "e27c3f4f331bf9ba5ea4313182d1478756f32e54836e9352469eb093c3999a92",
+        "record": {
+          "kind": "execution",
+          "actor": "role:architect",
+          "application": "564c5b84d32de6aa2d355012c7d2ae5eb80c4e568187c80f598ea6c21325e139",
+          "seq": 5,
+          "witness": "58bfd48d9cd94177121ce658e49269379a731ad0fa2386564366e1ef085f80f9"
+        }
+      }
+    ],
+    "Alice_hunch": {
+      "status": {
+        "rounds": 3,
+        "adaptive": {
+          "trials": 36,
+          "accepted": 25,
+          "rejected": 11,
+          "slots_saved": 35,
+          "strategies": {
+            "group": {
+              "attempts": 24,
+              "accepted": 24,
+              "priority": [
+                25,
+                26
+              ]
+            },
+            "single-delete": {
+              "attempts": 6,
+              "accepted": 0,
+              "priority": [
+                1,
+                8
+              ]
+            },
+            "block-delete": {
+              "attempts": 6,
+              "accepted": 1,
+              "priority": [
+                2,
+                8
+              ]
+            }
+          }
+        },
+        "fixed": {
+          "trials": 36,
+          "accepted": 14,
+          "rejected": 22,
+          "slots_saved": 23,
+          "strategies": {
+            "group": {
+              "attempts": 12,
+              "accepted": 12,
+              "priority": [
+                13,
+                14
+              ]
+            },
+            "single-delete": {
+              "attempts": 12,
+              "accepted": 0,
+              "priority": [
+                1,
+                14
+              ]
+            },
+            "block-delete": {
+              "attempts": 12,
+              "accepted": 2,
+              "priority": [
+                3,
+                14
+              ]
+            }
+          }
+        },
+        "boundary": "online matched trial allowance; not equal CPU time or held-out benchmark; authored heuristics and exact endpoint-state comparisons",
+        "publications": 6,
+        "workspace_executions": 6,
+        "shared_native_core": "48",
+        "standalone_native_core": "51"
+      },
+      "publications": [
+        {
+          "round": 2,
+          "trial": 0,
+          "relation": "ac3f90c066e55e653ae678b4368e20a11a2953ecccf9effd599649d77fcfbc6a",
+          "actor": "role:librarian",
+          "execution": "0ddafe0f556936714f7582dd79c0a743bd15183b319065d90ca4303b5c56cefa"
+        },
+        {
+          "round": 2,
+          "trial": 3,
+          "relation": "6b6c457b2366fdaa4254fee8ec2aa2e566567f09fddee1c5f6cc341e594a395e",
+          "actor": "role:da-vinci",
+          "execution": "8d8a79f2a3b1f7ed374e6258513c1e6df428be6f666cb0ee30272acd81e4b236"
+        }
+      ]
+    },
+    "sensory_research": {
+      "processed": [],
+      "status": {
+        "version": "0.32.0",
+        "shared_observations": 3,
+        "historical_research_receipts": 3,
+        "native_proofs_added_by_sensory": 0,
+        "boundary": "external evidence; shared Stage48 and independent Stage51 unchanged"
+      },
+      "boundary": "host-side dispatch and controlled replay; no autonomous sensory understanding or new native Holes"
+    },
+    "curiosity": {
+      "new_recalls": [
+        "4931b902fee7b02dee82904577d794b840d335b23c6dd4c48a9555072e28493c",
+        "2fc5949a9f1af3362d5a03912e8258fcda94a7ca4410474a3af9f7870a3212b2"
+      ],
+      "processed": [
+        "4931b902fee7b02dee82904577d794b840d335b23c6dd4c48a9555072e28493c",
+        "2fc5949a9f1af3362d5a03912e8258fcda94a7ca4410474a3af9f7870a3212b2"
+      ],
+      "status": {
+        "version": "0.33.0",
+        "requests": 7,
+        "states": {
+          "recalled": 0,
+          "requested": 4,
+          "evidence_available": 2,
+          "investigated": 1
+        },
+        "tea_invitations": 6,
+        "tea_assemblies": 6,
+        "live_evidence_links": 3,
+        "events": 31,
+        "solo_action_allowance": 2,
+        "boundary": "host-scheduled research, not autonomous thought or new native proof"
+      }
+    }
+  }
+]
+>> status
+Wabbit > wave 3 | 6345 terms | 5017 Holes | 725 wabbits | 151 slots | 66051 pending offers | 320 failed/deferred trials
+
+>> sensory status
+Wabbit > {
+  "version": "0.32.0",
+  "shared_observations": 3,
+  "historical_research_receipts": 3,
+  "native_proofs_added_by_sensory": 0,
+  "boundary": "external evidence; shared Stage48 and independent Stage51 unchanged"
+}
+>> sensory receipts
+Wabbit > [
+  {
+    "accepted": true,
+    "digest": "31d382e0c8e1882efdf8f9fde6a8c579d13e651f20d26c80e76af3cacc1bfa9a",
+    "execution": "aeff772e21618d684ea724ea14ef047ceafcee10169bcc3ecdf4865fa6888724",
+    "kind": "hypothesis",
+    "native_proof": false,
+    "reader": "role:architect",
+    "relation": "78973cb3679041452807d7886dc2f2d4acb537ddc4e2f2d7577ff321e4bb782c",
+    "seq": 1,
+    "source_hole": 1434,
+    "state": "controlled_relation_test",
+    "status": "hypothesised",
+    "strategy": "group",
+    "wave": 2
+  },
+  {
+    "accepted": null,
+    "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+    "execution": null,
+    "kind": "note",
+    "native_proof": false,
+    "reader": "role:librarian",
+    "relation": null,
+    "seq": 3,
+    "state": "observed_by_specialist",
+    "status": "reported",
+    "wave": 2
+  },
+  {
+    "accepted": null,
+    "digest": "fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4",
+    "execution": null,
+    "kind": "machine",
+    "native_proof": false,
+    "reader": "role:architect",
+    "relation": null,
+    "seq": 5,
+    "state": "observed_by_specialist",
+    "status": "observed",
+    "wave": 2
+  }
+]
+>> sensory verify
+Wabbit > {
+  "verified": true,
+  "archive_events": 6,
+  "receipts": 3,
+  "boundary": "archive and cross-reference integrity; not external truth"
+}
+>> curiosity status
+Wabbit > {
+  "version": "0.33.0",
+  "requests": 7,
+  "states": {
+    "recalled": 0,
+    "requested": 4,
+    "evidence_available": 2,
+    "investigated": 1
+  },
+  "tea_invitations": 6,
+  "tea_assemblies": 6,
+  "live_evidence_links": 3,
+  "events": 31,
+  "solo_action_allowance": 2,
+  "boundary": "host-scheduled research, not autonomous thought or new native proof"
+}
+>> curiosity verify
+Wabbit > {
+  "verified": true,
+  "events": 31,
+  "requests": 7,
+  "boundary": "local event integrity and referenced replay, not proof of external truth"
+}
+>> verify debug
+Wabbit > ValueError: Unsupported shared-world command. >> help all for native help; /help for supported workshop controls. Use standalone core for advanced mutation commands.
+>> debug verify
+Wabbit > (True, 5017)
+
+/help
+Wabbit > WABBIT > is the input box, not part of your command.
+help / normal text  = LLM chat
+> help             = universal command and evidence search
+> >> status        = consult native EIE (read only)
+> >>> n.status()   = consult registered Python interface (read only)
+>> help all        = direct native EIE
+>>> n.status()     = Python (trusted terminal; reviewed reads in browser)
+>>>> list          = shared query programs
+>>>> learn NAME QUESTION = construct and check a reusable local query program
+>>>> NAME          = replay against current evidence
+>>>> show NAME     = inspect complete recipe and original evidence
+>>>> verify        = check stored recipe integrity
+> >>>> NAME        = consult a reusable query program, without learning/writes
+/quit exits the terminal. Prefixes are typed literally. No automatic shell or arbitrary agent code.
+
+BABEL COMPOSITION v0.28 (all nested operations are read-only)
+> M[>> status; >>> n.status(); >> world status]
+> X[>> status; > Anima]       split into independently reported branches
+> E[>> status; >>> n.status()]    ordered expression with source tree
+> C[M[>> status; >>> n.status()]] count actual read outcomes
+> R[2; >> status]           repeat observations (1û4, no writes)
+> K[M[>> status; >> status]] exact structural compression and expansion
+>> > >>> n.status()         nested interface selection; final route reads
+>>> >> >>>> > Anima        nested route trace, no Python eval
+>>>> learn council-view M[>> status; >>> n.status()]
+>>>> council-view          replay live evidence
+>>>> learn next-view M[>>>> council-view; >> world status]
+>>>> show next-view        original source, packed tree, dependencies, evidence
+>>>> list / >>>> verify    shared catalogue and integrity audit
+Semicolons separate branches; quoted strings and brackets/parentheses are protected.
+Explicit direct >> run/save/world tick still work outside compositions.
+Standalone >>> Python remains trusted local programming, not inside nested expressions.
+
+
+WABBIT QUEST À Three-language workshop
+>>> Python statement/expression (full local terminal; reviewed browser reads)
+>> help all     native EIE help
+>> status       shared native world
+>> run 1        verified shared wave (existing allowance applies)
+>> save         verify and save shared journal
+>> wabbit 0 full / >> wabbit-index / >> holes 0 / >> hole H0
+>> math 4 / >> find 2+2 / >> sip status / >> debug verify
+>> full H0      complete native Hole and linked discoveries
+>> network      mini workspaces / >> invitations player:Bunny
+>> research     master research status
+>> hunch help / status / history / verify / tick [budget]
+>> curiosity help / status / list / verify / tick [budget]
+>> sensory help / status / search / receipts / verify / tick [budget]
+>> sensory record hypothesis Alice "group adjacent movement actions"
+>> sensory share ID / revoke ID / machine
+>>> sensory.refs()  reviewed shared references; local terminal sensory.context(reader, query)
+>> observe help / status / list / verify / root ACTOR / split ID / walk ID SIP
+>> world observe role:architect IS    paired P navigation objective
+>> world status / >> world tick / >> world learn / build / evolve / dismantle / rebuild
+>> chat TASK PLAYER MESSAGE   private local Council dialogue
+Normal text: optional external LLM, read-only archive tools; no auto execution.
+/help for this guide; /quit to close terminal. Browser has EIE, chat and reviewed Python reads.
+Python: n.status(), n.list(), n.search(), c.d.tick(), master.status(), eie('status').
+>> help all
+Wabbit > Native earned workload: workload | workload verify
+Native Architect: architect status | verify | bind A# COUNT WABBIT SIP | auto on/off
+Hole namespace: hole H16 | holes [PAGE] | sip hole H16 | path H16 (legacy path P16 accepted).
+vision report | vision feedback | vision ranges | vision wabbit ID | vision reuse | dragon report | dragon source | dragon watch | dragon candidate | dragon snapshot | role-report | role VALUE | i | -i | index | index all | complex-index | symbolic-index | roles-index | calculus-index | recipe-index | wabbit-index | nexus-index | recipe TEXT | coordinate VALUE | value NUMBER | term T# | coverage | next | previous | symbolic [WABBIT] | counter-chain [N] | spinner | returns | return-check ID | entropy | binary H# | slices [H#] | chain [H#] | associations [H#] | recovery [ID] | feedback | learned | coordinates | z0 | version | ask A + B | ask NUMBER | ask value FRACTION | requests | symbols | curiosity | peers | groups | help | status | bootstrap | run N | wabbit [ID] | NUMBER | expressions NUMBER | path HNUMBER | slots [ID] | operands | operations | discovered | recent N | sectors | shapes | shortcuts | rabbitholes [COORDINATE] | pending | save | clear | exit
+run N executes N new waves. NUMBER looks up operand expressions, wabbit ID shows its persistent identity. All paths use original proof references. debug help lists diagnostics.
+
+
+WABBIT > is the input box, not part of your command.
+help / normal text  = LLM chat
+> help             = universal command and evidence search
+> >> status        = consult native EIE (read only)
+> >>> n.status()   = consult registered Python interface (read only)
+>> help all        = direct native EIE
+>>> n.status()     = Python (trusted terminal; reviewed reads in browser)
+>>>> list          = shared query programs
+>>>> learn NAME QUESTION = construct and check a reusable local query program
+>>>> NAME          = replay against current evidence
+>>>> show NAME     = inspect complete recipe and original evidence
+>>>> verify        = check stored recipe integrity
+> >>>> NAME        = consult a reusable query program, without learning/writes
+/quit exits the terminal. Prefixes are typed literally. No automatic shell or arbitrary agent code.
+
+BABEL COMPOSITION v0.28 (all nested operations are read-only)
+> M[>> status; >>> n.status(); >> world status]
+> X[>> status; > Anima]       split into independently reported branches
+> E[>> status; >>> n.status()]    ordered expression with source tree
+> C[M[>> status; >>> n.status()]] count actual read outcomes
+> R[2; >> status]           repeat observations (1û4, no writes)
+> K[M[>> status; >> status]] exact structural compression and expansion
+>> > >>> n.status()         nested interface selection; final route reads
+>>> >> >>>> > Anima        nested route trace, no Python eval
+>>>> learn council-view M[>> status; >>> n.status()]
+>>>> council-view          replay live evidence
+>>>> learn next-view M[>>>> council-view; >> world status]
+>>>> show next-view        original source, packed tree, dependencies, evidence
+>>>> list / >>>> verify    shared catalogue and integrity audit
+Semicolons separate branches; quoted strings and brackets/parentheses are protected.
+Explicit direct >> run/save/world tick still work outside compositions.
+Standalone >>> Python remains trusted local programming, not inside nested expressions.
+
+
+WABBIT QUEST À Three-language workshop
+>>> Python statement/expression (full local terminal; reviewed browser reads)
+>> help all     native EIE help
+>> status       shared native world
+>> run 1        verified shared wave (existing allowance applies)
+>> save         verify and save shared journal
+>> wabbit 0 full / >> wabbit-index / >> holes 0 / >> hole H0
+>> math 4 / >> find 2+2 / >> sip status / >> debug verify
+>> full H0      complete native Hole and linked discoveries
+>> network      mini workspaces / >> invitations player:Bunny
+>> research     master research status
+>> hunch help / status / history / verify / tick [budget]
+>> curiosity help / status / list / verify / tick [budget]
+>> sensory help / status / search / receipts / verify / tick [budget]
+>> sensory record hypothesis Alice "group adjacent movement actions"
+>> sensory share ID / revoke ID / machine
+>>> sensory.refs()  reviewed shared references; local terminal sensory.context(reader, query)
+>> observe help / status / list / verify / root ACTOR / split ID / walk ID SIP
+>> world observe role:architect IS    paired P navigation objective
+>> world status / >> world tick / >> world learn / build / evolve / dismantle / rebuild
+>> chat TASK PLAYER MESSAGE   private local Council dialogue
+Normal text: optional external LLM, read-only archive tools; no auto execution.
+/help for this guide; /quit to close terminal. Browser has EIE, chat and reviewed Python reads.
+Python: n.status(), n.list(), n.search(), c.d.tick(), master.status(), eie('status').

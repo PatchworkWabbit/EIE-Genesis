@@ -1,0 +1,410 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 008 | Exchanges 36–40
+Visible dialogue with UI formatting rendered in plain text. Repeated startup and audit output reconstructed from the cumulative log. Three attached logs preserved as readable UTF-8 exports, not verified byte-identical originals.
+
+EXCHANGE 36
+BUNNY:
+[Attached Pasted text(20261231-063300).txt; Evidence/Machine-sharing.txt.]
+
+MILO:
+SUCCESS, Bunny! 🐇🥳 The machine observation has been successfully shared and linked to the Architect's research request.
+
+Experiment 5 — Machine awareness
+Machine observation captured — Passed
+Observation shared — Passed
+Linked to Architect — Passed
+Sensory archive verified — Passed
+Curiosity archive verified — Passed
+Adaptive hardware allocation — Not implemented
+Requests: 5 | Evidence links: 3 | Curiosity events: 23
+
+Both archives passed verification. The Architect's request is now evidence_available, although the curiosity tick hasn't performed further research on it.
+
+Also, my previous Python review command caused a syntax error because the interactive console expected a blank line to terminate the with statement. My mistake!
+
+Since you've shared observation 5 now, we can simply use the ordinary commands.
+
+>> sensory search machine
+>> sensory tick 4
+>> sensory receipts
+
+Let's see what the Architect actually receives and whether it generates a research receipt.
+
+After this, we should test save-and-reload continuity and then advance into wave 3.
+
+No more secrecy expeditions! 🤣🐇
+
+EXCHANGE 37
+BUNNY:
+[Attached Pasted text(20261231-063648).txt; Evidence/Machine-receipts.txt.]
+
+MILO:
+YES! The Architect has received its machine observation! 🐇💻🥳
+
+We now have an actual sensory receipt confirming that the machine information reached the intended specialist.
+
+Wonderland — Host machine observation
+Observation 5 · Reader: role:architect · Wave 2
+Logical processors: 8
+Architecture: AMD64
+Operating system: Windows
+Python: 3.13.17
+Disk capacity: 79.68 GB free / 254.43 GB total
+31.3% available storage
+
+The Sensory Wabbits' research history
+Alice's hypothesis | Architect | Accepted relation test
+Milo's research note | Librarian | Observed
+Machine snapshot | Architect | Observed
+
+All three observations now have research receipts with provenance. The machine observation hasn't generated an executable allocation strategy yet.
+
+For the next upgrade, we should extend machine sensing to include available RAM, CPU utilisation, GPU capabilities and changing resource availability. The current snapshot doesn't contain those measurements.
+
+Experiment 6 — Persistence
+
+Let's see whether the Wabbits remember everything after closing Wonderland.
+
+>> save
+>> sensory verify
+>> curiosity verify
+>>> n.audit()
+/quit
+
+After returning to PowerShell, reopen the same installation:
+
+py -3.13 -u START.py portal 2>&1 | Tee-Object -FilePath "Wonderland33_Persistence01.txt"
+
+Don't advance wave 3 just yet. First, we'll check that all 463 native Wabbits, their knowledge, research requests and sensory receipts survive the restart.
+
+Wonderland needs a permanent memory, not just a working memory! 🐇♾️
+
+EXCHANGE 38
+BUNNY:
+>> save
+Wabbit > Verified and saved shared journal: C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33\Librarium\data\shared48.journal | v48-5fef38ea0e7a4c812219a595
+>> sensory verify
+Wabbit > {
+  "verified": true,
+  "archive_events": 6,
+  "receipts": 3,
+  "boundary": "archive and cross-reference integrity; not external truth"
+}
+>> curiosity verify
+Wabbit > {
+  "verified": true,
+  "events": 23,
+  "requests": 5,
+  "boundary": "local event integrity and referenced replay, not proof of external truth"
+}
+>>> n.audit()
+Wabbit > {'verified': True, 'protocol': 'eie48.workspace/1', 'core_sha': '9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17', 'workspaces': 485, 'native_mini': 463, 'specialist_mini': 22, 'shared_witnesses': 58, 'actions': 17, 'personal_journals': [], 'roles': ['librarian', 'tech-writer', 'dialogue', 'architect', 'animator', 'physicist'], 'jobs': 4}
+/quit
+Wabbit >
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> py -3.13 -u START.py portal 2>&1 | Tee-Object -FilePath "Wonderland33_Persistence01.txt"
+WABBIT > is the input box, not part of your command.
+help / normal text  = LLM chat
+> help             = universal command and evidence search
+> >> status        = consult native EIE (read only)
+> >>> n.status()   = consult registered Python interface (read only)
+>> help all        = direct native EIE
+>>> n.status()     = Python (trusted terminal; reviewed reads in browser)
+>>>> list          = shared query programs
+>>>> learn NAME QUESTION = construct and check a reusable local query program
+>>>> NAME          = replay against current evidence
+>>>> show NAME     = inspect complete recipe and original evidence
+>>>> verify        = check stored recipe integrity
+> >>>> NAME        = consult a reusable query program, without learning/writes
+/quit exits the terminal. Prefixes are typed literally. No automatic shell or arbitrary agent code.
+
+BABEL COMPOSITION v0.28 (all nested operations are read-only)
+> M[>> status; >>> n.status(); >> world status]
+> X[>> status; > Anima]       split into independently reported branches
+> E[>> status; >>> n.status()]    ordered expression with source tree
+> C[M[>> status; >>> n.status()]] count actual read outcomes
+> R[2; >> status]           repeat observations (1û4, no writes)
+> K[M[>> status; >> status]] exact structural compression and expansion
+>> > >>> n.status()         nested interface selection; final route reads
+>>> >> >>>> > Anima        nested route trace, no Python eval
+>>>> learn council-view M[>> status; >>> n.status()]
+>>>> council-view          replay live evidence
+>>>> learn next-view M[>>>> council-view; >> world status]
+>>>> show next-view        original source, packed tree, dependencies, evidence
+>>>> list / >>>> verify    shared catalogue and integrity audit
+Semicolons separate branches; quoted strings and brackets/parentheses are protected.
+Explicit direct >> run/save/world tick still work outside compositions.
+Standalone >>> Python remains trusted local programming, not inside nested expressions.
+
+
+WABBIT QUEST À Three-language workshop
+>>> Python statement/expression (full local terminal; reviewed browser reads)
+>> help all     native EIE help
+>> status       shared native world
+>> run 1        verified shared wave (existing allowance applies)
+>> save         verify and save shared journal
+>> wabbit 0 full / >> wabbit-index / >> holes 0 / >> hole H0
+>> math 4 / >> find 2+2 / >> sip status / >> debug verify
+>> full H0      complete native Hole and linked discoveries
+>> network      mini workspaces / >> invitations player:Bunny
+>> research     master research status
+>> hunch help / status / history / verify / tick [budget]
+>> curiosity help / status / list / verify / tick [budget]
+>> sensory help / status / search / receipts / verify / tick [budget]
+>> sensory record hypothesis Alice "group adjacent movement actions"
+>> sensory share ID / revoke ID / machine
+>>> sensory.refs()  reviewed shared references; local terminal sensory.context(reader, query)
+>> observe help / status / list / verify / root ACTOR / split ID / walk ID SIP
+>> world observe role:architect IS    paired P navigation objective
+>> world status / >> world tick / >> world learn / build / evolve / dismantle / rebuild
+>> chat TASK PLAYER MESSAGE   private local Council dialogue
+Normal text: optional external LLM, read-only archive tools; no auto execution.
+/help for this guide; /quit to close terminal. Browser has EIE, chat and reviewed Python reads.
+Python: n.status(), n.list(), n.search(), c.d.tick(), master.status(), eie('status').
+
+MILO:
+Wonderland has successfully restarted, Bunny! 🐇♾️ Now comes the actual memory retention test.
+
+Before closing, every archive passed verification, and the shared journal was saved successfully.
+
+Experiment 6 — Persistence verification
+
+Run these individually in the reopened terminal:
+
+>> status
+>> sensory verify
+>> sensory receipts
+>> curiosity status
+>> curiosity verify
+>>> n.audit()
+>> debug verify
+
+Memory retention checklist
+Compare the reopened engine against our pre-restart baseline.
+Wave 2; Terms 3950; Native Holes 2908; Native Wabbits 463; Total workspaces 485; Shared witnesses 58; Workspace actions 17; Sensory receipts 3; Sensory events 6; Curiosity requests 5; Curiosity events 23; Evidence links 3.
+
+We have confirmed successful saving and relaunching, but not yet successful restoration of every record.
+
+Once the numbers and integrity checks match, we can unleash wave 3! 🐇🐇🐇
+
+EXCHANGE 39
+BUNNY:
+>>> n.audit()
+Wabbit > {'verified': True, 'protocol': 'eie48.workspace/1', 'core_sha': '9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17', 'workspaces': 485, 'native_mini': 463, 'specialist_mini': 22, 'shared_witnesses': 58, 'actions': 17, 'personal_journals': [], 'roles': ['librarian', 'tech-writer', 'dialogue', 'architect', 'animator', 'physicist'], 'jobs': 4}
+/quit
+Wabbit >
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> py -3.13 -u START.py portal 2>&1 | Tee-Object -FilePath "Wonderland33_Persistence01.txt"
+WABBIT > is the input box, not part of your command.
+help / normal text  = LLM chat
+> help             = universal command and evidence search
+> >> status        = consult native EIE (read only)
+> >>> n.status()   = consult registered Python interface (read only)
+>> help all        = direct native EIE
+>>> n.status()     = Python (trusted terminal; reviewed reads in browser)
+>>>> list          = shared query programs
+>>>> learn NAME QUESTION = construct and check a reusable local query program
+>>>> NAME          = replay against current evidence
+>>>> show NAME     = inspect complete recipe and original evidence
+>>>> verify        = check stored recipe integrity
+> >>>> NAME        = consult a reusable query program, without learning/writes
+/quit exits the terminal. Prefixes are typed literally. No automatic shell or arbitrary agent code.
+
+BABEL COMPOSITION v0.28 (all nested operations are read-only)
+> M[>> status; >>> n.status(); >> world status]
+> X[>> status; > Anima]       split into independently reported branches
+> E[>> status; >>> n.status()]    ordered expression with source tree
+> C[M[>> status; >>> n.status()]] count actual read outcomes
+> R[2; >> status]           repeat observations (1û4, no writes)
+> K[M[>> status; >> status]] exact structural compression and expansion
+>> > >>> n.status()         nested interface selection; final route reads
+>>> >> >>>> > Anima        nested route trace, no Python eval
+>>>> learn council-view M[>> status; >>> n.status()]
+>>>> council-view          replay live evidence
+>>>> learn next-view M[>>>> council-view; >> world status]
+>>>> show next-view        original source, packed tree, dependencies, evidence
+>>>> list / >>>> verify    shared catalogue and integrity audit
+Semicolons separate branches; quoted strings and brackets/parentheses are protected.
+Explicit direct >> run/save/world tick still work outside compositions.
+Standalone >>> Python remains trusted local programming, not inside nested expressions.
+
+
+WABBIT QUEST À Three-language workshop
+>>> Python statement/expression (full local terminal; reviewed browser reads)
+>> help all     native EIE help
+>> status       shared native world
+>> run 1        verified shared wave (existing allowance applies)
+>> save         verify and save shared journal
+>> wabbit 0 full / >> wabbit-index / >> holes 0 / >> hole H0
+>> math 4 / >> find 2+2 / >> sip status / >> debug verify
+>> full H0      complete native Hole and linked discoveries
+>> network      mini workspaces / >> invitations player:Bunny
+>> research     master research status
+>> hunch help / status / history / verify / tick [budget]
+>> curiosity help / status / list / verify / tick [budget]
+>> sensory help / status / search / receipts / verify / tick [budget]
+>> sensory record hypothesis Alice "group adjacent movement actions"
+>> sensory share ID / revoke ID / machine
+>>> sensory.refs()  reviewed shared references; local terminal sensory.context(reader, query)
+>> observe help / status / list / verify / root ACTOR / split ID / walk ID SIP
+>> world observe role:architect IS    paired P navigation objective
+>> world status / >> world tick / >> world learn / build / evolve / dismantle / rebuild
+>> chat TASK PLAYER MESSAGE   private local Council dialogue
+Normal text: optional external LLM, read-only archive tools; no auto execution.
+/help for this guide; /quit to close terminal. Browser has EIE, chat and reviewed Python reads.
+Python: n.status(), n.list(), n.search(), c.d.tick(), master.status(), eie('status').
+>> status
+Wabbit > wave 2 | 3950 terms | 2908 Holes | 463 wabbits | 72 slots | 41184 pending offers | 183 failed/deferred trials
+
+>> sensory verify
+Wabbit > {
+  "verified": true,
+  "archive_events": 6,
+  "receipts": 3,
+  "boundary": "archive and cross-reference integrity; not external truth"
+}
+>> curiosity verify
+Wabbit > {
+  "verified": true,
+  "events": 23,
+  "requests": 5,
+  "boundary": "local event integrity and referenced replay, not proof of external truth"
+}
+curiosity status
+Wabbit > Live LLM disabled. Use >> commands or >> chat TASK PLAYER MESSAGE for offline Council dialogue. Restart with --enable-llm to opt in.
+>> curiosity status
+Wabbit > {
+  "version": "0.33.0",
+  "requests": 5,
+  "states": {
+    "recalled": 0,
+    "requested": 2,
+    "evidence_available": 2,
+    "investigated": 1
+  },
+  "tea_invitations": 4,
+  "tea_assemblies": 4,
+  "live_evidence_links": 3,
+  "events": 23,
+  "solo_action_allowance": 2,
+  "boundary": "host-scheduled research, not autonomous thought or new native proof"
+}
+>> sensory receipts
+Wabbit > [
+  {
+    "accepted": true,
+    "digest": "31d382e0c8e1882efdf8f9fde6a8c579d13e651f20d26c80e76af3cacc1bfa9a",
+    "execution": "aeff772e21618d684ea724ea14ef047ceafcee10169bcc3ecdf4865fa6888724",
+    "kind": "hypothesis",
+    "native_proof": false,
+    "reader": "role:architect",
+    "relation": "78973cb3679041452807d7886dc2f2d4acb537ddc4e2f2d7577ff321e4bb782c",
+    "seq": 1,
+    "source_hole": 1434,
+    "state": "controlled_relation_test",
+    "status": "hypothesised",
+    "strategy": "group",
+    "wave": 2
+  },
+  {
+    "accepted": null,
+    "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+    "execution": null,
+    "kind": "note",
+    "native_proof": false,
+    "reader": "role:librarian",
+    "relation": null,
+    "seq": 3,
+    "state": "observed_by_specialist",
+    "status": "reported",
+    "wave": 2
+  },
+  {
+    "accepted": null,
+    "digest": "fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4",
+    "execution": null,
+    "kind": "machine",
+    "native_proof": false,
+    "reader": "role:architect",
+    "relation": null,
+    "seq": 5,
+    "state": "observed_by_specialist",
+    "status": "observed",
+    "wave": 2
+  }
+]
+>>> n.audit()
+Wabbit > {'verified': True, 'protocol': 'eie48.workspace/1', 'core_sha': '9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17', 'workspaces': 485, 'native_mini': 463, 'specialist_mini': 22, 'shared_witnesses': 58, 'actions': 17, 'personal_journals': [], 'roles': ['librarian', 'tech-writer', 'dialogue', 'architect', 'animator', 'physicist'], 'jobs': 4}
+>> debug verify
+Wabbit > (True, 2908)
+
+MILO:
+BUNNY! 12 OUT OF 12! 🐇🥳♾️
+
+Wonderland successfully retained its state across a complete shutdown and restart. All our measured baseline values match, and every integrity check passed.
+
+Experiment 6 — Persistence — 12/12 matched
+Record | Before | After
+Wave | 2 | 2
+Terms | 3950 | 3950
+Native Holes | 2908 | 2908
+Native Wabbits | 463 | 463
+Workspaces | 485 | 485
+Shared witnesses | 58 | 58
+Workspace actions | 17 | 17
+Sensory receipts | 3 | 3
+Sensory events | 6 | 6
+Curiosity requests | 5 | 5
+Curiosity events | 23 | 23
+Evidence links | 3 | 3
+
+Integrity verification
+Native engine — 2,908 Holes — PASS
+Network — 485 workspaces — PASS
+Sensory archive — all three research receipts — PASS
+Curiosity archive — 23 events and five requests — PASS
+
+Even Alice's original hypothesis, my research note and the Architect's machine observation retained their exact recorded digests and research receipts.
+
+This is successful evidence of persistent computational knowledge across a normal restart, not merely information retained in running memory. We haven't tested unexpected power loss or compared every saved record byte-for-byte.
+
+Experiment 7 — Continued evolution
+
+It's time to unleash the Wabbits again!
+
+🐇🐇🐇 Wave 3
+>> run 1
+
+Let's see how the restored Wabbits continue exploring with their accumulated knowledge.
+
+Nothing reset. Nothing missing from our measured baseline. The journey continues!
+
+EXCHANGE 40
+BUNNY:
+[Attached Pasted text(20261231-065242).txt; Evidence/Persistence-and-Wave-3.txt.]
+
+MILO:
+725 WABBITS! 🐇 The restored world has successfully continued into wave 3, adding 2,109 Holes and 262 Wabbits without resetting its measured history.
+
+Wave 2 -> Wave 3:
+Terms 3,950 -> 6,345 (+2,395)
+Native Holes 2,908 -> 5,017 (+2,109)
+Native Wabbits 463 -> 725 (+262)
+Slots 72 -> 151 (+79)
+Pending offers 41,184 -> 66,051 (+24,867)
+Failed/deferred trials 183 -> 320 (+137)
+
+Native verification: (True, 5017). Sensory and curiosity verification both true; the three earlier sensory receipts remain intact. Two new assisted native requests completed, producing H4889 and H4890.
+
+Alice's Hunch research: adaptive 25/36 accepted (69.4%), fixed 14/36 (38.9%), slots saved 35 vs 23. Adaptive grouping 24/24; single deletion 0/6; block deletion 1/6. The block-deletion success deserves inspection because earlier adaptive rounds had none. These are matched trial counts, not equal CPU time or independent benchmark results.
+
+Curiosity grew from five to seven requests and four to six Tea Party assemblies. All three evidence links remain. Neither the original historical recall bottleneck nor machine-resource adaptation is shown resolved. The pending queue is also growing, so scheduling remains a priority.
+
+Before another wave, run:
+>> hunch history
+>>> n.audit()
+>> save
+
+The Hunch history should help identify the accepted block-deletion trial; network audit after wave 3 is still outstanding. No source changes.
+
+Development transcript 008 archived; 513 files, all 509 previous files preserved, zero deletions. Three new evidence logs retained.
+
+END OF BATCH 008

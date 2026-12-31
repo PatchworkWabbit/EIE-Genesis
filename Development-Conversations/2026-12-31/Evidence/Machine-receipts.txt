@@ -1,0 +1,794 @@
+Local shared sensory evidence (not sent to LLM tools):
+{
+  "schema": "wabbit.sensory/1",
+  "engine_version": "0.1.0",
+  "records": [],
+  "boundary": "external evidence only; never native proof; raw payloads are not exported"
+}
+
+LLM offline; local investigation completed.
+> curiosity status
+Wabbit > {
+  "route": "> universal investigator",
+  "evidence": [
+    {
+      "kind": "commands",
+      "query": "curiosity status",
+      "state": "observed",
+      "result": {
+        "routes": [
+          {
+            "prefix": "plain",
+            "examples": [
+              "help",
+              "What is Anima doing?"
+            ],
+            "route": "ordinary LLM chat"
+          },
+          {
+            "prefix": ">",
+            "examples": [
+              "> help",
+              "> merge",
+              "> >> status",
+              "> >>> n.status()",
+              "> >>>> list"
+            ],
+            "route": "universal local investigation, optional LLM synthesis"
+          },
+          {
+            "prefix": ">>",
+            "examples": [
+              ">> help all",
+              ">> status",
+              ">> run 1",
+              ">> full H0",
+              ">> wabbit 0 full",
+              ">> save"
+            ],
+            "route": "direct EIE"
+          },
+          {
+            "prefix": ">>>",
+            "examples": [
+              ">>> n.status()",
+              ">>> n.search()",
+              ">>> master.status()",
+              ">>> lab.catalog"
+            ],
+            "route": "Python; trusted terminal unrestricted, browser approved reads only"
+          },
+          {
+            "prefix": ">>>>",
+            "examples": [
+              ">>>> learn spinner Wabbit 0",
+              ">>>> spinner",
+              ">>>> show spinner",
+              ">>>> list",
+              ">>>> verify"
+            ],
+            "route": "shared reusable local query programs"
+          }
+        ],
+        "python_interfaces": {
+          "n.status": "()",
+          "n.list": "(offset=0)",
+          "n.search": "(offset=0)",
+          "n.audit": "()",
+          "master.status": "()",
+          "terminals.status": "()",
+          "c.name": "(reader)",
+          "families.catalogue": "()",
+          "lib.status": "()",
+          "world.status": "()",
+          "observations.status": "()",
+          "hunch.status": "()",
+          "curiosity.status": "()",
+          "curiosity.refs": "(reader='native:0')",
+          "sensory.status": "()",
+          "sensory.refs": "(query='', limit=20)",
+          "lab.catalog": "reviewed function catalogue (attribute)"
+        },
+        "native_commands": [
+          "-i",
+          "associations",
+          "binary",
+          "bootstrap",
+          "calculus-index",
+          "chain",
+          "complex-index",
+          "coordinate",
+          "coordinates",
+          "counter-chain",
+          "coverage",
+          "curiosity",
+          "discovered",
+          "entropy",
+          "expressions",
+          "feedback",
+          "find",
+          "groups",
+          "help",
+          "hole",
+          "holes",
+          "i",
+          "index",
+          "learned",
+          "lookup",
+          "math",
+          "next",
+          "nexus-index",
+          "operands",
+          "operations",
+          "path",
+          "peers",
+          "pending",
+          "previous",
+          "rabbitholes",
+          "rates",
+          "recent",
+          "recipe-index",
+          "recovery",
+          "relationships",
+          "requests",
+          "return-check",
+          "returns",
+          "role",
+          "role-report",
+          "roles-index",
+          "sectors",
+          "shapes",
+          "shortcuts",
+          "slices",
+          "slots",
+          "spinner",
+          "status",
+          "symbolic",
+          "symbolic-index",
+          "symbols",
+          "term",
+          "value",
+          "version",
+          "vision",
+          "wabbit",
+          "wabbit-index",
+          "workload",
+          "z0"
+        ],
+        "matching_python": [
+          "n.status",
+          "master.status",
+          "terminals.status",
+          "lib.status",
+          "world.status",
+          "observations.status",
+          "hunch.status",
+          "curiosity.status",
+          "curiosity.refs",
+          "sensory.status"
+        ]
+      }
+    },
+    {
+      "kind": "eie",
+      "query": "status",
+      "state": "observed",
+      "result": "wave 2 | 3950 terms | 2908 Holes | 463 wabbits | 72 slots | 41184 pending offers | 183 failed/deferred trials\n"
+    },
+    {
+      "kind": "python",
+      "query": "n.status()",
+      "state": "observed",
+      "result": {
+        "protocol": "eie48.workspace/1",
+        "core_sha": "9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17",
+        "workspaces": 485,
+        "native_mini": 463,
+        "specialist_mini": 22,
+        "shared_witnesses": 58,
+        "actions": 17,
+        "personal_journals": [],
+        "roles": [
+          "librarian",
+          "tech-writer",
+          "dialogue",
+          "architect",
+          "animator",
+          "physicist"
+        ],
+        "jobs": 4
+      }
+    },
+    {
+      "kind": "libraries",
+      "query": "curiosity status",
+      "state": "observed",
+      "result": {
+        "functions": [],
+        "witnesses": [],
+        "recipes": [],
+        "native": [],
+        "workspaces": [],
+        "master": {
+          "total": 0,
+          "records": []
+        },
+        "sensory": {
+          "schema": "wabbit.sensory.refs/1",
+          "records": [],
+          "boundary": "live shared references only; no text or raw media in saved recipes or external model tool results"
+        },
+        "curiosity": []
+      }
+    },
+    {
+      "kind": "libraries",
+      "query": "curiosity",
+      "state": "observed",
+      "result": {
+        "functions": [],
+        "witnesses": [],
+        "recipes": [],
+        "native": [],
+        "workspaces": [],
+        "master": {
+          "total": 0,
+          "records": []
+        },
+        "sensory": {
+          "schema": "wabbit.sensory.refs/1",
+          "records": [],
+          "boundary": "live shared references only; no text or raw media in saved recipes or external model tool results"
+        },
+        "curiosity": []
+      }
+    },
+    {
+      "kind": "libraries",
+      "query": "status",
+      "state": "observed",
+      "result": {
+        "functions": [],
+        "witnesses": [],
+        "recipes": [],
+        "native": [],
+        "workspaces": [],
+        "master": {
+          "total": 0,
+          "records": []
+        },
+        "sensory": {
+          "schema": "wabbit.sensory.refs/1",
+          "records": [],
+          "boundary": "live shared references only; no text or raw media in saved recipes or external model tool results"
+        },
+        "curiosity": []
+      }
+    }
+  ],
+  "note": "Local observations; library hits are references, not automatically new native proofs."
+}
+
+Local shared sensory evidence (not sent to LLM tools):
+{
+  "schema": "wabbit.sensory/1",
+  "engine_version": "0.1.0",
+  "records": [],
+  "boundary": "external evidence only; never native proof; raw payloads are not exported"
+}
+
+LLM offline; local investigation completed.
+> sensory verify
+Wabbit > {
+  "route": "> universal investigator",
+  "evidence": [
+    {
+      "kind": "commands",
+      "query": "sensory verify",
+      "state": "observed",
+      "result": {
+        "routes": [
+          {
+            "prefix": "plain",
+            "examples": [
+              "help",
+              "What is Anima doing?"
+            ],
+            "route": "ordinary LLM chat"
+          },
+          {
+            "prefix": ">",
+            "examples": [
+              "> help",
+              "> merge",
+              "> >> status",
+              "> >>> n.status()",
+              "> >>>> list"
+            ],
+            "route": "universal local investigation, optional LLM synthesis"
+          },
+          {
+            "prefix": ">>",
+            "examples": [
+              ">> help all",
+              ">> status",
+              ">> run 1",
+              ">> full H0",
+              ">> wabbit 0 full",
+              ">> save"
+            ],
+            "route": "direct EIE"
+          },
+          {
+            "prefix": ">>>",
+            "examples": [
+              ">>> n.status()",
+              ">>> n.search()",
+              ">>> master.status()",
+              ">>> lab.catalog"
+            ],
+            "route": "Python; trusted terminal unrestricted, browser approved reads only"
+          },
+          {
+            "prefix": ">>>>",
+            "examples": [
+              ">>>> learn spinner Wabbit 0",
+              ">>>> spinner",
+              ">>>> show spinner",
+              ">>>> list",
+              ">>>> verify"
+            ],
+            "route": "shared reusable local query programs"
+          }
+        ],
+        "python_interfaces": {
+          "n.status": "()",
+          "n.list": "(offset=0)",
+          "n.search": "(offset=0)",
+          "n.audit": "()",
+          "master.status": "()",
+          "terminals.status": "()",
+          "c.name": "(reader)",
+          "families.catalogue": "()",
+          "lib.status": "()",
+          "world.status": "()",
+          "observations.status": "()",
+          "hunch.status": "()",
+          "curiosity.status": "()",
+          "curiosity.refs": "(reader='native:0')",
+          "sensory.status": "()",
+          "sensory.refs": "(query='', limit=20)",
+          "lab.catalog": "reviewed function catalogue (attribute)"
+        },
+        "native_commands": [
+          "-i",
+          "associations",
+          "binary",
+          "bootstrap",
+          "calculus-index",
+          "chain",
+          "complex-index",
+          "coordinate",
+          "coordinates",
+          "counter-chain",
+          "coverage",
+          "curiosity",
+          "discovered",
+          "entropy",
+          "expressions",
+          "feedback",
+          "find",
+          "groups",
+          "help",
+          "hole",
+          "holes",
+          "i",
+          "index",
+          "learned",
+          "lookup",
+          "math",
+          "next",
+          "nexus-index",
+          "operands",
+          "operations",
+          "path",
+          "peers",
+          "pending",
+          "previous",
+          "rabbitholes",
+          "rates",
+          "recent",
+          "recipe-index",
+          "recovery",
+          "relationships",
+          "requests",
+          "return-check",
+          "returns",
+          "role",
+          "role-report",
+          "roles-index",
+          "sectors",
+          "shapes",
+          "shortcuts",
+          "slices",
+          "slots",
+          "spinner",
+          "status",
+          "symbolic",
+          "symbolic-index",
+          "symbols",
+          "term",
+          "value",
+          "version",
+          "vision",
+          "wabbit",
+          "wabbit-index",
+          "workload",
+          "z0"
+        ],
+        "matching_python": [
+          "sensory.status",
+          "sensory.refs"
+        ]
+      }
+    },
+    {
+      "kind": "eie",
+      "query": "status",
+      "state": "observed",
+      "result": "wave 2 | 3950 terms | 2908 Holes | 463 wabbits | 72 slots | 41184 pending offers | 183 failed/deferred trials\n"
+    },
+    {
+      "kind": "python",
+      "query": "n.status()",
+      "state": "observed",
+      "result": {
+        "protocol": "eie48.workspace/1",
+        "core_sha": "9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17",
+        "workspaces": 485,
+        "native_mini": 463,
+        "specialist_mini": 22,
+        "shared_witnesses": 58,
+        "actions": 17,
+        "personal_journals": [],
+        "roles": [
+          "librarian",
+          "tech-writer",
+          "dialogue",
+          "architect",
+          "animator",
+          "physicist"
+        ],
+        "jobs": 4
+      }
+    },
+    {
+      "kind": "libraries",
+      "query": "sensory verify",
+      "state": "observed",
+      "result": {
+        "functions": [],
+        "witnesses": [],
+        "recipes": [],
+        "native": [],
+        "workspaces": [],
+        "master": {
+          "total": 0,
+          "records": []
+        },
+        "sensory": {
+          "schema": "wabbit.sensory.refs/1",
+          "records": [],
+          "boundary": "live shared references only; no text or raw media in saved recipes or external model tool results"
+        },
+        "curiosity": []
+      }
+    },
+    {
+      "kind": "libraries",
+      "query": "sensory",
+      "state": "observed",
+      "result": {
+        "functions": [],
+        "witnesses": [],
+        "recipes": [],
+        "native": [],
+        "workspaces": [],
+        "master": {
+          "total": 0,
+          "records": []
+        },
+        "sensory": {
+          "schema": "wabbit.sensory.refs/1",
+          "records": [],
+          "boundary": "live shared references only; no text or raw media in saved recipes or external model tool results"
+        },
+        "curiosity": []
+      }
+    },
+    {
+      "kind": "libraries",
+      "query": "verify",
+      "state": "observed",
+      "result": {
+        "functions": [],
+        "witnesses": [],
+        "recipes": [],
+        "native": [
+          {
+            "snapshot": "v48-5fef38ea0e7a4c812219a595",
+            "hid": 67,
+            "wave": 1,
+            "actor": "r1.verify",
+            "op": "P",
+            "equation": null,
+            "signature": null,
+            "version": "48"
+          },
+          {
+            "snapshot": "v48-5fef38ea0e7a4c812219a595",
+            "hid": 103,
+            "wave": 1,
+            "actor": "r1.verify",
+            "op": "M",
+            "equation": null,
+            "signature": null,
+            "version": "48"
+          },
+          {
+            "snapshot": "v48-5fef38ea0e7a4c812219a595",
+            "hid": 104,
+            "wave": 1,
+            "actor": "r1.verify",
+            "op": "P",
+            "equation": null,
+            "signature": null,
+            "version": "48"
+          },
+          {
+            "snapshot": "v48-5fef38ea0e7a4c812219a595",
+            "hid": 174,
+            "wave": 1,
+            "actor": "r1.verify",
+            "op": "M",
+            "equation": null,
+            "signature": null,
+            "version": "48"
+          },
+          {
+            "snapshot": "v48-5fef38ea0e7a4c812219a595",
+            "hid": 175,
+            "wave": 1,
+            "actor": "r1.verify",
+            "op": "M",
+            "equation": null,
+            "signature": null,
+            "version": "48"
+          }
+        ],
+        "workspaces": [
+          {
+            "id": "native:r1.verify",
+            "kind": "native-mini",
+            "seq": 0,
+            "head": null
+          },
+          {
+            "id": "native:r2.verify",
+            "kind": "native-mini",
+            "seq": 0,
+            "head": null
+          }
+        ],
+        "master": {
+          "total": 0,
+          "records": []
+        },
+        "sensory": {
+          "schema": "wabbit.sensory.refs/1",
+          "records": [],
+          "boundary": "live shared references only; no text or raw media in saved recipes or external model tool results"
+        },
+        "curiosity": []
+      }
+    }
+  ],
+  "note": "Local observations; library hits are references, not automatically new native proofs."
+}
+
+Local shared sensory evidence (not sent to LLM tools):
+{
+  "schema": "wabbit.sensory/1",
+  "engine_version": "0.1.0",
+  "records": [],
+  "boundary": "external evidence only; never native proof; raw payloads are not exported"
+}
+
+LLM offline; local investigation completed.
+>> curiosity verify
+Wabbit > {
+  "verified": true,
+  "events": 22,
+  "requests": 5,
+  "boundary": "local event integrity and referenced replay, not proof of external truth"
+}
+>> sensory share 5
+Wabbit > {
+  "event": "share",
+  "target": 5,
+  "schema": "wabbit.sensory/1",
+  "seq": 6,
+  "prev": "fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4",
+  "created": "2026-12-31T06:31:01.436540+00:00",
+  "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "digest": "3044ba6c73652b41fd414096956ab4dc957d969cad27ff4b1ff5b9f22097c4eb"
+}
+>> curiosity link 49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15 5
+Wabbit > {
+  "id": "49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15",
+  "seq": 5,
+  "state": "evidence_available"
+}
+>> curiosity tick 4
+Wabbit > {
+  "new_recalls": [],
+  "processed": [],
+  "status": {
+    "version": "0.33.0",
+    "requests": 5,
+    "states": {
+      "recalled": 0,
+      "requested": 2,
+      "evidence_available": 2,
+      "investigated": 1
+    },
+    "tea_invitations": 4,
+    "tea_assemblies": 4,
+    "live_evidence_links": 3,
+    "events": 23,
+    "solo_action_allowance": 2,
+    "boundary": "host-scheduled research, not autonomous thought or new native proof"
+  }
+}
+>> curiosity status
+Wabbit > {
+  "version": "0.33.0",
+  "requests": 5,
+  "states": {
+    "recalled": 0,
+    "requested": 2,
+    "evidence_available": 2,
+    "investigated": 1
+  },
+  "tea_invitations": 4,
+  "tea_assemblies": 4,
+  "live_evidence_links": 3,
+  "events": 23,
+  "solo_action_allowance": 2,
+  "boundary": "host-scheduled research, not autonomous thought or new native proof"
+}
+>> sensory verify
+Wabbit > {
+  "verified": true,
+  "archive_events": 6,
+  "receipts": 1,
+  "boundary": "archive and cross-reference integrity; not external truth"
+}
+>> curiosity verify
+Wabbit > {
+  "verified": true,
+  "events": 23,
+  "requests": 5,
+  "boundary": "local event integrity and referenced replay, not proof of external truth"
+}
+>> sensory search machine
+Wabbit > {
+  "schema": "wabbit.sensory/1",
+  "engine_version": "0.1.0",
+  "records": [
+    {
+      "seq": 5,
+      "kind": "machine",
+      "status": "observed",
+      "source": "local machine snapshot",
+      "text": "",
+      "metadata": {
+        "architecture": "AMD64",
+        "disk_free": 79684288512,
+        "disk_total": 254431719424,
+        "logical_cpu_count": 8,
+        "os": "Windows",
+        "python": "3.13.17"
+      },
+      "features": {},
+      "tags": [],
+      "digest": "fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4",
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "native_proof": false
+    }
+  ],
+  "boundary": "external evidence only; never native proof; raw payloads are not exported"
+}
+>> sensory tick 4
+Wabbit > {
+  "processed": [
+    {
+      "seq": 3,
+      "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+      "kind": "note",
+      "status": "reported",
+      "native_proof": false,
+      "reader": "role:librarian",
+      "wave": 2,
+      "state": "observed_by_specialist",
+      "relation": null,
+      "accepted": null,
+      "execution": null
+    },
+    {
+      "seq": 5,
+      "digest": "fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4",
+      "kind": "machine",
+      "status": "observed",
+      "native_proof": false,
+      "reader": "role:architect",
+      "wave": 2,
+      "state": "observed_by_specialist",
+      "relation": null,
+      "accepted": null,
+      "execution": null
+    }
+  ],
+  "status": {
+    "version": "0.32.0",
+    "shared_observations": 3,
+    "historical_research_receipts": 3,
+    "native_proofs_added_by_sensory": 0,
+    "boundary": "external evidence; shared Stage48 and independent Stage51 unchanged"
+  },
+  "boundary": "host-side dispatch and controlled replay; no autonomous sensory understanding or new native Holes"
+}
+>> sensory receipts
+Wabbit > [
+  {
+    "accepted": true,
+    "digest": "31d382e0c8e1882efdf8f9fde6a8c579d13e651f20d26c80e76af3cacc1bfa9a",
+    "execution": "aeff772e21618d684ea724ea14ef047ceafcee10169bcc3ecdf4865fa6888724",
+    "kind": "hypothesis",
+    "native_proof": false,
+    "reader": "role:architect",
+    "relation": "78973cb3679041452807d7886dc2f2d4acb537ddc4e2f2d7577ff321e4bb782c",
+    "seq": 1,
+    "source_hole": 1434,
+    "state": "controlled_relation_test",
+    "status": "hypothesised",
+    "strategy": "group",
+    "wave": 2
+  },
+  {
+    "accepted": null,
+    "digest": "cd948662adab08d6a603b059f5ac14eec8e48086d3aeeffdcdee8b74a0f6f430",
+    "execution": null,
+    "kind": "note",
+    "native_proof": false,
+    "reader": "role:librarian",
+    "relation": null,
+    "seq": 3,
+    "state": "observed_by_specialist",
+    "status": "reported",
+    "wave": 2
+  },
+  {
+    "accepted": null,
+    "digest": "fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4",
+    "execution": null,
+    "kind": "machine",
+    "native_proof": false,
+    "reader": "role:architect",
+    "relation": null,
+    "seq": 5,
+    "state": "observed_by_specialist",
+    "status": "observed",
+    "wave": 2
+  }
+]
