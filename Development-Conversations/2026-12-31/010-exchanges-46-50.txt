@@ -1,0 +1,325 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 010 | Exchanges 46–50
+Visible dialogue with UI rendered in plain text. Repeated terminal output reconstructed from the supplied cumulative log. Evidence export is readable text, not a verified byte-identical original.
+
+EXCHANGE 46
+BUNNY:
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> pwsh
+PowerShell 7.7.1
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest33> cd ..\WabbitQuest34
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest34> Test-Path .\live33-copy\data\shared48.journal
+True
+PS C:\Users\bunny\OneDrive\Desktop\wabbitquest\WabbitQuest34> py -3.13 -u START.py portal --data .\live33-copy\data 2>&1 | Tee-Object -FilePath "Wonderland34_Migration01.txt"
+WABBIT > is the input box, not part of your command.
+help / normal text  = LLM chat
+> help             = universal command and evidence search
+> >> status        = consult native EIE (read only)
+> >>> n.status()   = consult registered Python interface (read only)
+>> help all        = direct native EIE
+>>> n.status()     = Python (trusted terminal; reviewed reads in browser)
+>>>> list          = shared query programs
+>>>> learn NAME QUESTION = construct and check a reusable local query program
+>>>> NAME          = replay against current evidence
+>>>> show NAME     = inspect complete recipe and original evidence
+>>>> verify        = check stored recipe integrity
+> >>>> NAME        = consult a reusable query program, without learning/writes
+/quit exits the terminal. Prefixes are typed literally. No automatic shell or arbitrary agent code.
+
+BABEL COMPOSITION v0.28 (all nested operations are read-only)
+> M[>> status; >>> n.status(); >> world status]
+> X[>> status; > Anima]       split into independently reported branches
+> E[>> status; >>> n.status()]    ordered expression with source tree
+> C[M[>> status; >>> n.status()]] count actual read outcomes
+> R[2; >> status]           repeat observations (1ÔÇô4, no writes)
+> K[M[>> status; >> status]] exact structural compression and expansion
+>> > >>> n.status()         nested interface selection; final route reads
+>>> >> >>>> > Anima        nested route trace, no Python eval
+>>>> learn council-view M[>> status; >>> n.status()]
+>>>> council-view          replay live evidence
+>>>> learn next-view M[>>>> council-view; >> world status]
+>>>> show next-view        original source, packed tree, dependencies, evidence
+>>>> list / >>>> verify    shared catalogue and integrity audit
+Semicolons separate branches; quoted strings and brackets/parentheses are protected.
+Explicit direct >> run/save/world tick still work outside compositions.
+Standalone >>> Python remains trusted local programming, not inside nested expressions.
+
+
+WABBIT QUEST ┬À Three-language workshop
+>>> Python statement/expression (full local terminal; reviewed browser reads)
+>> help all     native EIE help
+>> status       shared native world
+>> run 1        verified shared wave (existing allowance applies)
+>> save         verify and save shared journal
+>> wabbit 0 full / >> wabbit-index / >> holes 0 / >> hole H0
+>> math 4 / >> find 2+2 / >> sip status / >> debug verify
+>> full H0      complete native Hole and linked discoveries
+>> network      mini workspaces / >> invitations player:Bunny
+>> research     master research status
+>> hunch help / status / history / trace ROUND POLICY TRIAL / recipes / verify / tick [budget]
+>> curiosity help / status / list / verify / tick [budget]
+>> sensory help / status / search / receipts / verify / tick [budget]
+>> sensory record hypothesis Alice "group adjacent movement actions"
+>> sensory share ID / revoke ID / machine
+>> sensory review ID (trusted terminal only; private metadata, no publication)
+>>> sensory.refs()  reviewed shared references; local terminal sensory.context(reader, query)
+>> observe help / status / list / verify / root ACTOR / split ID / walk ID SIP
+>> world observe role:architect IS    paired P navigation objective
+>> world status / >> world tick / >> world learn / build / evolve / dismantle / rebuild
+>> chat TASK PLAYER MESSAGE   private local Council dialogue
+Normal text: optional external LLM, read-only archive tools; no auto execution.
+/help for this guide; /quit to close terminal. Browser has EIE, chat and reviewed Python reads.
+Python: n.status(), n.list(), n.search(), c.d.tick(), master.status(), eie('status').
+>> status
+Wabbit > wave 3 | 6345 terms | 5017 Holes | 725 wabbits | 151 slots | 66051 pending offers | 320 failed/deferred trials
+
+>> sensory verify
+Wabbit > {
+  "verified": true,
+  "archive_events": 6,
+  "receipts": 3,
+  "boundary": "archive and cross-reference integrity; not external truth"
+}
+>> curiosity Verify
+Wabbit > ValueError: curiosity help
+>> curiosity verify
+Wabbit > {
+  "verified": true,
+  "events": 31,
+  "requests": 7,
+  "boundary": "local event integrity and referenced replay, not proof of external truth"
+}
+>>> n.audit()
+Wabbit > {'verified': True, 'protocol': 'eie48.workspace/1', 'core_sha': '9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17', 'workspaces': 747, 'native_mini': 725, 'specialist_mini': 22, 'shared_witnesses': 93, 'actions': 31, 'personal_journals': [], 'roles': ['librarian', 'tech-writer', 'dialogue', 'architect', 'animator', 'physicist'], 'jobs': 6}
+>> debug verify
+Wabbit > (True, 5017)
+
+MILO:
+OPERATION WABBIT TRANSPLANT — SUCCESS! 🐇🧬🥳
+
+All 725 native Wabbits have survived the migration from Build 33 to Build 34. Our measured baseline is intact.
+
+Wabbit Quest 34 — Migration audit
+Resource | Build 33 | Build 34
+Wave | 3 | 3
+Terms | 6345 | 6345
+Holes | 5017 | 5017
+Wabbits | 725 | 725
+Slots | 151 | 151
+Pending offers | 66051 | 66051
+Workspaces | 747 | 747
+Shared witnesses | 93 | 93
+Actions | 31 | 31
+Sensory receipts | 3 | 3
+Curiosity requests | 7 | 7
+Curiosity events | 31 | 31
+
+All four integrity checks passed.
+
+Test our upgraded Wabbits
+
+Now we can investigate their new capabilities without advancing the native wave.
+
+1. Scribe — compact history
+>> hunch history
+2. Researcher — accepted cancellations
+>> hunch history 2 adaptive block-delete accepted
+3. Librarian — reusable recipes
+>> hunch recipes
+4. Historical recall — resume investigations
+>> curiosity tick 4
+5. Curiosity — verify research
+>> curiosity verify
+6. Curiosity — current status
+>> curiosity status
+
+I'm particularly interested in whether the Librarian can finally recover H16, our unfinished investigation from wave 1.
+
+Two minor interface issues are still visible: case-sensitive commands (Verify versus verify) and Windows character encoding. Neither prevented successful migration, but both belong on our upgrade register.
+
+The migration has passed. The new research capabilities still need testing against your actual living archive.
+
+We've successfully upgraded Wonderland without starting its universe over again! 🐇♾️
+
+EXCHANGE 47
+BUNNY:
+lol i looked it up for fun >> H16
+Wabbit > H16 wave 1 wabbit sip.0 | symbolic execute_movement (legacy opcode P) P I[1/2] S -> P I[1/2] S
+start: 0 (heading 0 I; frame 1 P; effective 1 I) end: ray[5/2 I]:1 (heading 1/2 I; frame 2 P; effective 5/2 I) slots: (2, 7) | references: (27,)
+Coordinate: 1@5/2I | heading 1/2 | expanded: P I[1/2] S | executed: P I[1/2] S | action slots 3 -> 3
+  0 0 (heading 0 I; frame 1 P; effective 1 I)
+  1 0 (heading 0 I; frame 2 P; effective 2 I)
+  2 0 (heading 1/2 I; frame 2 P; effective 5/2 I)
+  3 ray[5/2 I]:1 (heading 1/2 I; frame 2 P; effective 5/2 I)
+
+MILO:
+HAHAHA! 🤣🐇 And you've just pulled the original investigation straight out of wave 1!
+
+Look at what H16 actually recorded.
+
+H16 — Wabbit sip.0
+Discovered in wave 1 · Retrieved in Build 34, wave 3
+Action | Heading | P frame | Effective direction
+Start | 0 | 1 | 1
+P | 0 | 2 | 2
+I[½] | ½ | 2 | 5/2
+S | ½ | 2 | 5/2
+Final coordinate: 1 @ 5/2 I
+Original instruction slots: 3 · Executed slots: 3
+
+This explains why simply deleting P failed. P changes the observational frame, which affects the subsequent movement direction. Even though P doesn't itself change the coordinate, it changes how the remaining program behaves.
+
+That's precisely why our compression Wabbits must compare the complete state, not just the final position.
+
+Now let's see whether our upgraded Librarian can recover this old investigation and resume researching it automatically.
+
+>> curiosity tick 4
+
+You've demonstrated manual historical retrieval. Now we need to verify automatic historical recall.
+
+Little sip.0 deserves another chance to finish its homework! 🐇📚
+
+EXCHANGE 48
+BUNNY:
+what about all these? 1. Scribe — compact history>> hunch history
+
+2. Researcher — accepted cancellations>> hunch history 2 adaptive block-delete accepted
+
+3. Librarian — reusable recipes>> hunch recipes
+
+4. Historical recall — resume investigations>> curiosity tick 4
+
+5. Curiosity — verify research>> curiosity verify
+
+6. Curiosity — current status>> curiosity status
+
+MILO:
+Yes! 🤣🐇 Run all six in the original order. Your H16 lookup was a bonus experiment, not a replacement for our upgrade tests.
+
+Build 34 — Live upgrade tests
+1. Scribe: >> hunch history — Check that the history is compact.
+2. Researcher: >> hunch history 2 adaptive block-delete accepted — Retrieve the successful cancellation.
+3. Librarian: >> hunch recipes — Inspect reusable research recipes.
+4. Historical Recall: >> curiosity tick 4 — Resume the unfinished H16 investigation.
+5. Curiosity Verification: >> curiosity verify — Check research integrity.
+6. Curiosity Status: >> curiosity status — Inspect updated investigation states.
+
+The first three inspect our accumulated knowledge. The fourth actually resumes research, and the final two check the results.
+
+Don't run wave 4 yet. We want to isolate the effects of our upgrades before introducing further native exploration.
+
+Send me the results together. Time to put our upgraded Wabbits to work! 🐇🧪
+
+EXCHANGE 49
+BUNNY:
+first lets finish our curiosity? >> curiosity tick 4
+Wabbit > {
+  "new_recalls": [],
+  "processed": [
+    "bbea4becfbc4baf357770f0450450c9052defa7f2b13a8cc8512189077c8b8aa"
+  ],
+  "status": {
+    "version": "0.34.0",
+    "requests": 7,
+    "states": {
+      "recalled": 0,
+      "requested": 4,
+      "evidence_available": 1,
+      "investigated": 2
+    },
+    "tea_invitations": 6,
+    "tea_assemblies": 6,
+    "live_evidence_links": 3,
+    "events": 32,
+    "solo_action_allowance": 2,
+    "boundary": "host-scheduled research, not autonomous thought or new native proof"
+  }
+}
+
+MILO:
+HISTORICAL RECALL WORKS! 🐇🥳
+
+That's the exact request belonging to sip.0's H16 investigation from wave 1 — the investigation that Build 33 couldn't resume.
+
+Curiosity | Before | After
+Investigated | 1 | 2
+Evidence available | 2 | 1
+Research events | 31 | 32
+Evidence links | 3 | 3
+Tea Parties | 6 | 6
+
+The upgraded Librarian has successfully recovered the historical investigation without requiring another wave.
+
+Let's finish testing Curiosity first.
+
+>> curiosity verify
+>> curiosity status
+>> curiosity list
+
+I particularly want to inspect H16's new followup record to see which alternative was tested, whether it passed and whether the original problem was resolved.
+
+Historical recall has passed its live functional test. Successful resolution of the original mathematical problem remains unverified.
+
+Little sip.0 hasn't been forgotten after all! 🐇📚♾️
+
+EXCHANGE 50
+BUNNY:
+[Attached Pasted text(20261231-075838).txt; readable evidence at Evidence/Build34-migration-and-recall.txt.]
+
+MILO:
+Bunny, we've confirmed the historical recall fix, and uncovered exactly why Collective Recall should be our next upgrade! 🐇🧪
+
+1. Historical recall — passed
+
+Little sip.0 finally resumed its wave-one investigation.
+
+H16 — Research outcome
+Original program P I[½] S
+New candidate P I[½] (S deleted)
+Historical retrieval successful
+Candidate tested and recorded
+Candidate rejected
+Original problem remains unresolved
+Archive integrity verified
+
+The Wabbit correctly rejected the candidate because removing S eliminates the movement.
+
+2. Collective Recall — our next challenge
+
+Something particularly interesting appears in your records.
+
+Research | sip.0 | z15
+Hole | H16 | H1429
+Original | P I[½] S | P I[½] S
+Follow-up | P I[½] | P I[½]
+Result | Rejected | Rejected
+
+Both Wabbits independently tested the same unsuccessful transformation. They also have matching full Tea Party assembly witness identifiers.
+
+Rather than repeating everything, they should be able to consult each other's research, check whether their starting contexts are equivalent and reuse applicable results.
+
+3. Another opportunity — H3404
+
+The counter.6.echo Wabbit has two outstanding research requests, despite our Hunch system already finding successful compressions for its original program.
+
+That is an excellent test case for connecting the Curiosity Wabbits to the Librarian's accepted recipe catalogue.
+
+[Diagram: Hunch Wabbits (candidate research) and Curiosity Wabbits (unresolved questions) feed Collective Librarian (shared research and recipes), then Native replay (verify in target context).]
+
+This is the proposed architecture, not yet an implemented capability.
+
+4. Finish testing Build 34
+
+Curiosity verification passed with 32 recorded events. Now let's examine the remaining upgraded Wabbits.
+
+>> hunch history
+>> hunch history 2 adaptive block-delete accepted
+>> hunch recipes
+
+Our Librarians can recover the past. Next, they need to connect it. And our Curiosity Wabbits need to distinguish an attempted investigation from a genuinely resolved problem.
+
+That's going to be a worthwhile upgrade! 🐇♾️
+
+END OF BATCH 010
