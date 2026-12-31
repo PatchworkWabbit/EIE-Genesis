@@ -1,12 +1,12 @@
 {
   "source_heads": {
-    "main": "8e0dfa8cc565f9a18e95e012871efc8cc76b3139",
+    "main": "7d1c8fa9a04f60b77ac5c5010e845823c915cd53",
     "WabbitQuest": "2a1d20ff412a82383cb694d2783fe23d37760249",
     "WabbitJunk": "6bf8c5d2008472bf1e5ab6d876252ab27c83e98c",
     "patch": "b736e49b98429848a45739d51397a04310270894"
   },
-  "source_entries": 999,
-  "distinct_versions": 476,
+  "source_entries": 1004,
+  "distinct_versions": 481,
   "files": [
     {
       "archive_path": "Wabbit-Multiworld-Librarium/Build-12/ADAPTIVE_MANIFEST.json",
@@ -5750,6 +5750,143 @@
       "source_branches": [
         "patch"
       ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-32/WabbitQuest32.zip",
+      "original_path": "WabbitQuest32.zip",
+      "blob_sha": "fe933105ac0441e517e01aa635ef2985f94b2dd1",
+      "mode": "100644",
+      "size": 5610985,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-33/WabbitQuest33.zip",
+      "original_path": "WabbitQuest33.zip",
+      "blob_sha": "b9a2d0190bd21e7cd1606f84796304a8e77b72cc",
+      "mode": "100644",
+      "size": 5705360,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "Wabbit-Sensory-Nexus/Build-01/WabbitSensoryNexus01.zip",
+      "original_path": "WabbitSensoryNexus01.zip",
+      "blob_sha": "486d0bf263f1fa5a1a2a7c03a7510d7518f8c9c9",
+      "mode": "100644",
+      "size": 17460,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-33/fresh33.log",
+      "original_path": "fresh33.log",
+      "blob_sha": "3736b7d75d0d3a54a5cc383a946faeab3f509ed2",
+      "mode": "100644",
+      "size": 3261,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-33/regression32_on33.log",
+      "original_path": "regression32_on33.log",
+      "blob_sha": "b51181e5b90554cd99e2916386b5d5508fc47e81",
+      "mode": "100644",
+      "size": 1496,
+      "source_branches": [
+        "main"
+      ]
+    },
+    {
+      "archive_path": "WabbitQuest/Build-33/CURIOSITY33_README.md",
+      "original_path": "CURIOSITY33_README.md",
+      "blob_sha": "3f9b7195f40f70707e76ed0ea8ca0e47165075d2",
+      "mode": "100644",
+      "size": 5420,
+      "source_branches": [],
+      "source_package": {
+        "archive": "WabbitQuest/Build-33/WabbitQuest33.zip",
+        "member": "CURIOSITY33_README.md",
+        "blob_sha": "b9a2d0190bd21e7cd1606f84796304a8e77b72cc",
+        "verified_exact_member": true
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-32/SENSORY32_README.md",
+      "original_path": "SENSORY32_README.md",
+      "blob_sha": "070e5832cd3f856ca2f91ca6627d58b49af6a1a5",
+      "mode": "100644",
+      "size": 6161,
+      "source_branches": [],
+      "source_package": {
+        "archive": "WabbitQuest/Build-32/WabbitQuest32.zip",
+        "member": "SENSORY32_README.md",
+        "blob_sha": "fe933105ac0441e517e01aa635ef2985f94b2dd1",
+        "verified_exact_member": true
+      }
+    },
+    {
+      "archive_path": "Wabbit-Sensory-Nexus/Build-01/README.md",
+      "original_path": "WabbitSensoryNexus01/README.md",
+      "blob_sha": "b31c0cdaf68a6b663e05f99efdb8a2f610d5fe84",
+      "mode": "100644",
+      "size": 6046,
+      "source_branches": [],
+      "source_package": {
+        "archive": "Wabbit-Sensory-Nexus/Build-01/WabbitSensoryNexus01.zip",
+        "member": "WabbitSensoryNexus01/README.md",
+        "blob_sha": "486d0bf263f1fa5a1a2a7c03a7510d7518f8c9c9",
+        "verified_exact_member": true
+      }
+    },
+    {
+      "archive_path": "Wabbit-Sensory-Nexus/Build-01/TEST_RESULTS.txt",
+      "original_path": "WabbitSensoryNexus01/TEST_RESULTS.txt",
+      "blob_sha": "2cecf722608efb669bfeb7c1178ca4fd33379294",
+      "mode": "100644",
+      "size": 765,
+      "source_branches": [],
+      "source_package": {
+        "archive": "Wabbit-Sensory-Nexus/Build-01/WabbitSensoryNexus01.zip",
+        "member": "WabbitSensoryNexus01/TEST_RESULTS.txt",
+        "blob_sha": "486d0bf263f1fa5a1a2a7c03a7510d7518f8c9c9",
+        "verified_exact_member": true
+      }
+    },
+    {
+      "archive_path": "Wabbit-Sensory-Nexus/Build-01/MANIFEST.json",
+      "original_path": "WabbitSensoryNexus01/MANIFEST.json",
+      "blob_sha": "c26ea943a610dab1799cc29ccc2fde265833c894",
+      "mode": "100644",
+      "size": 648,
+      "source_branches": [],
+      "source_package": {
+        "archive": "Wabbit-Sensory-Nexus/Build-01/WabbitSensoryNexus01.zip",
+        "member": "WabbitSensoryNexus01/MANIFEST.json",
+        "blob_sha": "486d0bf263f1fa5a1a2a7c03a7510d7518f8c9c9",
+        "verified_exact_member": true
+      }
+    },
+    {
+      "archive_path": "WabbitQuest/Build-32/SENSORY32_REGRESSION_LOG.txt",
+      "original_path": "SENSORY32_REGRESSION_LOG.txt",
+      "blob_sha": "9268a4877b7e7e3bf8ff6df963c804469be3082f",
+      "mode": "100644",
+      "size": 2264,
+      "source_branches": [],
+      "source_package": {
+        "archive": "WabbitQuest/Build-32/WabbitQuest32.zip",
+        "member": "SENSORY32_REGRESSION_LOG.txt",
+        "blob_sha": "fe933105ac0441e517e01aa635ef2985f94b2dd1",
+        "verified_exact_member": true
+      }
     }
-  ]
+  ],
+  "extracted_package_members": 6,
+  "total_indexed_files": 487,
+  "previous_archive_commit": "5b966c3bd340b0e204eea631afa2859d9217cedb"
 }

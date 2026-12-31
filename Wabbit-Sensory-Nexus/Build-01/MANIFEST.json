@@ -1,0 +1,13 @@
+{
+  "release": "Wabbit Sensory Nexus 0.1.0",
+  "interface": "wabbit.sensory/1",
+  "files": {
+    "nexus.py": "b95f6646f164951eda64f3373beb4d4593e66fd4de507b724d494493d6ef0a90",
+    "nexus.html": "5980407de3cdbf3bf162be03e30b2a69d64b13db5da3364253b286720b2f346a",
+    "test_nexus.py": "cb72a9d919b4097e4192227210700054f77718ed69acf3a198ef40d38b69b203",
+    "README.md": "e48a692ee0cbc29d58873e8944519f0ba17ee97aa7212c2eb5df93481a562f44",
+    "TEST_RESULTS.txt": "b98f637aaa2abb0613e757b80efb0476637ca7c28604e5231008a32edff16b50"
+  },
+  "tests": "11 local unit/integration tests passed; JavaScript syntax checked",
+  "native_eie_integration": false
+}

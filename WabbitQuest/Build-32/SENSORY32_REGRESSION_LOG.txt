@@ -1,0 +1,19 @@
+Wabbit Quest 32 — actual integrated test results
+PASS universal shared visibility, investigator, reviewed Python, private exclusion, read-only composition
+wave {'processed': [{'seq': 2, 'digest': 'cb5758e04225901e980d196c6bfa129972f8e2735559e442aa2d28b65c16c2ec', 'kind': 'hypothesis', 'status': 'hypothesised', 'native_proof': False, 'reader': 'role:architect', 'wave': 1, 'state': 'controlled_relation_test', 'relation': '78d58a6b9164008df2b6d5b78c890e921db77e679ab00b1fef25fb94c5b885dc', 'accepted': True, 'execution': '681fd827e070269349243a16657c8f1b47a03e76a52277c391fae31ce220810b', 'source_hole': 917, 'strategy': 'group'}, {'seq': 4, 'digest': '831c28faf29cea68213b19fc1900cff9e076d17b51faddf098a7943e2deea7ec', 'kind': 'image', 'status': 'observed', 'native_proof': False, 'reader': 'role:animator', 'wave': 1, 'state': 'observed_by_specialist', 'relation': None, 'accepted': None, 'execution': None, 'media_features_replayed': True}], 'status': {'version': '0.32.0', 'shared_observations': 2, 'historical_research_receipts': 2, 'native_proofs_added_by_sensory': 0, 'boundary': 'external evidence; shared Stage48 and independent Stage51 unchanged'}, 'boundary': 'host-side dispatch and controlled replay; no autonomous sensory understanding or new native Holes'}
+PASS wave dispatch, native proof count unchanged, actual relation and mini-workspace witness, idempotence, revocation
+PASS integrated HTTP capture, token and consent checks, share and dispatch
+PASS reopen all linked archives, original native state retained
+SENSORY32 PASS
+
+Standalone sensory unittest suite:
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.017s
+
+OK
+
+Family audit: 143 original Python members, 10 families, verified true; 9,498,290 source bytes.
+Legacy regressions completed: TEST_PRIME_WORLD and TEST_UNIVERSAL26 exit 0.
+TEST_OBSERVATION49 exit 1: legacy test expects observations49.json; current shared relation archive is observations50.json. Baseline not rerun for comparison.
+Broad parallel legacy run timed out: TEST_HUNCH51, TEST_RELATION50, TEST_BABEL28, TEST_FAMILIES, TEST_PORTAL26, TEST_MASTER not counted as complete. Some partial checks printed PASS. No full visual/browser hardware, Android, Windows or live API test.

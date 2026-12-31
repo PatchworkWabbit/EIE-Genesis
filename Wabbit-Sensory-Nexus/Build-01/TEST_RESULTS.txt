@@ -1,0 +1,16 @@
+test_empty_and_reopen (test_nexus.Tests.test_empty_and_reopen) ... ok
+test_http (test_nexus.Tests.test_http) ... ok
+test_llm_mock (test_nexus.Tests.test_llm_mock) ... ok
+test_machine_and_limits (test_nexus.Tests.test_machine_and_limits) ... ok
+test_media (test_nexus.Tests.test_media) ... ok
+test_retrieve (test_nexus.Tests.test_retrieve) ... ok
+test_search_and_file (test_nexus.Tests.test_search_and_file) ... ok
+test_tamper (test_nexus.Tests.test_tamper) ... ok
+test_visibility_and_revoke (test_nexus.Tests.test_visibility_and_revoke) ... ok
+test_web_local_block (test_nexus.Tests.test_web_local_block) ... ok
+test_web_mock (test_nexus.Tests.test_web_mock) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.373s
+
+OK
