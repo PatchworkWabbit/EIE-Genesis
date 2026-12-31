@@ -1,0 +1,187 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 007 | Exchanges 31–35
+Visible dialogue; formatting rendered as plain text. Repeated diagnostic output reconstructed from the supplied cumulative log; attached log preserved as readable UTF-8 text export, not a verified byte-identical original.
+
+EXCHANGE 31
+BUNNY:
+>> sensory help
+Wabbit > {
+  "commands": "status | refs [query] | search [query] | receipts | verify | tick [budget] | record KIND SOURCE TEXT | share ID | revoke ID | machine | web HTTPS_URL | llm MODEL PROMPT",
+  "boundary": "read-only consultations return references, not sensory text; direct owner commands can read shared text"
+}
+>>> print([name for name in dir(sensory) if not name.startswith("_")])
+Wabbit > ['api', 'c', 'command', 'context', 'export', 'lib', 'owner_status', 'path', 'publish', 'receipts', 'record', 'refs', 'research_path', 'search', 'status', 'tick', 'verify']
+>>> sensory.owner_status()
+Wabbit > {'archive': {'version': '0.1.0', 'observations': 3, 'shared': 2, 'kinds': {'note': 1, 'llm': 0, 'web': 0, 'document': 0, 'conversation': 0, 'hypothesis': 1, 'image': 0, 'audio': 0, 'video': 0, 'machine': 1, 'file': 0}, 'integrity': {'verified': True, 'events': 5, 'head': 'fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4', 'boundary': 'local integrity, not authenticity or truth'}}, 'research': {'version': '0.32.0', 'shared_observations': 2, 'historical_research_receipts': 1, 'native_proofs_added_by_sensory': 0, 'boundary': 'external evidence; shared Stage48 and independent Stage51 unchanged'}}
+>>> print([name for name in dir(sensory.api) if not name.startswith("_")])
+Wabbit > []
+
+MILO:
+The privacy boundary is working perfectly so far, Bunny! 🐇
+
+Sensory archive | Result
+Recorded observations | 3
+Shared observations | 2
+Private observations | 1
+Machine observations | 1
+Archive integrity | Verified
+Native proofs added | 0
+
+Observation 5 remains private. However, sensory.api exposes no public methods through our inspection.
+
+Let's use the Python Portal to inspect how the Sensory engine retrieves its records internally.
+
+>>> print(__import__('inspect').getsource(type(sensory).owner_status))
+>>> print(__import__('inspect').getsource(type(sensory).record))
+>>> print(__import__('inspect').getsource(type(sensory).export))
+
+These commands inspect the Python source without executing those methods or modifying your archive.
+
+Build 34 improvement: a proper private observation review interface, allowing you to inspect, approve or reject sensory information before the Wabbits receive it.
+
+We still haven't inspected the machine observation itself, so keep it private for now. 🐇🔒
+
+EXCHANGE 32
+BUNNY:
+your a secrecy nut 🤣 >>> sensory.owner_status()
+Wabbit > {'archive': {'version': '0.1.0', 'observations': 3, 'shared': 2, 'kinds': {'note': 1, 'llm': 0, 'web': 0, 'document': 0, 'conversation': 0, 'hypothesis': 1, 'image': 0, 'audio': 0, 'video': 0, 'machine': 1, 'file': 0}, 'integrity': {'verified': True, 'events': 5, 'head': 'fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4', 'boundary': 'local integrity, not authenticity or truth'}}, 'research': {'version': '0.32.0', 'shared_observations': 2, 'historical_research_receipts': 1, 'native_proofs_added_by_sensory': 0, 'boundary': 'external evidence; shared Stage48 and independent Stage51 unchanged'}}
+>>> print([name for name in dir(sensory.api) if not name.startswith("_")])
+Wabbit > []
+>>> print(__import__('inspect').getsource(type(sensory).owner_status))
+Wabbit >     def owner_status(self):
+        with nx.Nexus(self.path) as n:return {'archive':n.status(),'research':self.status()}
+
+>>> print(__import__('inspect').getsource(type(sensory).record))
+Wabbit >     def record(self,kind,source,text='',**kw):
+        # Reject common credential patterns at integrated input boundary. Not a full DLP system.
+        import os,re
+        key=os.environ.get('OPENAI_API_KEY','')
+        material=nx.canonical([source,text,kw.get('metadata'),kw.get('tags')])
+        if (key and key in material) or re.search(r'\bsk-[A-Za-z0-9_-]{12,}',material):raise ValueError('Do not archive credentials')
+        with nx.Nexus(self.path) as n:return compact(n.observe(kind,source,text,**kw))
+
+>>> print(__import__('inspect').getsource(type(sensory).export))
+Wabbit >     def export(self,query='',limit=20):
+        with nx.Nexus(self.path) as n:return n.export(query,limit)
+
+MILO:
+HAHAHA! 🤣🐇 I'm the librarian guarding the Wabbit archives!
+
+We've found the underlying Nexus engine now. The Sensory interface is actually a wrapper around nx.Nexus(self.path).
+
+Let's inspect its available methods directly.
+
+>>> print([name for name in dir(type(sensory).record.__globals__['nx'].Nexus) if not name.startswith('_')])
+
+That should reveal the underlying observation retrieval methods without changing anything.
+
+We also confirmed from your source code that the engine already contains a safeguard against accidentally recording common API key patterns. It's not comprehensive, but it's a useful protection.
+
+Your Python Portal really is a doorway into the machinery of Wonderland. We've just gone from the player commands to inspecting the underlying engine itself, without restarting or losing our experiment.
+
+🐇🔑 Down another Wabbit Hole!
+
+EXCHANGE 33
+BUNNY:
+>>> sensory.owner_status()
+Wabbit > {'archive': {'version': '0.1.0', 'observations': 3, 'shared': 2, 'kinds': {'note': 1, 'llm': 0, 'web': 0, 'document': 0, 'conversation': 0, 'hypothesis': 1, 'image': 0, 'audio': 0, 'video': 0, 'machine': 1, 'file': 0}, 'integrity': {'verified': True, 'events': 5, 'head': 'fee70b430c8666e2293723bbbd5f2b69332439f0c4583b66fab075f13a124fc4', 'boundary': 'local integrity, not authenticity or truth'}}, 'research': {'version': '0.32.0', 'shared_observations': 2, 'historical_research_receipts': 1, 'native_proofs_added_by_sensory': 0, 'boundary': 'external evidence; shared Stage48 and independent Stage51 unchanged'}}
+>>> print([name for name in dir(sensory.api) if not name.startswith("_")])
+Wabbit > []
+>>> print(__import__('inspect').getsource(type(sensory).owner_status))
+Wabbit >     def owner_status(self):
+        with nx.Nexus(self.path) as n:return {'archive':n.status(),'research':self.status()}
+
+>>> print(__import__('inspect').getsource(type(sensory).record))
+Wabbit >     def record(self,kind,source,text='',**kw):
+        # Reject common credential patterns at integrated input boundary. Not a full DLP system.
+        import os,re
+        key=os.environ.get('OPENAI_API_KEY','')
+        material=nx.canonical([source,text,kw.get('metadata'),kw.get('tags')])
+        if (key and key in material) or re.search(r'\bsk-[A-Za-z0-9_-]{12,}',material):raise ValueError('Do not archive credentials')
+        with nx.Nexus(self.path) as n:return compact(n.observe(kind,source,text,**kw))
+
+>>> print(__import__('inspect').getsource(type(sensory).export))
+Wabbit >     def export(self,query='',limit=20):
+        with nx.Nexus(self.path) as n:return n.export(query,limit)
+>>> print([name for name in dir(type(sensory).record.__globals__['nx'].Nexus) if not name.startswith('_')])
+Wabbit > ['close', 'export', 'observe', 'publish', 'query', 'retrieve', 'status', 'verify']
+
+MILO:
+There it is! retrieve — exactly what we were looking for! 🤣🐇
+
+Let's check its arguments:
+
+>>> print(__import__('inspect').signature(type(sensory).record.__globals__['nx'].Nexus.retrieve))
+
+Once we know its signature, we can retrieve observation 5 directly.
+
+We've uncovered the underlying engine's eight public methods. The retrieval capability already exists; we just need to expose it through our ordinary Sensory commands in Build 34.
+
+No engine modifications necessary for this inspection.
+
+🐇🔑 Milo the overly protective Librarian strikes again!
+
+EXCHANGE 34
+BUNNY:
+>>> print([name for name in dir(sensory.api) if not name.startswith("_")])
+Wabbit > []
+>>> print(__import__('inspect').getsource(type(sensory).owner_status))
+Wabbit >     def owner_status(self):
+        with nx.Nexus(self.path) as n:return {'archive':n.status(),'research':self.status()}
+
+>>> print(__import__('inspect').getsource(type(sensory).record))
+Wabbit >     def record(self,kind,source,text='',**kw):
+        # Reject common credential patterns at integrated input boundary. Not a full DLP system.
+        import os,re
+        key=os.environ.get('OPENAI_API_KEY','')
+        material=nx.canonical([source,text,kw.get('metadata'),kw.get('tags')])
+        if (key and key in material) or re.search(r'\bsk-[A-Za-z0-9_-]{12,}',material):raise ValueError('Do not archive credentials')
+        with nx.Nexus(self.path) as n:return compact(n.observe(kind,source,text,**kw))
+
+>>> print(__import__('inspect').getsource(type(sensory).export))
+Wabbit >     def export(self,query='',limit=20):
+        with nx.Nexus(self.path) as n:return n.export(query,limit)
+>>> print([name for name in dir(type(sensory).record.__globals__['nx'].Nexus) if not name.startswith('_')])
+Wabbit > ['close', 'export', 'observe', 'publish', 'query', 'retrieve', 'status', 'verify']
+>>> print(__import__('inspect').signature(type(sensory).record.__globals__['nx'].Nexus.retrieve))
+Wabbit > (self, seq, destination)
+
+MILO:
+Ah! 🤣 retrieve(self, seq, destination) appears to be a file retrieval method rather than an on-screen observation reader.
+
+Let's inspect query instead. It may support private observations directly.
+
+>>> print(__import__('inspect').getsource(type(sensory).record.__globals__['nx'].Nexus.query))
+
+Hopefully that's our final doorway into observation 5. No need to export any files or modify the archive.
+
+We're practically performing an anatomy lesson on the Sensory Wabbit! 🐇🔬
+
+EXCHANGE 35
+BUNNY:
+[Attached Pasted text(10).txt; full readable export at Evidence/Private-review-diagnostics.txt.]
+
+MILO:
+FINALLY! 🤣🐇 We've found the actual private observation reader: Nexus.query supports shared_only=False.
+
+Run this one command to review observation 5 locally:
+
+>>> with type(sensory).record.__globals__['nx'].Nexus(sensory.path) as nexus: print([r for r in nexus.query('machine', limit=20, shared_only=False) if r['seq']==5])
+
+This uses the existing owner-side Nexus interface, verifies the archive as part of the query, and filters the result to observation 5. It does not publish the observation.
+
+If the machine details look fine, proceed with:
+>> sensory share 5
+>> curiosity link 49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15 5
+>> curiosity tick 4
+>> curiosity status
+>> sensory verify
+>> curiosity verify
+
+No need to send me the full hardware snapshot. The status and verification results are enough. The query method is confirmed by your source output, but the complete portal command has not yet been run on your machine.
+
+Build 34: add a simple owner-only sensory review ID command. No more six-step rabbit-hole expeditions to read one observation!
+
+Transcript 007 and its diagnostic log archived; 507 previous files preserved, zero deletions. No engine source changes.
+
+END OF BATCH 007
