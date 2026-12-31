@@ -1,0 +1,27 @@
+PASS isolated ordinary wave 1 217 identities 1288 proofs {'canonical': 3, 'provisional': 57, 'supported': 157} selected rules {'origin-state': 107, 'composition': 10, 'outward-step': 7, 'movement': 14, 'subdivision': 18, 'recurrence': 1}
+native:b8 Nihil Prime Motus W0 origin-state H7 ['Null', 'Zero', 'Nihil', 'Origin']
+native:sip.0 Nexus Motus W0 composition H15 ['Nexus']
+native:counter.1.echo Vela Motus Textrix W0 outward-step H23 ['Vela']
+native:counter.2.echo Flux Motus Clavis W0 movement H34 ['Flux', 'Vela']
+native:z17 Quanta Clavis Textrix W0 subdivision H17 ['Quanta']
+native:b1096 Echo Motus W0 recurrence H1095 ['Echo']
+Provisional example native:b2 [native:b2] Motus Textrix W0
+PASS exact standalone restart, native state and every character sheet preserved
+PASS tamper refusal
+STANDALONE_EXIT=0
+
+PASS shared Z0, native, human, registered specialist and mocked LLM birth signature lookup
+PASS integrated wave 1 214 native identities 1280 proofs {'canonical': 3, 'provisional': 55, 'supported': 156} awards 376
+PASS integrated restart identical names, birth evidence, achievements and native state
+PASS simulated Build38 migration: all 214 original names, keys, visual seeds, awards and native state retained
+INTEGRATED_EXIT=0
+
+Original source family audit:
+{
+  "verified": true,
+  "original_python_members": 143,
+  "families": 10,
+  "physical_originals": 15,
+  "source_bytes": 9498290,
+  "duplicate_paths": 7
+}

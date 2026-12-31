@@ -1,0 +1,11 @@
+Integrated test (timeout after recorded second milestone; not full pass):
+PASS Z0 bootstrap, three original identities, unresolved lookup and read-only state
+PASS wave 1: all 214 native identities have equal H16 access; history/recipes shared through native and specialist routes; frame, source, forward edges, pagination, exact program and coordinate
+
+Quick final tests on separate Z0 archive:
+PASS learned lookup plan publication, native catalogue and native replay; paginated human identity and term queries
+PASS mock LLM universal lookup and write rejection; native state unchanged
+PASS restart and persisted lookup program (Z0)
+PASS isolated Stage52 standalone Z0 journal save/load and verification
+
+Source family audit: PASS — 143 original Python members, 10 families, 15 physical originals, 9498290 source bytes.
