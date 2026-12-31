@@ -1,0 +1,175 @@
+WABBIT LABORATORY — DEVELOPMENT CONVERSATIONS
+2026-12-31 | Batch 006 | Exchanges 26–30
+Visible dialogue, with UI formatting represented in plain text. Attached runtime logs are preserved as readable UTF-8 exports, not verified byte-identical originals.
+
+EXCHANGE 26
+BUNNY:
+[Attached Pasted text(8).txt; readable export at Evidence/Historical-recall-comparison.txt.]
+
+MILO:
+CONFIRMED! 🐇🔬🥳 We've successfully isolated the research continuity problem.
+
+Both Wabbits received exactly the same external response, but only the Wabbit whose original construction remained in the active candidate pool could continue investigating.
+
+Experiment 4 — Comparative results
+
+Property | sip.0 | z15
+Source Hole | H16 | H1429
+Discovery wave | 1 | 2
+Available candidates | 0 | 5
+Received Milo's response | Yes | Yes
+Follow-up executed | No | Yes
+Current state | Evidence available | Investigated
+Original problem solved | No | No
+
+Milo's shared observation 3 — Retain P and preserve the complete endpoint state.
+sip.0 — Historical H16 — Stalled — No available candidates.
+z15 — Recent H1429 — Investigated — Candidate tested and rejected.
+
+The newer Wabbit attempted P I[1/2], removing the final S. It correctly rejected the construction and retained the unresolved research problem.
+
+Archive verification remains true, with 19 curiosity events and two live evidence links. [Source: Pasted text(8).txt, lines 650–745.]
+
+What Build 34 needs
+
+This experiment gives us a much clearer development direction:
+
+- Historical Recall: Recover executable investigations from any previous wave.
+- Collective Recall: Recognise equivalent problems encountered by different Wabbits.
+- Semantic Understanding: Construct new experiments from the meaning of received information.
+- Persistent Curiosity: Continue investigating after another failed candidate instead of treating one follow-up as the end of the research cycle.
+
+That last one is particularly important. investigated should not mean the Wabbit has finished learning.
+
+Experiment 5 — Machine awareness
+
+Let's introduce your laptop itself as an information resource!
+
+>> curiosity ask role:architect machine "Investigate available computing resources"
+
+Send me the returned request ID. We'll approve the machine observation and inspect what information the Architect receives.
+
+Adaptive use of those machine resources is not implemented yet, but obtaining that information is the first step.
+
+We're not just testing functionality anymore, Bunny. Your experiments are directly shaping the next generation of the engine. 🐇♾️
+
+EXCHANGE 27
+BUNNY:
+>> curiosity ask role:architect machine "Investigate available computing resources"
+Wabbit > "49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15"
+
+MILO:
+Excellent! 🐇 The Architect's machine resource request has been created.
+
+Now approve the request and let the Wabbit inspect your laptop's computing resources.
+
+Step 1: Fulfil the Architect's machine resource request.
+>> curiosity fulfill 49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15
+Step 2: Check the incoming observation.
+>> sensory status
+Step 3: Inspect research progress.
+>> curiosity status
+Step 4: Inspect the request and evidence.
+>> curiosity list
+
+Review the returned machine information before sharing it.
+
+Eventually, I want our Architect Wabbits to use available CPU, memory and storage information to negotiate exploration allowances, workspace capacities and Tea Party recruitment.
+
+For now, we're testing resource observation and provenance, not automatic hardware optimisation.
+
+The Wabbits are about to meet their new home! 🐇💻
+
+EXCHANGE 28
+BUNNY:
+[Attached Pasted text(9).txt; readable export at Evidence/Machine-request-private.txt.]
+
+MILO:
+The Architect successfully obtained its first machine observation! 🐇💻
+
+The returned private_observation: 5 confirms that the machine request produced an observation without automatically sharing your hardware information.
+
+Research property | Current result
+Research requests | 5
+Tea Party assemblies | 4
+Live evidence links | 2
+Curiosity events | 22
+Private machine observation | 5
+Failed machine request | No
+
+Let's inspect what the Architect collected
+
+First, enter:
+
+>> sensory help
+
+I want to confirm the supported private observation inspection command before publishing observation 5.
+
+Once you've reviewed its contents, these are the next commands:
+
+1. >> sensory share 5
+2. >> curiosity link 49205aab279510740979b8aeea3856d71da92ba65f207afdfafe9e8041f7ae15 5
+3. >> curiosity tick 4
+4. >> sensory verify
+5. >> curiosity verify
+
+Future Architect capabilities
+
+Imagine the Architect eventually using machine observations to negotiate:
+
+- Available memory and workspace capacity.
+- Exploration budgets and processing allowances.
+- Tea Party recruitment and workload distribution.
+- Archive storage requirements.
+- Visual rendering quality.
+
+Your engine has successfully obtained a machine observation. We haven't yet inspected its actual contents or demonstrated adaptive resource allocation.
+
+The Architect is getting its first window into the physical world outside Wonderland! 🐇♾️
+
+EXCHANGE 29
+BUNNY:
+Wabbit > {
+  "commands": "status | refs [query] | search [query] | receipts | verify | tick [budget] | record KIND SOURCE TEXT | share ID | revoke ID | machine | web HTTPS_URL | llm MODEL PROMPT",
+  "boundary": "read-only consultations return references, not sensory text; direct owner commands can read shared text"
+}
+
+MILO:
+Aha! We've found another interface omission, Bunny! 🤣🐇
+
+The Sensory Nexus supports recording, sharing and searching observations, but its direct command menu doesn't expose a private observation review command.
+
+Luckily, we have The Python Portal!
+
+>>> print([name for name in dir(sensory) if not name.startswith("_")])
+
+This read-only query lists the Sensory engine's available public methods without modifying its archive.
+
+Send me the result so we can identify the correct method to inspect private observation 5 before sharing it.
+
+Another proposed Build 34 improvement: add a direct >> sensory review ID command so players can inspect private observations without needing Python.
+
+Your four-prefix command architecture is proving useful again! 🐇🔬
+
+EXCHANGE 30
+BUNNY:
+>> sensory help
+Wabbit > {
+  "commands": "status | refs [query] | search [query] | receipts | verify | tick [budget] | record KIND SOURCE TEXT | share ID | revoke ID | machine | web HTTPS_URL | llm MODEL PROMPT",
+  "boundary": "read-only consultations return references, not sensory text; direct owner commands can read shared text"
+}
+>>> print([name for name in dir(sensory) if not name.startswith("_")])
+Wabbit > ['api', 'c', 'command', 'context', 'export', 'lib', 'owner_status', 'path', 'publish', 'receipts', 'record', 'refs', 'research_path', 'search', 'status', 'tick', 'verify']
+
+MILO:
+There's our next doorway, Bunny! 🐇 The sensory object exposes both owner_status and api. Let's inspect the owner interface before sharing observation 5.
+
+>>> sensory.owner_status()
+
+>>> print([name for name in dir(sensory.api) if not name.startswith("_")])
+
+Run them individually. These are inspection queries; don't share observation 5 yet. If the first output includes private machine details, review them locally and omit any identifying information when sending it here. We haven't established the exact private-record retrieval method yet.
+
+The five-exchange checkpoint is also complete: transcript 006 and the two new experimental logs archived, with 504 earlier files preserved and zero deletions. No source changes.
+
+END OF BATCH 006
