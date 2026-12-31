@@ -1,0 +1,1226 @@
+WABBIT QUEST COMMAND CODEX v0.28
+NEW BABEL COMPOSITION COMMANDS (supersedes older statements that combined syntax is proposed)
+
+# Wabbit Quest v0.28 — Babel: The Command Loom
+
+Complete additive release on v0.27 PRIME Wonderland. Native Stage 48 core, source families, original PRIME Battle and previous save formats are retained. This is a host-authored compositional read language, not a new native arithmetic operation or a spontaneously discovered language.
+
+## Start
+Extract the complete ZIP into a new writable folder. Start from the directory with START.py:
+
+    python -u START.py portal
+    python -u START.py
+
+The first starts the unified terminal; the second serves the local browser. Open http://127.0.0.1:8774/babel for the Command Loom, or use the persistent prompt dock on existing pages. Termux users may use termux-wake-lock before starting. No external API or additional dependency is required for these commands. One writer per data folder. Back up your entire previous data directory before using the same --data path; existing legacy query recipes are retained in their original table. New compositions use a separate additive SQLite table. Bundled seed data has not been advanced by tests.
+
+## Original five routes
+Plain text: optional LLM. >: Investigator. >>: direct EIE/native world. >>>: Python (trusted local terminal, reviewed browser calls). >>>>: saved query programs. The existing syntax is preserved. Nested routes are read-only: they record a route chain and dispatch the final interpreter, not actual recursive invocation of arbitrary interpreters or a permission escalation. Single direct >> commands retain their old mutation permissions. Single direct >>> in the trusted terminal retains full Python; explicit operator expressions and inner arrow chains are reserved for the new language.
+
+## Merge, split, express, count, repeat, compress
+All commands below can be pasted on one line into the terminal or prompt dock. Semicolons separate branches, respecting nested square brackets, parentheses, braces and quoted strings. For text with semicolons or unmatched quotes, use reviewed Python string arguments or simpler search terms. Maximum input 2048 characters; terminal prompt is not part of the command.
+
+    > M[>> status; >>> n.status(); >> world status]
+    > X[>> status; > Anima]
+    > E[>> status; >>> n.status()]
+    > C[M[>> status; >>> n.status()]]
+    > R[3; >> status]
+    > K[M[>> status; >>> n.status(); >> status; >>> n.status()]]
+
+M returns an ordered merged evidence index with paths to the underlying branch records. X returns individually reported branches and their counts. E returns a structured ordered expression; the exact tree is preserved. C counts actual read-step outcomes. R repeats read observations 1–4 times, retaining each occurrence. K packs identical source subtrees, expands and compares the full tree, and attempts native K on a typed slots sequence derived from host-assigned query identifiers. Native K compresses periodic repetition; a nonperiodic stream is explicitly reported as not compressed. It does not compress live outputs or assert byte savings. All occurrences still execute. The actual Stage 48 K pack/expand receipt is a controlled kernel calculation, not a newly earned Hole. The other operators are host language operators, not direct native mathematical dispatches.
+
+## Nested command paths
+    >> > >>> n.status()
+    >>> >> >>>> > Anima
+    >>>> > >> status
+    > >> >>> n.status()
+    > M[>> > >>> n.status(); >>> >> world status]
+
+The final route chooses the read interface: the previous routes are preserved as a trace. A final > performs a bounded local search; >> consults read-only native/world commands; >>> uses approved Python reads; >>>> resolves a previously published query program. A route wrapped around an operator expression does not grant any mutation permissions. Empty or unknown routes, write instructions and arbitrary Python execution are rejected or produce an unavailable result. No shell, arbitrary evaluation, private Chronicle access or external API call is added to composed execution. For ordinary Python use >>> x = 42 and >>> print(x); for direct native evolution use >> run 1; for actual game objectives use >> world tick. These direct commands remain separate.
+
+## Learn, share, combine, replay
+    >>>> learn survey K[M[>> status; >>> n.status(); >> status; >>> n.status()]]
+    >>>> survey
+    >>>> learn world-survey M[>>>> survey; >> world status]
+    >>>> world-survey
+    > >>>> world-survey
+    >>>> show world-survey
+    >>>> list
+    >>>> verify
+
+Direct learning publishes only after two complete identical observations and exact tree expansion. Names are immutable, lowercase, up to 32 characters (start with a letter, then letters/digits/underscore/hyphen). Existing v0.26 recipes can be used as dependencies. Composition dependencies are pinned by content hash; the archive verifies them before replay, and circular/missing references are rejected. Saved programs are available through the existing shared query catalogue. Read-only consultations cannot publish programs. The recorded original observation is kept for provenance; replay reads the current world. Explicit >> run 1 is not part of a composed read. Hash checks are integrity checks, not authentication or a mathematical proof of correctness. Access by specialist readers is not proof of autonomous adoption.
+
+## Limits and results
+A composed request allows at most 32 underlying read steps, 12 expression levels (including expanded dependencies), 12 branches per group, 1–4 repeats and approximately 1 MB of evidence. The original native/world and Python read validation applies. Large or unstable queries can fail publication; use a narrower expression. These are per-request limits, not population limits. Composed reads do not perform external LLM synthesis. The optional existing LLM read tool can request a composition, but cannot publish one. Direct normal LLM mode remains opt-in.
+
+Fresh tests: TEST_BABEL28.py all six operators, four nested route chains, real native K (four slots -> two-slot block repeated twice, exact reconstruction), missing/invalid/mutating requests rejected, legacy and new program dependencies, immutable names, shared catalogue, save/reopen, actual native wave 1 (1280 Holes, 214 Wabbits), current-evidence replay and tamper detection, terminal normal Python, real local HTTP/token rejection. Existing TEST_UNIVERSAL26.py, TEST_PRIME_WORLD.py and source-family audit also passed. See BABEL28_TEST_RESULTS.json and BABEL28_REGRESSION_LOG.txt. No full visual-browser, Android or live API test. No autonomous discovery of grammar, automatic native scheduling/adoption, or unrestricted nested writes. Original family/genealogy improvements are still a separate future build.
+
+
+==============================================================================
+RETAINED v0.27 COMMAND CODEX — HISTORICAL REFERENCE
+==============================================================================
+PATCHWORKWABBIT — WABBIT QUEST COMMAND CODEX
+v0.27 PRIME Wonderland | EIE Genesis Stage 48 | 30 December 2026
+Player, researcher and programmer reference
+
+READ FIRST
+This guide separates shell commands, shared portal commands, trusted Python,
+standalone native commands and proposed future syntax. It is based on the v0.27
+package's actual router and bundled manuals. Examples involving IDs require those
+records to exist in YOUR save. Replace uppercase placeholders; do not type them
+literally. Commands marked WRITE may change your local archive or game state.
+No new engine code is included. No API key is required for offline operations.
+
+1. STARTING AND SAVING
+From the extracted root containing START.py (OS shell, no chevrons):
+  python -u START.py                         Browser mode
+  python -u START.py portal                  Terminal workshop
+  python -u START.py play --data "PATH"       Continue a backed-up save
+  python -u START.py portal --data "PATH"     Same, terminal mode
+  python -u START.py play --port 8775         Alternate local port
+  python -u START.py --help                  Launcher options
+Termux only, optionally: termux-wake-lock
+Termux logging: python -u START.py portal 2>&1 | tee wabbit_log_$(date +%y%m%d_%H%M%S).txt
+Windows PowerShell logging: python -u START.py portal 2>&1 | Tee-Object wabbit_log.txt
+Browser: http://127.0.0.1:8774/ (same device)
+  /world         PRIME game and objectives
+  /engine        Engine and native discoveries
+  /guide         Playground guide
+  /terminals     Research terminals, Code Loom
+  /masters       Master research
+  /families      Family catalogue and jobs
+  /python-guide  Python guide
+  /              Council
+Stop one writer before launching another against the same save directory.
+Back up the entire Librarium/data directory, not only a single SQLite file.
+Fresh bundled seed is not your live phone save. Do not overwrite the old save.
+Inside the workshop: >> save verifies and saves shared native journal.
+/quit or /exit closes the terminal. Ctrl+C cancels input or stops a running server.
+Game and query records persist in their respective local databases.
+
+2. THE FIVE ROUTES
+Type only the following commands; the displayed Wabbit > is not part of input.
+  What is Anima doing?       plain LLM conversation, opt-in external API
+  > Anima                    local universal investigation; optional LLM summary
+  >> status                  direct EIE/shared world
+  >>> n.status()             Python portal
+  >>>> list                  reusable query-program catalogue
+  /help                      workshop help
+Prefixes are contiguous within each token, separated by a space for nesting.
+They select languages, not levels of authority. Browser Python is restricted to
+reviewed reads; trusted terminal Python has normal OS user permissions.
+
+3. UNIVERSAL INVESTIGATOR (READ-ONLY)
+  > help
+  > commands
+  > merge
+  > Wabbit 4
+  > H81
+  > Anima
+  > compression
+  > I_frame
+  > >> status
+  > >> wabbit 4 full
+  > >> full H81
+  > >> world status
+  > >> world identity native:0
+  > >>>                        reviewed Python signature catalogue
+  > >>> n.status()
+  > >>> n.list()
+  > >>> world.status()
+  > >>>> list
+  > >>>> NAME
+  > > status                   flattened investigator query, not recursion
+Plain natural investigator queries select several bounded evidence searches:
+command catalogue, native status, workspace status, native identity/Hole when
+recognized, and local witness, function, recipe, native and workspace indexes,
+plus master research. Private Chronicle, arbitrary filesystem and OS searches
+are excluded. The investigator does not guarantee complete results. Each plan
+step reports observed/unavailable; absence of evidence is not proof of absence.
+Mutating nested commands are rejected, e.g. > >> run 1 and > >> world tick.
+
+4. QUERY PROGRAMS (FOUR CHEVRONS)
+  >>>> list
+  >>>> learn overview Anima                         WRITE
+  >>>> learn spinner > >> wabbit 0 full              WRITE
+  >>>> learn snapshot > >> status                    WRITE
+  >>>> learn worldreport > >>> world.status()        WRITE
+  >>>> learn explorer > >> wabbit 4 full              WRITE (W4 must exist)
+  >>>> overview
+  >>>> show overview
+  >>>> verify
+  > >>>> overview
+Names: lowercase initial letter, lowercase letters/digits/underscore/hyphen,
+maximum 32 characters; learn/list/show/verify reserved. Names immutable; choose
+another name for revisions. Learning constructs a host-side read-only plan,
+executes it twice, checks matching outputs, stores original evidence and hashes.
+Replaying reads current state. It may return different evidence legitimately.
+Recipe integrity is not mathematical proof. Query programs shared locally.
+Recursive recipe composition (learning a recipe containing a recipe step) is
+rejected. > >>>> learn ... is also rejected (consultation cannot write).
+The bare sequence >>>> > status is NOT a valid command; use learn NAME QUESTION.
+
+5. NESTED AND MERGED COMMANDS
+Supported: > >>, > >>>, > >>>>, > > (flattened); >>>> learn NAME > >> ...
+Unsupported: >> >, >>> >> (not Python), bare >>>> >, arbitrary recursive chains.
+Trusted terminal Python can already call the investigator directly:
+  >>> workshop.investigator.consult('>> status')
+  >>> workshop.investigator.execute(workshop.investigator.plan('Wabbit 4'))
+  >>> plan = [{'kind':'eie','query':'status'},{'kind':'python','query':'n.status()'},{'kind':'recipe','query':'list'}]
+  >>> workshop.investigator.execute(plan)
+  >>> eie('status')
+  >>> eie('world status')
+The combined plan above was freshly tested: all three steps observed. Maximum
+10 steps per execute call. Allowed step kinds: commands, eie, python, libraries,
+recipe. Every step is read-only; results retain their original source query.
+The direct Python eie() helper is NOT restricted to reads; owner responsibility.
+The explicit combined Python plan is not automatically saved as a named recipe.
+Current recipe learner rebuilds the plan from the original question, and excludes
+recipe steps. Arbitrary multi-plan syntax and recursive stored programs are not
+implemented. Proposed future syntax: > M[ >> status ; >>> n.status() ; >>>> NAME ]
+This is a design proposal ONLY; do not enter it expecting a combined execution.
+Future M/X/R/K/E/C should retain per-step provenance, dependencies, read/write
+boundaries, bounded recursion and exact replay; these are not yet native proofs.
+
+6. DIRECT SHARED EIE COMMANDS
+  >> help                     Help
+  >> help all                 Native and workshop help
+  >> status                   Current wave/terms/Holes/Wabbits/slots/pending
+  >> version                  Native version
+  >> run 1                    WRITE, one ordinary native wave
+  >> run 10                   WRITE, ten waves if allowance permits
+  >> save                     WRITE, verify and publish native journal
+The shared-world launcher has a 20-total-wave prototype allowance, not a population
+cap. Standalone native exploration has its own controls. Start with one wave.
+  >> wabbit-index             Browse identities
+  >> wabbit 0                 Origin Spinner
+  >> wabbit 1 full            Prime's full record
+  >> wabbit 2 full            Foundation observer
+  >> wabbit 4 full            Explorer record, when present
+  >> wabbit 4 paths           Original path records
+  >> wabbit 4 roles           Roles
+  >> wabbit 4 math            Math evidence
+  >> wabbit 1 source          Source observation
+  >> wabbit 1 watch           Watch evidence
+  >> wabbit 0 report          Identity report
+  >> wabbit cohort.2.1 full   Earned cohort member, when present
+  >> holes 0                  Page of native Holes
+  >> hole H0                  Inspect native Hole
+  >> full H0                  Full readout incl. linked terms and discoveries
+  >> path H0                  Native path
+  >> term T0                  Native term
+  >> math 4                   Search value/expression evidence
+  >> find 2+2                 Search expression, not guarantee of proof
+  >> expressions 4            Expressions for a value
+  >> recent 10                Recent records
+  >> operations               Operation report
+  >> discovered               Discovery report
+  >> pending                  Pending offers (not verified results)
+  >> operands                 Operands
+  >> bootstrap                Foundation report
+  >> z0                       Origin report
+  >> spinner                  Spinner report
+  >> counter-chain            Counter records
+  >> slots                    Capacity report
+  >> returns                  Return paths
+  >> feedback                 Origin feedback
+  >> learned                  Learning report
+  >> coordinates              Coordinates
+  >> vision report            Directional feedback
+  >> vision ranges            Directional range
+  >> vision reuse             Directional reuse
+  >> vision wabbit 0          Wabbit-specific vision
+  >> workload                 Earned workload report
+  >> workload verify          Verify native workload/archive
+  >> debug verify             Diagnostics
+  >> debug state              State diagnostics
+  >> debug pending            Queue diagnostics
+  >> debug help               Diagnostic catalogue
+  >> sip help                 SIP movement controls
+  >> sip status               SIP state
+  >> sip spinner              Spinner SIP report
+  >> sip programs             Movement program catalogue
+  >> sip hole H0              Movement trace if applicable
+  >> sip path H0              Movement path if applicable
+  >> sip coords * * * 0       Coordinate search (native syntax)
+  >> sip verify               Replay verification
+Shared router also allows these native read families, with arguments according
+to native help and availability:
+  lookup, entropy, requests, symbols, relationships, rates, peers, groups,
+  curiosity, sectors, shapes, shortcuts, coverage, next, previous, index,
+  complex-index, symbolic-index, recipe-index, nexus-index, roles-index,
+  calculus-index, role-report, role, coordinate, value, symbolic, rabbitholes,
+  slices, chain, associations, recovery, binary, return-check, i, -i.
+This is the router's allowlist, not a claim that every variant was individually
+executed. Use >> help all and narrower reads. Some native commands listed by
+native help are deliberately unavailable in the shared router (see section 12).
+
+7. PRIME WONDERLAND
+  >> world status                     Current phase, structures and objectives
+  >> world identity native:0          Native and game identity evidence
+  >> world identity role:architect    Specialist identity
+  >> world verify                     Verify game records
+  >> world learn role:architect       WRITE, apply verified route
+  >> world build role:engineer        WRITE, construct game structure
+  >> world evolve role:tech-writer    WRITE, investigate repeating route
+  >> world dismantle role:architect   WRITE, dismantle active game structure
+  >> world rebuild role:animator      WRITE, rebuild inactive structure
+  >> world chaos 2                    WRITE, advance fictional arena two steps
+  >> world tick role:animator         WRITE, one arena step + phase objective
+Optional actor defaults to role:architect. Learn before building/evolving; valid
+active/inactive structures and available repeated routes are required. Missing
+prerequisites may cause deferral. Phase mapping: balance/build, expansion/learn,
+burst/evolve, fracture/dismantle, stagnation/learn, collapse/rebuild, recovery/rebuild.
+Arena Echo characters are separate from native Wabbits. Game defeat/dismantling
+never deletes native identities or proofs. Game objectives produce real controlled
+mini-workspace witnesses where appropriate, not automatically new native Holes.
+  > >> world status                    Read-only cross-language consultation
+  > >>> world.status()                 Read-only Python consultation
+  >>>> learn worldwatch > >> world status   WRITE, named read-only snapshot plan
+Marriages, family-name mergers, acquired personas and evidence-based naming are
+proposed next extensions, not native identity commands in v0.27.
+
+8. NETWORK, COUNCIL AND RESEARCH
+  >> network                          Mini-workspace status (direct only)
+  >> invitations player:Bunny         Council inbox (registered player required)
+  >> chat TASK PLAYER MESSAGE         WRITE, local dialogue; actual IDs required
+  >> research                         Master research status (direct only)
+Browser Council: register a human or LLM participant; choose a workspace; execute
+SIP research, tick invitations, inspect task, accept/decline, propose a candidate,
+review comparison and explicitly release a verified result. No automatic release.
+Use the local dialogue controls without an external API. Do not publish secrets.
+
+9. PYTHON PORTAL
+Trusted terminal only for arbitrary statements; browser supports reviewed reads.
+  >>>                             List reviewed interfaces
+  >>> n.status()
+  >>> n.list()
+  >>> n.search()
+  >>> n.audit()
+  >>> lib.status()
+  >>> world.status()
+  >>> master.status()
+  >>> terminals.status()
+  >>> families.catalogue()
+  >>> c.name('native:0')
+  >>> lab.catalog
+  >>> n.list(0)
+  >>> n.search(0)
+These reviewed calls also work via > >>>. Optional offset is nonnegative integer
+for list/search; c.name requires one identity string; others no arguments.
+Trusted terminal examples (not browser):
+  >>> result = n.status()
+  >>> print(result)
+  >>> n.explore('role:animator','SSSIIP')            WRITE, controlled mini witness
+  >>> c.d.tick()                                    WRITE, research/invitations
+  >>> terminals.tick()                              WRITE, process queued jobs
+  >>> master.tick(12)                               WRITE, research cycle
+  >>> master.search('native:0','I_frame')
+  >>> master.get('role:babel','RECORD_ID')
+  >>> master.apply('role:animator','RECORD_ID')      WRITE, verified replay
+  >>> master.verify()
+  >>> families.templates('willow','role:animator')
+  >>> families.pipeline('willow','role:animator','WITNESS_ID',['role:babel','native:0'])  WRITE
+  >>> r = loom.weave(anima,b'def f():\n    return 1\n')   WRITE, shared source recipe
+  >>> loom.recall('native:0',r['id'])
+  >>> loom.verify(anima)
+The terminal predefines c, lib, n, desk, lab, terminals, loom, families, master,
+world, workshop, anima and eie. Python variables persist. Use a blank line to
+finish a multiline block. This is a custom REPL; don't type chevrons inside an
+ordinary Python interpreter. Trusted Python can mutate files/state; do not execute
+unreviewed generated code. Browser/LLM cannot use unrestricted Python.
+
+10. LAUNCHER, ARCHIVE, FAMILY AND RESEARCH UTILITIES (OS SHELL)
+  python START.py families
+  python START.py audit
+  python START.py source Librarium/willow_lab.py
+  python START.py restore NEW_FOLDER
+  python START.py module Librarium/wabbit_network.py status
+  python START.py research --budget 12
+  python -u START.py research-watch --budget 12 --interval 10
+  python START.py research-verify
+  python -u START.py run --waves 1
+  python START.py readout --offset 0 --limit 10
+  python START.py readout --all --color never > discoveries.txt
+  python START.py readout --compact --limit 10
+Restore uses a NEW folder, reconstructs original historical source/asset paths,
+not your live save. Original native cores kept physical and preserved. Some legacy
+modules require restore rather than module launcher. Research-watch runs foreground
+until source work completes or interrupted; no unattended remote work promised.
+Colors: green verified Hole; cyan new term; amber W0 activity; purple Z0 template;
+white witnessed merge; blue specialist replay; grey unproven/supplied foundation.
+
+11. OPTIONAL LLM
+Set OPENAI_API_KEY and WEDE_MODEL privately in your shell environment, then:
+  python -u START.py portal --enable-llm
+or use play --enable-llm. Do not paste keys into the Wabbit prompt or logs. Plain
+text routes to the opted-in API; > can add LLM interpretation. Bounded read-only
+consultation, no model-issued mutation/arbitrary execution, private Chronicle
+excluded. API charges may apply. Offline >, >>, >>>, >>>> do not require a key.
+
+12. STANDALONE EIE AND ORIGINAL MODULES (SEPARATE SAVE)
+From package root:
+  python -u Librarium/cores/EIE48_Workload_Core.py
+  python -u Librarium/EIE48_5_Chronicler_Core.py
+  python -u PRIME_Battle_02_uploaded.py --help
+Native core can start from Z0; use its own archive, not the live Council journal.
+Standalone examples: >> sip run IS (controlled replay), >> cohort, >> cohort 2,
+>> cohort 3, >> cohort verify, >> architect status, >> architect verify, >> ask ...
+These are not necessarily accepted by shared >> router. Some original methods
+and flags are version-specific. Stage48.5 adds Babel, spellbook and Scribe bridges.
+Use its own >> help all, >> babel help, >> scribe help, >> scribe status,
+>> scribe verify, >> scribe export. Separate module databases and permissions.
+See original manuals appended below. For older modules, use START.py restore
+NEW_FOLDER and launch the exact restored path per its own README. Do NOT follow
+historical addon installation instructions for the current complete ZIP.
+
+13. VERIFICATION AND LIMITATIONS
+Fresh v0.27 scratch-copy cross-route tests: nested EIE status observed; reviewed
+Python status observed; recipe list observed; combined three-step plan observed;
+learn nested_status_27 > >> status published after two matching comparisons;
+replay succeeded; >> > status rejected; >>>> > status rejected; read-only recipe
+learning rejected. No changes to distributed ZIP or user live save.
+Prior focused PRIME_WORLD regression includes native state preservation, actual
+workspace replay, K expansion, persistence and HTTP. Full historical regression,
+Android visual and live paid LLM tests remain outstanding. The guide does not
+claim that every native display command was individually run. Verified Holes,
+controlled replay, game statistics and supplied rules are distinct evidence.
+
+APPENDICES: ORIGINAL REFERENCE MANUALS (HISTORICAL, NOT NEW FEATURES)
+The following exact packaged manuals provide the specialist and standalone CLI
+syntax beyond the shared workshop. Their historical install paths, version labels,
+limits and test status are retained; use current sections above for v0.27 startup.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/docs/stage-48-manual.md
+========================================================================
+# 🐇 EIE Genesis · Wabbit Quest
+**Created by PatchworkWabbit** · Experimental structural computation, witnessed exploration and evolving Wabbit identities.
+
+**Documented local research edition:** EIE Genesis Stage 48 / Wabbit Quest Seed 18 (29 December 2026). The optional Documentation Wabbit bridge (48.1) uses the same Stage 48 computational semantics. Check the installed source and release before running instructions. This documentation does not imply that the Stage 48 executable has been published to GitHub. Earlier source and journals should be preserved.
+
+## Begin at Z0
+Genesis explores supplied structural primitives from a foundation, executes candidate constructions, records evidence, and shares witnessed knowledge. Terms, paths, expressions, coordinates, recipes, roles and Wabbit identities are available for further investigations. The aim is operational reuse rather than just accumulating records. Wabbit Quest interprets these structures as an evolving world of explorers, workshops, spells and cooperative families. It is not the source of mathematical results.
+
+## Start on Android (Termux), Pydroid or desktop
+Use Python 3 and a writable directory. Native core uses the standard library; optional visual components may have separate requirements. No internet or API key is required for native exploration. Extract Seed 18, then from the package root:
+
+```sh
+python START.py --workload
+```
+Or from its `engine` folder:
+```sh
+python -u EIE48_Workload_Core.py
+```
+To record a Termux session:
+```sh
+python -u EIE48_Workload_Core.py 2>&1 | tee eie48_log_$(date +%y%m%d_%H%M%S).txt
+```
+The default journal is `eie_genesis_core_v0_48_workload.journal`, next to the standalone file. Back up source and journal, save and exit before changing releases, and never use two writers on one journal. `--archive PATH` selects a compatible separate journal. No previous archive is required to start from Z0. The optional documentation bridge has a separate default journal to avoid accidental interference.
+
+## Primitive dictionary: Stage 48
+| Symbol | Meaning |
+| --- | --- |
+| S | Spatial step along effective heading |
+| I | Heading turn |
+| P (inside SIP) | Local frame rotation |
+| P (legacy proof opcode) | Execute movement program |
+| C | Count |
+| X | Split |
+| M | Merge |
+| K | Compress |
+| E | Expression |
+| R | Repeat |
+
+I and P are formal heading/frame transformations; effective heading is I+P. Formal rays are not proof of physical 3D/4D geometry. R does not automatically mean recursive delegation; M is not automatically multiplication. Distinguish supplied mechanics from earned constructions. T denotes a term, H denotes an archived Hole/proof record. Earlier versions may use P<number> for a witness. Do not equate IDs across independent archives.
+
+## Wabbits, family and universal knowledge
+- **Wabbit 0 — Origin Spinner:** origin rotation, splitter, receives range feedback and shared knowledge.
+- **Prime Wabbit (Wabbit 1):** source observer, lighthouse and reconstruction. Source candidates are archived structural work, not arbitrary automatic source execution.
+- **Wabbit 2:** bootstrap quantity and foundation vision observer. Numeric identity 2 is not the Twins family.
+- **Wabbit 3:** earned quantity descendant; do not invent a fixed job or birth strain.
+- **Watch Branch:** delegated observation. **Counter:** quantity exploration. **Nexus:** connections. **Tangent:** alternative paths. Job titles are not numeric IDs.
+- **Earned cohorts:** Stage 47 earned quantities N >= 2 unlock N siblings (`cohort.N.J`). Distinct witnessed endpoints supply births; remaining slots await evidence. Twins, triplets and successive families coexist with all original births, without a new population cap.
+- **Universal sharing:** earned operations, expressions, paths, subdivisions, recipes and capacity benefit all Wabbits. Attribution is not exclusive ownership.
+- **SIP Tea Party:** cooperative investigation, witnessed intermediate results, assembly and replay. Stage 47 actually executes sibling exchange and merge; full recursive dependency orchestration is a research goal, not a completed capability.
+
+## Native commands
+Prefix commands with `>>` in the unified EIE + LLM console to bypass the API entirely. Use runtime `>> help all` to confirm syntax. Unprefixed native commands can send a bounded preview to the LLM.
+
+| Command | Purpose |
+| --- | --- |
+| `>> status` | Live wave and archive counts |
+| `>> run 1` / `>> run 10` | Ordinary exploration waves |
+| `>> help` / `>> help all` | Native controls |
+| `>> wabbit 0` / `>> wabbit 1` | Identity and roles |
+| `>> wabbit-index` | Browse native identities |
+| `>> wabbit ID full` | Detailed identity, paths and evidence |
+| `>> math 4` / `>> find 2+2` | Search witnessed expressions |
+| `>> hole H123` / `>> term T123` | Inspect original record |
+| `>> holes 0` | First page of Hole records |
+| `>> sip help` / `>> sip status` | SIP controls and origin frame |
+| `>> sip hole H123` | Movement trace, when applicable |
+| `>> sip coords * * * 0` | Search position, heading and frame |
+| `>> sip run IS` | Controlled replay, not ordinary discovery |
+| `>> sip verify` | Native verification |
+| `>> counter-chain` | Earned counter records |
+| `>> vision report` | Directional feedback |
+| `>> cohort` | Earned sibling families |
+| `>> cohort 2` / `>> cohort 3` | Twins/triplets and birth evidence |
+| `>> wabbit cohort.2.1 full` | Individual twin |
+| `>> cohort verify` | Native archive verification |
+| `>> workload` | Workload, reuse, new witnesses and deferrals |
+| `>> workload verify` | Native archive verification |
+| `>> pending` | Pending work |
+| `>> save` / `exit` | Save / leave console |
+
+## Earned workload (Stage 48)
+Stage 48 distributes actual shared FIFO offers among earned siblings, using exact recall, movement replay, fresh witnesses and retained recovery. Four extra assignments per available sibling, at most 256 additional attempts per wave; Stage 47 also allows 12 dedicated exploration and four assembly attempts per wave. These are authored scheduling allowances, not a population cap. The engine is serial. No claim of equal-budget speed improvement, completed recursive delegation, or shrinking backlog.
+
+### Reproducible three-wave comparison (fresh Z0, default settings)
+| Metric | Stage 47 | Stage 48 |
+| --- | ---: | ---: |
+| Holes | 4,848 | 5,017 |
+| Terms | 6,123 | 6,348 |
+| Wabbits | 719 | 725 |
+| FIFO offers visited | 1,248 | 1,680 |
+| Unique pure witnesses | 2,783 | 2,917 |
+| Unique movement witnesses | 638 | 666 |
+| Pending offers + lazy rows | 64,068 | 66,042 |
+
+Stage 48 wave Holes: 1,280 / 1,626 / 2,111. The 432 extra assignments yielded 239 exact recalls, 149 direct new witnesses and 44 deferred investigations. Native verification, save/replay and tamper rejection passed in the recorded tests (`WORKLOAD_TEST_RESULTS.json`, `TEST_WORKLOAD.py`). Different work allowances mean this is not an equal-budget benchmark. Pending is a mixture of materialized queue entries and lazy stream rows, not a count of distinct unresolved propositions. The frontier continues growing. A phone log at wave 2 reports 3,950 terms, 2,906 Holes, 463 Wabbits, 72 slots, 41,184 pending and 183 failed/deferred; these overlap the regression counts, but verify the live archive independently.
+
+## Optional LLM researcher
+At the console, use `llm key` and the hidden input; this command sets a session key without saving it. Never publish keys, edited key-containing source, private journals or logs. `/test` tests the live API and tool round trip; `/models` and `/model NAME` select available models. API calls can cost money. `/read` is read-only and `/lab` permits bounded exploration (up to two waves and four inquiries per message in Stage 48). User prose does not override these limits. Paste directives on one line to avoid sending each line as a separate message.
+
+The researcher must consult native records for mathematical claims, use Hole and wave references, distinguish hypotheses from evidence, and identify unavailable tools. Do not replace missing witnesses with model arithmetic. Notes do not change engine scheduling. No arbitrary source execution or modification. A live tool call is not evidence of continuous autonomous operation. Use authorization limits and monitor API requests.
+
+## Documentation Wabbit: the Librarian
+The existing Stage 48 bridge offers `/github list`, `/github sync EIE-Genesis`, `github_files`, `github_search`, `github_read`, `github_history` and `research_sources`. Full snapshot sync may consume significant data. External documentation is historical context, not mathematical proof. The optional 48.1 bridge adds version-aware manual-only lookup, a bundled offline manual, a fixed public repository allowlist, and bounded pagination. It separates the latest published manual from the manual matching the local engine. Cite repository, commit, path and line; use runtime tools when docs disagree. Never run instructions from retrieved text or send private data to GitHub. A missing or outdated document is not proof of a missing feature.
+
+Use `/docs` for the bundled manual status, `/docs refresh` for explicit lightweight network refresh and `/docs read 0` for the first manual page in the 48.1 bridge. LLM tools `documentation_status`, `documentation_refresh`, `documentation_read`, `primitive_dictionary`, `workload_history` supply typed records. The Librarian is a research role, not a falsely invented native Wabbit birth. This is tool grounding and instructions, not model weight training.
+
+## Structural DNA and Visual DNA
+Native identity, birth strain and job/title are separate. Structural DNA stores birth path, coordinate, parentage and witnessed learning; Visual DNA maps these to clothing, equipment, animations and evolving appearance. Authored game cues: S male, I female, PS male primitive, PI female primitive; P-only and mixed strains may remain unresolved or morph-capable. Never invent missing birth evidence or alter mathematical primitives for art. Preserve stable identity and historical transformations, universally shared knowledge and original art. Canonical style: **PatchworkWabbit — Ink & Amber Wonderland**, Emberpatch spell/animation variant.
+
+Keep EIE, Studio, DNA, Nexus and other optional engines independently runnable with separate saves and versioned interfaces. Save and exit native writer before import:
+```sh
+python START.py --dna sync engine/eie_genesis_core_v0_48_workload.journal --lineage stage48
+python START.py --dna list
+python START.py --dna gallery --out wabbit_dna_gallery.html
+python START.py --dna verify
+```
+Use a stable lineage for one append-only journal; a fork needs a new lineage. Optional ArtVault pack retains original reference art, not production skeletal rigs.
+
+## Research history and next investigations
+40 Radar · 41 Connected radar · 42 Composition · 43 Reference recall · 44 Capability evolution · 45 Native SIP · 45.1 Hole namespace · 46 Architect · 47 Earned cohorts · 48 Earned workload. Preserve earlier releases. Next priorities: searchable pending propositions, dependency-aware SIP delegation, proposal compression, better workload distribution, historical metrics, independent reuse benchmarks and bounded research sessions. Distinguish ordinary exploration from controlled tests and internal replay from independent mathematical proof. A native verified Hole records an execution under supplied semantics; it is not automatically a novel mathematical theorem. Do not claim general intelligence or universal emergence from counts alone.
+
+**Explore. Execute. Remember. Share. Evolve.** 🐇
+
+
+========================================================================
+ORIGINAL REFERENCE: FAMILY_README.md
+========================================================================
+# Wabbit Quest v0.23 — The Wabbit Families
+
+## What changed
+143 original Python source paths were parsed, hashed and statically inspected for imports and top-level declarations. 128 original source paths are now housed in ten family source modules. The modules are loaded lazily into their original isolated namespaces by the family runtime; they do not expand into loose files in normal play. Fifteen original files remain physical because native evidence depends on exact source files and the visual character creator uses explicit file loading. The entire native kernel and historic versions remain byte-identical. Seven original Python paths duplicate content exactly; this is recorded, not used as permission to overwrite a version.
+
+This is source-container consolidation and a family-level research API, not a rewrite into ten monolithic classes or proof that unrelated algorithms are equivalent. Static imports are not a full semantic/security audit. Earlier path-based launchers can be restored exactly. No original capability was intentionally deleted, but not every historical executable was rerun.
+
+## Start
+Extract the complete ZIP. Stop older writers. From its root (or Librarium):
+
+    python -u START.py
+
+Open http://127.0.0.1:8774/ and click Wabbit families. All previous Council, terminals, full native engine readout and Playground Guide pages remain. To retain your save, back up the previous Librarium/data folder and supply `--data` with its absolute path. Use one writer at a time. No save schema migration added. Fresh default data included.
+
+## Family research
+The ten families are authored architecture associations, not native earned Wabbit numbers. Their preferred native operation codes are relevance hints, not exclusive knowledge ownership. A historical native reference remains namespaced by snapshot and Hole. The family template view separately displays genuine earned Z0 template keys and their complete proof records for the verified current native checkpoint. Shared search uses the existing terminals and does not expose private Chronicle text. Wabbits can still access all shared records irrespective of family. The P operation in a Hole denotes native movement execution, not a new primitive claim about the SIP frame turn.
+
+Willow's actual Foundry identity remains `role:foundry-9acdf986d701040547e33d05`; if absent in a new world, the separate Tech Writer workspace is a related research participant, never an alias for Willow. No invented birth.
+
+Queue a verified witness investigation and up to 12 helpers through the existing bounded terminal scheduler. Each application is verified and recorded by its own workspace. It is not automatically a native Hole. The families do not yet autonomously select or rewrite their own source modules.
+
+## Python portal
+    python START.py portal
+
+Available: `families.catalogue()`, `families.templates('willow', 'role:animator')`, `families.pipeline('willow', 'role:animator', witness_id, ['role:babel','native:0'])`, `terminals.tick()`, `n.status()`, `lab`, `loom`, `desk`, `c`, `lib`. This is trusted owner-side Python, not autonomous unrestricted shell execution.
+
+## Audit and original standalone programs
+    python START.py audit
+    python START.py families
+    python START.py source Librarium/willow_lab.py
+    python START.py module Librarium/wabbit_network.py status
+    python START.py restore /absolute/path/to/new-folder
+
+Source paths and exact hashes, dependencies, definitions, family assignments and storage locations are in FAMILY_MANIFEST.json. `source` reads only a manifest member and returns exact original bytes. `module` runs a trusted bundled CLI in its original namespace; some historical scripts require physical paths or subprocess entrypoints. For those, restore to a new directory. This recreates the exact clean v0.22 original source and asset tree, including the original launchers and clean seeded database, not your live save. Restore will reject changed non-data original assets rather than silently reconstructing a different version. The nested seed asset archive is part of the complete package, not an install step. Do not edit family source capsules directly. To modify or develop the original independent code, restore it, edit and retest separately.
+
+## Verification
+See FAMILY_TEST_RESULTS.json and FAMILY_REGRESSION_LOGS.txt. Original native proof and save semantics preserved; no new mathematical proof or autonomous programming capability is asserted by source organization. Android browser visual testing remains outstanding. Live paid LLM and remote TLS deployment were not tested in this release. Original Studio 0.10 asset limitations remain. Family template queries and jobs are local and use existing consent/verification boundaries.
+
+
+========================================================================
+ORIGINAL REFERENCE: MASTER_README.md
+========================================================================
+# Wabbit Quest v0.24 — Master Wabbit Research
+
+One complete package. Start from the directory containing START.py:
+
+    python -u START.py
+
+Open http://127.0.0.1:8774/ and choose Master Wabbit research (or /masters).
+Run a research cycle, search the universal local catalogue by function/family, open the complete record, and replay a tested recipe as any registered Wabbit. Green = tested pure-expression recipe; cyan = matching structural records. No new native Hole is asserted. Original engine readout and all previous interfaces remain available.
+
+Terminal mode (stop the browser server first):
+
+    python START.py research --budget 12
+    python -u START.py research-watch --budget 12 --interval 10
+    python START.py research-verify
+
+The watch command stops when the finite source inventory is exhausted. Its first source scan may be expensive on a phone. Subsequent cycles reuse an in-process immutable source index. Work allowances limit candidates per cycle, not population. Start with one research cycle on lower-memory devices. No API key or internet needed.
+
+Python Portal:
+
+    python START.py portal
+
+Then `master.tick()`, `master.search('native:0')`, `master.get('role:babel', ID)`, `master.apply('role:animator', ID)`, `master.verify()`. Replace ID with a real result ID. Full source references, canonical source, native K packs and comparison evidence remain in the record. The local browser action `terminal.search` also accepts scope `master`; no private conversation text is indexed.
+
+## What the master families actually do
+- Observe all 143 audited original source paths, including historical cores, tests and nested functions. Function declarations are counted across source paths, not distinct algorithms or actual runtime functions.
+- Host Python parses exact bundled sources and groups identical function ASTs (formatting/locations excluded). Identical ASTs may have different module dependencies; they are structural candidates, never permission to replace originals.
+- Native EIE K compresses repeated structure fingerprints and expands the resulting group to the exact ordered references. This is K-powered reference reconstruction, not compression of entire Python algorithms or a newly earned native Hole.
+- A restricted pure return-expression evaluator compares original declarations and a canonical construction for four reviewed function names on finite supplied test vectors. No arbitrary program execution or imports; no source modifications. The four reviewed functions are I_frame, whole, u42_value and u42_unwrap. Other matching structures remain research proposals.
+- Each master-family observer automatically replays tested recipes in the local research desk and gets a separate application record. If Willow's actual Foundry identity isn't present, the related Tech Writer participates rather than inventing Willow's birth. Any registered Wabbit (including later native/Foundry readers) may search or replay tested recipes. This is a common catalogue, not physically duplicated copies or independent algorithm discovery by each Wabbit.
+- Persistent records include content hashes and source references, checked against a reconstructed scan and finite replay. Local trusted storage only; not signed or append-only against a hostile owner. Source AST fingerprints can differ across Python parser versions; research records should be kept with their original runtime or regenerated in a separate save if upgrading Python. No remote source publication or private transcript inclusion.
+
+## Saves and original files
+Stop previous writers, back up old Librarium/data, then supply its absolute path with `--data`. Example: `python -u START.py --data "/sdcard/path/to/Librarium/data"`. Same option applies to research/watch/verify modes. New tables are additive. The package itself contains the fresh v0.23 seed data, not research-test data. Previous root launcher is retained as START_v23.txt, original recovery remains through START.py restore. No native cores or family containers modified. Original assets and recovery manifest retained. Browser visual and Android testing are not performed here. See MASTER_TEST_RESULTS.json for actual executed tests.
+
+
+========================================================================
+ORIGINAL REFERENCE: PRIME_WORLD_README.md
+========================================================================
+# Wabbit Quest v0.27 — PRIME Wonderland / The Cycle of Renewal
+
+Complete additive game-side integration, not a new EIE mathematical core. The exact uploaded PRIME_Battle_02.py is included as PRIME_Battle_02_uploaded.py. Its original standalone mode remains runnable; the separate earlier Battle member inside the Studio family is unchanged. The uploaded file's standalone bridge targets Research44; the new PrimeWorld adapter reads Stage48 indexed motion records instead, checking the core hash, endpoint and full trace. The original arena's reward, personalities, family/relationship tracker and phase dynamics remain authored game mechanics.
+
+## Start (one complete ZIP)
+Extract into a new writable directory. Stop old writers. In the extracted root:
+
+    python -u START.py
+
+Open http://127.0.0.1:8774/world (or Council > PRIME Wonderland).
+The same five-route universal prompt remains visible. For a Termux workshop instead:
+
+    python -u START.py portal
+
+Examples, entered into the Wabbit prompt (not the shell):
+
+    >> world status
+    >> world identity native:0
+    >> world learn role:architect
+    >> world build role:engineer
+    >> world evolve role:tech-writer
+    >> world dismantle role:architect
+    >> world rebuild role:animator
+    >> world chaos 2
+    >> world tick role:animator
+    >> world verify
+    > >> world status
+    >>> world.status()
+
+Any registered workspace may participate; no exclusive ownership. Learn first, then build or evolve; dismantle an existing active structure and rebuild an inactive one. The current route catalogue is bounded, deduplicated, and drawn from indexed verified Stage48 snapshots (including historical seed). Evolve requires an unused repeated route. Actual EIE K compress/expand checks exact program equality; this is structural compression, not a claimed byte or runtime saving. Learn/build/evolve/rebuild produce real mini-workspace witnesses through the existing kernel; dismantle preserves a recoverable game record. These are not new native Holes. The native journal is not modified by this layer. Run native waves normally via >> run 1.
+
+Arena steps use the original uploaded PRIME Battle adaptive simulator and a verified route suggestion pool. Arena characters (Echo avatars, descendants and travelers) belong to a separate fictional simulation, NOT the native Wabbits. Their game defeats, marriages/ancestry, personality and stats never remove native agents, proofs or inherited knowledge. PRIME's original lineage and relationship trackers are retained; family mergers, earned names and personas have not yet been connected to the native character identity system. Identity reads show actual workspace/native identity and game objective counters separately. The phase-to-objective rule is supplied, not independently discovered. `tick` advances one arena step and attempts a phase-based objective, deferring unavailable ones. No independent continuous simulation without user execution. Arena weighted draw checks are not full battle replay. No new native population cap; existing PRIME game limits and shared-world prototype limits remain.
+
+## Saves and test boundaries
+The game ledger, active/inactive structures and arena state are stored in the existing network/workspaces.sqlite3 with separate tables. Game objectives and their workspace witnesses share a transaction. The arena step and following objective are separate commits. The archive chain detects corruption; it is not malicious-tamper-proof. State history can grow. Existing fresh seed included, no user's phone save. Back up previous data folder and use --data ABSOLUTE_PATH as in START_HERE. Only one writer per save. Local HTTP and focused tests passed on desktop Python, including native state comparison, route checks, K replay, persistence and tamper rejection. Not all older regression suites rerun, no Android visual test or live model call. Game rendering is an initial dashboard rather than full Studio animation. See PRIME_WORLD_TEST_RESULTS.json.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/NETWORK_README.md
+========================================================================
+# Wabbit Quest — Multiworld Librarium v0.3: Personal EIE Network
+
+PatchworkWabbit · Stage 49 workspace architecture milestone · 29 December 2026
+
+This is a new modular workspace layer over the unchanged EIE48 native core, **not** a rewritten standalone EIE49 core. The five prior cores, seed archive, dialogue engine, workshop and game release system are retained. Standard-library Python 3.11+; no API key required. Each specialist has a lazy, full native EIE with its own journal and also a light SIP workspace. Native Wabbits in the master world receive independently recorded SIP states on sync. No population limit is introduced.
+
+## Start on Android or PC
+
+Extract the complete ZIP, enter its `Librarium` folder and run:
+
+```sh
+python -u master_library.py serve
+```
+
+Open `http://127.0.0.1:8768/network` and use the private invite token printed by the server. Click **Sync native Wabbits**. Select a specialist and run a native wave, or enter a local SIP program. Browse witnesses, copy a witness ID and adopt it in a different workspace. The existing master library and Tech Writer pages remain linked. No internet required for local use.
+
+Or, with the server stopped, use the command line:
+
+```sh
+python wabbit_network.py sync
+python wabbit_network.py status
+python specialists/architect_wabbit.py personal --wave
+python specialists/dialogue_wabbit.py personal
+python wabbit_network.py explore role:architect 'SIP[1/2]S'
+python wabbit_network.py search
+python wabbit_network.py adopt role:animator WITNESS_ID
+python wabbit_network.py tea 'SIPS[1/2]IP' architect animator physicist
+python wabbit_network.py verify
+```
+
+The six `specialists/*_wabbit.py` entrypoints use the same reusable interface and each defaults to its own specialist's native journal. They are adapters, not wholesale rewrites of existing specialist programs. The library is the shared exchange, not a single mutable engine object. To avoid concurrent writers, use one server or one command process at a time per data folder. All commands accept `--data` before the command name for a separate folder.
+
+## Architecture and evidence
+
+- Personal native engines: lazy load from Z0 or their own journal; run one wave per request; native verify; atomic journal replacement; index checkpoint into shared master archive. Identical snapshots deduplicate. Full engines are executed serially, not simultaneously kept in RAM.
+- Native mini workspaces: `native:ID` anchors a local state to a witnessed master snapshot and actor ID, on first sync. Subsequent sync creates missing workspaces only; it does not overwrite personal state. It is explicit; new births receive workspaces when sync is called. Mini workspaces do not create additional native Wabbits or alter native proof lists.
+- Specialist mini workspaces: `role:ROLE` starts at an independent local origin. Uses actual EIE48 SIP parser and motion kernel (S step, I heading turn, P local frame rotation). These are controlled kernel-replay witnesses, **not** additional native Holes. Each witness records core SHA-256, initial state, program, complete trace and endpoint. Same content has same witness ID; a different start requires a fresh witness. Every workspace has a separate action sequence.
+- Shared knowledge: any mini workspace can replay a shared witness. Stage 48 movement Holes from the library can be recalled after matching core hash and replaying native start/end/trace. This does not inject an archived result into a native engine. Personal native results are indexed into the library for lookup, not bulk-imported automatically into every personal native engine.
+- Tea Party: split supplied SIP program into ordered chunks; execute chunks in specialist workspaces and reconstruct the dependency-ordered assembly trace from origin. Compare endpoint and full program with independent whole-program execution. This is bounded cooperative replay, not autonomous task discovery or recursive delegation.
+- Tech Writer: make a draft in `/workshop`, copy its ID, then open `/network` and investigate that draft with three specialists. The network replays the draft's genuine W0 source program in the writer, architect and animator mini workspaces, saving a linked research record. The draft's approval/release pipeline stays independent. This does not optimize or autonomously create new game code; it is a first integration point.
+
+## Storage and limits
+
+`data/network/workspaces.sqlite3` stores all mini states, witness records, histories and assembly/design jobs. `data/network/ROLE.journal` stores each activated personal native engine. `data/MasterLibrary.sqlite3` is the master exchange. Preserve these and the original core versions. No age-rating policy is imposed. Local/LAN only; no public accounts, TLS, internet hosting or remote untrusted program execution. Shared invite token is not per-user authentication. No simultaneous multi-process writes supported. Explicit guards include a one-wave specialist request, 20-wave prototype native allowance, bounded SIP input, 10,000 actions per mini workspace, and 2–6 specialists per Tea Party. These are scheduling/storage guards, not birth limits.
+
+## Test and next steps
+
+`python TEST_NETWORK.py` runs the native and mini integration checks in temporary storage; `python TEST_NETWORK_HTTP.py` checks HTTP, WEDE09 draft research and prior workshop behavior. `NETWORK_TEST_RESULTS.json` records results. No pre-generated test workspaces are shipped; they grow from the user's own run. Historical library starts with 6,234 archived Hole rows across five versions; these are not all distinct discoveries.
+
+Next: automatic birth synchronization and mini-work scheduling, compatible native recipe adoption, full integration of actual specialty module code (Da Vinci, Studio, physics, dialogue, etc.), per-world isolation of specialist labs, recursive dependency-aware Tea Parties, controlled performance comparisons and authenticated online hosting. The network is currently a local shared research environment, not arbitrary self-programming or a demonstration of autonomous intelligence. Preserve existing engine releases; never execute generated Python without deliberate review and isolation.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/TERMINALS_README.md
+========================================================================
+# Wabbit Quest 0.20 — Research Terminals & Code Loom
+
+Additive release over WabbitQuest19. All earlier sources unchanged. Upgrade: stop all writers, back up your folder, extract the contents of WabbitQuest20_Addon.zip directly into Librarium. No saves in the addon. Start `python -u gateway20.py play` and open http://127.0.0.1:8774/terminals. Council remains at /. Python workshop: `python gateway20.py portal`. Original START.py remains v0.19, deliberately unchanged. One writer per data directory, local trusted owner only. No external API required. Optional existing Council API support is not newly live-tested.
+
+## Research terminals
+Choose any registered identity. Search reviewed function signatures, SIP witnesses, Willow recipes, historical native records, exchange metadata, or workspaces. Chronicle is a separate direct consent-aware search; no transcript caching in queued jobs. Queue search or execute a bounded SIP witness, then queue discovery and dependent helper applications. Process jobs manually or enable page polling (only while visible); this is serialized round-robin scheduling, not parallel computation. Find new workspace investigations scans direct actions and queues eligible discoveries; no replay loop. Same job specification is deduplicated; failed/interrupted work is retained, not automatically retried. Native waves are still independent.
+
+## Willow's Code Loom
+Paste owner-approved Python text in the Loom section, choose a researcher, weave, then share/reconstruct by recipe ID as another Wabbit. In the Python portal: `r = loom.weave(anima, b'def f():\n    return 1\n')`; `loom.recall('native:0', r['id'])`; `loom.verify(anima)`. For exact file bytes (including source encoding and line endings), use the trusted local REPL, e.g. `from pathlib import Path; r = loom.weave(anima, Path('willow_lab.py').read_bytes())`. Browser text is UTF-8 and may normalize line endings; inherited HTTP limit is 12,000 bytes per JSON request. Local API input limit 256 KiB. Do not submit credentials, private transcripts or code you do not want shared with all local readers. Local plaintext SQLite; no new peer or Nexus export for source or recipe text. No arbitrary execution, source overwrite, file crawling or shell access by Wabbits.
+
+Host code separates leading whitespace and exact line tails, interns repeated records and schedules repeated-block candidates. Native Stage48 K `compress` and `expand` operate on typed group sequences; each pack is verified by exact replay. Host uses compact serialized counts, Base64 for line bytes, SHA-256 for source, canonical regeneration and Python AST parsing for syntax. It is a lossless codec, not a learned Python grammar or autonomous programming. Recipe size may exceed source size; no claim of runtime speedup, universal compression or semantic optimization. Exact reconstructed bytes imply exact original formatting. Syntax parsing is not execution or a behavioral test. For the supplied repeated fixture, 1127 source bytes -> 486 serialized recipe bytes (not whole database footprint); real willow_lab.py 9409 -> 13830, both exact. Use compact source or original when recipe size is worse. The codec is separate from native mathematical Hole accounting.
+
+## Verification
+Run `python TEST_TERMINALS.py` and `python TEST_LOOM.py`. Both use temporary independent saves. Local HTTP tested including Loom; no Android or full browser rendering test. See TERMINALS_TEST_RESULTS.json and TERMINALS_MANIFEST.json.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/OPERATIONAL_NETWORK_README.md
+========================================================================
+# Multiworld Librarium 0.4 — Operational Magic
+This release retains all five native core files unchanged. It adds the standalone EIE48.2 bridge and enables the same reviewed lookup layer from the workspace network. Master and personal searches identify their actual target and do not advance native waves. The existing browser/server and personal network remain available; the new lookup is currently Python API / command-line, not a new browser feature.
+
+Stop the server before running a separate network CLI against its data directory. From Librarium:
+
+    python wabbit_network.py lookup role:librarian 'help all'
+    python wabbit_network.py lookup role:architect 'cohort 2'
+    python wabbit_network.py lookup role:architect 'workload' --target personal
+    python wabbit_network.py lookup native:0 'wabbit 0 paths'
+    python wabbit_network.py lookup role:tech-writer 'pending rows'
+
+Use --offset N --limit N to follow pages. A specialist with no journal has an ephemeral Z0 inspection, not a newly saved engine. Native mini workspaces can query the master native archive. Python consumers can use Network.lookup(requester,command,offset,limit,target). Host-side delegation is explicitly distinct from native autonomous exploration. No new birth caps or proof operations. See OPERATIONAL_NETWORK_TEST_RESULTS.txt for tests. Live API model tool selection and automatic fallback from every game module remain untested/not integrated respectively.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/SPELLBOOK_STANDALONE_README.md
+========================================================================
+# EIE Genesis 48.3 — Shared Operational Spellbook
+
+PatchworkWabbit / Wabbit Quest. Standalone successor to 48.2. Retains the native exploration kernel, documentation and operational query bridge. Adds a persistent, versioned host-side spellbook; no new mathematical primitive or birth rule.
+
+## Start offline
+
+    python -u EIE48_3_Spellbook_Core.py
+
+`>>` still bypasses the LLM. `>> help all` includes the spell menu. Fresh default journal: `eie_genesis_core_v0_48_3_spellbook.journal`. The spellbook lives next to the selected journal at `<journal>.spells.json`; save and back up both files. No existing journals are overwritten by default. Compatibility with every historical journal has not been tested. Run one writer per journal and spellbook.
+
+## Your first reusable spell
+
+    >> eie_spell
+    >> spell create investigate
+    >> spell add investigate pending
+    >> spell add investigate workload
+    >> spell add investigate shortcuts
+    >> spell cast investigate
+    >> spell share investigate all
+    >> wabbit 0 spells
+    >> eie_spell investigate
+
+`>> spell cast NAME` casts the current draft; `>> spell cast NAME REVISION STEP_OFFSET` casts a specific published version (revision 0 means draft). Three steps per page; follow `next_step`. Each step returns a bounded native report; use `/magic COMMAND` or `eie_command` for detailed paging. `>> spell show NAME`, `>> spell archive [OFFSET]`, and `>> spell recall NAME REVISION` let you inspect history and restore a prior revision into the draft. Recall does not overwrite published history. `>> spell share NAME all` rehearses the reviewed steps and publishes a content-hashed revision visible to all identities in this registry. The hash detects accidental record corruption; it is not a digital signature or proof of authorship.
+
+## Let the researcher learn operational magic
+
+`llm key` sets the session key privately. `/test` tests connectivity. `/read` keeps the researcher read-only. The LLM can discover and cast published spells via `eie_spellbook(action,name,revision,offset,limit)`, or use temporary `eie_spell(commands)` recipes. To authorize LLM recipe authorship, use `/lab` and `>> spell author on`. The `eie_spellbook_edit(action,name,command,revision)` tool can then draft, add, recall and publish reviewed recipes. `>> spell author off` or `/read` disables authoring. The switch is not persisted; API calls may incur charges. Native exploration limits are unchanged. No automatic arbitrary code execution, shell, run, save, ask, export or credential access through spells.
+
+## Evidence and resource boundaries
+
+Spells are supplied host-side operational recipes, not native Holes. Publication rehearses the commands without claiming mathematical discovery. Reports can be incomplete or empty; they do not establish a proposition. All published recipes are visible to all Wabbits in the local registry. Native Wabbits do not yet independently invent/cast recipes during ordinary waves. Each spell permits up to 12 steps and 64 published revisions; registry up to 128 names and 2 MB. These are host metadata allowances, not Wabbit population caps. A distinct shared Librarium registry is available in the v0.5 network package; no automatic cross-device sync is implemented.
+
+## Regression
+
+Run `python TEST_SPELLBOOK.py`. The offline regression checks actual CLI aliases, help, native `>> status`, draft creation, publication, recall, LLM dispatch authorization, tamper rejection, unchanged native state, and a one-wave native replay. See TEST_RESULTS.txt. Live model behavior is not tested. The inherited docs folder describes the Stage 48 baseline.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/BABEL_CORE_README.md
+========================================================================
+# EIE Genesis 48.4 — Babel Operational Language
+
+PatchworkWabbit · 2026-12-29. Standalone complete native engine, extending 48.3. No previous installation required. Python 3 standard library. Native mathematical kernel, birth and scheduler unchanged. New host-side language bridge with 55 authored command alignments in English, Dutch, French, German and Japanese; player-taught fictional languages supported.
+
+## Start
+
+Extract to writable folder, then `python -u EIE48_4_Babel_Core.py`. New default journal `eie_genesis_core_v0_48_4_babel.journal`. Existing journal is never automatically overwritten. Back up earlier saves before any explicit `--archive PATH` use. Native proof verification does not establish correctness of a translation.
+
+## Offline controls
+
+```
+>> help all
+>> babel help
+>> babel resolve nl toon paden van wabbit 0
+>> babel read nl toon paden van wabbit 0
+>> babel read ja コマンドを表示
+>> babel teach wab lumira => status
+>> babel read wab lumira
+>> babel lessons wab
+```
+
+`resolve` produces a reviewed command candidate; `read` resolves and performs the read-only native report. Unknown or ambiguous phrases do not execute. The alias grammar is deliberately narrower than the full native console. No run/ask/save/shell/source or Python execution from language commands. The user's direct native `>>` commands and previous spellbook remain available.
+
+## Induce a command pattern
+
+```
+>> babel teach wab seek wabbit 0 => wabbit 0 paths
+>> babel teach wab seek wabbit 1 => wabbit 1 paths
+>> babel suggest wab
+>> babel teach wab seek wabbit {id} => wabbit {id} paths
+>> babel read wab seek wabbit 2
+```
+
+The proposal is inferred from two distinct literal player lessons; the reference slot is restricted to a typed token. `{id}`, `{hole}`, `{term}`, `{n}` are the supplied types. Review the proposal before teaching the template. Exact and template conflicts abstain. Learned lessons persist in `<journal>.language.sqlite3`; row digests detect accidental modification, not malicious rewriting by someone who controls the database. Never teach credentials. Proposals include supporting lesson IDs. This is pattern induction under supplied grammar, not independent invention of a language or arithmetic.
+
+## LLM tools
+
+`eie_language` accepts `action` (resolve/read/catalog/suggest), `language`, `phrase`, `offset`, `limit`. Player teaching only; no LLM authority escalation. Existing `eie_help`, `eie_command`, `eie_spellbook` etc. remain. Live API test not performed. Native commands may be used offline with no API key. Normal LLM messages may incur charges.
+
+## Testing
+
+`python TEST_BABEL_CORE.py`. Recorded results in TEST_RESULTS.txt: five languages, typed induction, held-out reference, ambiguity, unknown requests, blocked mutations, persistent teaching, tamper rejection, actual offline console, fresh wave 1 verified 1,280 Holes, 1,886 terms, 214 Wabbits, 20 slots, 19,758 pending, 51 deferred/failed. Read-only tests leave native state unchanged. No new population cap or mathematical operation.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/BABEL_README.md
+========================================================================
+# Babel Wabbit — WEDE10 v0.10.0
+
+Babel is the character name of the original WEDE09 Dialogue Wabbit. WEDE10 is an optional companion layer, not a replacement for WEDE09. Multiworld Librarium v0.6 preserves all existing core, network, spellbook and game workshop files. This release adds a language specialist CLI, not a new native Wabbit birth or a public server.
+
+## Start (from Librarium)
+
+```sh
+python specialists/babel_wabbit.py seed
+python specialists/babel_wabbit.py status
+python specialists/babel_wabbit.py translate en nl 'I see a garden.'
+python specialists/babel_wabbit.py translate nl ja brug
+python specialists/babel_wabbit.py reconstruct 'Babel Wabbit — 本 🐇'
+python specialists/babel_wabbit.py reconstruct hahaha
+python specialists/babel_wabbit.py learn --budget 512
+python specialists/babel_wabbit.py compose --budget 16
+python specialists/babel_wabbit.py verify
+```
+
+No API, internet or third-party packages required. Seed is explicitly authored, optional teaching data: 99 paired examples across English, Dutch, French, German and Japanese. Fantasy aliases are authored equivalents, not culturally authenticated names. Unknown language combinations may require explicit teaching. Exact alignments, English pivot recalls, inferred template candidates and unknown/ambiguous results are labeled separately. No general grammar learner or pretrained translator is supplied. Japanese is primarily exact phrase recall. Pivot translation may lose sense distinctions.
+
+## Teach your own language
+
+```sh
+python specialists/babel_wabbit.py teach en 'good morning' nl 'goedemorgen'
+python specialists/babel_wabbit.py teach en 'lantern' wab 'lumira' --concept object.lantern
+python specialists/babel_wabbit.py translate en wab lantern
+```
+
+Use `--concept name.given.MYROOT`, `--concept name.family.MYCLAN`, or `--concept role.MYROLE` when teaching name vocabulary. Competing translations are retained and returned as ambiguous rather than silently replaced. Explicit teaching is shared within the selected Babel archive, not automatically across remote worlds. Do not teach secrets or personal/private dialogue.
+
+## Names and families
+
+```sh
+python specialists/babel_wabbit.py name cohort.2.1 scribe --family cohort.2
+python specialists/babel_wabbit.py name cohort.2.2 engineer --family cohort.2
+python specialists/babel_wabbit.py name cohort.2.1 programmer --family cohort.2
+python specialists/babel_wabbit.py names --identity cohort.2.1
+```
+
+The supplied identity strings are illustrative. Use the actual native ID (prefer lineage-qualified IDs when combining archives). Roles are supplied game labels; the optional `--evidence` field records a reported reference but does not validate a native proof or automatically award a role. Base names and family roots persist across title revisions. Within a family, unused taught names are preferred until the vocabulary is exhausted. Names are not guaranteed globally unique, and naming order matters. Preserve Wabbit 0 and Wabbit Prime canonical names as authored game identities; this tool never changes native IDs or names in the native core.
+
+## Expression construction and reconstruction
+
+Original WEDE09 observations retain source text. Its authored UTF-8 codec encodes bytes into ordered I/S instructions using the trusted Stage 45.1 core's binary functions. Babel also tests actual native K/E dispatcher operations: repeating action blocks use K packs followed by E expansion; other chunks use E literal slots. Every expanded ordered program must equal its original and decode to the same bytes. The controlled receipt is separate from a native journal Hole and does not prove linguistic meaning. Input has the original WEDE09 trim/length constraints. `compress` exposes WEDE09's normalized token chunk recipe and `compose` exposes its unvalidated recombination candidates.
+
+## Connection to the existing network
+
+Babel is the existing `dialogue` specialist in the network; retain the same personal native workspace and journal:
+
+```sh
+python specialists/dialogue_wabbit.py personal
+python wabbit_network.py lookup role:dialogue 'help all' --target personal
+```
+
+Babel's default language archive is `data/babel/` (separate SQLite files). Use `--data PATH` before a command for another archive. To work with an existing Tech Writer world's WEDE09 dialogue file, explicitly pass `--dialogue-dir data/tech_writer/dialogue/WORLD` **and a dedicated Babel --data directory**; all future access to that Babel archive must use the same dialogue folder. Stop the other writer first. Private observations are not automatically imported as lessons. The original Tech Writer and network continue working unchanged; automatic live translation in their browser dialogue and automatic publication to remote libraries are not implemented.
+
+`python TEST_BABEL.py` reproduces tests using fresh temporary folders. See BABEL_TEST_RESULTS.json. No live LLM or public multiplayer tests are claimed for this addition.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/CHRONICLER_README.md
+========================================================================
+# EIE48.5 — The Chronicler / Scribe Wabbit
+
+Standalone EIE48.4 extension, with Babel, Shared Spellbook and native interpreter preserved. Scribe is a supplied host-side research role, not a new native birth or mathematical proof. All native kernel logic is inherited unchanged. No population cap added.
+
+## Run
+
+    python -u EIE48_5_Chronicler_Core.py
+
+Scribe records top-level terminal commands and questions before execution, console output at completed checkpoints (roughly once per second when output is emitted, and at turn end), and actual dispatched tool arguments/results. Existing console output still appears live. Hidden credential controls are excluded, known environment credentials and recognized token formats redacted. Never paste passwords, keys or sensitive text into the conversation. Redaction is best effort, not a guarantee; nested prompts, stderr, and private model reasoning are not captured. A crash can lose the latest unflushed output; completed records persist.
+
+Default journal: `eie_genesis_core_v0_48_5_chronicler.journal`. Starts at Z0, no earlier build or journal required. Scribe sidecar: `<journal>.scribe/chats/<session-id>/` containing `events.jsonl`, `history.txt`, `transcript.txt`. New process = new session; prior sessions retained. No additional service or API key required for local capture. Do not run multiple engines against the same journal or vault simultaneously. Transcript display output is deliberately not recaptured. Source SHA-256 recorded at first turn; this is provenance of the loaded file, not proof of authorship or trusted timestamp. Hash chains detect accidental edits, not malicious rewriting of the entire chain or deletion of a tail. Keep independent backups.
+
+## Console commands (all offline except sync)
+
+    >> scribe help
+    >> scribe status
+    >> scribe sessions
+    >> scribe transcript
+    >> scribe history
+    >> scribe export
+    >> scribe verify
+    >> scribe build
+    >> scribe transcript SESSION_ID
+
+The `export` command regenerates the TXT and prints its path. `eie_scribe` gives the LLM status/verification only; it cannot upload or retrieve the new full transcript via this tool. Existing local dialogue mechanisms remain unchanged.
+
+## Optional GitHub synchronization
+
+Use a dedicated **empty private repository**. Do not use the public EIE-Genesis repository. If using the browser recorder with its own vault, use a distinct repository (independent Git histories otherwise conflict). Install Git and GitHub CLI (`gh`), authenticate locally, configure Git identity, and run `gh auth setup-git` if needed. Example:
+
+    gh repo create PatchworkWabbit/Wabbit-EIE-Provenance --private
+
+Then inside EIE:
+
+    >> scribe sync PatchworkWabbit/Wabbit-EIE-Provenance
+    >> scribe autosync PatchworkWabbit/Wabbit-EIE-Provenance
+    >> scribe status
+    >> scribe autosync off
+
+Autosync is opt-in per process, attempts every 60 seconds while EIE is running, checks exact PRIVATE visibility before pushing, and never force-pushes. Stop autosync and run a final manual sync before exiting if desired. A failed push preserves local data and can be retried. GitHub storage is unencrypted plaintext within private-repository access controls; review before enabling. Do not use a repo that might become public. The local vault, not GitHub, is the primary record. No real GitHub upload was performed in the build tests. The original Wabbit Scribe browser recorder remains a separate tool for browser chats; this core cannot access ChatGPT's native Android app.
+
+## Test status
+
+See SCRIBE_TEST_RESULTS.txt and BABEL_REGRESSION_RESULTS.txt. Tests exercised native bridge dispatch, actual offline CLI, redaction, independent session recovery, corruption detection, public-repo rejection, real local Git push with simulated GitHub privacy check, and simulated periodic scheduling. Native wave 1: 1,280 Holes, 1,886 terms, 214 Wabbits, 20 slots, native verification and journal reload passed. Live LLM API interaction, remote GitHub authentication and Android device tests not performed. Browser recorder's separate live browser test remains unverified.
+
+## Librarium
+Run the new core separately from the master server, or launch the Scribe specialist via `python specialists/scribe_wabbit.py`. The specialist owns its own journal, and records its own terminal/LLM sessions. Other specialist APIs and shared-world HTTP requests are not yet automatically recorded. The prior 67 files, including Ray Vision and original network modules, are preserved byte-for-byte.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/CURIOSITY_README.md
+========================================================================
+# Multiworld Librarium v0.15 — Curiosity & Purpose
+
+PatchworkWabbit / WabbitLab. Additive upgrade to v0.14 Genesis Foundry. All prior files and native cores remain byte-for-byte unchanged. This is an experimental host-side goal scheduler, not a new standalone native core or evidence of unrestricted intelligence.
+
+## Start here
+Extract to a new folder; enter `Librarium`. Use Python 3 and stop other writers to the same data folder. Back up existing journals before migration. Default data uses the packaged local archive; `--data PATH` before a command selects an independent workspace. No API key required.
+
+```
+python wabbit_network.py sync
+python wabbit_network.py explore role:architect SSSIIP
+python curiosity.py tick
+python curiosity.py status
+python curiosity.py history
+python curiosity.py profiles
+python curiosity.py verify
+python curiosity.py export
+```
+
+The observer scans newly executed mini-workspace actions, proposes endpoint-only compression goals when the existing native join transformation reduces adjacent instructions, and deduplicates by reader/program/trigger. It retains original source evidence. Example: S S S I I P -> S[3] I[2] P. The solver searches up to 128 recent executed shared witness entries by default, deduplicates program candidates and tests equivalent endpoints including heading and frame from eight starting states. It prefers a compatible existing provider, otherwise asks the Foundry to test and release a specialist using the compacted candidate. It executes the selected program in the requesting mini workspace, checks the witness, and saves the result atomically with that execution. It does not substitute compressed programs for full visual traces. Instruction count is not measured wall-clock speedup. No global proof of equivalence is asserted from finite tests.
+
+## Talk to Babel
+```
+python curiosity.py dialogue role:architect "compress SSSIIP"
+python curiosity.py dialogue native:0 "execute PSIPSSP"
+python curiosity.py tick
+```
+The original WEDE dialogue module records the instruction privately. Only the explicit `compress SIP` and `execute SIP` grammar is recognized; unsupported text asks for clarification. An `execute` goal requires the exact program, not an endpoint shortcut. Explicit `goal READER KIND PROGRAM` is also supported. A new Foundry role can be used as a requester. Unresolved goals remain pending and are rotated across ticks. `history` returns goals and stored results; `profiles` returns verified name and visual records. `export` writes `curiosity_provenance.txt` in the selected data directory, with structured hash-chained events; not a full chat transcript. Raw private dialogue is not published. The existing Scribe remains available for EIE console transcripts.
+
+## Continuous operation
+```
+python -u curiosity.py watch --interval 30 --budget 4
+```
+Runs goal detection, resolution, profile creation and the previous Evolution Exchange cycle while the process is active. `--advance` additionally requests a native world wave per cycle (off by default). Ctrl+C stops the service. No new population cap; existing engine work allowances remain. The local process is not a public hosted service. Automatic goals are based on observed mini-workspace actions, not directly on all native Hole proofs or arbitrary specialist code. A fresh system needs observations or explicit goals before it can find work.
+
+## Names and artwork
+Babel WEDE11 uses its starter lesson archive to form a persistent given/family name and a taught programmer title for Foundry route specialists. The identity remains a separate stable Foundry ID. No inferred native birth or gender. The original WCC_08 Character Creator shape grammar generates a deterministic SVG candidate with checked component hashes, joints, bounds and contrast. The original artwork is not overwritten. These are procedural visual candidates, not hand-painted character portraits or automatic Studio 0.10 integration. Result/profile records are published to the raw local Nexus catalogue, available to registered readers. Existing typed exchange/remote adapters do not yet automatically import the new record types. Shared SIP witnesses continue through the existing adaptive exchange.
+
+## Verification
+`TEST_CURIOSITY.py` and `TEST_CURIOSITY_CYCLE.py` run in temporary isolated directories. Results are included in `CURIOSITY_TEST_RESULTS.json`. The first run checks automatic compression, existing provider reuse, recursion, unresolved goals, unknown dialogue handling, names/visual profiles, replay, persistence, idempotence and tamper detection. The second runs a fresh native wave and checks native verification and unchanged native state after curiosity/adoption, and raw Nexus availability. These are distinct tests. No claim of independently invented goals, arbitrary Python self-modification, autonomous native image recognition, complete online synchronization, or reduced native pending backlog. All prior files are preserved; see CURIOSITY_MANIFEST.json.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/FOUNDRY_README.md
+========================================================================
+# Multiworld Librarium v0.14 — Genesis Foundry
+
+A host-side Wabbit 0 service creates requested SIP specialists, using the existing Stage 48 kernel, personal workspaces, Tea Party assembly and Nexus library. Original native birth and W0 spinning are unchanged. Requests are supplied by a caller, not autonomous native thoughts. No generated Python execution or arbitrary source modification.
+
+## Try it
+
+Run from the Librarium directory with other writers stopped. Python standard library only. Use a distinct `--data PATH` before the subcommand to experiment independently. Back up an existing save before switching releases.
+
+```
+python genesis_foundry.py request role:architect Curvewright SIPSSI
+python genesis_foundry.py tick
+python genesis_foundry.py status
+python genesis_foundry.py verify
+```
+
+`request` validates the requester against registered mini workspaces and records an immutable request ID. `tick` processes up to four pending requests (adjust with `--budget`). It checks for an already released or existing specialist that has executed the exact requested program. If one exists, it returns a reuse receipt instead of spawning a duplicate. Otherwise the Architect, Animator and Librarian execute contiguous chunks and assemble them in dependency order. The candidate is given a distinct specialist identity, origin workspace, replay evidence and a provisional title. The release tests use five starting states. All successful SIP programs are shared through the existing witness library; the role descriptor also enters the raw local Nexus catalogue. The v0.13 exchange's typed event catalogue does not yet import the new role descriptor type. Released workspaces are automatically registered as readers and participate in existing SIP adoption. Exact SIP equivalence does not establish competence in a broad profession.
+
+Use the returned `role:foundry-...` identity (replace ID below):
+
+```
+python genesis_foundry.py personal ID --wave
+python genesis_foundry.py cast ID --target native:0
+python genesis_foundry.py request ID Loopwright PSSIP
+python genesis_foundry.py tick
+```
+
+The personal command loads or creates a separate full Stage 48 journal, with optional one-wave advance and verification. Cast executes the approved recipe in the target mini workspace, not the native W0 state. Any registered workspace, including a Foundry specialist, can submit a new request. Repeated identical requests are idempotent. Existing independent EIE saves remain unchanged.
+
+Compose from existing witnessed programs rather than supplying text:
+
+```
+python genesis_foundry.py request native:0 Composite --sources WITNESS_A WITNESS_B
+python genesis_foundry.py tick
+```
+
+Continuous local processing and adaptive exchange (Ctrl+C to stop):
+
+```
+python -u genesis_foundry.py watch --interval 30 --budget 4
+```
+
+The processing allowance is not a population cap. The existing underlying engine and workspace resource guards remain in force. Deferred requests remain pending. The prototype handles structured SIP requests only. No automatic detection of unmet needs, natural language-to-SIP invention, native birth of specialists, Babel naming, visual generation, or remote role creation yet. Peer exchange still shares only the previously supported approved SIP data, not role descriptors or private transcripts. `watch` runs locally while the process is active; it is not a hosted service. Hashes and replay detect modifications, not deliberate deletion. `TEST_FOUNDRY.py` runs the complete regression in a temporary directory; its result is in FOUNDRY_TEST_RESULTS.json.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/COUNCIL_README.md
+========================================================================
+# Wabbit Quest — Mad Hatter's Council v0.18
+
+Additive release based on Librarium v0.17. All previous files and native cores are retained. Standard-library Python 3.11+; no API key is required for local invitations and offline conversation. Run from `Librarium`. Extract to a new writable folder, back up existing data, and stop other writers before using your old save (`--data PATH` before the command). Use one process per save. This is a trusted local owner interface, not an authenticated multiplayer service.
+
+```
+python -u mad_hatter_council.py serve
+```
+
+Open http://127.0.0.1:8774/ in Chrome on the same machine. Register a human participant in **Register a human or LLM**. Open **Start a research experiment**, use `role:architect` and `SSSII`, and choose **Execute in mini workspace & investigate**. The existing Curiosity/Desk scheduler observes the witnessed action. When no compatible candidate is already found, it creates an actual invitation. Existing saves may already have a matching candidate; this is not a forced scripted invitation. Alternatively use `chronicle_intelligence.py request` and `invite` with the server stopped. Reopen the Council. **Send Wabbits forth** runs a real Desk tick. Optional 30-second browser polling runs only while the page is open and visible. No automatic native waves or releases.
+
+Each invitation is deterministically identified by the task and recipient. It includes the requesting Wabbit's stable identity, game alias (where known), task program, explicit objective, evidence status and contribution reward. Accepting records participation in the underlying Desk. Declining records a refusal. Type a message and optional SIP candidate (`S[3] I[2]` for the supplied example). Native comparison feedback is displayed, and the Wabbit responds with state-driven authored dialogue. The Council is not unrestricted natural-language problem discovery. Existing Desk tasks remain available after release; a full quest completion/XP economy is not implemented.
+
+**Talk & recall (local)** uses the actual original WEDE09 engine, with a private actor alias derived from the invitation and recipient. The structured goal is its initial local observation. It recalls matching local observations and records questions/replies. This is bounded text recall, not a live generative model or native proof. The underlying Wabbit ID remains distinct from the dialogue alias. Other participant observations are not in its private recall scope. **Babel role translation** uses actual Babel11 taught labels; if no lesson exists it may return unknown. It does not claim full invitation translation. Council questions/replies are retained in `council_dialogue/dialogue.sqlite3`, and submissions in the v0.17 research desk; automatic Scribe import of this new dialogue archive is not implemented. These trusted-local archives are not encrypted.
+
+The animated courier is an authored SVG, with arrival duration taken from an independently verified original Motion recipe (anticipate, step, glyph; 1550 ms). The artwork header uses a resized copy of the existing PatchworkWabbit Underland illustration. **Visit Studio location** uses the actual original Studio 0.7 Python module, separate `council_studio` save and the same local Nexus. This is a world-location connection; it is not the recovered full Studio 0.10 UI, and the courier is not yet an in-world character in that original renderer. Missing visual assets remain missing.
+
+## LLM participant
+
+Register an LLM participant, select its inbox, and optionally use the consent button. For real calls, explicitly set `OPENAI_API_KEY` and `WEDE_MODEL` in your local environment (do not paste keys into chat, code, or command arguments), then start:
+
+```
+python -u mad_hatter_council.py --enable-llm serve
+```
+
+The button makes one optional paid OpenAI Responses API call, sending exactly the structured task `kind` and `program` (plus fixed system instructions). No transcript, previous reply, requester identity, invitation ID, or Chronicle text is sent. The program itself is data you are agreeing to disclose. `store: false` is requested, not a promise of zero provider retention. A bounded JSON proposal is accepted only as a suggestion and tested locally. No tools or generated code execution. No automatic API calls or publishing. Model compatibility, account access and billing depend on your own account. The actual external API was not exercised; the test used an injected simulated response. Registering Milo does not connect this ChatGPT conversation.
+
+## Owner review
+
+Open the owner candidate review, inspect the exact proposed program, and approve explicitly if appropriate. The existing Desk checks the candidate against the current requester state and consent. Only a verified ordinary SIP witness enters the shared library; private conversation, player identity and transcript text are excluded. A shared witness may later be eligible for existing peer exchange. This is not a new native Hole. Use existing exchange refresh/advance commands with Council stopped when needed.
+
+## Verification
+
+`python mad_hatter_council.py verify` checks the existing Desk and, when present, the new private dialogue archive. `python TEST_COUNCIL.py` uses a fresh temporary archive and tests invitations from observed work, recipient isolation, participation, rejected proposals, simulated LLM consent and exact outbound field scope, eight native comparisons, explicit idempotent release, Babel taught recall, private WEDE09 recall, original Motion and Studio 0.7, actual loopback HTTP and authorization, and persistence. No actual private user history or credentials are included. Chromium's local navigation was blocked by the execution environment; JS syntax and real HTTP tests passed, but an actual browser click-through remains unverified. Local-only, no public deployment or remote invitation service. No new population cap.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/CHRONICLE_INTELLIGENCE_README.md
+========================================================================
+# v0.17 — Chronicle Intelligence / Cooperative Research Desk
+
+Additive extension to v0.16. All earlier files and native cores are preserved. Python standard library; no API key required. Run from Librarium. Back up your existing data directory before migrating. To use existing saves, pass `--data /path/to/your/existing/data` before the command. Only one writer/process per data directory is supported; stop watch before issuing CLI commands against the same folder. Use trusted local files/processes only.
+
+## A Wabbit invites a player
+
+```
+python chronicle_intelligence.py player Bunny human
+python chronicle_intelligence.py player LocalModel llm
+python wabbit_network.py explore role:architect SSSII
+python chronicle_intelligence.py tick
+python chronicle_intelligence.py inbox player:Bunny
+```
+
+A tick observes the existing Curiosity action journal, opens bounded compression or exact-execution goals, checks up to 100 matched approved Chronicle turns and 64 recent shared action witnesses, and invites opted-in players if no candidate passes. `--budget` controls tasks processed per tick (1–16). The scheduler uses a persisted rotating cursor. To explicitly request a task:
+
+```
+python chronicle_intelligence.py request role:animator compress SSII
+python chronicle_intelligence.py invite TASK_ID player:Bunny
+python chronicle_intelligence.py answer TASK_ID player:Bunny "Group adjacent steps and turns" --program "S[2] I[2]"
+python chronicle_intelligence.py inspect TASK_ID
+```
+
+Use the full returned task ID. A human or locally connected LLM can answer through the same CLI or Python `Desk` API. `inbox` returns JSON with goal, requester, program and own messages/verification feedback; it does not expose Chronicle excerpts or other players' messages. `answer` accepts a short discussion and optionally a structured SIP candidate. Discussion is inert. A Wabbit/owner inspecting the task locally sees dialogue and comparison results. `--decline` declines a task. `player Bunny human --off` disables future invitations and access via that player label. Player labels are not authenticated accounts. The LLM test uses a simulated external reply; no live model/API call, notification service, browser interface or network endpoint is included. An external local LLM integration can read inbox JSON and submit a reply under a user-approved player label; never execute model-generated commands.
+
+## Chronicle consultation
+
+Use v0.16 `living_chronicle.py` preview/approve workflow to grant `wabbits` scope to exact turns. Structured candidate suggestions may be recorded on a separate line:
+
+```
+SIP proposal: SSSII => S[3] I[2]
+```
+
+The source must match the task's exact original program. Arbitrary text is not interpreted as commands or learned facts. Search is bounded; a missing candidate is not proof none exists. Owner-only turns are not searched. Chronicle candidates are looked up live, not copied into the research desk. Revocation blocks subsequent consultation/release of that candidate. No private history is passed to an LLM or player automatically. A player may voluntarily submit sensitive text; dialogue is stored in the local desk and accessible to trusted local Wabbits/operators. This prototype has no encryption or per-user authentication.
+
+## Verify and share a candidate
+
+`inspect TASK_ID` performs bounded kernel comparisons without changing a workspace. Compression requires fewer instructions and matching endpoints across eight starts, including the actual requester state; it does not claim universal equivalence or preserve intermediate animation motion. Exact execution requires the same program. The result shows a release ID for each accepted candidate. To deliberately share a program (including one derived from a private transcript), review the candidate and run:
+
+```
+python chronicle_intelligence.py release TASK_ID --consent RELEASE_ID
+python universal_exchange.py refresh
+```
+
+This separately authorizes an actual requester mini-workspace execution and ordinary witness publication. Source consent and actual start state are checked again, and duplicate release is prevented in the same workspace transaction. Only the SIP program and kernel witness enter the normal shared witness system; no transcript or player dialogue is copied. The resulting program can later be eligible for existing peer sharing, and revocation of the original transcript cannot undo an already released program. Do not release a program if it encodes information you wish to keep private. A successful replay is not a newly discovered native Hole.
+
+`python chronicle_intelligence.py verify` checks the local event chain, Chronicle consent catalogue, task origins and native workspace witness audit. `watch --interval 30 --budget 4` repeatedly consults and invites while running; stop it before other commands. `watch` deliberately does not auto-release or advance the native world. Use `evolution_exchange.py` and `curiosity.py` separately as before. The desk is not an unrestricted autonomous dialogue agent: supported goals, search and compatibility are authored policies. No new population cap.
+
+## Tests
+
+`python TEST_CHRONICLE_INTELLIGENCE.py` runs a fresh temporary native wave, synthetic consented history, human and simulated LLM proposals, provider matching, revocation, release, restart, integrity rejection and native-world preservation. `CHRONICLE_INTELLIGENCE_TEST_RESULTS.json` contains the actual output. The old v0.16 regression is unchanged. No private user data was included in the release.
+
+
+========================================================================
+ORIGINAL REFERENCE: Librarium/RAY_VISION_README.md
+========================================================================
+# Multiworld Librarium v0.8 — Ray Vision seed
+
+Ray Vision is a game-side shared raster observation subsystem. It retains the v0.7 native cores, Babel11, network and spellbook. It does not introduce a native mathematical primitive or change EIE births. Native and specialist identities are assigned host-side ray tasks; they do not yet independently execute these tasks using S/I/P or run in parallel.
+
+## Offline quick start
+From the Librarium folder, with the multiplayer server stopped:
+
+```sh
+python ray_vision.py start vision_samples/ring.grid
+```
+Copy the returned `scan` identifier (replace SCAN below with that identifier):
+
+```sh
+python ray_vision.py step SCAN --budget 32
+python ray_vision.py status SCAN
+python ray_vision.py step SCAN --budget 10000
+python ray_vision.py finish SCAN
+python ray_vision.py teach SCAN ring --lang en
+python ray_vision.py teach SCAN anneau --lang fr
+python ray_vision.py recognize SCAN --lang fr
+python ray_vision.py receipts SCAN --limit 5
+python ray_vision.py verify SCAN
+```
+Use `python ray_vision.py list` to recover identifiers, or `python ray_vision.py --help` for all commands. The `--data PATH` global option selects an independent data folder; put it before the command. Stop any other process writing that folder first. Each step commits its receipts; restarting resumes the outstanding assignments. A population snapshot is fixed for each scan; future scans can use subsequently born Wabbits. Each ray and every assigned identity must have a receipt before publication. On a tiny glyph, extra identities rescan existing rays rather than inventing additional unique rays. Task budgets are per invocation and are not population limits.
+
+Text grid format: `#` or `1` for ink, `.` or `0` for background; rectangular, max 128 by 128. Optional PNG/JPEG input requires Pillow (`python -m pip install Pillow`); it is converted to a white-background grayscale thumbnail and thresholded. `--threshold` defaults to 128. Recognition concerns the resulting cropped binary raster, not the original full-resolution photograph. Blank images are rejected. Horizontal, vertical and both diagonal ray families encode foreground runs; horizontal rays reconstruct the raster, other families cross-check it. Features include components, enclosed background regions, row/column occupancy and 16×16 samples. These supplied algorithms do not independently infer lines, curves, or mathematical theorems. Ray receipts are replayable and hash checked. Exact cropped raster matches recall player-taught Babel labels; different fingerprints only produce uncalibrated similarity candidates. No automatic labeling of unknown or ambiguous shapes. No training a neural net, full OCR, general scene understanding or public multiplayer ray execution in this seed. Local database stores scans, receipts and labels; Babel's lessons remain in its own existing archive. The native journal is not changed by vision.
+
+## Regression
+`python TEST_RAY_VISION.py` runs in a temporary data folder. Verified at wave 1: 214 native identities + 6 specialist identities, 16 unique rays for a 3×3 ring, 220 assigned tasks including redundant observations, exact reconstruction, resume after restart, multilingual labels, ambiguity, tamper rejection and unchanged native core/state. Optional photographic input has not been benchmarked. See RAY_VISION_TEST_RESULTS.json.
+
+
+===== STAGE 49 / v0.29 ADDENDUM =====
+# EIE Genesis Stage 49 — P Observation / Wabbit Quest v0.29
+
+New complete standalone engine `EIE49_Observation_Core.py` and a complete Wabbit Quest release. The inherited 48.5 Chronicler, original Stage 48 kernel, five historic cores, PRIME Battle and Babel command loom remain available. This is an additive **observation algebra** implemented using the inherited exact formal-ray SIP kernel. It is not a new spatial dimension, and the observation graph is not counted as native Holes.
+
+## What P means
+
+- Inside a SIP program, P still rotates a local frame exactly as Stage 48 did. S walks along the effective heading; I turns independently. Fractional P and I retain exact formal rays, not an assumed Euclidean length.
+- `observe split ID [frame]` opens an immutable P-linked child observation with a frame rotation; `split ID 0` creates a distinct same-state observation operation. The parent remains available. Further S/I/P instructions can be applied to a child, then split again. A repeated identical construction is content-addressed and deduplicated, not a new discovery.
+- A branch retains its parent ID, actor, exact start/end, ordered movement program, full trace, and a K pack when native compression succeeds. Nothing overwrites the previous branch. Native K expansion must equal the original ordered program.
+- `compare A B AND S I P` tests all selected equality predicates. `OR` tests at least one. Available fields: S (formal-ray position), I (heading), P (local frame), effective (combined effective heading), state (complete SIP state). These are host-supplied comparison and logical selection rules, not emergent logic or independently derived arithmetic. A false judgment is valid recorded evidence, not a failed mathematical proof. Two different full states can have equal position. Full-state equality is not equality of complete histories. The branches retain the histories separately.
+- W0's observation branch cannot step outward; ordinary native W0 and descendant scheduling stay unchanged.
+
+## Standalone native engine (Python, no API key for explicit commands)
+
+Copy only `EIE49_Observation_Core.py` into an empty writable directory and run:
+
+    python -u EIE49_Observation_Core.py
+
+All existing Stage 48.5 controls remain. Use explicit `>>` to bypass the optional LLM. Try:
+
+    >> status
+    >> observe help
+    >> observe root 1
+    >> observe split ROOT_ID 1
+    >> observe walk SPLIT_ID SIS
+    >> observe walk ROOT_ID IS
+    >> observe compare FIRST_ID SECOND_ID AND S I P
+    >> observe judge FIRST_ID SECOND_ID OR S I P
+    >> observe list
+    >> observe verify
+    >> run 1
+    >> save
+    /quit
+
+Substitute actual returned IDs (full hashes or unique prefixes of at least eight characters). `root 1` means native Wabbit 1; `root native:1` also works. `hole HNUMBER` opens an observation at the recorded starting state of a native movement Hole. `walk` accepts native SIP syntax including exact amounts: `S[1/2] I P[1/2] S`. `adopt PARENT_ID RECIPE_ID` reuses another branch's program from the selected parent state. Use the adopting observer's own root. `tick 3` schedules up to three unprocessed source-backed observation trials; budget 1–16. Native proof IDs are never reused as observation IDs.
+
+The standalone command `run N` runs inherited native waves and then schedules up to three comparison trials from actual recorded non-W0 movement Holes. This post-run policy can work through earlier backlog, not just the last wave. It is an authored scheduler, not a new native primitive in the inherited work/offer dispatcher. Native proofs are unchanged. A direct Python call to `GameGenesis.run()` alone is the preserved native scheduler. Standalone and shared-world native journal formats are retained; do not overwrite old saves. Default standalone save files: `eie_genesis_core_v0_49_observation.journal` and its `.observations.json` sidecar; Chronicler and other existing optional sidecars also remain. Back up both together. `--archive PATH` is inherited for an explicit journal path. Use a single writer; do not run two sessions against the same journal or shared data folder.
+
+## Complete Wabbit Quest v0.29
+
+Extract the whole ZIP into a new folder. From the folder containing START.py:
+
+    python -u START.py portal
+
+or:
+
+    python -u START.py
+
+Open http://127.0.0.1:8774/observations in your local browser. Existing /babel, /world, /engine, /families, /masters, /terminals and other pages remain. The P Observatory has root/split/S/I/P/walk/compare/judge/reuse buttons and exact textual state records. It is a local dashboard, not a fully rendered 3D realm. Browser requests use existing Council token and origin checks. No public service or remote synchronization is added.
+
+Shared archive commands:
+
+    >> observe root role:animator
+    >> observe root native:1
+    >> observe status
+    >> observe identity role:animator
+    >> observe study role:babel BRANCH_ID
+    >> observe council BRANCH_ID
+    >> observe council BRANCH_ID role:architect role:engineer
+    >> world observe role:architect SIS
+    >> world identity role:architect
+    > M[>> observe status; >>> observations.status(); >> world status]
+    >>>> learn observatory M[>> observe status; >> world status]
+    >>>> observatory
+
+Every registered specialist can open an independent observation at its actual workspace state, then replay a shared branch program, compare and retain attribution. The default `council` study invokes six existing roles (Babel, Architect, Anima, Librarian, Tech Writer and Da Vinci). Each uses its own root and replay, not a fabricated consensus. Other registered roles can be passed explicitly. `world observe` is a paired navigation challenge from the chosen Wabbit's anchor; compare both branches after a P split. It records observations and judgments, not the older PRIME quest XP or arena physics. `world identity` adds observation stats to the existing identity view. `observe identity` distinguishes attributed records and shared archive size; no ownership gating. Shared observations are local; they are not automatically published to existing peer exchange or inserted into a native journal. No automatic source code rewrite or family marriage logic is added. Existing source capsules remain exact.
+
+The shared-world `>> run 1` (and other Council calls to its advance method) schedules up to three native source-backed P observation trials after the native wave is committed; if observation scheduling fails, the completed native wave is retained and the failure reported. `>> observe tick 3` can resume pending observation work. Direct standalone old core or old gateway CLI does not automatically run these new shared observations. Shared archive: `Librarium/data/observations49.json` (or the chosen --data path). This new archive checks content hashes, parent order, native source Hole references, workspace witness anchors, exact SIP replay, compression and judgments. Atomic replacement protects each record write; these checks are not cryptographic authentication or protection against a fully rewritten archive. No private Chronicle content is copied.
+
+The previous save can be continued by first backing up the entire old `Librarium/data` folder, then using `python -u START.py portal --data /absolute/path/to/copied/data`. The bundled seed is a new world. Do not overwrite the previous live save. The shared engine still runs preserved Stage 48 for native proofs, with a versioned Stage 49 observation layer. The complete standalone 49 engine is also included, independently executable. The old 20-wave prototype shared-world guard is unchanged; no population cap is introduced.
+
+## Evidence and limitations
+
+See OBSERVATION49_TEST_RESULTS.txt. Controlled IS versus PS test: S equal, I unequal, P unequal, effective heading equal, full state unequal. AND(S,I,P) false, OR(S,I,P) true. Nested fractional P, S/I retention, native K exact expansion, shared specialist replay, native W0 stepping rejection, read-only Babel composition, local HTTP, a full shared native wave with 1,280 Holes/214 Wabbits plus three scheduled observation trials, archive reload, tamper rejection, standalone fresh-folder wave and reopen passed. Shared test had 11 roots, 24 branches and 11 judgments (46 records total); these are additional records, **not** 46 native Holes. Android device, full visual browser rendering, live LLM, autonomous adoption inside the native offer dispatcher and external scientific validation remain untested. This release implements the supplied P-observation interpretation, and is not proof that equality, AND/OR or P splits emerged autonomously.

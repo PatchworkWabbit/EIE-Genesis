@@ -1,0 +1,33 @@
+{
+  "release": "Wabbit Quest 0.31 / EIE Stage 51",
+  "base_zip_sha256": "9be231f7bdb1895b8cedb9410accd6d9ba2e8edfd19ae8a03cd8d766aa32741c",
+  "original_entries": 214,
+  "modified_entrypoints": [
+    "START.py",
+    "START_HERE.txt",
+    "unified_portal.py",
+    "universal_prompt.py"
+  ],
+  "prior_exact_copies": {
+    "START.py": "prior_v30/START.py",
+    "START_HERE.txt": "prior_v30/START_HERE.txt",
+    "unified_portal.py": "prior_v30/unified_portal.py",
+    "universal_prompt.py": "prior_v30/universal_prompt.py"
+  },
+  "new_files": {
+    "EIE51_Adaptive_Core.py": "3ac5116ae3b0d76db7b8ceb8a5623be20e8a33da76aec85d2a6485e712674580",
+    "hunch_world.py": "0c12c5f0d00ff9f9d0b8b8b8e21e210d7bee61884ac517a037b2fbbb36ed081e",
+    "Librarium/hunch51.html": "abcc258f0aeefbbb899da33b94facb9d5015831109beb414655b4ec56dc29ae7",
+    "TEST_HUNCH51.py": "b5f59cb8b640cfea30bce4836e6d4ac9395f83d68ce743e9884eed44eb940991",
+    "HUNCH51_README.md": "6d4725e4f018a495db03b5e94fd1b5e5c134e29709735704addc7521b6d138fc",
+    "HUNCH51_REGRESSION_LOG.txt": "40352e25699d6aa4879aeddfda38c8359057bb5ae57a60075061334c3fbd42c1",
+    "COMMAND_CODEX_v31.txt": "3d37318fb0a56244f197de3c744a0b34e11c81c50d1fcc7f352b3fc689dcb87c",
+    "START_HERE_v30.txt": "3b6338df07980f1c336808eb97bf4139392863021af9838507e18b343efff17c",
+    "prior_v30/START.py": "e7fcb8d96891e18467f2aa530ee7aaa28ab18fa8a659f975bda002af8c4ad306",
+    "prior_v30/START_HERE.txt": "3b6338df07980f1c336808eb97bf4139392863021af9838507e18b343efff17c",
+    "prior_v30/unified_portal.py": "2f1308cbe2ebbe72e688f1d6b6d382d612dc761181795254804eaef008a35055",
+    "prior_v30/universal_prompt.py": "a97edf456c1bf57018acd2653acdc787f1e9291778a9a734936b933c72dc7218"
+  },
+  "unchanged_files": 210,
+  "tests": "HUNCH51_REGRESSION_LOG.txt"
+}

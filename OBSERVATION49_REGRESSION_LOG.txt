@@ -1,0 +1,98 @@
+Stage49 focused and standalone verification
+P split, nested fractional P, S/I retention, equality AND/OR, exact K, cross-role reuse, W0 protection, Babel read-only and HTTP PASS
+Native wave 1 and three scheduled source-backed observation trials PASS {'root': 11, 'branch': 24, 'judgment': 11}
+Archive reload and tamper rejection PASS
+Standalone fresh-folder wave 1 and reopen PASS
+{
+  "status": "PASS",
+  "native_holes": 1280,
+  "native_wabbits": 214,
+  "scheduled_trials": 3,
+  "records": {
+    "root": 11,
+    "branch": 24,
+    "judgment": 11
+  },
+  "standalone": true,
+  "android": false,
+  "live_llm": false,
+  "visual_browser": false
+}
+
+Preserved family, PRIME and focused universal portal regressions
+{
+  "status": "PASS",
+  "source_audit": {
+    "verified": true,
+    "original_python_members": 143,
+    "families": 10,
+    "physical_originals": 15,
+    "source_bytes": 9498290,
+    "duplicate_paths": 7
+  },
+  "source_inspection": true,
+  "native_core_hash_unchanged": true,
+  "original_python_paths_restored": 143,
+  "original_assets_restored": 102,
+  "native_holes": 1280,
+  "cross_family_program_jobs": 4,
+  "independent_applications": 3,
+  "shared_access_equal": true,
+  "verified_z0_templates": 12,
+  "native_reload": true,
+  "new_family_http": true,
+  "previous_pages_http": true,
+  "unauthorized_rejected": true,
+  "physical_module_not_expanded": true
+}
+learn 1 I S I S I S I S
+build structure-1
+evolve 8 2
+arena {'schema': 'prime-battle/1', 'version': '0.2.0', 'encounter': 'world', 'name': 'Wonderland Dream Arena', 'step': 2, 'phase': 'BALANCE', 'stability': 100, 'living': ['Ink Echo', 'Amber Echo', 'Clockwork Echo', 'Lantern Echo', 'Moss Echo', 'Amhoy', 'KaiPrime'], 'population': 7, 'choices': 28, 'events': 15, 'learned_contexts': 6, 'observed_actions': 14, 'native_witness_choices': 28, 'native_connection': 'archived_evidence', 'native_pool': 27, 'native_metadata': {'build': 'EIE Genesis CORE v0.48.0 / Stage 48 / Earned Workload', 'core_sha256': '9886eec93c9e06625bf07073e5337ff102e5078607778455e972d1baaef2af17', 'source': 'indexed Stage48 motion with full trace replay', 'native_verify': 'source movement replay'}}
+{
+  "status": "PASS",
+  "objectives": 5,
+  "registered_actor_ids": [
+    "role:architect",
+    "role:engineer",
+    "role:tech-writer",
+    "role:animator"
+  ],
+  "native_routes": 27,
+  "compression_original_instructions": 8,
+  "compression_block_instructions": 2,
+  "arena_steps": 2,
+  "arena_events": 15,
+  "arena_choices": 28,
+  "arena_native_witness_choices": 28,
+  "learned_contexts": 6,
+  "native_state_unchanged": true,
+  "reopen": true,
+  "phase_tick_and_arena_resume": true,
+  "native_identity_read": true,
+  "tamper_rejected": true,
+  "http_prompt": true,
+  "read_only_mutation_rejected": true
+}
+Terminal routing, Python state and recipe replay PASS
+LLM routing, cross-route tool calls, write rejection and saved recipe PASS
+Seven real HTTP pages, browser routes, token and recipe integrity PASS
+{
+  "status": "PASS",
+  "terminal_prefix_routes": 5,
+  "python_state_persists": true,
+  "recipe_creation_replay_reload": true,
+  "recipe_tamper_rejected": true,
+  "universal_readonly": true,
+  "llm_transport_mock": true,
+  "llm_cross_route_tool": true,
+  "browser_pages": 7,
+  "browser_reviewed_python": true,
+  "token_rejected": true,
+  "native_state_unchanged": true,
+  "shared_wabbit_recipe_catalogue": true,
+  "native_wave_regression": "combined test timed out; not reverified in v0.26",
+  "live_llm_tested": false,
+  "android_tested": false,
+  "visual_browser_tested": false
+}

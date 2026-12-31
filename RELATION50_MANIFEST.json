@@ -1,0 +1,48 @@
+{
+  "version": "0.30.0",
+  "base_sha256": "8362a03a59de955e719ac4b1136cac2b7abeee5bebef6f7a8147d6cc6e6ddb82",
+  "base_files": 204,
+  "unchanged": 202,
+  "changed_launchers": [
+    "START.py",
+    "START_HERE.txt"
+  ],
+  "historical_copies": [
+    "START_v29.py",
+    "START_HERE_v29.txt"
+  ],
+  "additions": {
+    "START_v29.py": "f630967a57d29324c02723c7e84b59cc044efc2c266fa3d26f689b19cb7ed5dd",
+    "START_HERE_v29.txt": "8bd4c949ed6ae281ceff3c58501273ace705266f93f2fd738fce988018d1703c",
+    "EIE50_Relation_Core.py": "b3e18e7f29479fb60b206ca2975e4515dd5c676fb45b77b3930bfd307e469401",
+    "relation_world.py": "5b36ab54b105ad7cc79d414efe5484a6121bf3191cb914f66ca77f0d3e403147",
+    "Librarium/realm50.html": "a6f104a64d56c9611f3fce94982385c8c05fe98102e0df808d430c22f195d9fb",
+    "TEST_RELATION50.py": "20a0fe2c18bc4375786e219f4175404e1f24122d8db6ba2ae41183585ed7874e",
+    "RELATION50_README.md": "ed7b2dcf23c9b832007f7bbfc2985be8ff9898699380096f563ac53ec2362bb6",
+    "COMMAND_CODEX_v30.txt": "99fe2eeb9607feafb073c3f6e58d9e0415f6bb01e4b71c51df55e94fedc5c41b",
+    "RELATION50_REGRESSION_LOG.txt": "e4b4a84e071747a92cabfbf7ad69d65384ef2ec8a03d05ac9d764e7dc2b6c39b"
+  },
+  "native_standalone": {
+    "wave1_holes": 1286,
+    "wave1_wabbits": 217,
+    "wave2_holes": 2921,
+    "wave2_wabbits": 470,
+    "scheduled_reuse_jobs": 6,
+    "reload": true
+  },
+  "shared_test": {
+    "native_wave1_holes": 1280,
+    "relation_comparisons": 9,
+    "accepted": 3,
+    "automatic_actual_workspace_executions": 2,
+    "controlled_relation_application": 1
+  },
+  "untested": [
+    "Android",
+    "Windows",
+    "live LLM",
+    "full browser rendering",
+    "full historical regression suite",
+    "autonomous logic emergence"
+  ]
+}

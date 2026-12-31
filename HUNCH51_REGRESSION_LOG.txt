@@ -1,0 +1,15 @@
+Shared {"rounds": 1, "adaptive": {"trials": 12, "accepted": 8, "rejected": 4, "slots_saved": 12, "strategies": {"group": {"attempts": 8, "accepted": 8, "priority": [9, 10]}, "single-delete": {"attempts": 2, "accepted": 0, "priority": [1, 4]}, "block-delete": {"attempts": 2, "accepted": 0, "priority": [1, 4]}}}, "fixed": {"trials": 12, "accepted": 4, "rejected": 8, "slots_saved": 8, "strategies": {"group": {"attempts": 4, "accepted": 4, "priority": [5, 6]}, "single-delete": {"attempts": 4, "accepted": 0, "priority": [1, 6]}, "block-delete": {"attempts": 4, "accepted": 0, "priority": [1, 6]}}}, "boundary": "online matched trial allowance; not equal CPU time or held-out benchmark; authored heuristics and exact endpoint-state comparisons", "publications": 2, "workspace_executions": 2, "shared_native_core": "48", "standalone_native_core": "51"}
+Shared save/reopen, HTTP, composition, mutation rejection, semantic tamper rejection PASS
+Standalone fresh-folder two waves and reopen PASS
+Native wave 2 | 3952 terms | 2927 Holes | 472 wabbits | 72 slots | 41211 pending offers | 183 failed/deferred trials {"rounds": 2, "adaptive": {"trials": 24, "accepted": 16, "rejected": 8, "slots_saved": 24, "strategies": {"group": {"attempts": 16, "accepted": 16, "priority": [17, 18]}, "single-delete": {"attempts": 4, "accepted": 0, "priority": [1, 6]}, "block-delete": {"attempts": 4, "accepted": 0, "priority": [1, 6]}}}, "fixed": {"trials": 24, "accepted": 8, "rejected": 16, "slots_saved": 14, "strategies": {"group": {"attempts": 8, "accepted": 8, "priority": [9, 10]}, "single-delete": {"attempts": 8, "accepted": 0, "priority": [1, 10]}, "block-delete": {"attempts": 8, "accepted": 0, "priority": [1, 10]}}}, "boundary": "online matched trial allowance; not equal CPU time or held-out benchmark; authored heuristics and exact endpoint-state comparisons"} hunch jobs 4
+PASS
+
+Family source audit:
+{
+  "verified": true,
+  "original_python_members": 143,
+  "families": 10,
+  "physical_originals": 15,
+  "source_bytes": 9498290,
+  "duplicate_paths": 7
+}
