@@ -1,0 +1,42 @@
+WABBIT QUEST 41  |  2027-01-01  |  01-Reunion-and-Manual
+Session-local numbering. Reconstructed build conversation.
+Bunny's wording retained with spacing normalized. Milo's responses are condensed editorial summaries. Attachments, screenshots and intermediate updates are omitted. Turn 07's console text is reproduced from the corresponding archived run.
+Five completed exchanges.
+
+[01] Bunny
+okay let design what we what to do in the new engine run i copied the data from our quest33-34 runs into live34-copy! lets make a objective to test everything we never tested throughout development all the wabbits their command controls and archives objectives namees!  lets explore what we built! play!
+
+Milo (condensed)
+Proposed The Great Reunion campaign. The two-file live34-copy started at Wave 0. The fuller Build 34 live33-copy/data replayed in Build 41 at Wave 3 with 6,345 terms, 5,017 Holes, 725 native Wabbits, 40 specialists and 151 slots. A roster check found 765 distinct keys, 402 display names and 29 Signatus Vela W0 namesakes. Suggested comparing them before advancing.
+
+--------------------------------------------------
+
+[02] Bunny
+why cant i launch like i did last time just copy data folder and launch from the folder? install from comands? i thought we made it all plug and play?
+
+Milo (condensed)
+Confirmed the original launcher works. With all writers closed, copy the complete data folder into a fresh location. The default is Librarium/data. The alternative is py -3.13 START.py portal --data live34-copy\data. No reinstall was needed on this machine.
+
+--------------------------------------------------
+
+[03] Bunny
+lol we need a comprehensive manuel / guide for install, cross-over, start up > >> command structures and chianed commands and helpful > directions and tips and dev mode gameplay and all the extras like tuning the world setting objectives you know how to set up experiments taskks and questions quireis actually use what we got in there to setup each wave . also a test folder enviroment is a great idea! i was just wondering why launch from a different folder 🐰
+
+Milo (condensed)
+Created WabbitQuest41-Field-Manual.html and a separate practice world. Recorded a question for Via and a reusable reunion-view composition. The architect learned a route, the engineer built a structure, and six directed H0 graph trials produced five supported reductions, one rejection and zero adoptions. Native state remained Wave 3.
+
+--------------------------------------------------
+
+[04] Bunny
+thats great milo!  now make it gamer pretty! patchwork ink and amber wonderland pallete n64 game book! lots of pictures from our wabbit art vaults to work with right! lets make it look like our conecptual womderland if we can! generate background of stiches and patches? parchments, and themes from our wabbit image gens? have little stickers of different wabbits on the pages ! do we need more art and wabbits and images? oh and a .pdf so i can have a edition off browser and a boring .txt and .md copies so i can post online in different formats. no information loss please.
+
+Milo (condensed)
+Produced WabbitQuest41-Ink-and-Amber in PDF, HTML, Markdown and plain text. The 39-page booklet used the existing 12 reference images and a new stitched parchment. The guide retained 11 chapters and 211 copyable lines. Proposed additional illustrations of W0, Prime, Babel, the Tea Party, Lens and the map.
+
+--------------------------------------------------
+
+[05] Bunny
+okay good for now! lets continue!
+
+Milo (condensed)
+Began The First Inheritance. Selected native:-2, who tested a three-action graph procedure reduced to two. Proposed inspecting identity, genealogy, earned names and the capability ledger before a different actor tried the method.
