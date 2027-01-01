@@ -1,0 +1,335 @@
+WABBIT QUEST 41  |  2027-01-01  |  02-Vela-and-Archive-Lookup
+Session-local numbering. Reconstructed build conversation.
+Bunny's wording retained with spacing normalized. Milo's responses are condensed editorial summaries. Attachments, screenshots and intermediate updates are omitted. Turn 07's console text is reproduced from the corresponding archived run.
+Five completed exchanges.
+
+[06] Bunny
+okay i did a couple of searches
+
+Milo (condensed)
+Read the player's log. Vela retained historical names Vesper Littera W0 and Vesper W0. Via previously appeared as Explorer. The session used reunion, whereas the graph trials lived in practice. Flagged ambiguous identity lookup, the pager and terminal encoding.
+
+--------------------------------------------------
+
+[07] Bunny
+> cohort list
+Wabbit > Command output (existing source limits apply) | page 1/?
+{
+  "route": "> universal investigator",
+  "evidence": [
+    {
+      "kind": "commands",
+      "query": "cohort list",
+      "state": "observed",
+      "result": {
+        "routes": [
+          {
+            "prefix": "plain",
+            "examples": [
+              "help",
+              "What is Anima doing?"
+            ],
+            "route": "ordinary LLM chat"
+          },
+          {
+            "prefix": ">",
+            "examples": [
+              "> help",
+              "> merge",
+              "> >> status",
+              "> >>> n.status()",
+              "> >>>> list"
+            ],
+            "route": "universal local investigation, optional LLM synthesis"
+          },
+          {
+            "prefix": ">>",
+            "examples": [
+              ">> help all",
+              ">> status",
+              ">> run 1",
+              ">> full H0",
+              ">> wabbit 0 full",
+              ">> save"
+            ],
+            "route": "direct EIE"
+          },
+          {
+            "prefix": ">>>",
+            "examples": [
+              ">>> n.status()",
+              ">>> n.search()",
+              ">>> master.status()",
+              ">>> lab.catalog"
+            ],
+[next / back / done]
+done
+Wabbit > Browsing closed.
+> genealogy native:cohort.8.2
+Wabbit > Command output (existing source limits apply) | page 1/?
+{
+  "schema": "wabbit.identity/4",
+  "reader": "human",
+  "query": "genealogy native:cohort.8.2",
+  "snapshot": "v48-a5d1867fa7a16bd40c7213dc",
+  "wave": 3,
+  "total": 2,
+  "offset": 0,
+  "limit": 12,
+  "next_offset": null,
+  "records": [
+    {
+      "achievements": [],
+      "affiliation_basis": "recorded native ancestry",
+      "aliases": [
+        "Vesper Littera W0",
+        "Vesper W0",
+        "Vela W0"
+      ],
+      "ancestry": [
+        "native:0"
+      ],
+      "birth_evidence": {
+        "birth_proof_boundary": 2837,
+        "birth_state": [
+          [
+            [
+              [
+                "q",
+                "",
+                "1",
+                false
+              ],
+              [
+                "q",
+                "11111111",
+                "1",
+                false
+              ]
+            ],
+            [
+              [
+                "q",
+                "1",
+                "1111",
+                false
+              ],
+              [
+[next / back / done]
+done
+Wabbit > Browsing closed.
+> earned native:cohort.8.2
+Wabbit > {
+  "schema": "wabbit.identity/4",
+  "reader": "human",
+  "query": "earned native:cohort.8.2",
+  "snapshot": "v48-a5d1867fa7a16bd40c7213dc",
+  "wave": 3,
+  "total": 0,
+  "offset": 0,
+  "limit": 12,
+  "next_offset": null,
+  "records": [],
+  "boundary": "shared local identity and research metadata, not native proof"
+}
+> birth_signature native:cohort.8.2
+Wabbit > Command output (existing source limits apply) | page 1/?
+{
+  "route": "> universal investigator",
+  "evidence": [
+    {
+      "kind": "commands",
+      "query": "birth_signature native:cohort.8.2",
+      "state": "observed",
+      "result": {
+        "routes": [
+          {
+            "prefix": "plain",
+            "examples": [
+              "help",
+              "What is Anima doing?"
+            ],
+            "route": "ordinary LLM chat"
+          },
+          {
+            "prefix": ">",
+            "examples": [
+              "> help",
+              "> merge",
+              "> >> status",
+              "> >>> n.status()",
+              "> >>>> list"
+            ],
+            "route": "universal local investigation, optional LLM synthesis"
+          },
+          {
+            "prefix": ">>",
+            "examples": [
+              ">> help all",
+              ">> status",
+              ">> run 1",
+              ">> full H0",
+              ">> wabbit 0 full",
+              ">> save"
+            ],
+            "route": "direct EIE"
+          },
+          {
+            "prefix": ">>>",
+            "examples": [
+              ">>> n.status()",
+              ">>> n.search()",
+              ">>> master.status()",
+              ">>> lab.catalog"
+            ],
+[next / back / done]
+done
+Wabbit > Browsing closed.
+> birth-signature native:cohort.8.2
+Wabbit > {
+  "schema": "wabbit.identity/4",
+  "reader": "human",
+  "query": "birth-signature native:cohort.8.2",
+  "snapshot": "v48-a5d1867fa7a16bd40c7213dc",
+  "wave": 3,
+  "total": 1,
+  "offset": 0,
+  "limit": 12,
+  "next_offset": null,
+  "records": [
+    {
+      "birth_signature": {
+        "birth_proof_boundary": 2837,
+        "birth_state": [
+          [
+            [
+              [
+                "q",
+                "",
+                "1",
+                false
+              ],
+              [
+                "q",
+                "11111111",
+                "1",
+                false
+              ]
+            ],
+            [
+              [
+                "q",
+                "1",
+                "1111",
+                false
+              ],
+              [
+                "q",
+                "1",
+                "1",
+                false
+              ]
+            ]
+          ],
+          [
+            "q",
+            "1",
+            "1111",
+            false
+          ]
+        ],
+        "eligible_by_rule": [
+          {
+            "names": [
+              "Flux",
+              "Vela"
+            ],
+            "rule": "movement"
+          }
+        ],
+        "eligible_names": [
+          "Flux",
+          "Vela"
+        ],
+        "family": "W0",
+        "feature_evidence": {
+          "movement": "Verified position change.",
+          "turn": "Verified change in heading."
+        },
+        "features": [
+          "turn",
+          "movement"
+        ],
+        "reason": null,
+        "schema": "wabbit.birth-signature/3",
+        "selected_name": "Vela",
+        "selected_rule": "movement",
+        "selection_digest": "86c79ae5f0e0ef8f90eccfde07d5a7e85f5d5b09b61ca6bfbb3a7cf6639220a0",
+        "selection_method": "family intersection; fixed evidence priority; structural fingerprint + stable birth-key tie-break among eligible names only",
+        "source_hole": "H1344",
+        "source_output": [
+          "program",
+          [
+            [
+              "I",
+              [
+                "q",
+                "1",
+                "1111",
+                false
+              ]
+            ],
+            [
+              "S",
+              [
+                "q",
+                "1",
+                "1",
+                false
+              ]
+            ]
+          ]
+        ],
+        "source_relationship": "cohort movement birth",
+        "source_task": [
+          "P",
+          [
+            1913
+          ]
+        ],
+        "status": "supported",
+        "structural_fingerprint": "0218601fdaf1ba6f39ddc70a7315e19e3e5008dbf98152cbd097f75ce45c4282"
+      },
+      "full_name": "Signatus Vela W0",
+      "identity": "native:cohort.8.2"
+    }
+  ],
+  "boundary": "shared local identity and research metadata, not native proof"
+}
+
+Milo (condensed)
+Read the genealogy and birth signature of native:cohort.8.2. Source H1344 has I 1/4 followed by S 1. Turn and movement were witnessed. The movement rule qualified Flux and Vela, with a fingerprint and birth key tie-break. No earned achievements were listed. Proposed cohort list and the underscore alias for birth-signature.
+
+--------------------------------------------------
+
+[08] Bunny
+next
+
+Milo (condensed)
+Asked for >> full H1344 and the birth signatures of native:cohort.9.1 and native:cohort.9.3. Use done after the final page.
+
+--------------------------------------------------
+
+[09] Bunny
+damn there was a lot . we should add these to the github archives for wabbit sensory lookup?
+
+Milo (condensed)
+The 1,565-line capture overlapped the longer 4,985-line capture. The three Velas have different fingerprints. H2943 and H0 both supplied S1, with movement and outward-step as the respective naming rules. Proposed preserving original logs and deduplicating sensory indexing. GitHub archive access needed a closer check.
+
+--------------------------------------------------
+
+[10] Bunny
+sensory intergration i thought they already could look up our github archives! done is that a build issue? i hope your making an upgrade list for later! where are we for our play in wonderland? or do you want to stop and build for a second?
+
+Milo (condensed)
+Corrected the earlier assumption. The standalone core already includes GitHub sync, cached search and exact reads. Shared portal integration and automatic retrieval by every Wabbit remain unverified. Saved Wonderland41-Upgrade-List.md. Suggested inspecting sensory status, refs, curiosity status and research.
