@@ -1,0 +1,77 @@
+Wabbit Quest | 42.5 delivery and 42.6 build checkpoint | 2027-01-02
+Continuation of 42.5/2027-01-02-Garden-checkpoint.txt. Public build transcript. Formatting and local download links omitted. Release reply pending at checkpoint.
+
+MILO
+🐰 Wabbit Quest 42.5 — Red Queen’s Garden
+
+The Tea Parties are working! ☕🐇
+
+WabbitQuest42.5-Red-Queens-Garden.zip — Complete engine, 55 MB
+WabbitQuest42.5-Manual.md — Player manual
+
+🫖 Our first cooperative experiment
+
+I gave W0 only a step spell and Prime only a turn spell. Their objective was to reproduce H97.
+
+Experiment | Result
+W0 working alone | Exhausted all four attempts
+Automatic invitation to Prime | ✅
+W0 and Prime together | Solved on attempt two
+Interrupted and reopened | ✅
+Linked table including Via | ✅
+Recurring next-wave investigation | ✅
+Final workspace witness | Verified
+Native proof state | Preserved
+
+Their successful recipe was Prime turns → W0 steps.
+
+⚙️ New capabilities
+Automatic invitations following exhausted personal searches.
+Cooperative spell composition.
+Up to 12 seats per table.
+Linked and recurring Tea Parties.
+Rotating seats and recorded intermediate results.
+Persistent investigation checkpoints.
+Complete endpoint verification.
+Updated browser interface, terminal navigation and manual.
+
+🎮 New commands
+
+>> tea help
+>> tea invite 1 Prime Via
+>> tea invite 1 all-masters
+>> tea list
+>> tea accept 1
+>> tea step 1 8
+>> tea show 1
+>> tea compare 1
+>> tea link 1 Babel
+>> tea every 1 2
+>> tea apply 1
+
+Use the job and table numbers returned by your world.
+
+📚 Release checks
+
+All six packaged test suites passed, including the source integrity audit.
+
+GitHub development conversation archived and verified.
+
+The current tables use bounded cooperative searches. Invitations still require operator acceptance, and linked tables have separate search progress. Autonomous negotiation, recursive recruitment and earned capacity expansion remain ahead. Your existing Wave 3 save hasn't been independently tested against 42.5 yet.
+
+Next up — 42.6. Let's give these Wabbits more freedom to communicate, translate and propose their own investigations. 🐰🧵
+
+PLAYER
+42.6 lets go! also wabbits can automatically conduct tea parties themselves right?  and upgrade them to red queen garden parties? by themselves and next level would be white queen grand hall balls! each a bigger more complex part of wabbit tea parties! what ya think?
+
+MILO
+I’ll check exactly what 42.5 can do on its own, then build 42.6 around your three party levels. I’ll test whether the Wabbits can call a meeting, recruit help and escalate without you typing each step.
+
+MILO
+In 42.5, Wabbits could invite a helper and run scheduled rounds, but you still had to accept the invitation. In 42.6, >> tea auto on will let them accept, search and escalate on their own. I’ll keep the final move under your control so an experiment can’t quietly change a Wabbit’s position.
+
+MILO
+The three levels are wired in. I’m testing a case where the first six Wabbits have only step spells and Via has the missing turn. That lets us see whether the Grand Hall actually recruits a useful contributor. I’m also checking that Milo sends only the reviewed question when you explicitly request model advice.
+
+MILO
+The escalation test worked. The Tea Party and Garden both exhausted their searches, then the 24-seat Grand Hall found Via’s turn followed by W0’s step. W0 and Babel also retrieved the same lines from the pinned GitHub transcript. I’m now checking the packaged build, including whether a normal wave runs the party without >> tea tick.
