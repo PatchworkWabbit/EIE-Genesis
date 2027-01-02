@@ -1,0 +1,27 @@
+Wabbit Quest 42.6 | White Queen’s Ball | 2027-01-02
+Technical build excerpts. Gaps between exchanges. Personal content and local paths omitted. No private world files included.
+
+PLAYER
+just coniunte repairing it eie capabilites !
+
+MILO
+The 500-action test passed across 100 workspaces. I checked that each workspace recorded its own action and that the assembled result matched direct EIE replay. A separate test recovered a deliberately deferred native path without adding a false proof. The Wave 20 check passed with a simulated counter. I haven’t run a full world through 21 waves.
+
+[Gap]
+
+PLAYER
+6 people isnt supposed to be a ceiling its supposed to be a title of the scale/amount of wabbits attending.. the tea party grows , the designation changes and later hopefully the game would render it from the context and code growing from a mad hatter tea party into a massive ball visually and literally... i dont think we should put a cap on tea parties.. we can have many , few, big ones that become garden or ball. no cap , imagine a full blown wonderland rave!
+
+[Personal material omitted]
+
+
+[Gap]
+
+MILO
+I’ll use 24, 100 and 500 as editable starting points for the Garden Party, Grand Hall Ball and Wonderland Rave. Six stays the default invitation size. A party can keep growing past the Rave, and its title won’t change how much work the engine lets it do.
+
+MILO
+The automatic test kept the same table ID as the gathering grew from 6 to 12, 24 and 48 Wabbits. Via joined with the missing turn spell, and the group solved the job without starting over. I’m now testing a mid-recipe restart and a gathering larger than 500 on a copy of your older world.
+
+MILO
+On a temporary copy of your Wave 3 world, the same gathering reached 765 registered Wabbits. It kept the partially executed recipe across a restart, crossed 500 into the Wonderland Rave, and finished with a verified result. That tests attendance and continuity. The game records spell contributors separately.
