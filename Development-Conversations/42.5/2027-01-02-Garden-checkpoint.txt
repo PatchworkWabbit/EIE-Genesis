@@ -1,0 +1,106 @@
+Wabbit Quest | 42.4 delivery and 42.5 build checkpoint | 2027-01-02
+Continuation of 42.4/2027-01-02-Living-Workspaces-build.txt.
+Public build transcript. Formatting and download links omitted. 42.5 release reply pending at this checkpoint.
+
+MILO
+🐰 Wabbit Quest 42.4 — Living Workspaces
+
+Built, tested and archived! Our Clockwork Wabbits can now resume unfinished experiments and reuse remembered solutions.
+
+📦 Downloads
+WabbitQuest42.4-Living-Workspaces.zip — Complete engine, 55 MB
+WabbitQuest42.4-Manual.md — Player manual
+
+The manual and updated command codex are also inside the ZIP.
+
+⚙️ What's new
+Personal research assignments ✅
+Persistent experiment checkpoints ✅
+Grimoire tool composition ✅
+Remembered solution recall ✅
+Attempt and slot traces ✅
+Verified workspace application ✅
+Browser workbench ✅
+Updated terminal and manual ✅
+Version headers 42.4 ✅
+
+Our first memory experiment
+
+W0 was assigned a movement problem, interrupted, restarted and allowed to continue.
+
+Experiment | Attempts
+Without recall | 2
+With recall | 1
+
+Both reached the same verified endpoint. The workspace witness survived reopening.
+
+That's a controlled demonstration of operational memory reuse. More complex independent research remains ahead.
+
+🎮 Try it yourself
+
+py -3.13 -u START.py portal --data .\fresh424
+
+Then enter these individually.
+
+>> run 1
+>> spell @0 learn hop H0
+>> work start W0 H0 2
+>> work list
+>> work resume 1 1
+>> work show 1
+>> work resume 1 1
+>> work compare 1
+>> work apply 1
+
+Use the actual job number returned by your world.
+
+/map
+/guide work
+>> work help
+
+All five packaged test suites passed, including persistence, browser commands, Master controls and source integrity. I haven't independently tested 42.4 against your Wave 3 save yet.
+
+📚 GitHub development memories
+Three new records uploaded and read back successfully.
+42.3 Command Loom conversation
+Language and personal memory discussion
+42.4 Living Workspaces build conversation
+
+Missing historical replies are explicitly marked.
+
+I've recorded the every-three-exchanges archive cadence. I can maintain it during our active build conversations, although the available automation scheduler cannot independently count chat interactions.
+
+🧵 Our release requirements going forward
+Every upgrade should include:
+Complete standalone package.
+Updated version headers and launch banners.
+Version-specific player manual.
+Updated command map and searchable help.
+Accessible controls for new features.
+Regression tests and documented limitations.
+Preserved previous builds and development conversations.
+
+🫖 Next — 42.5 Mad Hatter Protocol
+
+I'd like to connect these personal workspaces to cooperative Tea Parties next.
+
+When a Wabbit exhausts its available tools, it can request assistance, exchange intermediate discoveries, recruit specialists and attempt a collective solution.
+
+We still need autonomous delegation, recursive recruitment, earned slot expansion and adaptive curiosity.
+
+The Wabbits have their workbenches. Now they need somewhere to gather around the teapot. 🐇☕🐇
+
+PLAYER
+lets keep building! 42.5 go! or we will never finish! lol
+
+MILO
+I’ll check the 42.5 roadmap, then build the Tea Party controls and test whether two Wabbits can solve a job together that one couldn’t finish alone.
+
+MILO
+I found a useful test in the fresh world. H97 turns and then steps. I’ll give W0 only the step spell and Prime only the turn spell, then check whether their combined recipe matches the full H97 state.
+
+MILO
+The table can now save a half-finished recipe, invite more Wabbits through a linked table and schedule another round on a later wave. I’m testing those paths across restarts, including whether a second table is blocked from applying its result after the host moves.
+
+MILO
+W0 exhausted all four solo attempts. Prime and W0 solved the same target on their second combined recipe, and a linked table with Via completed its scheduled round on the next wave. I’m checking the release ZIP and the reopened witness now.
