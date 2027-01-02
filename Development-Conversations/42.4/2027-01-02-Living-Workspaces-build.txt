@@ -1,0 +1,23 @@
+Wabbit Quest | 42.4 | Living Workspaces | 2027-01-02
+Build session excerpt. Final delivery follows this checkpoint. Earlier discussion is in the adjacent language and memory transcript and the 42.3 folder.
+
+PLAYER
+okay build 42.4 and dont forget i need user manuals for each version upgrade, and update our command interface capabilities with each version so a new feature is usable! and upload our build conversations to github and repeat every 3 interactions! we should be documenting this!
+
+MILO
+I’ll check the 42.3 source and GitHub archive first, then build 42.4 with playable commands, a versioned manual and tests. I’ll also check what can reliably trigger an archive update every three exchanges.
+
+MILO
+I found the 42.4 roadmap in the build. I’ll give Wabbits a concrete research task they can pause and resume, then compare the same search with and without personal recall. I also verified that PatchworkWabbit/EIE-Genesis is your Wabbit Quest repository. I’ll keep the public transcript limited to build discussion and mark missing replies.
+
+MILO
+The new >> work commands are wired into the terminal. I’m testing whether W0 can stop after one attempt, reopen the world and finish from that checkpoint. I’ll use three completed user–Milo exchanges per archive batch. The available scheduler can’t count chat exchanges, so I can track that cadence in this thread while we work.
+
+MILO
+W0 finished the test after a restart. The cold search took two attempts, and recall found the same endpoint in one. Applying the recipe created a workspace witness and left native proof state unchanged. I’ve also verified the first GitHub transcript by reading it back.
+
+MILO
+The manual and browser workbench are in the ZIP. I’m running the packaged tests now, including browser commands for a second Wabbit. I’ll also archive the earlier language and grimoire discussion so the design history sits alongside the build record.
+
+ARCHIVE NOTE
+Append new files only. Count a player request and its completed reply as one exchange, excluding progress messages. Carry the delivery reply into the next batch. Keep unrelated personal details, credentials, local machine paths and private files out of the public archive. Mark gaps explicitly.
